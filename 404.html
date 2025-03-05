@@ -1,25 +1,58 @@
 ---
 permalink: /404.html
 layout: default
+title: Página no encontrada | Since Marketing Digital
+description: "Lo sentimos, la página que buscas no existe. Explora nuestros servicios de marketing digital o contáctanos para recibir ayuda."
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
+<section class="wrapper text_center highlighted-title">
   <h1>404</h1>
+  <h2>¡Ups! Esta página se ha perdido en el mundo digital</h2>
+  <p>Parece que el enlace que seguiste nos llevó a un callejón sin salida.</p>
+  <p>Pero no te preocupes, tenemos muchas otras páginas interesantes para ti.</p>
+</section>
 
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+<section class="wrapper two_columns">
+  <div class="highlighted-title">
+    <h3>¿Qué puedes hacer ahora?</h3>
+    <ul class="lista-desordenada">
+      <li>Volver a nuestra <a href="/">página principal</a></li>
+      <li>Explorar nuestros <a href="/servicios">servicios de marketing digital</a></li>
+      <li>Leer nuestro <a href="/blog">blog con consejos y estrategias</a></li>
+      <li>Conocer más <a href="/nosotros">sobre Since Marketing Digital</a></li>
+    </ul>
+  </div>
+  <div>
+    <img src="{{ 'img/since-icon.avif' | relative_url }}" width="300" height="300" alt="Since Marketing Digital" class="team-img" loading="lazy">
+  </div>
+</section>
+
+<section class="wrapper text_center">
+  <img src="{{ 'img/since-logo.avif' | relative_url }}" alt="" width="320" height="100">
+  <p>¿Necesitas ayuda para encontrar lo que buscas?</p>
+  <p>Estamos aquí para ayudarte.</p>
+  <p>Nuestro equipo está listo para responder a todas tus preguntas</p>
+
+  {% include button.html text= "Contactar ahora" %}
+</section>
+
+<section class="bgr_cta">
+  <div class="wrapper">
+    <div class="contact-circles">
+      {% assign contacts = "
+      tel:+573214173420|phone-icon.svg|+57 321 417 3420|Teléfono Colombia,
+      https://wa.me/573214173420|whatsapp-icon.svg|+57 321 417 3420|WhatsApp Colombia,
+      mailto:contacto@agenciasincemarketinq.com|email-icon.svg|contacto@agenciasincemarketinq.com|Email
+      " | split: "," %}
+
+      {% for contact in contacts %}
+      {% assign info = contact | split: "|" %}
+      <div class="contact-overlay">
+        <img src="{{ info[1] | prepend: 'img/' | relative_url }}" width="128" height="128" alt="{{ info[3] }}"
+          class="contact-circle">
+        <a href="{{ info[0] }}" class="contact-link">{{ info[2] }}</a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
