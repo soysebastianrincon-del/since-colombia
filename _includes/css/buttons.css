@@ -2,7 +2,6 @@
 [class*="btn-glitch-"] {
   display: inline-block;
   font-family: "VT323", monospace;
-  border: 1px solid rgb(0, 0, 0);
   color: var(--color-dark);
   background-color: var(--color-primary);
   padding: 10px 13px;
@@ -19,7 +18,7 @@
   }
 
   .decoration {
-    display: inline-block;
+    display: block;
     float: right;
   }
 
