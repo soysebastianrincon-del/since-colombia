@@ -82,11 +82,13 @@
   <link rel="preconnect" href="https://maps.googleapis.com">
   <link rel="preconnect" href="https://www.googletagmanager.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
   <!-- Preload critical assets -->
   <link rel="preload" as="style" href="{{ 'css/styles.css' | relative_url }}">
+   <!-- Google Tag Manager -->
+
 
   <!-- Critical CSS -->
   <style>
@@ -143,7 +145,7 @@
       font-family: var(--font);
       background-color: var(--color-dark);
       overflow-x: hidden;
-      font-optical-sizing: auto;
+
     }
 
     h1,
@@ -211,17 +213,16 @@
       top: 0;
       left: 0;
       right: 0;
-      height: 80px;
-      background-color: var(--color-dark);
       z-index: 1000;
       width: 100%;
+      background-color: var(--color-dark);
     }
-    
+
     .main-menu {
-      width: min(calc(100% - 2rem), 1320px);
       display: flex;
       justify-content: space-between;
       align-items: center;
+      width: min(calc(100% - 2rem), 1320px);
       margin-inline: auto;
       padding: 1rem 0;
     }
@@ -230,12 +231,13 @@
     .navegacion {
       display: flex;
       align-items: center;
-      gap: 1em 3rem;
+      gap: 2rem;
     }
 
     .navegacion a {
       color: var(--color-primary);
       font-weight: var(--fw-bold);
+      padding: 0.5rem 1rem;
     }
 
     /* Submenu styles */
@@ -312,6 +314,9 @@
         transform: translateY(0);
       }
 
+      .has-submenu:hover .toggle-arrow svg {
+        transform: rotate(180deg);
+      }
     }
 
     @media screen and (width <=1200px) {
@@ -320,6 +325,7 @@
         position: fixed;
         inset: 80px 0 0 0;
         background-color: var(--bg-main);
+        padding: 2rem;
         flex-direction: column;
         overflow-y: auto;
         z-index: 99;
