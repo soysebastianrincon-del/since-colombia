@@ -1,7 +1,7 @@
 ---
 layout: compress
 ---
-@charset "UTF-8";layoutlayoutlayoutlayoutlayoutlayoutlayoutlayout
+@charset "UTF-8";layoutlayoutlayoutlayoutlayoutlayoutlayoutlayoutlayout
 @font-face {
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
   font-family: 'Roboto';
@@ -29,4 +29,6 @@ layout: compress
 {% include css/pages.css %}
 {% include css/buttons.css %}
 {% include css/testimonios.css %}
+{% include css/queries.css %}
 {% include css/footer.css %}
+

@@ -1,160 +1,130 @@
-// WhatsApp functionality
+/*WhatsApp functionality*/
 document.addEventListener("DOMContentLoaded",function(){var e=/iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent),t=window.location.href,o=document.querySelectorAll("a#lead_whatsapp");o.forEach(function(o){var n="Hi! I need more info about this: "+encodeURIComponent(t),a="https://wa.me/16143843087?text="+n,r="https://web.whatsapp.com/send?phone=16143843087&text="+n;e?o.setAttribute("href",a):o.setAttribute("href",r)})});
 
+
+/*animaciones */
+
 document.addEventListener('DOMContentLoaded', () => {
-  const toggleArrows = document.querySelectorAll('.toggle-arrow');
-  const isMobile = () => window.innerWidth <= 1200;
+  const animatedElements = document.querySelectorAll('.animate-element');
 
-  toggleArrows.forEach(arrow => {
-    arrow.addEventListener('click', (e) => {
-      // Solo prevenir navegación y manejar clic en móvil
-      if (isMobile()) {
-        e.preventDefault();
-        const submenuWrapper = arrow.closest('.has-submenu').querySelector('.submenu');
-        
-        // Cerrar otros submenús abiertos
-        document.querySelectorAll('.submenu.open').forEach(menu => {
-          if (menu !== submenuWrapper) {
-            menu.classList.remove('open');
-            menu.closest('.has-submenu').querySelector('.toggle-arrow').classList.remove('rotated');
-          }
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.remove('is-hidden');
+        requestAnimationFrame(() => {
+          entry.target.classList.add('is-visible');
         });
-
-        // Toggle del submenú actual
-        submenuWrapper.classList.toggle('open');
-        arrow.classList.toggle('rotated');
+      } else {
+        entry.target.classList.remove('is-visible');
+        entry.target.classList.add('is-hidden');
       }
     });
+  }, {
+    threshold: 0.2,
+    rootMargin: '50px',
   });
 
-  // Cerrar submenús al hacer clic fuera (solo en móvil)
-  document.addEventListener('click', (e) => {
-    if (isMobile() && !e.target.closest('.has-submenu')) {
-      document.querySelectorAll('.submenu.open').forEach(menu => {
-        menu.classList.remove('open');
-        menu.closest('.has-submenu').querySelector('.toggle-arrow').classList.remove('rotated');
-      });
-    }
+  animatedElements.forEach(element => {
+    element.classList.add('is-hidden');
+    observer.observe(element);
   });
 });
 
+/*mensaje flotante blog*/
 
-// Social float functionality
-document.addEventListener('scroll', function() {
-  const postContainer = document.querySelector('.post-container');
-  
-  if (!postContainer) return;
-  
-  const socialFloat = document.querySelector('.social-float');
-  const postHeader = document.querySelector('.post-header');
-  const footer = document.querySelector('.footer');
-  
-  if (!socialFloat || !postHeader || !footer) return;
-  
-  const headerBottom = postHeader.offsetTop + postHeader.offsetHeight;
-  const footerTop = footer.offsetTop;
-  const scrollPosition = window.scrollY;
-  
-  if (scrollPosition > headerBottom && scrollPosition < footerTop - 500) {
-    socialFloat.style.opacity = '1';
-    socialFloat.style.visibility = 'visible';
-  } else {
-    socialFloat.style.opacity = '0';
-    socialFloat.style.visibility = 'hidden';
-  }
+function closeFloatingMessage() {
+  const message = document.querySelector('.floating-message');
+  message.style.transition = 'transform 0.5s ease-in-out';
+  message.style.transform = 'translateX(150%)';
+  setTimeout(() => message.remove(), 500);
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+  const message = document.querySelector('.floating-message');
+  setTimeout(() => {
+    message.style.transition = 'transform 0.5s ease-out';
+    message.style.transform = 'translateX(0)';
+  }, 1000);
 });
 
-// Slider functionality
-document.addEventListener("DOMContentLoaded", () => {
-  const sliders = document.querySelectorAll('.slider-container');
-  
-  sliders.forEach(slider => {
-    let isDown = false;
-    let startX;
-    let scrollLeft;
-    let momentum = 0;
-    let lastX;
-    let requestId;
 
-    const start = (e) => {
-      isDown = true;
-      slider.classList.add('dragging');
-      startX = e.pageX || e.touches?.[0].pageX;
-      lastX = startX;
-      scrollLeft = slider.scrollLeft;
-      momentum = 0;
-      
-      if (requestId) {
-        cancelAnimationFrame(requestId);
+/*slider*/
+document.addEventListener('DOMContentLoaded', function () {
+  const sliders = document.querySelectorAll('.tarjeta-blog');
+
+  sliders.forEach((slider) => {
+    const items = slider.querySelectorAll('.digital-item');
+    if (items.length <= 1) return;
+
+    let scrollAmount = 0;
+    const scrollSpeed = 1.5;
+    let isScrolling = true;
+
+    function animateScroll() {
+      if (!isScrolling) return;
+
+      scrollAmount += scrollSpeed;
+      slider.scrollLeft = scrollAmount;
+
+      if (scrollAmount >= (slider.scrollWidth - slider.offsetWidth)) {
+        scrollAmount = 0;
+        slider.scrollLeft = 0;
       }
-    };
 
-    const move = (e) => {
-      if (!isDown) return;
+      requestAnimationFrame(animateScroll);
+    }
+
+    requestAnimationFrame(animateScroll);
+
+    slider.addEventListener('mouseenter', () => {
+      isScrolling = false;
+    });
+
+    slider.addEventListener('mouseleave', () => {
+      isScrolling = true;
+      requestAnimationFrame(animateScroll);
+    });
+
+    let isDragging = false;
+    let startPosition;
+    let startScrollLeft;
+
+    slider.addEventListener('mousedown', (e) => {
+      isDragging = true;
+      slider.style.cursor = 'grabbing';
+      startPosition = e.pageX - slider.offsetLeft;
+      startScrollLeft = slider.scrollLeft;
+      isScrolling = false;
+    });
+
+    slider.addEventListener('mousemove', (e) => {
+      if (!isDragging) return;
       e.preventDefault();
-      const x = e.pageX || e.touches?.[0].pageX;
-      const walk = (x - startX) * 1.5; 
+      const x = e.pageX - slider.offsetLeft;
+      const scroll = (x - startPosition) * 2;
+      slider.scrollLeft = startScrollLeft - scroll;
+    });
 
-      momentum = x - lastX;
-      lastX = x;
-      
-      slider.scrollLeft = scrollLeft - walk;
-    };
+    slider.addEventListener('mouseup', () => {
+      isDragging = false;
+      slider.style.cursor = 'grab';
+      isScrolling = true;
+      requestAnimationFrame(animateScroll);
+    });
 
-    const end = () => {
-      if (!isDown) return;
-      isDown = false;
-      slider.classList.remove('dragging');
-      
-      if (Math.abs(momentum) > 1) {
-        applyMomentum();
-      }
-    };
+    slider.addEventListener('mouseleave', () => {
+      isDragging = false;
+      isScrolling = true;
+      requestAnimationFrame(animateScroll);
+    });
 
-    const applyMomentum = () => {
-      const deceleration = 0.95; 
-      
-      const animate = () => {
-        if (Math.abs(momentum) > 0.1) {
-          slider.scrollLeft -= momentum;
-          momentum *= deceleration;
-          requestId = requestAnimationFrame(animate);
-        }
-      };
-      
-      requestId = requestAnimationFrame(animate);
-    };
+    slider.addEventListener('touchstart', () => {
+      isScrolling = false;
+    });
 
-    slider.addEventListener('mousedown', start);
-    slider.addEventListener('mousemove', move);
-    slider.addEventListener('mouseleave', end);
-    slider.addEventListener('mouseup', end);
-
-    slider.addEventListener('touchstart', start);
-    slider.addEventListener('touchmove', move);
-    slider.addEventListener('touchend', end);
-  });
-});
-
-/*funcionalidad de el scroll*/
-
-document.addEventListener('DOMContentLoaded', function() {
-  const scrollButton = document.getElementById('scroll-to-top');
-
-  // Mostrar/ocultar el botón basado en el scroll
-  window.addEventListener('scroll', function() {
-    if (window.pageYOffset > 300) { // Mostrar después de 300px de scroll
-      scrollButton.classList.add('visible');
-    } else {
-      scrollButton.classList.remove('visible');
-    }
-  });
-
-  // Función para scroll hacia arriba
-  scrollButton.addEventListener('click', function() {
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
+    slider.addEventListener('touchend', () => {
+      isScrolling = true;
+      requestAnimationFrame(animateScroll);
     });
   });
 });

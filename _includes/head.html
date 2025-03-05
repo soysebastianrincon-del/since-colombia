@@ -33,7 +33,7 @@
     href="{{ '/img/iconified/apple-touch-icon-180x180.png' | relative_url }}">
 
   <!-- Theme color -->
-  <meta name="theme-color" content="#008037">
+  <meta name="theme-color" content="#525151">
 
   <!-- Generator -->
   <meta name="generator" content="Jekyll {{ jekyll.version }}">
@@ -149,6 +149,7 @@
       font-family: var(--font);
       background-color: var(--color-dark);
       overflow-x: hidden;
+
     }
 
     h1,
@@ -402,12 +403,52 @@
       padding-top: 80px;
       min-height: 70vh;
       max-height: 900px;
-      background-image: url('{{ "/img/hero-since.avif" | relative_url }}');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
       overflow: hidden;
     }
+
+    .hero-background {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      z-index: -1;
+    }
+
+
+    /* hero servicios */
+    .hero-services {
+      position: relative;
+      max-height: 70vh;
+      overflow:visible;
+
+    }
+
+    .img-bottom {
+      position: relative;
+      transform: translateY(40%);
+      z-index: 2;
+
+    }
+
+    .hero-space {
+      position: relative;
+      height: 70vh;
+      min-height: 450px;
+      overflow: hidden;
+    }
+
+    .text-overlay {
+      position: absolute;
+      bottom: 8%;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      z-index: 2;
+    }
+
 
     .hero-content {
       display: grid;
@@ -445,6 +486,14 @@
       transition: opacity 0.3s ease;
     }
 
+
+    .header h1,
+    .header h2,
+    .header p {
+      max-width: 50%;
+      margin-bottom: 1rem;
+    }
+
     /* Breakpoint para móviles */
     @media screen and (max-width: 768px) {
       .vertical-text::before {
@@ -464,38 +513,7 @@
       .mobile-title {
         display: inline;
       }
-    }
 
-    /* hero servicios */
-    .hero-services {
-      position: relative;
-      padding-top: 80px;
-      min-height: 80vh;
-      max-height: 900px;
-      background-image: url('{{ page.hero_image | relative_url }}');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      overflow: visible;
-    }
-
-    .img-bottom {
-      position: relative;
-      transform: translateY(20%);
-      z-index: 1;
-    }
-
-    .hero-content-bottom {
-      min-height: 80vh;
-      display: grid;
-      align-content: end;
-    }
-
-    .header h1,
-    .header h2,
-    .header p {
-      max-width: 50%;
-      margin-bottom: 1rem;
     }
   </style>
 
