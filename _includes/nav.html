@@ -13,7 +13,7 @@
 
     <ul class="navegacion">
       <li class="has-submenu">
-        <a href="{{ '/servicios' | relative_url }}" class="toggle-arrow" title="Servicios de Agencia de marketing digital Since">Servicios</a>
+        <a href="{{ '/servicios' | relative_url }}" title="Servicios de Agencia de marketing digital Since">Servicios</a>
         <div class="submenu-wrapper">
           <ul class="submenu">
             <li><a href="{{ '/servicios/administracion-redes-sociales' | relative_url }}" title="Servicio de administración de redes sociales">Administración de redes sociales</a></li>
@@ -27,19 +27,22 @@
         </div>
       </li>
 
-      <li class="has-submenu">
-        <a href="{{ 'nosotros' | relative_url }}" class="toggle-arrow">
-          Nosostros
-        </a>
+      <li class="has-submenu"><a href="{{ 'nosotros' | relative_url }}" class="toggle-arrow">Nosostros</a>
         <div class="submenu-wrapper">
           <ul class="submenu">
-            <li><a href="{{ 'blog' | relative_url }}">Blog</a></li>
+            <li> <a href="contacto"> Contacto  </a> </li>
           </ul>
         </div>
       </li>
-
-      <li> <a href="#"> Información </a> </li>
-      <li> <a href="contacto"> Contacto  </a> </li>
+      <li><a href="{{ 'blog' | relative_url }}">Blog</a></li>
+      <li class="has-submenu"><a href="{{ '#' | relative_url }}" class="toggle-arrow">Garantías</a>
+        <div class="submenu-wrapper">
+          <ul class="submenu">
+            <li> <a href="#">Casos de éxito</a></li>
+            <li> <a href="#">Testimonios</a></li>
+          </ul>
+        </div>
+      </li>
     </ul>
   </div>
 </nav>
