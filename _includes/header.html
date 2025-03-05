@@ -1,7 +1,7 @@
 {% assign layout = page.layout %}
 {% case layout %}
 {% when "default" %}
-<header class="hero">
+<header class="hero"> 
   <div class="wrapper">
     <div class="hero-content">
       <h1 class="hero-title">
@@ -22,10 +22,82 @@
     </div>
   </div>
   <div class="vertical-text"></div>
+
+  <picture >
+    <source 
+      media="(max-width: 559px)" 
+      type="image/avif"
+      srcset="{{ '/img/hero-since.avif' | replace: '.avif', '-440.avif' | relative_url }}" 
+      sizes="100vw">
+  
+    <source 
+      media="(max-width: 992px)" 
+      type="image/avif"
+      srcset="{{ '/img/hero-since.avif' | replace: '.avif', '-768.avif' | relative_url }}" 
+      sizes="768px">
+  
+    <source 
+      media="(max-width: 1439px)" 
+      type="image/avif"
+      srcset="{{ '/img/hero-since.avif' | replace: '.avif', '-1024.avif' | relative_url }}" 
+      sizes="1024px">
+  
+    <source 
+      media="(min-width: 1440px)" 
+      type="image/avif" 
+      srcset="{{ '/img/hero-since.avif' | relative_url }}" 
+      sizes="1920px">
+  
+    <img 
+      src="{{ '/img/hero-since.avif' | replace: '.avif', '-1024.avif' | relative_url }}"
+      alt="Background image"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      class="hero-background">
+  </picture>
 </header>
 
 {% when "servicios" %}
-<header class="hero-services two_columns">
+<header class="hero-services">
+  <picture>
+    <source 
+      media="(max-width: 559px)" 
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}" 
+      sizes="100vw">
+  
+    <source 
+      media="(max-width: 992px)" 
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}" 
+      sizes="768px">
+  
+    <source 
+      media="(max-width: 1439px)" 
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}" 
+      sizes="1024px">
+  
+    <source 
+      media="(min-width: 1440px)" 
+      type="image/avif" 
+      srcset="{{ page.hero | relative_url }}" 
+      sizes="1920px">
+  
+    <img 
+      src="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
+      alt="Background image"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      class="hero-background">
+  </picture>
+  <div class=" two_columns wrapper">
   <div>
     <h1>{{ page.h1 }}</h1>
     <p>{{ page.excerpt }}</p>
@@ -34,23 +106,77 @@
   <div class="img-bottom">
     <img src="{{ page.img-hero | relative_url }}" width="512" height="512" loading="eager" alt="{{page.alt}}">
   </div>
+</div>
+  
 </header>
+{% when "categoria" %}
+<header class="hero-space">
 
-{% when "blog" %}
-<header class="hero-services">
-  <div class="wrapper">
-    <div class="hero-content-bottom">
-      <div class="text_center">
-        <h1>{{ page.h1 }}</h1>
-      </div>
-    </div>
+  <picture>
+    <source 
+      media="(max-width: 559px)" 
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}" 
+      sizes="100vw">
+  
+    <source 
+      media="(max-width: 992px)" 
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}" 
+      sizes="768px">
+  
+    <source 
+      media="(max-width: 1439px)" 
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}" 
+      sizes="1024px">
+  
+    <source 
+      media="(min-width: 1440px)" 
+      type="image/avif" 
+      srcset="{{ page.hero | relative_url }}" 
+      sizes="1920px">
+  
+    <img 
+      src="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
+      alt="Background image"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      class="hero-background">
+  </picture>
+
+  <div class="text-overlay">
+    <h1>Aprende con el blog de<br>marketing de Since</h1>
   </div>
 </header>
-{% else %}
 
+{% when "post" %}
 <header class="hero-services">
   
   <div class="wrapper header">
+    <h1 class="text-primary">{{ page.h1 }}</h1>
+    <h2>{{ page.h2 }}</h2>
+    <p>{{ page.excerpt }}</p>
+    <small class="post-date">
+      {{ page.date | date: "%d/%m/%Y" }} - Categoría: {{ page.categories | first }}
+    </small>
+    {% if page.button %}
+    {% include button.html text="Clic y empecemos" %}
+    {% endif %}
+  </div>
+
+  <picture>
+    <img src="{{ page.hero | relative_url }}" alt="Background image" class="hero-background">
+  </picture>
+</header>
+{% else %}
+
+<header class="hero-services ">
+  
+  <div class="header wrapper">
     <h1>{{ page.h1 }}</h1>
     <h2>{{ page.h2 }}</h2>
     <p>{{ page.excerpt }}</p>
@@ -59,5 +185,40 @@
     {% endif %}
   </div>
 
+  <picture>
+    <source 
+      media="(max-width: 559px)" 
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}" 
+      sizes="100vw">
+  
+    <source 
+      media="(max-width: 992px)" 
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}" 
+      sizes="768px">
+  
+    <source 
+      media="(max-width: 1439px)" 
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}" 
+      sizes="1024px">
+  
+    <source 
+      media="(min-width: 1440px)" 
+      type="image/avif" 
+      srcset="{{ page.hero | relative_url }}" 
+      sizes="1920px">
+  
+    <img 
+      src="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
+      alt="Background image"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      class="hero-background">
+  </picture>
 </header>
 {% endcase %}

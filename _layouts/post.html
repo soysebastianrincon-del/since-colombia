@@ -1,0 +1,46 @@
+---
+layout: default
+---
+<article class="post-content wrapper">
+  {{ content }}
+
+</article>
+
+<hr>
+
+
+
+<section class="two_columns wrapper">
+  <div>
+    {% if site.related_posts.size > 0 %}
+    <div class="tarjeta-blog-container">
+      <div class="tarjeta-blog">
+        {% for post in site.related_posts limit: 6 %}
+        <div class="digital-item" style="background-image: url('{{ post.hero | relative_url }}');">
+          <div class="excerpt-overlay">
+            {{ post.excerpt }}
+            <a href="{{ post.url | relative_url }}" class="btn-glitch-primary">Leer más</a>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+  <div>
+    <h2>Envía tu consulta a los expertos de Since</h2>
+    {% include formulario.html %}
+  </div>
+</section>
+
+<!-- _includes/floating-cta.html -->
+<div class="floating-message">
+  <div class="text_center">
+    <h4>🚀 Resultados reales</h4>
+    <p>Trabajamos con estrategias para <strong>{{ page.category }}</strong> que realmente funcionan</p>
+    {% include button.html text= "Clic y empecemos" %}
+  </div>
+  <button class="close-btn" aria-label="Cerrar" onclick="closeFloatingMessage()">×</button>
+</div>
+
+

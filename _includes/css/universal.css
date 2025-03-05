@@ -90,6 +90,9 @@ table th {
   flex-wrap: wrap;
   justify-content: space-around;
   align-items: center;
+  gap: 2rem;
+  position: relative;
+  z-index: 0;
 
   & > div {
     flex: 1 0 280px;
@@ -113,7 +116,6 @@ table th {
     position: relative;
     width: min(100%, 376px);
     display: grid;
-    place-items: center;
     border-radius: var(--radius-cards);
     overflow: hidden;
 
@@ -140,10 +142,23 @@ table th {
   width: min(100%, 720px);
   margin-inline: auto;
   text-align: center;
-  margin-bottom: 4em;
 }
 
 .lista-desordenada li {
   color: var(--text-primary);
   list-style-type: disc;
+}
+
+.text-black{
+  color: var(--text-black);
+}
+
+.text-primary{
+  color: var(--color-primary);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }

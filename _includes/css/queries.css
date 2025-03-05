@@ -6,9 +6,40 @@
   }
 }
 
+@media (max-width: 623px) {
+  .img-bottom {
+    transform: translateY(-50%); 
+  }
+  .hero-services {
+    max-height: 110vh;
+  }
+}
+
 @media (max-width: 768px) {
+  .img-bottom {
+    transform: translateY(18%); 
+  }
   .highlight-card {
     flex-direction: column;
     align-items: center;
+  }
+  .post-content{
+    display: grid;
+    place-content: center;
+    place-items: center;
+  }
+  .post-content img {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin: 1.5rem 0;
+    right: auto;
+  }
+
+  .post-content h3,
+  .post-content h2,
+  .post-content h1,
+  .post-content p {
+    width: 100%;
   }
 }
