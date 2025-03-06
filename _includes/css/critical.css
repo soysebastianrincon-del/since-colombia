@@ -67,7 +67,7 @@ h5 {
 h1 {
   font-size: clamp(3.5rem, 3.02rem + 2.4vw, 5rem);
   color: var(--text-primary);
-  width: min(100%, 1024px);
+  width: min(100%, 1320px);
   margin-inline: auto;
 }
 
@@ -85,7 +85,7 @@ h3 {
 
 p,
 li {
-  font-size: clamp(1.1rem, 1.1vw, 1.2rem);
+  font-size: clamp(1.8rem, 1.1vw, 2rem);
   max-width: 70ch;
   margin-bottom: 1rem;
   color: var(--text-grey-dark);
@@ -330,7 +330,7 @@ nav {
 /* hero servicios */
 .hero-services {
   position: relative;
-  max-height: 70vh;
+  max-height: 90vh;
   overflow: visible;
 }
 
@@ -342,7 +342,7 @@ nav {
 
 .hero-space {
   position: relative;
-  height: 70vh;
+  height: 90vh;
   min-height: 450px;
   overflow: hidden;
 }
@@ -395,11 +395,17 @@ nav {
   transition: opacity 0.3s ease;
 }
 
-.header h1,
-.header h2,
-.header p {
-  max-width: 50%;
-  margin-bottom: 1rem;
+.header{
+
+  h1{
+    max-width: 14ch;
+    margin: 0;
+  }
+
+  p{
+    max-width: 32ch;
+
+  }
 }
 
 /* Breakpoint para móviles */

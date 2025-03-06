@@ -12,16 +12,10 @@
   }
 }
 
-@media (max-width: 623px) {
-  .img-bottom {
-    transform: translateY(-50%); 
-  }
-  .hero-services {
-    max-height: 110vh;
-  }
-}
-
 @media (max-width: 768px) {
+  .hero-services {
+    max-height: 128vh;
+  }
   .img-bottom {
     transform: translateY(18%); 
   }
