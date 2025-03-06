@@ -24,6 +24,13 @@ layout: default
     <meta itemprop="position" content="{% if page.collection == 'servicios' %}3{% else %}2{% endif %}" />
   </span>
 </div>
+
+<!-- Skip to content - Mejora de accesibilidad -->
+<a href="#main-content" class="skip-to-content">Saltar al contenido principal</a>
+
+<!-- Este enlace debe agregarse al principio de cada página -->
+<!-- Luego añade id="main-content" al contenido principal de la página -->
+<!-- Ejemplo: <main id="main-content"> -->
 {{ content }}
 <div style="width: min(100%, 1320px);margin-inline: auto;"><hr></div>
 {% assign related_services = site.servicios | where_exp: "item", "item.url != page.url" | sample: 3 %}

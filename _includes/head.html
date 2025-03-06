@@ -87,20 +87,10 @@
   <!-- Prefetch páginas importantes -->
   <link rel="prefetch" href="{{ '/servicios/' | relative_url }}">
   <link rel="prefetch" href="{{ '/contacto/' | relative_url }}">
-  {% if page.layout == 'servicios' %}
-  <link rel="prefetch" href="{{ '/contacto/' | relative_url }}">
-  {% endif %}
   
-  <!-- CSS Crítico inline -->
   <style>
     {% include styles.html %}
   </style>
-  
-  <!-- CSS no crítico -->
-  <link rel="preload" href="{{ 'css/styles.css' | relative_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript>
-    <link rel="stylesheet" href="{{ 'css/styles.css' | relative_url }}">
-  </noscript>
   
   <!-- Web fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
