@@ -349,11 +349,15 @@ nav {
 
 .text-overlay {
   position: absolute;
-  bottom: 8%;
+  bottom: 2%;
   left: 0;
   width: 100%;
   text-align: center;
   z-index: 2;
+
+  h1{
+    margin: 0;
+  }
 }
 
 .hero-content {
