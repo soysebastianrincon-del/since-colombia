@@ -309,7 +309,7 @@ nav {
 /* Estructura del header */
 .hero {
   position: relative;
-  padding-top: 80px;
+  padding-top: 16dvh;
   min-height: 70vh;
   overflow: hidden;
 }
@@ -360,7 +360,6 @@ nav {
   display: grid;
   align-items: center;
   text-align: center;
-  padding-top: 5vh;
   gap: 4em;
 }
 
@@ -374,6 +373,7 @@ nav {
   align-items: center;
   p{
     font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+    line-height: 1.2;
   }
 }
 
