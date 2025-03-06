@@ -428,6 +428,15 @@
 }
 
 .lista li {
-    list-style-type: decimal;
+  list-style-type: decimal;
+}
+
+.antena{
+  position: relative;
+  img{
+    position:absolute;
+    top: 300px;
+
+  }
 }
 /* CÓDIGO ADICIONAL PARA PÁGINAS DE SERVICIO */
