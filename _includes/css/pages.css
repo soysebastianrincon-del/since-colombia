@@ -288,19 +288,25 @@
   background-size: cover;
 }
 
-.category-segunda-categoria {
+.segunda-categoria-de-el-blog {
   background-color: var(--color-primary);
   box-shadow: 0 0 0 100vmax var(--color-primary);
   -webkit-clip-path: inset(0 -100vmax);
   clip-path: inset(0 -100vmax);
+
+  h3 {
+    color: var(--color-dark);
+  }
 }
+
 
 .categories-container {
   /* background-color: var(--color-primary); */
   padding: 8em 20px;
 
-  h2 {
+  h3 {
     width: 16ch;
+    font-size: clamp(1rem, 4vw, 3rem);
   }
 }
 

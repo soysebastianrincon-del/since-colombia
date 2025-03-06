@@ -32,6 +32,7 @@ h1: Aprende con el blog de marketing de Since
   {% if category %}
     {% assign category_name = category_key %}
     {% assign css_class = "category-" | append: category_key %}
+    {% assign css_class = category_name | downcase | replace: " ", "-" | replace: "á", "a" | replace: "é", "e" | replace: "í", "i" | replace: "ó", "o" | replace: "ú", "u" | replace: "ñ", "n" %}
     {% include category-section.html category_name=category_name category_key=category_key css_class=css_class %}
   {% endif %}
 {% endfor %}

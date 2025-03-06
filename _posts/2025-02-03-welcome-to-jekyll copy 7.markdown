@@ -3,7 +3,7 @@ layout: post
 title: "Estrategias Efectivas de Marketing Digital para 2024"
 date: 2023-10-15
 author: "Tu Nombre"
-categories: [segunda-categoria]
+categories: [Segunda Categoria de el blog]
 h1: "Estrategias de Marketing Digital para 2024"
 description: "Descubre las estrategias de marketing digital que dominarán en 2024."
 hero: 'img/marketing-digital-con-since.avif'
