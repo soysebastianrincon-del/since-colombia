@@ -38,6 +38,21 @@
   height: auto; 
 }
 
+.partners{
+  position: relative;
+
+  .partners_logos{
+    position: absolute;
+    right: 0;
+    top: 8em;
+
+    img{
+      max-height: 600px;
+      overflow: visible;
+    }
+  }
+}
+
 .background-number {
   position: absolute;
   left: -50px;
