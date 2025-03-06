@@ -427,4 +427,7 @@
   transform: rotate(90deg); 
 }
 
+.lista li {
+    list-style-type: decimal;
+}
 /* CÓDIGO ADICIONAL PARA PÁGINAS DE SERVICIO */
