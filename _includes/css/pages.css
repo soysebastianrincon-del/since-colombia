@@ -78,9 +78,7 @@
 .highlight-card {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   gap: 2rem;
-  padding: 2em;
   max-width: min(100% - 2rem, 1000px);
   margin: 8em auto;
   border: 0.5rem solid var(--color-primary);
@@ -88,7 +86,8 @@
 }
 
 .card-content {
-  flex: 1 1 300px;
+  flex: 1 0 300px;
+  padding: 2em;|
 
   img {
     border-radius: var(--radius-sm);
@@ -107,12 +106,12 @@
 }
 
 .team-img-card {
-  flex: 1 1 300px;
-  width: 100%;
+  flex: 0 0 300px;
+  width: min(100%, 300px);
   height: auto;
   -o-object-fit: cover;
   object-fit: cover;
-  border-radius: var(--radius-lg);
+  border-radius: 0 0 var(--radius-lg) 0;
 }
 .space-services {
   background-image: url("../img/space-bg.avif");
