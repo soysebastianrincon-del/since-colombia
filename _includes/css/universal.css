@@ -23,7 +23,7 @@ ol li {
 
 hr {
   border: none;
-  height: 0.6rem;
+  height: 2px;
   background-image: linear-gradient(to right, #fff 50%, transparent 50%);
   background-size: 40px 3px;
   width: 100%;
@@ -88,7 +88,6 @@ table th {
 .two_columns {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-around;
   align-items: center;
   gap: 2rem;
   position: relative;
@@ -96,7 +95,7 @@ table th {
 
   & > div {
     flex: 1 0 280px;
-    max-width: 600px;
+    width: min(100%, 680px);
   }
 }
 

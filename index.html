@@ -3,21 +3,21 @@ layout: default
 ---
   <section class="scroll-animations">
     <div class="wrapper two_columns">
-      <article class="flow">
+      <div class="flow">
         <header class="highlighted-title animate-element slide-from-left">
           <h2>Por esto somos la mejor opción para llevar las redes sociales de tu empresa</h2>
         </header>
 
-        <section class="numbered-section animate-element">
+        <div class="numbered-section animate-element">
           <div class="content">
             <h3>Vamos más allá de los posts bonitos</h3>
             <p>El solo hecho de tener redes sociales no hará que aumentes las ventas.</p>
             <p>Por eso te ayudaremos a entender dónde está el verdadero negocio con las redes para que seas tú mismo el que tome las decisiones.</p>
           </div>
           <div class="background-number" aria-hidden="true">1</div>
-        </section>
+        </div>
 
-        <section class="numbered-section animate-element">
+        <div class="numbered-section animate-element">
           <div class="content">
             <h3>No creamos nada raro</h3>
             <p>La mayoría de la gente que hace "marketing" se complica demasiado.</p>
@@ -25,9 +25,9 @@ layout: default
             <p>Entre más sencillo y efectivo, mejor.</p>
           </div>
           <div class="background-number" aria-hidden="true">2</div>
-        </section>
+        </div>
 
-        <section class="numbered-section animate-element">
+        <div class="numbered-section animate-element">
           <div class="content">
             <h3>Damos resultados reales</h3>
             <p>Nos gusta lo sencillo, pero nos gusta más lo que de verdad funciona.</p>
@@ -35,11 +35,11 @@ layout: default
             <p>Nada de vender humos (no es nuestro estilo)...</p>
           </div>
           <div class="background-number" aria-hidden="true">3</div>
-        </section>
-      </article>
+        </div>
+      </div>
 
       <div class="image-container">
-        <img src="{{ 'img/marketing-digital-since.avif' | relative_url }}" width="600" height="400" alt="Equipo de marketing digital de Since" loading="lazy" class="animate-element slide-from-right">
+        <img src="{{ 'img/marketing-digital-since.avif' | relative_url }}" width="680" height="800" alt="Astronauta persiguiendo un asteroide representando lo que hace el equipo de marketing digital de Since con sus objetivos" loading="lazy" class="animate-element slide-from-right">
       </div>
     </div>
   </section>
@@ -107,7 +107,7 @@ layout: default
     <img src="{{ '/img/slider.avif' | relative_url }}" alt="Slider de Since" width="1320" height="120" loading="lazy">
   </section>
 
-  <section class="wrapper two_columns scroll-animations">
+  <section class="wrapper two_columns scroll-animations partners">
     <div class="highlighted-title flow animate-element">
       <h2>La Agencia de Marketing Digital Since trabaja de la mano de los mejores</h2>
       <img src="img/since-logo.avif" alt="Logo de Since" width="320" height="100" loading="lazy">
@@ -116,12 +116,12 @@ layout: default
       <p>Pero también sabemos que <span class="highlight">buscas resultados</span>.</p>
       {% include button.html text="Clic y empecemos" %}
     </div>
-    <div class="animate-element slide-from-right">
-      <img src="{{ 'img/herramientas-marquting-digital-since.avif' | relative_url }}" width="600" height="418" alt="Herramientas de marketing digital de Since" loading="lazy">
+    <div class="animate-element slide-from-right partners_logos">
+      <img src="{{ 'img/herramientas-marketing-digital-since.avif' | relative_url }}" width="720" height="720" alt="Herramientas de marketing digital de Since" loading="lazy">
     </div>
   </section>
 
-  <section class="wrapper highlight-card">
+  <section class="highlight-card">
     <div class="card-content">
       <div class="logo-rating">
         <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
@@ -130,7 +130,7 @@ layout: default
       <h3>Agencia de Marketing Digital Since</h3>
       <p>Más de 10 años concentrándonos en un tipo de publicidad que enamora a los usuarios y aumenta las ventas de nuestros clientes.</p>
     </div>
-    <img src="{{ 'img/team-since-marketin-digital.avif' | relative_url }}" width="300" height="248" alt="Equipo de Since" class="team-img" loading="lazy">
+    <img src="{{ 'img/team-since-marketin-digital.avif' | relative_url }}" width="300" height="248" alt="Equipo de Since" class="team-img-card animate-element slide-from-right" loading="lazy">
   </section>
 
   <section class="wrapper">
@@ -147,3 +147,24 @@ layout: default
   <section class="footer">
     <img src="{{ 'img/footer.avif' | relative_url }}" width="1922" height="2131" alt="Pie de página de Since" class="team-img" loading="lazy">
   </section>
+  <div class="business-info" itemscope itemtype="http://schema.org/LocalBusiness">
+    <meta itemprop="name" content="{{ site.title }}">
+    <meta itemprop="image" content="{{ '/img/since-logo.avif' | absolute_url }}">
+    <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+      <meta itemprop="addressCountry" content="CO">
+      <meta itemprop="addressLocality" content="Bogotá">
+    </div>
+    <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+      <meta itemprop="addressCountry" content="EC">
+      <meta itemprop="addressLocality" content="Quito">
+    </div>
+    <meta itemprop="telephone" content="+573214173420">
+    <meta itemprop="telephone" content="+593983266789">
+    <meta itemprop="url" content="{{ site.url }}">
+    <meta itemprop="email" content="{{ site.email }}">
+    <div itemprop="openingHoursSpecification" itemscope itemtype="http://schema.org/OpeningHoursSpecification">
+      <meta itemprop="dayOfWeek" content="http://schema.org/Monday http://schema.org/Tuesday http://schema.org/Wednesday http://schema.org/Thursday http://schema.org/Friday">
+      <meta itemprop="opens" content="09:00">
+      <meta itemprop="closes" content="18:00">
+    </div>
+  </div>

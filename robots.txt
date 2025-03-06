@@ -1,0 +1,42 @@
+---
+layout: null
+---
+User-agent: *
+Allow: /
+Disallow: /assets/raw/
+Disallow: /css/
+Disallow: /js/
+Disallow: /admin/
+Disallow: /search
+Disallow: /cgi-bin/
+Disallow: /*.json$
+Disallow: /*.xml$
+Disallow: /*.txt$
+Disallow: /tags/
+Disallow: /*?*
+Disallow: /*?
+
+# Permitir a Google Image
+User-agent: Googlebot-Image
+Allow: /img/
+Allow: /assets/images/
+
+# Permitir a Adsense
+User-agent: Mediapartners-Google
+Allow: /
+
+# Bloquear IA específicas
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+Sitemap: {{ site.url }}/sitemap.xml
+Sitemap: {{ site.url }}/feed.xml
