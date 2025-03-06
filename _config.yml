@@ -55,3 +55,45 @@ category_order:
   - primera-categoria
   - segunda-categoria
   - tercera-categoria
+
+# Excluir archivos no necesarios en la compilación
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .jekyll-cache
+  - .git
+  - README.md
+  - LICENSE
+  - package.json
+  - package-lock.json
+  - gulpfile.js
+
+# Optimización de compilación
+keep_files:
+  - .git
+  - .svn
+
+# Variables SEO adicionales
+logo: /img/since-logo.avif
+twitter:
+  username: since
+  card: summary_large_image
+
+# Incluir componentes dinámicos SEO
+include:
+  - _pages
+  - .htaccess
+
+# Para mejorar el sitemap
+sitemap:
+  filename: sitemap.xml
+  exclude:
+    - "/404.html"
+    - "/css/**/*"
+    - "/js/**/*"
+  include_posts:
+    - "/blog/"
+  change_frequency_name: "change_frequency"
+  priority_name: "priority"
