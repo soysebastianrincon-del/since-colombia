@@ -161,7 +161,7 @@
     }
 
     h1 {
-      font-size: clamp(2.5rem, 5vw, 4rem);
+      font-size: clamp(2.5rem, 10vw, 120px);
       color: var(--text-primary);
     }
 
@@ -214,8 +214,8 @@
       left: 0;
       right: 0;
       z-index: 1000;
-      width: 100%;
-      background-color: var(--color-dark);
+      width: 90%;
+      background-color: transparent;
     }
 
     .main-menu {
@@ -401,9 +401,8 @@
     /* Estructura del header */
     .hero {
       position: relative;
-      padding-top: 80px;
-      min-height: 70vh;
-      max-height: 900px;
+      padding-top: 16vh;
+      min-height: clamp(500px, 100vh, 1200px);
       overflow: hidden;
     }
 
@@ -454,9 +453,14 @@
     .hero-content {
       display: grid;
       align-items: center;
+      place-content: center;
       text-align: center;
-      padding-top: 10vh;
       gap: 8rem;
+
+      h1{
+        margin: 0;
+        max-width: 1320px;
+      }
     }
 
     .mobile-title {
@@ -467,10 +471,19 @@
       display: flex;
       flex-direction: column;
       align-items: center;
+      p{
+        font-size: clamp(1rem, 3vw, 26px);
+
+      }
     }
 
     .services-link {
       margin-top: 2rem;
+      
+      a{
+        text-decoration: underline;
+        text-underline-offset: 5px;
+      }
     }
 
     .vertical-text::before {

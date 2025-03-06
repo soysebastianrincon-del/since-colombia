@@ -6,6 +6,12 @@
   }
 }
 
+@media (max-width: 553px) {
+  .hero{
+    padding-top: 28vh;
+  }
+}
+
 @media (max-width: 623px) {
   .img-bottom {
     transform: translateY(-50%); 
