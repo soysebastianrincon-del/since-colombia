@@ -6,7 +6,7 @@ update_date: 2023-10-20
 author: "Sebastián Rincón"
 author_title: "CEO de Since Marketing Digital"
 author_image: "img/sebastian-rincon.avif"
-categories: [marketing-digital, estrategias]
+categories: [Segunda Categoria de el blog]
 tags: [tendencias, redes-sociales, seo, analytics]
 h1: "Estrategias de Marketing Digital que Generarán Resultados en 2024"
 description: "Descubre las estrategias de marketing digital que realmente funcionarán en 2024, respaldadas por datos y la experiencia de expertos en el sector."
