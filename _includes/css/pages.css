@@ -34,8 +34,13 @@
 }
 
 .image-container{
-  width: min(100%, 600px); 
   height: auto; 
+  
+  img{
+    width: min(100%, 600px); 
+    
+
+  }
 }
 
 .partners{
@@ -77,7 +82,7 @@
   gap: 2rem;
   padding: 2em;
   max-width: min(100% - 2rem, 1000px);
-  margin-inline: auto;
+  margin: 8em auto;
   border: 0.5rem solid var(--color-primary);
   border-radius: var(--radius-lg);
 }
