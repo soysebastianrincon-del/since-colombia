@@ -1,6 +1,29 @@
 ---
 layout: default
 ---
+
+<div class="breadcrumbs wrapper" itemscope itemtype="http://schema.org/BreadcrumbList">
+  <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+    <a itemprop="item" href="{{ '/' | relative_url }}">
+      <span itemprop="name">Inicio</span>
+    </a>
+    <meta itemprop="position" content="1" />
+  </span>
+  {% if page.collection == 'servicios' %}
+  <span class="separator">/</span>
+  <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+    <a itemprop="item" href="{{ '/servicios/' | relative_url }}">
+      <span itemprop="name">Servicios</span>
+    </a>
+    <meta itemprop="position" content="2" />
+  </span>
+  {% endif %}
+  <span class="separator">/</span>
+  <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+    <span itemprop="name">{{ page.title | remove: "- Since Marketing Digital" }}</span>
+    <meta itemprop="position" content="{% if page.collection == 'servicios' %}3{% else %}2{% endif %}" />
+  </span>
+</div>
 {{ content }}
 <div style="width: min(100%, 1320px);margin-inline: auto;"><hr></div>
 {% assign related_services = site.servicios | where_exp: "item", "item.url != page.url" | sample: 3 %}

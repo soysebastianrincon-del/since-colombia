@@ -13,7 +13,27 @@ testimonios:
     image: team-since-marketin-digital.avif
     alt: Testimonio 2
 ---
-
+<div class="business-info" itemscope itemtype="http://schema.org/LocalBusiness">
+  <meta itemprop="name" content="{{ site.title }}">
+  <meta itemprop="image" content="{{ '/img/since-logo.avif' | absolute_url }}">
+  <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+    <meta itemprop="addressCountry" content="CO">
+    <meta itemprop="addressLocality" content="Bogotá">
+  </div>
+  <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+    <meta itemprop="addressCountry" content="EC">
+    <meta itemprop="addressLocality" content="Quito">
+  </div>
+  <meta itemprop="telephone" content="+573214173420">
+  <meta itemprop="telephone" content="+593983266789">
+  <meta itemprop="url" content="{{ site.url }}">
+  <meta itemprop="email" content="{{ site.email }}">
+  <div itemprop="openingHoursSpecification" itemscope itemtype="http://schema.org/OpeningHoursSpecification">
+    <meta itemprop="dayOfWeek" content="http://schema.org/Monday http://schema.org/Tuesday http://schema.org/Wednesday http://schema.org/Thursday http://schema.org/Friday">
+    <meta itemprop="opens" content="09:00">
+    <meta itemprop="closes" content="18:00">
+  </div>
+</div>
 <section class="wrapper">
   <div class="two_columns ">
     <div class="highlighted-title">
