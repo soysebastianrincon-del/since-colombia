@@ -30,14 +30,18 @@
 
 .numbered-section {
   position: relative;
-  padding: 2rem;
-  overflow: hidden;
+  padding: 4rem 0;
+}
+
+.image-container{
+  width: min(100%, 600px); 
+  height: auto; 
 }
 
 .background-number {
   position: absolute;
-  left: 30px;
-  bottom: -8px;
+  left: -50px;
+  top: 0;
   font-size: 18rem;
   font-weight: var(--fw-black);
   color: rgba(255, 255, 255, 0.24);
