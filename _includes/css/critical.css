@@ -383,6 +383,10 @@ nav {
   }
 }
 
+.breadcrumbs span{
+  font-size: 18px;
+}
+
 .services-link {
   margin-top: 2rem;
 }
