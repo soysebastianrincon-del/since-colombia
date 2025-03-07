@@ -67,7 +67,7 @@ h5 {
 h1 {
   font-size: clamp(3.5rem, 3.02rem + 2.4vw, 5rem);
   color: var(--text-primary);
-  width: min(100%, 1320px);
+  width: min(100%, 1024px);
   margin-inline: auto;
 }
 
