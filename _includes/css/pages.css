@@ -415,7 +415,7 @@
   position: fixed;
   bottom: 30%;
   right: 40%;
-  max-width: min(90%, 300px);
+  max-width: min(90%, 500px);
   padding: 1.25rem;
   border-radius: var(--radius-sm);
   box-shadow: 0 8px 24px rgba(0,0,0,0.12);
