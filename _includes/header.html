@@ -45,7 +45,7 @@
   
     <img 
       src="{{ '/img/hero-since.avif' | replace: '.avif', '-1024.avif' | relative_url }}"
-      alt="Background image"
+      alt="{{page.alt}}"
       width="1920"
       height="1080"
       loading="eager"
@@ -84,7 +84,7 @@
   
     <img 
       src="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
-      alt="Background image"
+      alt="{{page.alt}}"
       width="1920"
       height="1080"
       loading="eager"
@@ -93,15 +93,15 @@
       class="hero-background">
   </picture>
   <div class=" two_columns wrapper">
-  <div>
-    <h1>{{ page.h1 }}</h1>
-    <p>{{ page.excerpt }}</p>
-    {% include button.html text= "Clic y empecemos" %}
+    <div>
+      <h1>{{ page.h1 }}</h1>
+      <p>{{ page.excerpt }}</p>
+      {% include button.html text= "Clic y empecemos" %}
+    </div>
+    <div class="img-bottom">
+      <img src="{{ page.img-hero | relative_url }}" width="512" height="512" loading="eager" alt="{{page.alt}}">
+    </div>
   </div>
-  <div class="img-bottom">
-    <img src="{{ page.img-hero | relative_url }}" width="512" height="512" loading="eager" alt="{{page.alt}}">
-  </div>
-</div>
   
 </header>
 {% when "categoria" %}
@@ -134,7 +134,7 @@
   
     <img 
       src="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
-      alt="Background image"
+      alt="{{page.alt}}"
       width="1920"
       height="1080"
       loading="eager"
@@ -164,17 +164,21 @@
   </div>
 
   <picture>
-    <img src="{{ page.hero | relative_url }}" alt="Background image" class="hero-background">
+    <img src="{{ page.hero | relative_url }}" alt="{{page.alt}}" class="hero-background">
   </picture>
 </header>
 {% else %}
 
-<header class="hero-services wrapper ">
+<header class="hero-services">
   
-  <div class="header ">
+  <div class="header_general wrapper flow">
     <h1>{{ page.h1 }}</h1>
+    {% if page.h2 %}
     <h2>{{ page.h2 }}</h2>
+    {% endif %}
+    {% if page.excerpt %}
     <p>{{ page.excerpt }}</p>
+    {% endif %}
     {% if page.button %}
     {% include button.html text="Clic y empecemos" %}
     {% endif %}
@@ -207,7 +211,7 @@
   
     <img 
       src="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
-      alt="Background image"
+      alt="{{page.alt}}"
       width="1920"
       height="1080"
       loading="eager"

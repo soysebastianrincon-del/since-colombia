@@ -6,6 +6,7 @@
   background-color: var(--color-primary);
   padding: 16px 28px;
   min-width: 175px;
+  max-width: max-content;
   line-height: 1.5em;
   white-space: no-wrap;
   text-transform: uppercase;
