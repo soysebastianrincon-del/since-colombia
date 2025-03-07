@@ -13,7 +13,28 @@ testimonios:
     image: team-since-marketin-digital.avif
     alt: Testimonio 2
 ---
-
+<div class="business-info" itemscope itemtype="http://schema.org/LocalBusiness">
+  <meta itemprop="name" content="{{ site.title }}">
+  <meta itemprop="image" content="{{ '/img/since-logo.avif' | absolute_url }}">
+  <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+    <meta itemprop="addressCountry" content="CO">
+    <meta itemprop="addressLocality" content="Bogotá">
+  </div>
+  <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+    <meta itemprop="addressCountry" content="EC">
+    <meta itemprop="addressLocality" content="Quito">
+  </div>
+  <meta itemprop="telephone" content="+573214173420">
+  <meta itemprop="telephone" content="+593983266789">
+  <meta itemprop="url" content="{{ site.url }}">
+  <meta itemprop="email" content="{{ site.email }}">
+  <div itemprop="openingHoursSpecification" itemscope itemtype="http://schema.org/OpeningHoursSpecification">
+    <meta itemprop="dayOfWeek"
+      content="http://schema.org/Monday http://schema.org/Tuesday http://schema.org/Wednesday http://schema.org/Thursday http://schema.org/Friday">
+    <meta itemprop="opens" content="09:00">
+    <meta itemprop="closes" content="18:00">
+  </div>
+</div>
 <section class="wrapper">
   <div class="two_columns ">
     <div class="highlighted-title">
@@ -37,16 +58,15 @@ testimonios:
   </h2>
 </section>
 
-<section class="bgr_cta">
+<section class="bg_cta">
   <div class="wrapper">
     <div class="contact-circles">
       {% assign contacts = "
       tel:+573214173420|phone-icon.svg|+57 321 417 3420|Teléfono Colombia,
-      https://wa.me/573214173420|whatsapp-icon.svg|+57 321 417 3420|WhatsApp Colombia,
-      tel:+593983266789|phone-icon.svg|+593 98 326 6789|Teléfono Ecuador,
-      https://wa.me/593983266789|whatsapp-icon.svg|+593 98 326 6789|WhatsApp Ecuador,
+      https://wa.me/573214173420|whatsapp-icon.svg|+57 321 417 3420|WhatsApp Colombia, 
       mailto:contacto@agenciasincemarketinq.com|email-icon.svg|contacto@agenciasincemarketinq.com|Email
-      " | split: "," %}
+      , tel:+593983266789|phone-icon.svg|+593 98 326 6789|Teléfono Ecuador,
+      https://wa.me/593983266789|whatsapp-icon.svg|+593 98 326 6789|WhatsApp Ecuador" | split: "," %}
 
       {% for contact in contacts %}
       {% assign info = contact | split: "|" %}
