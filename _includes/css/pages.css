@@ -113,16 +113,30 @@
   object-fit: cover;
   border-radius: 0 0 var(--radius-lg) 0;
 }
+
 .space-services {
   background-image: url("../img/space-bg.avif");
   background-size: cover;
   background-position: center;
   min-height: 120vh;
 }
-.services div {
-  width: min(100%, 600px);
-  gap: clamp(2rem, 4vw, 4rem);
+
+.services{
+  display: grid;
+  gap: 2rem;
+
+  div {
+    width: min(100%, 600px);
+
+    a{
+      font-size: clamp(1.5rem, 1.1vw, 1.8rem);
+      text-decoration: underline;
+      text-decoration-thickness: 2.4px;
+      text-underline-offset: 0.4em;
+    }
+  } 
 }
+
 .slider {
   background: rgb(221, 179, 8);
   background: linear-gradient(
@@ -141,11 +155,21 @@
     -o-object-fit: cover;
     object-fit: cover;
     border-radius: var(--radius-lg);
-    margin-bottom: 2rem;
+    margin: 4rem 0;
   }
 }
-.text-left {
+
+.text_right_intro{
   display: grid;
+  place-content: flex-end;
+  width: min(100%, 700px);
+  text-align: right;
+  margin-left: auto;
+}
+
+.text-right {
+  display: grid;
+  gap: 2rem;
   place-content: flex-end;
   width: min(100%, 700px);
   text-align: right;
@@ -203,10 +227,9 @@
 }
 
 .contact-circles {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  display: flex;
   gap: 2rem;
-  padding: 4rem 0;
+  flex-wrap: wrap;
 }
 
 .contact-overlay {
@@ -217,16 +240,12 @@
   margin: auto;
 }
 
-.contact-circle {
-  border-radius: 50%;
-}
-
 .contact-link {
   position: absolute;
   bottom: 42px;
   left: 50%;
   transform: translateX(-50%);
-  background: #0006;
+  background: rgba(0, 0, 0, 0.76);
   color: var(--text-primary);
   padding: 0.5rem 1rem;
   border-radius: 20px;
@@ -301,12 +320,10 @@
 
 
 .categories-container {
-  /* background-color: var(--color-primary); */
-  padding: 8em 20px;
+  padding: 8em 0;
 
   h3 {
     width: 16ch;
-    font-size: clamp(1rem, 4vw, 3rem);
   }
 }
 
@@ -445,4 +462,21 @@
 
   }
 }
-/* CÓDIGO ADICIONAL PARA PÁGINAS DE SERVICIO */
+
+.services_list{
+  display: grid;
+  gap: 8em;
+}
+
+.services_data{
+  gap: 0;
+  margin-bottom: 2em;
+
+  span{
+    font-size: 4rem;
+    color: var(--color-primary);
+    font-weight: 900;
+  }
+  
+  p{margin: 0;}
+}

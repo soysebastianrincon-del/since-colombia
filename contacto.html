@@ -1,8 +1,7 @@
 ---
 layout: general
 title: Contacto - Agencia de Marketing Digital Since
-description: "Contacta con Since Marketing Digital, tu agencia especializada en marketing digital para Latinoamérica.
-Presentes en Colombia y Ecuador. Soluciones estratégicas para tu negocio."
+description: "Contacta con Since Marketing Digital, tu agencia especializada en marketing digital para Latinoamérica. Presentes en Colombia y Ecuador. Soluciones estratégicas para tu negocio."
 hero: /img/since-contacto.avif
 h1: Contacta nuestra agencia de marketing digital en Colombia
 button: true
@@ -43,21 +42,14 @@ testimonios:
         Cuenta con la Agencia de Marketing Digital Since en Latinoamérica
       </h2>
 
-      <p>¿Estás listo para llevar tu negocio al siguiente nivel? En Since Marketing Digital somos expertos en
-        transformar ideas en estrategias digitales que generan resultados medibles. No creemos en fórmulas mágicas ni en
-        soluciones genéricas; cada proyecto es único y merece un enfoque personalizado.</p>
+      <p>¿Estás listo para llevar tu negocio al siguiente nivel? En Since Marketing Digital somos expertos en transformar ideas en estrategias digitales que generan resultados medibles. No creemos en fórmulas mágicas ni en soluciones genéricas; cada proyecto es único y merece un enfoque personalizado.</p>
 
-      <p>Nuestro equipo multidisciplinario está preparado para entender tu negocio, identificar oportunidades y
-        desarrollar las estrategias que realmente necesitas. Te invitamos a dar el primer paso: contáctanos y juntos
-        construiremos el camino hacia el éxito digital de tu empresa.</p>
+      <p>Nuestro equipo multidisciplinario está preparado para entender tu negocio, identificar oportunidades y desarrollar las estrategias que realmente necesitas. Te invitamos a dar el primer paso: contáctanos y juntos construiremos el camino hacia el éxito digital de tu empresa.</p>
 
     </div>
     {% include formulario.html %}
-  </div>
-</section>
 
-<section class="antena">
-  <img src="{{ 'img/antena.avif' | relative_url }}" width="208" height="300" >
+  </div>
 </section>
 
 <section class="wrapper highlighted-title text_center">
@@ -66,16 +58,15 @@ testimonios:
   </h2>
 </section>
 
-<section class="bgr_cta">
+<section class="bg_cta">
   <div class="wrapper">
     <div class="contact-circles">
       {% assign contacts = "
       tel:+573214173420|phone-icon.svg|+57 321 417 3420|Teléfono Colombia,
-      https://wa.me/573214173420|whatsapp-icon.svg|+57 321 417 3420|WhatsApp Colombia,
-      tel:+593983266789|phone-icon.svg|+593 98 326 6789|Teléfono Ecuador,
-      https://wa.me/593983266789|whatsapp-icon.svg|+593 98 326 6789|WhatsApp Ecuador,
+      https://wa.me/573214173420|whatsapp-icon.svg|+57 321 417 3420|WhatsApp Colombia, 
       mailto:contacto@agenciasincemarketinq.com|email-icon.svg|contacto@agenciasincemarketinq.com|Email
-      " | split: "," %}
+      , tel:+593983266789|phone-icon.svg|+593 98 326 6789|Teléfono Ecuador,
+      https://wa.me/593983266789|whatsapp-icon.svg|+593 98 326 6789|WhatsApp Ecuador" | split: "," %}
 
       {% for contact in contacts %}
       {% assign info = contact | split: "|" %}
@@ -89,59 +80,28 @@ testimonios:
   </div>
 </section>
 
-<section class="wrapper two_columns">
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.5701552239925!2d-76.53054892502747!3d3.4541474965203096!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e30a7e42fbd3375%3A0x75546c66451a279a!2sPubli%20Maps!5e0!3m2!1ses!2sco!4v1741294713817!5m2!1ses!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<section class="two_columns wrapper">
+  <div class="highlighted-title">
+    <h3>
+      ¿Por qué elegir Since Marketing Digital?
+    </h3>
 
-  <div >
-    <h3>Visita nuestra oficina en Colombia</h3>
-      <p> Agregar una descripción de cómo llegar al lugar indicado en el mapa de Google Maps:</p>
-    <ol class="lista">
-        <li>Lorem Ipsum is simply dummy text of the</li>
-        <li>Lorem Ipsum is simply dummy text of the</li>
-        <li>Lorem Ipsum is simply dummy text of the</li>
-        <li>Lorem Ipsum is simply dummy text of the</li>
-        <li>Lorem Ipsum is simply dummy text of the</li>
-    </ol>
+    <p>Nos diferenciamos por nuestro enfoque estratégico y orientado a resultados. No nos conformamos con métricas superficiales; nos comprometemos con el crecimiento real de tu negocio. Entendemos que cada peso invertido en marketing debe generar un retorno, y trabajamos incansablemente para que así sea.</p>
 
-    <small>Haz clic en el mapa para pedir indicaciones 🗺️</small>
+    <p>Nuestro director se involucra personalmente en cada proyecto, asegurando que recibas la atención y los resultados que mereces. La transparencia es nuestro sello: siempre sabrás exactamente qué estamos haciendo y por qué lo estamos haciendo, con informes claros y comprensibles.</p>
+  </div>
+  <div class="highlighted-title">
+    <h3>
+      Presencia internacional a tu servicio
+    </h3>
+
+    <p>Con oficinas en Colombia y Ecuador, ofrecemos nuestros servicios a empresas en toda Latinoamérica. Nuestra perspectiva internacional nos permite entender las particularidades de cada mercado, adaptando nuestras estrategias para maximizar resultados sin importar dónde te encuentres.</p>
+
+    <p>Ya sea que necesites posicionamiento web, campañas digitales, diseño de páginas web, branding o producción audiovisual, contamos con el equipo y la experiencia para ayudarte a destacar en el competitivo mundo digital. Estamos a solo una llamada o mensaje de distancia, listos para convertir tus desafíos en oportunidades de crecimiento.</p>
   </div>
 </section>
+<div class="text_center wrapper">
+  {% include button.html text= "Clic y empecemos!" %}
+</div>
 
-<section class="wrapper">
-  <div class="two_columns">
-    <div class="highlighted-title">
-      <h3>
-        ¿Por qué elegir Since Marketing Digital?
-      </h3>
-
-      <p>Nos diferenciamos por nuestro enfoque estratégico y orientado a resultados. No nos conformamos con métricas
-        superficiales; nos comprometemos con el crecimiento real de tu negocio. Entendemos que cada peso invertido en
-        marketing debe generar un retorno, y trabajamos incansablemente para que así sea.</p>
-
-      <p>Nuestro director se involucra personalmente en cada proyecto, asegurando que recibas la atención y los
-        resultados que mereces. La transparencia es nuestro sello: siempre sabrás exactamente qué estamos haciendo y por
-        qué lo estamos haciendo, con informes claros y comprensibles.</p>
-    </div>
-    <div class="highlighted-title">
-      <h3>
-        Presencia internacional a tu servicio
-      </h3>
-
-      <p>Con oficinas en Colombia y Ecuador, ofrecemos nuestros servicios a empresas en toda Latinoamérica. Nuestra
-        perspectiva internacional nos permite entender las particularidades de cada mercado, adaptando nuestras
-        estrategias para maximizar resultados sin importar dónde te encuentres.</p>
-
-      <p>Ya sea que necesites posicionamiento web, campañas digitales, diseño de páginas web, branding o producción
-        audiovisual, contamos con el equipo y la experiencia para ayudarte a destacar en el competitivo mundo digital.
-        Estamos a solo una llamada o mensaje de distancia, listos para convertir tus desafíos en oportunidades de
-        crecimiento.</p>
-    </div>
-  </div>
-  <div class="center">
-    {% include button.html text= "Clic y empecemos!" %}
-  </div>
-</section>
-
-<section class="wrapper">
-  {% include testimonios.html testimonials=page.testimonios %}
-</section>
+{% include testimonios.html testimonials=page.testimonios %}

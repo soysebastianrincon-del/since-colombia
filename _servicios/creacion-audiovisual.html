@@ -14,28 +14,6 @@ testimonios:
     image: team-since-marketin-digital.avif
     alt: Testimonio 2
 ---
-<!-- Breadcrumbs para mejor navegación y SEO -->
-<section class="breadcrumbs" aria-label="Migas de pan">
-  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <a itemprop="item" href="{{ '/' | relative_url }}">
-        <span itemprop="name">Inicio</span>
-      </a>
-      <meta itemprop="position" content="1" />
-    </li>
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <a itemprop="item" href="{{ '/servicios/' | relative_url }}">
-        <span itemprop="name">Servicios</span>
-      </a>
-      <meta itemprop="position" content="2" />
-    </li>
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <span itemprop="name">Creación Audiovisual</span>
-      <meta itemprop="position" content="3" />
-    </li>
-  </ol>
-</section>
-
 <section class="wrapper" aria-labelledby="main-heading">
   <div class="highlighted-title text_center">
     <h2 id="main-heading">Por esto somos la mejor opción<br>
@@ -93,8 +71,7 @@ title= "¿Tu marca carece de contenido audiovisual que realmente convierta y gen
     </div>
   </article>
   <div>
-    <img src="{{ 'img/audiovisual-since-colombia.avif' | relative_url }}" width="600" height="800"
-      alt="Producción audiovisual profesional" loading="lazy" />
+    <img src="{{ 'img/audiovisual-since-colombia.avif' | relative_url }}" width="600" height="800" loading="lazy" decoding="async" alt="Producción audiovisual profesional">
   </div>
 
   <hr>

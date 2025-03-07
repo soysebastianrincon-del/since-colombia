@@ -14,28 +14,6 @@ testimonios:
     image: team-since-marketin-digital.avif
     alt: Testimonio 2
 ---
-<!-- Breadcrumbs para mejor navegación y SEO -->
-<section class="breadcrumbs" aria-label="Migas de pan">
-  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <a itemprop="item" href="{{ '/' | relative_url }}">
-        <span itemprop="name">Inicio</span>
-      </a>
-      <meta itemprop="position" content="1" />
-    </li>
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <a itemprop="item" href="{{ '/servicios/' | relative_url }}">
-        <span itemprop="name">Servicios</span>
-      </a>
-      <meta itemprop="position" content="2" />
-    </li>
-    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-      <span itemprop="name">Branding Estratégico</span>
-      <meta itemprop="position" content="3" />
-    </li>
-  </ol>
-</section>
-
 <section class="wrapper" aria-labelledby="main-heading">
   <div class="highlighted-title text_center">
     <h2 id="main-heading">Por esto somos la mejor opción<br>
@@ -93,10 +71,8 @@ title= "¿Tu marca actual pasa desapercibida o se confunde con la competencia? I
     </div>
   </article>
   <div>
-    <img src="{{ 'img/branding-since-colombia.avif' | relative_url }}" width="600" height="800"
-      alt="Branding estratégico profesional" loading="lazy" />
+    <img src="{{ 'img/branding-since-colombia.avif' | relative_url }}" width="600" height="800" loading="lazy" decoding="async" alt="Branding estratégico profesional" >
   </div>
-
   <hr>
 </section>
 

@@ -58,7 +58,7 @@ table th {
   flex: 1 0 200px;
 }
 
-.bgr_cta {
+.bg_cta {
   background: rgb(221, 179, 8);
   background: linear-gradient(
     196deg,
@@ -68,7 +68,7 @@ table th {
   );
 
   h2 {
-    color: var(--color-white);
+    color: var(--text-black);
     position: relative;
     margin-bottom: 1.5rem;
   }
@@ -83,6 +83,10 @@ table th {
     background-color: #ffce00;
     border-radius: 2px;
   }
+
+  p{color: var(--text-primary);}
+
+  a{font-size: 16px;}
 }
 
 .two_columns {
@@ -146,6 +150,7 @@ table th {
 .lista-desordenada li {
   color: var(--text-primary);
   list-style-type: disc;
+  margin-left: 2em;
 }
 
 .text-black{
