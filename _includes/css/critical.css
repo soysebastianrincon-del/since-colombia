@@ -94,12 +94,13 @@ li {
 }
 
 a {
+  font-size: clamp(1.5rem, 1.1vw, 1.8rem);
   color: var(--color-primary);
-  text-decoration: none;
+  text-decoration: underline;
+  text-decoration-thickness: 2.4px;
+  text-underline-offset: 0.4em;
   font-weight: 700;
   transition: all 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  font-size: clamp(0.8rem, 1.1vw, 1rem);
-
 }
 
 small {
@@ -162,7 +163,8 @@ nav {
   color: var(--color-primary);
   font-weight: var(--fw-bold);
   padding: 0.5rem 1rem;
-  
+  font-size: 16px;
+  text-decoration: none;
 }
 
 /* Submenu styles */

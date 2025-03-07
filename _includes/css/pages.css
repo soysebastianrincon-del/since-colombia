@@ -464,4 +464,8 @@
 
   }
 }
-/* CÓDIGO ADICIONAL PARA PÁGINAS DE SERVICIO */
+
+.services_list{
+  display: grid;
+  gap: 8em;
+}
