@@ -396,7 +396,7 @@
 /* Componente: Mensaje flotante */
 .floating-message {
   position: fixed;
-  bottom: 50%;
+  bottom: 30%;
   right: 40%;
   max-width: min(90%, 300px);
   padding: 1.25rem;
