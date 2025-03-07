@@ -155,7 +155,7 @@
     -o-object-fit: cover;
     object-fit: cover;
     border-radius: var(--radius-lg);
-    margin-bottom: 2rem;
+    margin: 4rem 0;
   }
 }
 
