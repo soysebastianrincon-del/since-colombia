@@ -170,7 +170,12 @@
 {% else %}
 
 <header class="hero-services">
-  
+  {% if page.url == "/blog/"%}
+  <div class="header_general wrapper text_center">
+    <h1>{{ page.h1 }}</h1>
+  </div>
+  {% else %}
+  {% assign h1 = page.h1 %}
   <div class="header_general wrapper flow">
     <h1>{{ page.h1 }}</h1>
     {% if page.h2 %}
@@ -183,7 +188,8 @@
     {% include button.html text="Clic y empecemos" %}
     {% endif %}
   </div>
-
+  {% endif %}
+  
   <picture>
     <source 
       media="(max-width: 559px)" 

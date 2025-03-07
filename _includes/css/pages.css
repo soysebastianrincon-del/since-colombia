@@ -320,12 +320,10 @@
 
 
 .categories-container {
-  /* background-color: var(--color-primary); */
-  padding: 8em 20px;
+  padding: 8em 0;
 
   h3 {
     width: 16ch;
-    font-size: clamp(1rem, 4vw, 3rem);
   }
 }
 
