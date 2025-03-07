@@ -54,7 +54,7 @@ defaults:
 category_order:
   - Primera Categoria de el blog
   - Segunda Categoria de el blog
-  - tercera-categoria
+  - Tercera Categoria de el blog
 
 # Excluir archivos no necesarios en la compilación
 exclude:
