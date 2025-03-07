@@ -469,3 +469,16 @@
   display: grid;
   gap: 8em;
 }
+
+.services_data{
+  gap: 0;
+  margin-bottom: 2em;
+
+  span{
+    font-size: 4rem;
+    color: var(--color-primary);
+    font-weight: 900;
+  }
+  
+  p{margin: 0;}
+}
