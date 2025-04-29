@@ -10,7 +10,7 @@ excerpt: Bases legales que regulan la relación con nuestros clientes y usuarios
 
 ## 1. Introducción
 
-Estos Términos y Condiciones (en adelante, "Términos") regulan el uso del sitio web www.sincemarketingdigital.com (en adelante, el "Sitio Web") y los servicios ofrecidos por Since Agencia de Marketing Digital (en adelante, "Since", "nosotros" o "la agencia").
+Estos Términos y Condiciones (en adelante, "Términos") regulan el uso del sitio web www.agenciasincemarketing.com (en adelante, el "Sitio Web") y los servicios ofrecidos por Since Agencia de Marketing Digital (en adelante, "Since", "nosotros" o "la agencia").
 
 Al acceder a nuestro Sitio Web o contratar nuestros servicios, aceptas estos Términos en su totalidad. Si no estás de acuerdo con alguna parte de estos Términos, te rogamos que no utilices nuestro Sitio Web ni contrates nuestros servicios.
 

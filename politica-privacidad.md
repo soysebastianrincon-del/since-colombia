@@ -81,7 +81,7 @@ Para ejercer estos derechos, puedes contactarnos a través de privacidad@sincema
 
 ## 10. Cookies y Tecnologías Similares
 
-Utilizamos cookies y tecnologías similares para mejorar tu experiencia en nuestro sitio web. Para más información, consulta nuestra [Política de Cookies]({{'/politicas-privacidad/'|relative_url}}).
+Utilizamos cookies y tecnologías similares para mejorar tu experiencia en nuestro sitio web. Para más información, consulta nuestra [Política de Cookies]({{'/politicas-cookies/'|relative_url}}).
 
 ## 11. Seguridad de los Datos
 
