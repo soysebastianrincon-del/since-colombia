@@ -1,9 +1,10 @@
-title: Since Marketing
-email: info@since.com
-description: Since Marketing - Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Latinoamérica.
+url: "https://agenciasincemarketing.com/"
 baseurl: ""
-url: "https://revisemos.com"
+title: Since Marketing
+description: Since Marketing - Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Latinoamérica.
 lang: "es"
+email: contacto@agenciasincemarketing.com
+telefono: 3214173420
 
 social:
   instagram: https://instagram.com/since
@@ -18,7 +19,7 @@ plugins:
 paginate: 10
 paginate_path: "/blog/page/:num/"
 
-permalink: :slug
+permalink: :slug/
 
 compress_html:
   clippings: []
@@ -35,10 +36,10 @@ collections:
     output: true
   servicios:
     output: true
-    permalink: /servicios/:path
+    permalink: /servicios/:path/
   posts:
     output: true
-    permalink: /blog/:slug
+    permalink: /blog/:slug/
 
 # Opciones adicionales
 defaults:

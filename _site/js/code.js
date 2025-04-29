@@ -1,5 +1,28 @@
-/*WhatsApp functionality*/
-document.addEventListener("DOMContentLoaded",function(){var e=/iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent),t=window.location.href,o=document.querySelectorAll("a#lead_whatsapp");o.forEach(function(o){var n="Hi! I need more info about this: "+encodeURIComponent(t),a="https://wa.me/16143843087?text="+n,r="https://web.whatsapp.com/send?phone=16143843087&text="+n;e?o.setAttribute("href",a):o.setAttribute("href",r)})});
+// WhatsApp functionality
+document.addEventListener("DOMContentLoaded",function(){var e=/iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent),t=window.location.href,o=document.querySelectorAll("a#lead_whatsapp");o.forEach(function(o){var n="Hi! I need more info about this: "+encodeURIComponent(t),a="https://wa.me/573214173420?text="+n,r="https://web.whatsapp.com/send?phone=573214173420&text="+n;e?o.setAttribute("href",a):o.setAttribute("href",r)})});
+
+/*funcionalidad de el scroll*/
+document.addEventListener('DOMContentLoaded', function() {
+  const scrollButton = document.getElementById('scroll-to-top');
+
+  // Mostrar/ocultar el botón basado en el scroll
+  window.addEventListener('scroll', function() {
+    if (window.pageYOffset > 300) { // Mostrar después de 300px de scroll
+      scrollButton.classList.add('visible');
+    } else {
+      scrollButton.classList.remove('visible');
+    }
+  });
+
+  // Función para scroll hacia arriba
+  scrollButton.addEventListener('click', function() {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
+});
+
 
 
 /*animaciones */

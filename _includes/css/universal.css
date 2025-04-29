@@ -92,8 +92,8 @@ table th {
 .two_columns {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   gap: 2rem;
+  align-items: flex-start;
   position: relative;
   z-index: 0;
 
@@ -136,6 +136,8 @@ table th {
       margin: 0;
     }
   }
+
+  ul li{margin-bottom: 4px;}
 }
 
 .text_center {
@@ -165,4 +167,69 @@ table th {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+/* boton whatssapp */
+.whatsapp-button {
+  position: fixed;
+  bottom: 120px;
+  right: 20px;
+  background-color: var(--color-primary);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-button:hover {
+  background-color: #008037;
+  transform: translateY(-3px);
+}
+
+/* scrool top */
+.scroll-to-top {
+  position: fixed;
+  bottom: 40px;
+  right: 20px;
+  background-color: var(--color-primary);
+  color: var(--color-dark); 
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  padding: 8px;
+  border: none;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 99;
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-to-top:hover {
+  transform: translateY(-4px);
+  background-color: var(--color-secondary);
+  box-shadow: var(--shadow-card);
+}
+
+.scroll-to-top svg {
+  transition: transform 0.2s ease;
+}
+
+.scroll-to-top:hover svg {
+  transform: translateY(-2px);
 }

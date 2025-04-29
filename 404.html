@@ -17,9 +17,9 @@ description: "Lo sentimos, la página que buscas no existe. Explora nuestros ser
     <h3>¿Qué puedes hacer ahora?</h3>
     <ul class="lista-desordenada">
       <li>Volver a nuestra <a href="/">página principal</a></li>
-      <li>Explorar nuestros <a href="/servicios">servicios de marketing digital</a></li>
-      <li>Leer nuestro <a href="/blog">blog con consejos y estrategias</a></li>
-      <li>Conocer más <a href="/nosotros">sobre Since Marketing Digital</a></li>
+      <li>Explorar nuestros <a href="{{'/servicios/'|relative_url}}">servicios de marketing digital</a></li>
+      <li>Leer nuestro <a href="{{'/blog/'|relative_url}}">blog con consejos y estrategias</a></li>
+      <li>Conocer más <a href="{{'/nosotros/'|relative_url}}">sobre Since Agencia de Marketing Digital</a></li>
     </ul>
   </div>
   <div>
@@ -39,11 +39,7 @@ description: "Lo sentimos, la página que buscas no existe. Explora nuestros ser
 <section class="bgr_cta">
   <div class="wrapper">
     <div class="contact-circles">
-      {% assign contacts = "
-      tel:+573214173420|phone-icon.svg|+57 321 417 3420|Teléfono Colombia,
-      https://wa.me/573214173420|whatsapp-icon.svg|+57 321 417 3420|WhatsApp Colombia,
-      mailto:contacto@agenciasincemarketinq.com|email-icon.svg|contacto@agenciasincemarketinq.com|Email
-      " | split: "," %}
+      {% assign contacts = "tel:+57{{site.telefono}}|phone-icon.svg|+57 {{site.telefono}}|Teléfono Colombia, https://wa.me/57{{site.telefono}}|whatsapp-icon.svg|+57 {{site.telefono}}|WhatsApp Colombia, mailto:{{site.email}}|email-icon.svg|{{site.email}}|Email" | split: "," %}
 
       {% for contact in contacts %}
       {% assign info = contact | split: "|" %}
