@@ -10,6 +10,20 @@ h5 {
   letter-spacing: 0.05em;
 }
 
+/* Arrow for dropdown */
+.arrow-down {
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid currentColor;
+  transition: transform 0.3s ease;
+}
+
+.has-submenu:hover .arrow-down {
+  transform: rotate(180deg);
+}
+
 ol li {
   margin-left: 3em;
   list-style: none;

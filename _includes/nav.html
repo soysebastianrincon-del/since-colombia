@@ -1,7 +1,7 @@
 <nav>
   <div class="main-menu">
     <a href="{{site.baseurl}}/" class="logo">
-      <img src="{{ 'img/since-logo.avif' | relative_url }}" width="140" height="48" alt="Since Logo">
+      <img src="{{ 'img/since-logo.avif' | relative_url }}" width="148" height="48" alt="Since Logo">
     </a>
     
     <input type="checkbox" id="nav-toggle">
@@ -13,7 +13,8 @@
 
     <ul class="navegacion">
       <li class="has-submenu">
-        <a href="{{ '/servicios' | relative_url }}" title="Servicios de Agencia de marketing digital Since">Servicios</a>
+        <a href="{{ '/servicios' | relative_url }}" title="Servicios de Agencia de marketing digital Since">Servicios <div class="arrow-down"></div></a>
+        
         <div class="submenu-wrapper">
           <ul class="submenu">
             <li><a href="{{ '/servicios/administracion-redes-sociales' | relative_url }}" title="Servicio de administración de redes sociales">Administración de redes sociales</a></li>
@@ -29,7 +30,7 @@
       <li> <a href="{{'contacto'|relative_url}}">Contacto</a></li>
       <li> <a href="{{'nosotros'|relative_url}}">Nosotros</a></li>
       <li><a href="{{ 'blog' | relative_url }}">Blog</a></li>
-      <li class="has-submenu"><span>Garantías</span>
+      <li class="has-submenu"><span>Garantías  <div class="arrow-down"></div></span>
         <div class="submenu-wrapper">
           <ul class="submenu">
             <li> <a href="#">Casos de éxito</a></li>
