@@ -172,7 +172,7 @@ details {
 /* hero servicios */
 .hero-services {
   position: relative;
-  max-height: 90vh;
+  min-height: 90vh;
   overflow: visible;
 }
 
