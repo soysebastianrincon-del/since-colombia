@@ -311,26 +311,6 @@ details {
 }
 
 /* Para hero general (otras páginas) */
-.header_general {
-  position: relative;
-}
-
-.header_general::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(
-    45deg,
-    rgba(1, 1, 1, 0.7) 0%,
-    rgba(1, 1, 1, 0.3) 100%
-  );
-  z-index: 1;
-  pointer-events: none;
-}
-
 .header_general > * {
   position: relative;
   z-index: 2;
