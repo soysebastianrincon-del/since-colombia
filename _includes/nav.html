@@ -1,42 +1,53 @@
-<nav class="nav" id="main-nav">
+<nav class="nav">
   <div class="main-menu">
-    <a href="{{site.baseurl}}/" class="logo">
+    <a href="{{ site.baseurl }}/" class="logo">
       <img src="{{ 'img/since-logo.avif' | relative_url }}" width="148" height="48" alt="Since Logo">
     </a>
     
-    <input type="checkbox" id="nav-toggle">
-    <label for="nav-toggle" class="icono-nav">
-      <div class="line"></div>
-      <div class="line"></div>
-      <div class="line"></div>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
     </label>
 
     <ul class="navegacion">
-      <li class="has-submenu">
-        <a href="{{ '/servicios' | relative_url }}" title="Servicios de Agencia de marketing digital Since">Servicios <div class="arrow-down"></div></a>
-        
-        <div class="submenu-wrapper">
-          <ul class="submenu">
-            <li><a href="{{ '/servicios/administracion-redes-sociales' | relative_url }}" title="Servicio de administración de redes sociales">Administración de redes sociales</a></li>
-            <li><a href="{{ 'servicios/creacion-paginas-web' | relative_url }}">Diseño páginas web</a></li>
-            <li><a href="{{ 'servicios/posicionamiento-web-seo' | relative_url }}">Posicionamiento SEO</a></li>
-            <li><a href="{{ 'servicios/campanas-ads-y-embudos-de-venta' | relative_url }}">Publicidad digital</a></li>
-            <li><a href="{{ 'servicios/branding' | relative_url }}">Diseño y branding</a></li>
-            <li><a href="{{ 'servicios/creacion-audiovisual' | relative_url }}">Creación audiovisual</a></li>
-          </ul>
-        </div>
+      <li class="submenu-item">
+        <details>
+          <summary>
+            <span class="submenu-trigger">
+              Servicios
+              <div class="arrow"></div>
+            </span>
+          </summary>
+          <div class="submenu">
+            <a href="{{ '/servicios/administracion-redes-sociales' | relative_url }}" title="Servicio de administración de redes sociales">Administración de redes sociales</a>
+            <a href="{{ '/servicios/creacion-paginas-web' | relative_url }}">Diseño páginas web</a>
+            <a href="{{ '/servicios/posicionamiento-web-seo' | relative_url }}">Posicionamiento SEO</a>
+            <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta' | relative_url }}">Publicidad digital</a>
+            <a href="{{ '/servicios/branding' | relative_url }}">Diseño y branding</a>
+            <a href="{{ '/servicios/creacion-audiovisual' | relative_url }}">Creación audiovisual</a>
+          </div>
+        </details>
       </li>
 
-      <li> <a href="{{'contacto'|relative_url}}">Contacto</a></li>
-      <li> <a href="{{'nosotros'|relative_url}}">Nosotros</a></li>
-      <li><a href="{{ 'blog' | relative_url }}">Blog</a></li>
-      <li class="has-submenu"><span>Garantías  <div class="arrow-down"></div></span>
-        <div class="submenu-wrapper">
-          <ul class="submenu">
-            <li> <a href="#">Casos de éxito</a></li>
-            <li> <a href="{{'testimonios-de-clientes' | relative_url}}">Testimonios</a></li>
-          </ul>
-        </div>
+      <li><a href="{{ '/contacto' | relative_url }}">Contacto</a></li>
+      <li><a href="{{ '/nosotros' | relative_url }}">Nosotros</a></li>
+      <li><a href="{{ '/blog' | relative_url }}">Blog</a></li>
+      
+      <li class="submenu-item">
+        <details>
+          <summary>
+            <span class="submenu-trigger">
+              Garantías
+              <div class="arrow"></div>
+            </span>
+          </summary>
+          <div class="submenu">
+            <a href="{{ '/casos-de-exito' | relative_url }}">Casos de éxito</a>
+            <a href="{{ '/testimonios-de-clientes' | relative_url }}">Testimonios</a>
+          </div>
+        </details>
       </li>
     </ul>
   </div>
