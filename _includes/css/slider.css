@@ -1,0 +1,115 @@
+.slider {
+  background: rgb(221, 179, 8);
+  background: linear-gradient(
+    31deg,
+    rgba(221, 179, 8, 1) 0%,
+    rgba(221, 179, 8, 1) 35%,
+    rgba(8, 8, 7, 1) 93%
+  );
+  background-image: url('../img/bg-logos-clientes-since.avif');
+  background-size: cover;
+  background-position: center;
+  min-height: 20vh;
+}
+
+.gallery-slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: -webkit-min-content;
+  min-height: -moz-min-content;
+  min-height: min-content;
+  padding: 2rem 0;
+  width: min(100%, 1320px);
+  margin-inline: auto;
+}
+
+.gallery-slider span {
+  position: absolute;
+  background-color: var(--color-secondary);
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  padding: 2px;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.gallery-slider span:first-child {
+  left: 0;
+}
+
+.gallery-slider span:last-child {
+  right: 0;
+}
+
+.slide-container {
+  display: flex;
+  gap: 1em;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 2rem ;
+  scroll-behavior: smooth;
+}
+
+.slide-container.dragging {
+  cursor: -webkit-grab;
+  cursor: grab;
+  scroll-behavior: auto;
+}
+
+.slide-container.dragging img {
+  pointer-events: none;
+}
+
+.slide-container figure {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+  margin-left: 16px;
+  line-height: 0;
+  width: min(100%, 296px);
+  height: auto;
+  display: grid;
+  place-items: center;
+
+  img{
+    display: block;
+    margin: 0 auto;
+    max-height: 120px;
+    max-width: 100%;
+  }
+
+  & figcaption{
+    display: inline-block;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: var(--text-grey-dark);
+    padding: 16px;
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    width: 100%;
+    height: max-content;
+    word-break: break-word;
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+}
+
+.slide-container figure:first-child {
+  margin-left: 0;
+}
+
+.slide-container img {
+  max-width: 490px;
+  height: auto;
+  -o-object-fit: cover;
+  object-fit: cover;
+  border-radius: 8px;
+}

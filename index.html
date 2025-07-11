@@ -1,7 +1,25 @@
 ---
 layout: default
+title: "Since - Agencia de Marketing Digital en Latinoamérica"
+description: "Agencia de Marketing Digital en Latinoamérica. Más de 10 años ayudando a empresas a crecer con estrategias efectivas."
+slider:
+  - Cliente de la agencia de marketing digital Since Dra. Paola Manco: "/img/cliente-agencia-marketing-since-1.avif"
+  - Cliente de la agencia de marketing digital Since SR Expertos en Piel: "/img/cliente-agencia-marketing-since-2.avif"
+  - Cliente de la agencia de marketing digital Since Droguería Famacenter: "/img/cliente-agencia-marketing-since-3.avif"
+  - Cliente de la agencia de marketing digital Since Haskell cométicos: "/img/cliente-agencia-marketing-since-4.avif"
+  - Cliente de la agencia de marketing digital Since Camargo y Fonseca: "/img/cliente-agencia-marketing-since-5.avif"
+  - Cliente de la agencia de marketing digital Since Lair Ingeniería: "/img/cliente-agencia-marketing-since-6.avif"
+  - Cliente de la agencia de marketing digital Since Dr. Juan David Toro: "/img/cliente-agencia-marketing-since-7.avif"
+  - Cliente de la agencia de marketing digital Since Belleza Vital: "/img/cliente-agencia-marketing-since-8.avif"
+  - Cliente de la agencia de marketing digital Since Dra. Flor Arias: "/img/cliente-agencia-marketing-since-9.avif"
+  - Cliente de la agencia de marketing digital Since IVLU: "/img/cliente-agencia-marketing-since-10.avif"
+  - Cliente de la agencia de marketing digital Since Dr. Daniel Cardona: "/img/cliente-agencia-marketing-since-11.avif"
+  - Cliente de la agencia de marketing digital Since Leben Inmobiliaria: "/img/cliente-agencia-marketing-since-12.avif"
+  - Cliente de la agencia de marketing digital Since Dra. Paola Tobar: "/img/cliente-agencia-marketing-since-13.avif"
+  - Cliente de la agencia de marketing digital Since Clic Fit: "/img/cliente-agencia-marketing-since-14.avif"
+  - Cliente de la agencia de marketing digital Since Dra Tatiana Leal: "/img/cliente-agencia-marketing-since-15.avif"
+  - Cliente de la agencia de marketing digital Quality Standard Ohio: "/img/cliente-agencia-marketing-since-16.avif"
 ---
-
 <section class="scroll-animations">
   <div class="wrapper two_columns">
     <div class="flow">
@@ -233,18 +251,10 @@ layout: default
   </div>
 </main>
 
-<section class="slider">
-  <img
-    src="{{ '/img/slider.avif' | relative_url }}"
-    alt="Slider de Since"
-    width="1320"
-    height="120"
-    loading="lazy"
-  />
-</section>
+{%- include slider.html -%}
 
-<section class="wrapper two_columns scroll-animations partners">
-  <div class="highlighted-title flow animate-element">
+<section class="wrapper partners">
+  <div class="partners_content highlighted-title flow animate-element">
     <h2>
       La Agencia de Marketing Digital Since trabaja de la mano de los mejores
     </h2>
@@ -258,19 +268,18 @@ layout: default
     <p>¿Quieres invertir en marketing?</p>
     <p>Muy inteligente.</p>
     <p>
-      Pero también sabemos que <span class="highlight">buscas resultados</span>.
+      Pero también sabemos que <span class="highlight">buscas resultados</span>. Nuestros partners lo garantizan.
     </p>
     {% include button.html text="Clic y empecemos" %}
   </div>
-  <div class="animate-element slide-from-right partners_logos">
     <img
       src="{{ 'img/herramientas-marketing-digital-since.avif' | relative_url }}"
-      width="720"
+      width="800"
       height="720"
       alt="Herramientas de marketing digital de Since"
       loading="lazy"
+      class="partners_logos"
     />
-  </div>
 </section>
 
 <!-- Sección de Paquetes -->

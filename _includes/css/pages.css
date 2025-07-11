@@ -45,19 +45,20 @@
   }
 }
 
+/* SECCION DE PARTNERS EN LA HOME */
 .partners{
   position: relative;
-  overflow: hidden;
+  display: grid;
+  gap: 4em;
+
+  .partners_content{
+    width: min(100%, 600px);
+  }
 
   .partners_logos{
-    position: absolute;
+    position: block;
+    top: 0;
     right: 0;
-    top: 8em;
-
-    img{
-      max-height: 600px;
-      overflow: visible;
-    }
   }
 }
 
@@ -114,28 +115,6 @@
   -o-object-fit: cover;
   object-fit: cover;
   border-radius: 0 0 var(--radius-lg) 0;
-}
-
-.slider {
-  background: rgb(221, 179, 8);
-  background: linear-gradient(
-    31deg,
-    rgba(221, 179, 8, 1) 0%,
-    rgba(221, 179, 8, 1) 35%,
-    rgba(8, 8, 7, 1) 93%
-  );
-  background-size: cover;
-  background-position: center;
-  min-height: 20vh;
-
-  img {
-    width: 100%;
-    height: auto;
-    -o-object-fit: cover;
-    object-fit: cover;
-    border-radius: var(--radius-lg);
-    margin: 4rem 0;
-  }
 }
 
 .text_right_intro{
@@ -434,10 +413,10 @@
 
 .antena{
   position: relative;
+
   img{
     position:absolute;
     top: 300px;
-
   }
 }
 

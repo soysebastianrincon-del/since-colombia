@@ -52,3 +52,15 @@
     max-width: 100%;
   }
 }
+
+@media screen and (min-width: 1440px) {
+
+  .partners{
+    display: block;
+    
+    .partners_logos{
+      position: absolute;
+      top: 80px;
+    }
+  }
+}
