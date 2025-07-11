@@ -57,36 +57,27 @@ testimonios:
   </h2>
 </section>
 
-<section class="bg_cta">
+<section class="bg_white">
   <div class="wrapper">
-    <div class="contact-circles">
-      {% assign contacts = "
-      tel:+573214173420|phone-icon.svg|+57 321 417 3420|Teléfono Colombia,
-      https://wa.me/573214173420|whatsapp-icon.svg|+57 321 417 3420|WhatsApp Colombia, 
-      mailto:contacto@agenciasincemarketinq.com|email-icon.svg|contacto@agenciasincemarketinq.com|Email" | split: "," %}
-
-      {% for contact in contacts %}
-      {% assign info = contact | split: "|" %}
-      <div class="contact-overlay">
-        <img src="{{ info[1] | prepend: 'img/' | relative_url }}" width="128" height="128" alt="{{ info[3] }}"
-          class="contact-circle">
-        <a href="{{ info[0] }}" class="contact-link">{{ info[2] }}</a>
-      </div>
-      {% endfor %}
-    </div>
+    <ul class="contact_info">
+      <li>
+        <img src="{{'img/whatsapp.svg'|relative_url}}" alt="Íconode WhatsApp" width="200" height="200" loading="lazy" decoding="async">
+        <span>+57{{site.telefono}}</span>
+      </li>
+      <li>
+        <img src="{{'img/phone.svg'|relative_url}}" alt="Íconode teléfono" width="200" height="200" loading="lazy" decoding="async">
+        <span>+57{{site.telefono}}</span>
+      </li>
+      <li>
+        <img src="{{'img/email.svg'|relative_url}}" alt="Íconode e-mail" width="200" height="200" loading="lazy" decoding="async">
+        <span>{{site.email}}</span>
+      </li>
+    </ul>
   </div>
 </section>
 
 <section class="two_columns wrapper">
-  <div class="highlighted-title">
-    <h3>
-      ¿Por qué elegir Since Agencia de Marketing Digital?
-    </h3>
-
-    <p>Nos diferenciamos por nuestro enfoque estratégico y orientado a resultados. No nos conformamos con métricas superficiales; nos comprometemos con el crecimiento real de tu negocio. Entendemos que cada peso invertido en marketing debe generar un retorno, y trabajamos incansablemente para que así sea.</p>
-
-    <p>Nuestro director se involucra personalmente en cada proyecto, asegurando que recibas la atención y los resultados que mereces. La transparencia es nuestro sello: siempre sabrás exactamente qué estamos haciendo y por qué lo estamos haciendo, con informes claros y comprensibles.</p>
-  </div>
+  <img src="{{'img/mapa-ubicacion-agencia-marketing-digital-since.avif' | relative_url}}" alt="Mapa sobre las zonas de cobertura de Since Agencia de Marketing Digital" width="600" height="600" loading="lazy" decoding="async">
   <div class="highlighted-title">
     <h3>
       Presencia internacional a tu servicio
@@ -97,8 +88,14 @@ testimonios:
     <p>Ya sea que necesites posicionamiento web, campañas digitales, diseño de páginas web, branding o producción audiovisual, contamos con el equipo y la experiencia para ayudarte a destacar en el competitivo mundo digital. Estamos a solo una llamada o mensaje de distancia, listos para convertir tus desafíos en oportunidades de crecimiento.</p>
   </div>
 </section>
-<div class="text_center wrapper">
-  {% include button.html text= "Clic y empecemos!" %}
-</div>
 
-{% include testimonios.html testimonials=page.testimonios %}
+<section class="wrapper">
+  <div class="highlighted-title flow">
+    <h3>¿Por qué elegir Since Agencia de Marketing Digital?</h3>
+
+    <p>Nos diferenciamos por nuestro enfoque estratégico y orientado a resultados. No nos conformamos con métricas superficiales; nos comprometemos con el crecimiento real de tu negocio. Entendemos que cada peso invertido en marketing debe generar un retorno, y trabajamos incansablemente para que así sea.</p>
+
+    <p>Nuestro director se involucra personalmente en cada proyecto, asegurando que recibas la atención y los resultados que mereces. La transparencia es nuestro sello: siempre sabrás exactamente qué estamos haciendo y por qué lo estamos haciendo, con informes claros y comprensibles.</p>
+    {% include button.html text= "Clic y empecemos!" %}
+  </div>
+</section>

@@ -112,6 +112,13 @@ table th {
   font-size: 16px;
 }
 
+.bg_white{
+  background-image: url('../img/bg-logos-clientes-since.avif');
+  background-size: cover;
+  background-position: center;
+  min-height: 20vh;
+}
+
 /* Columnas optimizadas */
 .two_columns {
   position: relative;

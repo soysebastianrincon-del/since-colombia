@@ -22,6 +22,8 @@ Este sitio web es propiedad y está operado por Since Agencia de Marketing Digit
 
 ## 2. Propiedad Intelectual e Industrial
 
+Primero, atribuímos los diseños y desarrollos de los íconos animados a [LordIcon.com](https://lordicon.com/){:rel="nofollow noreferrer" target="_blank"}
+
 ### 2.1. Titularidad de los Derechos
 
 Todos los derechos de propiedad intelectual e industrial sobre el Sitio Web y sus contenidos (textos, imágenes, sonidos, audio, vídeo, diseños, creatividades, software, códigos fuente, etc.) pertenecen a Since o, en su caso, a terceros que han autorizado su inclusión en el Sitio Web.
