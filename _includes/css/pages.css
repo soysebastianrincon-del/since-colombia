@@ -610,7 +610,6 @@
   min-height: 100vh;
   display: flex;
   align-items: center;
-  padding: 2rem;
 }
 
 /* Alternancia de posición */
@@ -624,7 +623,7 @@
 
 /* Contenido del servicio individual */
 .service-individual-content {
-  max-width: 600px;
+  width: min(100%, 600px);
   padding: 3rem;
   background: rgba(1, 1, 1, 0.95);
   border: 1px solid rgba(221, 179, 8, 0.3);
