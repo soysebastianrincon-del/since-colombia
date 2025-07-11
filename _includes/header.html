@@ -58,32 +58,37 @@
 {% when "servicios" %}
 <header class="hero-services">
   <picture>
+    <!-- Móviles pequeños (hasta 599px) -->
     <source 
-      media="(max-width: 559px)" 
+      media="(max-width: 599px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}" 
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
       sizes="100vw">
-  
+    
+    <!-- Tabletas (600px - 991px) -->
     <source 
-      media="(max-width: 992px)" 
+      media="(min-width: 600px) and (max-width: 991px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}" 
-      sizes="768px">
-  
+      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}"
+      sizes="100vw">
+    
+    <!-- Laptops (992px - 1439px) -->
     <source 
-      media="(max-width: 1439px)" 
+      media="(min-width: 992px) and (max-width: 1439px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}" 
-      sizes="1024px">
-  
+      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
+      sizes="100vw">
+    
+    <!-- Escritorio HD (1440px - 1919px) -->
     <source 
-      media="(min-width: 1440px)" 
-      type="image/avif" 
-      srcset="{{ page.hero | relative_url }}" 
-      sizes="1920px">
-  
+      media="(min-width: 1440px) and (max-width: 1919px)"
+      type="image/avif"
+      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}"
+      sizes="100vw">
+    
+    <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
     <img 
-      src="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
+      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
       alt="{{page.alt}}"
       width="1920"
       height="1080"
@@ -99,7 +104,7 @@
       {% include button.html text= "Clic y empecemos" %}
     </div>
     <div class="img-bottom">
-      <img src="{{ page.img-hero | relative_url }}" width="512" height="512" loading="eager" alt="{{page.alt}}">
+      <img src="{{ 'img/since-marketing-digital-logotipo.avif' | relative_url }}" width="560" height="629" loading="eager" alt="Logotipo de la agencia de marketing digital Since" decoding="async">
     </div>
   </div>
   
@@ -195,7 +200,7 @@
     <source 
       media="(max-width: 599px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', | replace: '.avif', '-440.avif' | relative_url }}"
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
       sizes="100vw">
     
     <!-- Tabletas (600px - 991px) -->

@@ -34,9 +34,6 @@
     text-align: center;
   }
   
-  .img-bottom {
-    transform: translateY(18%); 
-  }
   .highlight-card {
     flex-direction: column;
     align-items: center;

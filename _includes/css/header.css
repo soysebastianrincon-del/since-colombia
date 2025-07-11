@@ -178,8 +178,9 @@ details {
 
 .img-bottom {
   position: relative;
-  transform: translateY(40%);
+  top: 320px;
   z-index: 2;
+  animation: astronaut-gentle-float 5s ease-in-out infinite;
 }
 
 .hero-space {

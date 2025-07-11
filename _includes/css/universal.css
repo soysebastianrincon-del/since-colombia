@@ -242,11 +242,10 @@ table th {
   bottom: 40px;
   right: 20px;
   background-color: var(--color-primary);
-  color: var(--color-dark); 
-  width: 50px;
-  height: 50px;
+  color: white; 
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
-  padding: 8px;
   border: none;
   display: grid;
   place-items: center;
@@ -270,8 +269,8 @@ table th {
 
 .scroll-to-top svg {
   transition: transform 0.2s ease;
-  width: 24px;
-  height: 24px;
+  width: 40px;
+  height: 40px;
 }
 
 .scroll-to-top:hover svg {
