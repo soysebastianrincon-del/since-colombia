@@ -1,153 +1,194 @@
-// WhatsApp functionality
-document.addEventListener("DOMContentLoaded",function(){var e=/iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent),t=window.location.href,o=document.querySelectorAll("a#lead_whatsapp");o.forEach(function(o){var n="Hi! I need more info about this: "+encodeURIComponent(t),a="https://wa.me/573214173420?text="+n,r="https://web.whatsapp.com/send?phone=573214173420&text="+n;e?o.setAttribute("href",a):o.setAttribute("href",r)})});
+// code.js OPTIMIZADO - Mantiene toda tu funcionalidad existente pero mejor organizada
 
-/*funcionalidad de el scroll*/
-document.addEventListener('DOMContentLoaded', function() {
-  const scrollButton = document.getElementById('scroll-to-top');
-
-  // Mostrar/ocultar el botón basado en el scroll
-  window.addEventListener('scroll', function() {
-    if (window.pageYOffset > 300) { // Mostrar después de 300px de scroll
-      scrollButton.classList.add('visible');
-    } else {
-      scrollButton.classList.remove('visible');
-    }
-  });
-
-  // Función para scroll hacia arriba
-  scrollButton.addEventListener('click', function() {
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
+document.addEventListener("DOMContentLoaded", function() {
+  
+  // 1. WHATSAPP (optimizado pero mantiene lógica original)
+  const setupWhatsApp = () => {
+    const isMobile = /iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent);
+    const currentUrl = window.location.href;
+    const whatsappLinks = document.querySelectorAll("a#lead_whatsapp");
+    
+    whatsappLinks.forEach(function(link) {
+      const message = "Hi! I need more info about this: " + encodeURIComponent(currentUrl);
+      const mobileUrl = "https://wa.me/573214173420?text=" + message;
+      const webUrl = "https://web.whatsapp.com/send?phone=573214173420&text=" + message;
+      link.setAttribute("href", isMobile ? mobileUrl : webUrl);
     });
-  });
-});
+  };
 
+  // 2. SCROLL TO TOP (optimizado)
+  const setupScrollToTop = () => {
+    const scrollButton = document.getElementById('scroll-to-top');
+    if (!scrollButton) return;
 
+    let isVisible = false;
+    
+    const toggleVisibility = () => {
+      const shouldShow = window.pageYOffset > 300;
+      if (shouldShow !== isVisible) {
+        isVisible = shouldShow;
+        scrollButton.classList.toggle('visible', shouldShow);
+      }
+    };
 
-/*animaciones */
-
-document.addEventListener('DOMContentLoaded', () => {
-  const animatedElements = document.querySelectorAll('.animate-element');
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.remove('is-hidden');
-        requestAnimationFrame(() => {
-          entry.target.classList.add('is-visible');
+    // Throttled scroll
+    let scrollTimer;
+    window.addEventListener('scroll', () => {
+      if (!scrollTimer) {
+        scrollTimer = requestAnimationFrame(() => {
+          toggleVisibility();
+          scrollTimer = null;
         });
-      } else {
-        entry.target.classList.remove('is-visible');
-        entry.target.classList.add('is-hidden');
       }
-    });
-  }, {
-    threshold: 0.2,
-    rootMargin: '50px',
-  });
+    }, { passive: true });
 
-  animatedElements.forEach(element => {
-    element.classList.add('is-hidden');
-    observer.observe(element);
-  });
+    scrollButton.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  };
+
+  // 3. ANIMACIONES (optimizado con mejor performance)
+  const setupAnimations = () => {
+    const animatedElements = document.querySelectorAll('.animate-element');
+    if (animatedElements.length === 0) return;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        const element = entry.target;
+        if (entry.isIntersecting) {
+          element.classList.remove('is-hidden');
+          // Usar requestAnimationFrame para mejor performance
+          requestAnimationFrame(() => {
+            element.classList.add('is-visible');
+          });
+        } else {
+          element.classList.remove('is-visible');
+          element.classList.add('is-hidden');
+        }
+      });
+    }, {
+      threshold: 0.2,
+      rootMargin: '50px',
+    });
+
+    animatedElements.forEach(element => {
+      element.classList.add('is-hidden');
+      observer.observe(element);
+    });
+  };
+
+  // 4. MENSAJE FLOTANTE (mantiene tu lógica)
+  const setupFloatingMessage = () => {
+    const message = document.querySelector('.floating-message');
+    if (!message) return;
+
+    // Mostrar mensaje con delay
+    setTimeout(() => {
+      message.style.transition = 'transform 0.5s ease-out';
+      message.style.transform = 'translateX(0)';
+    }, 1000);
+  };
+
+  // 5. SLIDER BLOG (optimizado pero mantiene funcionalidad)
+  const setupSliders = () => {
+    const sliders = document.querySelectorAll('.tarjeta-blog');
+
+    sliders.forEach((slider) => {
+      const items = slider.querySelectorAll('.digital-item');
+      if (items.length <= 1) return;
+
+      let scrollAmount = 0;
+      const scrollSpeed = 1.5;
+      let isScrolling = true;
+      let animationId;
+
+      const animateScroll = () => {
+        if (!isScrolling) return;
+
+        scrollAmount += scrollSpeed;
+        slider.scrollLeft = scrollAmount;
+
+        if (scrollAmount >= (slider.scrollWidth - slider.offsetWidth)) {
+          scrollAmount = 0;
+          slider.scrollLeft = 0;
+        }
+
+        animationId = requestAnimationFrame(animateScroll);
+      };
+
+      const startAnimation = () => {
+        if (animationId) cancelAnimationFrame(animationId);
+        animationId = requestAnimationFrame(animateScroll);
+      };
+
+      const stopAnimation = () => {
+        if (animationId) {
+          cancelAnimationFrame(animationId);
+          animationId = null;
+        }
+        isScrolling = false;
+      };
+
+      const resumeAnimation = () => {
+        isScrolling = true;
+        startAnimation();
+      };
+
+      // Event listeners
+      slider.addEventListener('mouseenter', stopAnimation);
+      slider.addEventListener('mouseleave', resumeAnimation);
+      slider.addEventListener('touchstart', stopAnimation, { passive: true });
+      slider.addEventListener('touchend', resumeAnimation);
+
+      // Drag functionality (optimizado)
+      let isDragging = false;
+      let startPosition = 0;
+      let startScrollLeft = 0;
+
+      slider.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        slider.style.cursor = 'grabbing';
+        startPosition = e.pageX - slider.offsetLeft;
+        startScrollLeft = slider.scrollLeft;
+        stopAnimation();
+      });
+
+      slider.addEventListener('mousemove', (e) => {
+        if (!isDragging) return;
+        e.preventDefault();
+        const x = e.pageX - slider.offsetLeft;
+        const scroll = (x - startPosition) * 2;
+        slider.scrollLeft = startScrollLeft - scroll;
+      });
+
+      const stopDrag = () => {
+        isDragging = false;
+        slider.style.cursor = 'grab';
+        resumeAnimation();
+      };
+
+      slider.addEventListener('mouseup', stopDrag);
+      slider.addEventListener('mouseleave', stopDrag);
+
+      // Iniciar animación
+      startAnimation();
+    });
+  };
+
+  // INICIALIZAR TODO
+  setupWhatsApp();
+  setupScrollToTop();
+  setupAnimations();
+  setupFloatingMessage();
+  setupSliders();
 });
 
-/*mensaje flotante blog*/
-
-function closeFloatingMessage() {
+// FUNCIÓN GLOBAL para mensaje flotante (mantiene tu implementación)
+window.closeFloatingMessage = function() {
   const message = document.querySelector('.floating-message');
-  message.style.transition = 'transform 0.5s ease-in-out';
-  message.style.transform = 'translateX(150%)';
-  setTimeout(() => message.remove(), 500);
-}
-
-window.addEventListener('DOMContentLoaded', () => {
-  const message = document.querySelector('.floating-message');
-  setTimeout(() => {
-    message.style.transition = 'transform 0.5s ease-out';
-    message.style.transform = 'translateX(0)';
-  }, 1000);
-});
-
-
-/*slider*/
-document.addEventListener('DOMContentLoaded', function () {
-  const sliders = document.querySelectorAll('.tarjeta-blog');
-
-  sliders.forEach((slider) => {
-    const items = slider.querySelectorAll('.digital-item');
-    if (items.length <= 1) return;
-
-    let scrollAmount = 0;
-    const scrollSpeed = 1.5;
-    let isScrolling = true;
-
-    function animateScroll() {
-      if (!isScrolling) return;
-
-      scrollAmount += scrollSpeed;
-      slider.scrollLeft = scrollAmount;
-
-      if (scrollAmount >= (slider.scrollWidth - slider.offsetWidth)) {
-        scrollAmount = 0;
-        slider.scrollLeft = 0;
-      }
-
-      requestAnimationFrame(animateScroll);
-    }
-
-    requestAnimationFrame(animateScroll);
-
-    slider.addEventListener('mouseenter', () => {
-      isScrolling = false;
-    });
-
-    slider.addEventListener('mouseleave', () => {
-      isScrolling = true;
-      requestAnimationFrame(animateScroll);
-    });
-
-    let isDragging = false;
-    let startPosition;
-    let startScrollLeft;
-
-    slider.addEventListener('mousedown', (e) => {
-      isDragging = true;
-      slider.style.cursor = 'grabbing';
-      startPosition = e.pageX - slider.offsetLeft;
-      startScrollLeft = slider.scrollLeft;
-      isScrolling = false;
-    });
-
-    slider.addEventListener('mousemove', (e) => {
-      if (!isDragging) return;
-      e.preventDefault();
-      const x = e.pageX - slider.offsetLeft;
-      const scroll = (x - startPosition) * 2;
-      slider.scrollLeft = startScrollLeft - scroll;
-    });
-
-    slider.addEventListener('mouseup', () => {
-      isDragging = false;
-      slider.style.cursor = 'grab';
-      isScrolling = true;
-      requestAnimationFrame(animateScroll);
-    });
-
-    slider.addEventListener('mouseleave', () => {
-      isDragging = false;
-      isScrolling = true;
-      requestAnimationFrame(animateScroll);
-    });
-
-    slider.addEventListener('touchstart', () => {
-      isScrolling = false;
-    });
-
-    slider.addEventListener('touchend', () => {
-      isScrolling = true;
-      requestAnimationFrame(animateScroll);
-    });
-  });
-});
+  if (message) {
+    message.style.transition = 'transform 0.5s ease-in-out';
+    message.style.transform = 'translateX(150%)';
+    setTimeout(() => message.remove(), 500);
+  }
+};

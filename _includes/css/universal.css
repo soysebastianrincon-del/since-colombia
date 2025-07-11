@@ -1,3 +1,5 @@
+/* universal.css MEJORADO - Mantiene tu estructura pero optimizado */
+
 h4 {
   font-size: clamp(1.25rem, 2vw, 1.75rem);
   color: var(--grey-1);
@@ -10,7 +12,7 @@ h5 {
   letter-spacing: 0.05em;
 }
 
-/* Arrow for dropdown */
+/* Arrow optimizada */
 .arrow-down {
   width: 0;
   height: 0;
@@ -32,7 +34,7 @@ ol li {
 ::marker {
   font-size: 2rem;
   color: var(--text-primary);
-  font-family: var(----font);
+  font-family: var(--font);
 }
 
 hr {
@@ -45,9 +47,11 @@ hr {
   opacity: 0.5;
 }
 
+/* Tablas mejoradas */
 table {
   width: 100%;
   margin: 2em 0 4em;
+  border-collapse: collapse;
 }
 
 table tr {
@@ -72,49 +76,55 @@ table th {
   flex: 1 0 200px;
 }
 
+/* CTA optimizado */
 .bg_cta {
-  background: rgb(221, 179, 8);
   background: linear-gradient(
     196deg,
     rgba(221, 179, 8, 1) 0%,
     rgba(221, 179, 8, 1) 52%,
     rgba(8, 8, 7, 1) 95%
   );
-
-  h2 {
-    color: var(--text-black);
-    position: relative;
-    margin-bottom: 1.5rem;
-  }
-
-  h2::after {
-    content: "";
-    position: absolute;
-    bottom: -0.2em;
-    left: 0;
-    width: 7em;
-    height: 4px;
-    background-color: #ffce00;
-    border-radius: 2px;
-  }
-
-  p{color: var(--text-primary);}
-
-  a{font-size: 16px;}
+  padding: var(--space-lg, 4rem) 0;
 }
 
+.bg_cta h2 {
+  color: var(--text-black);
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.bg_cta h2::after {
+  content: "";
+  position: absolute;
+  bottom: -0.2em;
+  left: 0;
+  width: 7em;
+  height: 4px;
+  background-color: #ffce00;
+  border-radius: 2px;
+}
+
+.bg_cta p {
+  color: var(--text-primary);
+}
+
+.bg_cta a {
+  font-size: 16px;
+}
+
+/* Columnas optimizadas */
 .two_columns {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   gap: 2rem;
-  align-items: flex-start;
-  position: relative;
+  align-items: center;
   z-index: 0;
+}
 
-  & > div {
-    flex: 1 0 280px;
-    width: min(100%, 680px);
-  }
+.two_columns > div {
+  flex: 1 0 280px;
+  width: min(100%, 680px);
 }
 
 .two_columns_left {
@@ -128,32 +138,35 @@ table th {
   justify-content: center;
   align-items: flex-start;
   margin-bottom: 4em;
-
-  & > div {
-    position: relative;
-    width: min(100%, 376px);
-    display: grid;
-    border-radius: var(--radius-cards);
-    overflow: hidden;
-
-    img {
-      transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    }
-
-    img:hover {
-      transform: scale(1.015);
-    }
-
-    h4 {
-      font-size: 24px;
-      max-width: 296px;
-      margin: 0;
-    }
-  }
-
-  ul li{margin-bottom: 4px;}
 }
 
+.three_columns > div {
+  position: relative;
+  width: min(100%, 376px);
+  display: grid;
+  border-radius: var(--radius-cards, 12px);
+  overflow: hidden;
+}
+
+.three_columns img {
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.three_columns img:hover {
+  transform: scale(1.015);
+}
+
+.three_columns h4 {
+  font-size: 24px;
+  max-width: 296px;
+  margin: 0;
+}
+
+.three_columns ul li {
+  margin-bottom: 4px;
+}
+
+/* Utilidades de texto */
 .text_center {
   display: grid;
   gap: 1em;
@@ -169,11 +182,11 @@ table th {
   margin-left: 2em;
 }
 
-.text-black{
+.text-black {
   color: var(--text-black);
 }
 
-.text-primary{
+.text-primary {
   color: var(--color-primary);
 }
 
@@ -183,40 +196,48 @@ table th {
   align-items: center;
 }
 
-/* boton whatssapp */
+/* Botones flotantes OPTIMIZADOS */
 .whatsapp-button {
   position: fixed;
   bottom: 120px;
   right: 20px;
   background-color: var(--color-primary);
   color: white;
-  width: 40px;
-  height: 40px;
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
   border: none;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
   z-index: 1000;
-  transition: all 0.3s ease;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-decoration: none;
 }
 
 .whatsapp-button:hover {
-  background-color: #008037;
-  transform: translateY(-3px);
+  background-color: #25d366;
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
 }
 
-/* scrool top */
+.whatsapp-button svg {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+/* Scroll to top OPTIMIZADO */
 .scroll-to-top {
   position: fixed;
   bottom: 40px;
   right: 20px;
   background-color: var(--color-primary);
   color: var(--color-dark); 
-  width: 40px;
-  height: 40px;
+  width: 50px;
+  height: 50px;
   border-radius: 50%;
   padding: 8px;
   border: none;
@@ -235,15 +256,55 @@ table th {
 }
 
 .scroll-to-top:hover {
-  transform: translateY(-4px);
+  transform: translateY(-4px) scale(1.1);
   background-color: var(--color-secondary);
-  box-shadow: var(--shadow-card);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
 }
 
 .scroll-to-top svg {
   transition: transform 0.2s ease;
+  width: 24px;
+  height: 24px;
 }
 
 .scroll-to-top:hover svg {
   transform: translateY(-2px);
+}
+
+/* Performance optimizations */
+.whatsapp-button,
+.scroll-to-top {
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+/* Accesibilidad mejorada */
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-button,
+  .scroll-to-top,
+  .three_columns img {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .whatsapp-button {
+    width: 50px;
+    height: 50px;
+    bottom: 100px;
+  }
+  
+  .whatsapp-button svg {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .scroll-to-top {
+    width: 45px;
+    height: 45px;
+    right: 15px;
+    bottom: 35px;
+  }
 }

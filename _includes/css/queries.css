@@ -44,4 +44,11 @@
     top: 40%;
   }
 
+  .paquetes-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .paquete-card {
+    max-width: 100%;
+  }
 }

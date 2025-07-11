@@ -1,0 +1,404 @@
+/* Base nav styles */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: var(--color-dark);
+}
+
+.main-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: min(calc(100% - 2rem), 1320px);
+  margin-inline: auto;
+  padding: 1rem 0;
+}
+
+/* Navigation items */
+.navegacion {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.navegacion a {
+  color: var(--color-primary);
+  font-weight: var(--fw-bold);
+  padding: 0.5rem 1rem;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+/* Submenu styles */
+.has-submenu {
+  position: relative;
+
+  a, span{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  span{
+    color: var(--color-primary);
+    font-size: 16px;
+    font-weight: 700;
+  }
+}
+
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  padding: 28px 20px;
+  background-color: #fefefeea;
+  box-shadow: var(--color-secondary);
+  border-radius: var(--radius-sm);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  li {
+    margin: 0 0 12px;
+
+    a {
+      display: block;
+      white-space: nowrap;
+      padding: 0;
+      margin: o;
+      color: var(--color-secondary);
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+      &:hover {
+        color: var(--color-primary);
+        transform: translateY(-2px);
+      }
+    }
+  }
+}
+
+.submenu.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Mobile menu toggle */
+#nav-toggle,
+.icono-nav {
+  display: none;
+}
+
+.icono-nav .line {
+  width: 32px;
+  height: 4px;
+  margin: 4px;
+  background-color: var(--text-primary);
+  border-radius: 3px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Mobile styles */
+@media screen and (min-width: 1201px) {
+  .has-submenu:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .has-submenu:hover .toggle-arrow svg {
+    transform: rotate(180deg);
+  }
+}
+
+@media screen and (width <=1200px) {
+  .navegacion {
+    display: none;
+    position: fixed;
+    inset: 80px 0 0 0;
+    background-color: var(--color-dark);
+    flex-direction: column;
+    overflow-y: auto;
+    z-index: 99;
+  }
+
+  .submenu.open {
+    display: block;
+  }
+
+  .navegacion li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .navegacion a {
+    display: block;
+    font-size: 24px;
+  }
+
+  .icono-nav {
+    display: block;
+    cursor: pointer;
+    z-index: 100;
+  }
+
+  nav :checked ~ .navegacion {
+    display: flex;
+  }
+
+  nav :checked ~ .icono-nav .line:nth-child(1) {
+    transform: translateY(10px) rotate(225deg);
+  }
+
+  nav :checked ~ .icono-nav .line:nth-child(2) {
+    opacity: 0;
+  }
+
+  nav :checked ~ .icono-nav .line:nth-child(3) {
+    transform: translateY(-10px) rotate(-225deg);
+  }
+
+  /* Mobile submenu */
+  .submenu {
+    position: static;
+    background-color: transparent;
+    box-shadow: none;
+    padding: 0;
+    display: none;
+  }
+
+  .submenu.open {
+    display: block;
+  }
+
+  .submenu a {
+    padding-left: 2rem;
+  }
+}
+
+/* Estructura del header */
+.hero {
+  position: relative;
+  padding-top: 80px;
+  overflow: hidden;
+  min-height: 85dvh;
+}
+
+.hero-background {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center bottom;
+     object-position: center bottom;
+  z-index: -1;
+}
+
+/* hero servicios */
+.hero-services {
+  position: relative;
+  max-height: 90vh;
+  overflow: visible;
+}
+
+.img-bottom {
+  position: relative;
+  transform: translateY(40%);
+  z-index: 2;
+}
+
+.hero-space {
+  position: relative;
+  height: 90vh;
+  min-height: 450px;
+  overflow: hidden;
+}
+
+.text-overlay {
+  position: absolute;
+  bottom: 2%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  z-index: 2;
+  
+  h1{
+    margin: 0;
+  }
+
+}
+
+.hero-content {
+  display: grid;
+  place-items: center;
+  padding-top: 14vh;
+
+  h1{text-align: center;}
+}
+
+.hero-text {
+  display: grid;
+  place-items: center;
+
+}
+
+.vertical-text::before {
+  content: "Agencia de Colombia para toda latinoamérica";
+  position: absolute;
+  right: 20px;
+  top: 40%;
+  transform: rotate(-90deg) translateY(-20px);
+  transform-origin: right bottom;
+  color: white;
+  font-size: 16px;
+  white-space: nowrap;
+  letter-spacing: 1px;
+  transition: opacity 0.3s ease;
+}
+
+.header_general{
+  min-height: 95dvh;
+  display: grid;
+  align-content: center;
+
+  h1{
+    margin: 0;
+    max-width: 800px;
+  }
+}
+
+/* AGREGAR AL FINAL DE TU header.css EXISTENTE */
+
+/* Overlay para mejorar legibilidad en hero principal */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 25% 50%, rgba(1, 1, 1, 0.8) 0%, rgba(1, 1, 1, 0.3) 50%, transparent 80%),
+    linear-gradient(135deg, rgba(1, 1, 1, 0.6) 0%, rgba(1, 1, 1, 0.1) 100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Asegurar que el contenido esté encima del overlay */
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Overlay para hero de servicios */
+.hero-services::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to right,
+    rgba(1, 1, 1, 0.85) 0%,
+    rgba(1, 1, 1, 0.4) 50%,
+    rgba(1, 1, 1, 0.1) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Asegurar contenido encima en servicios */
+.hero-services .wrapper {
+  position: relative;
+  z-index: 2;
+}
+
+/* Text shadow sutil para mejor contraste */
+.hero h1,
+.hero-services h1 {
+  text-shadow: 
+    1px 1px 3px rgba(0, 0, 0, 0.8),
+    0 0 6px rgba(0, 0, 0, 0.4);
+}
+
+.hero p,
+.hero-services p {
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+/* Mejorar botón en hero */
+.hero .btn,
+.hero-services .btn {
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.3),
+    0 2px 4px rgba(221, 179, 8, 0.4);
+  position: relative;
+  z-index: 3;
+}
+
+/* Overlay más fuerte en móvil donde las imágenes son más problemáticas */
+@media (max-width: 768px) {
+  .hero::before {
+    background: rgba(1, 1, 1, 0.8);
+  }
+  
+  .hero-services::before {
+    background: linear-gradient(
+      to bottom,
+      rgba(1, 1, 1, 0.9) 0%,
+      rgba(1, 1, 1, 0.6) 100%
+    );
+  }
+  
+  .hero h1,
+  .hero-services h1,
+  .hero p,
+  .hero-services p {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+  }
+}
+
+/* Para hero general (otras páginas) */
+.header_general {
+  position: relative;
+}
+
+.header_general::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(1, 1, 1, 0.7) 0%,
+    rgba(1, 1, 1, 0.3) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+.header_general > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Accesibilidad: Mayor contraste si el usuario lo prefiere */
+@media (prefers-contrast: high) {
+  .hero::before,
+  .hero-services::before {
+    background: rgba(1, 1, 1, 0.95) !important;
+  }
+}

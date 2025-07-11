@@ -13,15 +13,46 @@
     </div>
   <div class="vertical-text"></div>
 
-  <picture >
-    <source media="(max-width: 559px)" type="image/avif" srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-440.avif' | relative_url }}" sizes="100vw">
+  <picture>
+  <!-- Móviles pequeños (hasta 599px) -->
+  <source 
+    media="(max-width: 599px)"
+    type="image/avif"
+    srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-440.avif' | relative_url }}"
+    sizes="100vw">
   
-    <source media="(max-width: 992px)" type="image/avif" srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-768.avif' | relative_url }}" sizes="768px">
+  <!-- Tabletas (600px - 991px) -->
+  <source 
+    media="(min-width: 600px) and (max-width: 991px)"
+    type="image/avif"
+    srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-768.avif' | relative_url }}"
+    sizes="100vw">
   
-    <source media="(max-width: 1439px)" type="image/avif" srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1024.avif' | relative_url }}" sizes="1024px">
+  <!-- Laptops (992px - 1439px) -->
+  <source 
+    media="(min-width: 992px) and (max-width: 1439px)"
+    type="image/avif"
+    srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1024.avif' | relative_url }}"
+    sizes="100vw">
   
-    <img src="{{ '/img/hero-since-agencia-marketing-digital.avif' | relative_url }}" alt="Estrella en el espacio vacío representando a Since agencia de marketing digital como la única que brilla en el universo digital" width="1920" height="1080" loading="eager" fetchpriority="high" decoding="async" class="hero-background">
-  </picture>
+  <!-- Escritorio HD (1440px - 1919px) -->
+  <source 
+    media="(min-width: 1440px) and (max-width: 1919px)"
+    type="image/avif"
+    srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1440.avif' | relative_url }}"
+    sizes="100vw">
+  
+  <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
+  <img 
+    src="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1920.avif' | relative_url }}"
+    alt="Estrella en el espacio vacío representando a Since agencia de marketing digital como la única que brilla en el universo digital"
+    width="1920"
+    height="1080"
+    loading="eager"
+    fetchpriority="high"
+    decoding="async"
+    class="hero-background">
+</picture>
 </header>
 
 {% when "servicios" %}
