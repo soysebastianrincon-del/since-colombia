@@ -10,7 +10,12 @@
     gap: 2em;
     z-index: 2;
 
-  }
+    .logo-footer{
+      width: 240px;
+      height: 240px;
+      margin-inline: auto;
+      display: block;
+    }
   
   ul{
     display: flex;
@@ -27,6 +32,7 @@
     margin-inline: auto;
   }
 
+}
   &::before {
   content: '';
   position: absolute;
