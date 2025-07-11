@@ -30,6 +30,7 @@
     flex-wrap: wrap;
     gap: 2em;
     margin-inline: auto;
+    text-align: center;
   }
 
 }
