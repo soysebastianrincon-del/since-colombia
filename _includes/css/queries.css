@@ -31,6 +31,7 @@
   .hero p,
   .hero-services p {
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+    text-align: center;
   }
   
   .img-bottom {

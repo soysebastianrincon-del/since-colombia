@@ -242,8 +242,6 @@ details {
   }
 }
 
-/* AGREGAR AL FINAL DE TU header.css EXISTENTE */
-
 /* Overlay para mejorar legibilidad en hero principal */
 .hero::before {
   content: '';
