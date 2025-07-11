@@ -1,11 +1,14 @@
-footer{
-  background-image: url("../img/footer-bg.avif");
+.footer-since{
+  position: relative;
+  background-image: url("../img/footer-since-marketing-digital.avif");
   background-size: cover;
   background-position: center;
+  min-height: 596px;
     
   section{
     display: grid;
     gap: 2em;
+    z-index: 2;
 
   }
   
@@ -23,18 +26,18 @@ footer{
     gap: 2em;
     margin-inline: auto;
   }
+
+  &::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 25% 50%, rgba(1, 1, 1, 0.8) 0%, rgba(1, 1, 1, 0.3) 50%, transparent 80%),
+    linear-gradient(135deg, rgba(1, 1, 1, 0.6) 0%, rgba(1, 1, 1, 0.1) 100%);
+  z-index: 1;
+  pointer-events: none;
 }
-
-.footer {
-  width: min(100%, 1922px);
-  margin-inline: auto;
-
-  img{
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1922 / 2131;
-  -o-object-fit: cover;
-     object-fit: cover;
-  display: block;
-  }
 }

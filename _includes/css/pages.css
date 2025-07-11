@@ -468,33 +468,6 @@
   box-shadow: 0 8px 24px rgba(221, 179, 8, 0.15);
 }
 
-.paquete-header {
-  background: rgb(221, 179, 8);
-  background: linear-gradient(196deg, rgba(221, 179, 8, 1) 0%, rgba(221, 179, 8, 1) 52%, rgba(8, 8, 7, 1) 95%);
-  padding: 1.5rem;
-  text-align: left;
-}
-
-.paquete-header h3 {
-  color: var(--text-black);
-  margin: 0;
-  font-size: 2rem;
-  font-weight: var(--fw-black);
-}
-
-.paquete-header h4 {
-  color: var(--text-black);
-  margin: 0 0 1rem 0;
-  font-size: 2.5rem;
-  font-weight: var(--fw-black);
-}
-
-.paquete-header p {
-  color: var(--text-black);
-  margin: 0;
-  font-size: 0.9rem;
-}
-
 .paquete-content {
   padding: 1.5rem;
   flex-grow: 1;

@@ -1,6 +1,7 @@
 /* Botones */
 .btn {
   display: inline-block;
+  top: 20px;
   padding: 12px 24px;
   border: none;
   border-radius: var(--radius-sm);
@@ -10,7 +11,9 @@
   text-align: center;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 1.2s ease;
+  transition: background-color 0.4s ease;
+  animation: astronaut-gentle-float 5s ease-in-out infinite;
+  max-width: max-content;
 }
 
 .btn-primary {
@@ -19,7 +22,8 @@
 }
 
 .btn-primary:hover {
-  background-color: darken(var(--color-primary), 5%);
+  background-color: var(--text-primary);
+  color: var(--text-black);
 }
 
 .btn-secondary {
