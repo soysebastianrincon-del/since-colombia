@@ -292,3 +292,87 @@
     }
   }
 }
+
+/* Responsive del slider */
+@media (max-width: 768px) {
+  .clients-slider {
+    padding: 2rem 0;
+  }
+  
+  .slider-container {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .slider-nav {
+    position: static;
+    order: 2;
+  }
+  
+  .slider-track {
+    order: 1;
+    width: 100%;
+  }
+  
+  .slider-content {
+    gap: 1rem;
+    animation-duration: 20s;
+  }
+  
+  .client-logo {
+    flex: 0 0 150px;
+    height: 80px;
+    padding: 0.5rem;
+  }
+  
+  .slider-title {
+    margin-bottom: 2rem;
+  }
+  
+  /* Navegación móvil */
+  .slider-nav-mobile {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    order: 3;
+  }
+}
+
+@media (max-width: 480px) {
+  .client-logo {
+    flex: 0 0 120px;
+    height: 60px;
+  }
+  
+  .slider-content {
+    gap: 0.5rem;
+  }
+}
+
+/* Modo sin movimiento para usuarios con vestibular disorders */
+@media (prefers-reduced-motion: reduce) {
+  .slider-content {
+    animation: none;
+  }
+  
+  .client-logo {
+    transition: none;
+  }
+  
+  .slider-nav {
+    transition: none;
+  }
+}
+
+/* Alto contraste */
+@media (prefers-contrast: high) {
+  .client-logo {
+    background: white;
+    border: 2px solid var(--color-dark);
+  }
+  
+  .slider-nav {
+    background: white;
+    border: 2px solid var(--color-dark);
+  }
+}

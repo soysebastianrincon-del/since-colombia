@@ -1,19 +1,19 @@
 <section class="slider">
   <aside class="gallery-slider">
-    <span id="left" class="next">
-      <img src="{{'img/prev-black.svg' | relative_url }}" alt="Prev button" width="32" height="32">
+    <span class="slider-btn prev">
+      <img src="{{ 'img/prev-black.svg' | relative_url }}" alt="Anterior" width="32" height="32">
     </span>
     <div class="slide-container">
       {% for data in page.slider %}
-    {% for item in data %}
-    <figure>
-      <img src="{{item[1] | relative_url}}" alt="{{item[0]}}" loading="lazy" height="120" decoding="async">
-    </figure>
-    {% endfor %}
-    {% endfor %}
+        {% for item in data %}
+          <figure>
+            <img src="{{ item[1] | relative_url }}" alt="{{ item[0] }}" loading="lazy" height="120" decoding="async">
+          </figure>
+        {% endfor %}
+      {% endfor %}
     </div>
-    <span id="right" class="prev">
-      <img src="{{'img/next-black.svg' | relative_url }}" alt="Next button" width="32" height="32">
+    <span class="slider-btn next">
+      <img src="{{ 'img/next-black.svg' | relative_url }}" alt="Siguiente" width="32" height="32">
     </span>
   </aside>
 </section>
