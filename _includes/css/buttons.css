@@ -24,6 +24,7 @@
 .btn-primary:hover {
   background-color: var(--text-primary);
   color: var(--text-black);
+  box-shadow: var(--shadow-card);
 }
 
 .btn-secondary {
@@ -32,5 +33,7 @@
 }
 
 .btn-secondary:hover {
-  background-color: darken(var(--color-secondary), 5%);
+  background-color: var(--text-grey-dark);
+  color: var(--text-black);
+  box-shadow: var(--shadow-card);
 }
