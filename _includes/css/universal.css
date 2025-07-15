@@ -32,9 +32,17 @@ ol li {
 }
 
 ::marker {
-  font-size: 2rem;
+  content: "◈ ";
+  line-height: 1;
+  font-size: 1.2rem;
   color: var(--text-primary);
   font-family: var(--font);
+}
+
+.lista-desordenada li{
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: 0.07em;
 }
 
 hr {

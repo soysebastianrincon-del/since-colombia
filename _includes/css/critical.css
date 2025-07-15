@@ -79,6 +79,8 @@ li {
   margin-bottom: 1rem;
   color: var(--text-grey-dark);
   list-style: none;
+  letter-spacing: 0.05em;
+
 }
 
 a {
