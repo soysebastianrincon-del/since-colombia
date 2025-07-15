@@ -39,12 +39,6 @@ ol li {
   font-family: var(--font);
 }
 
-.lista-desordenada li{
-  font-size: 18px;
-  line-height: 1.2;
-  letter-spacing: 0.07em;
-}
-
 hr {
   border: none;
   height: 2px;
