@@ -1,3 +1,5 @@
+/* SLIDER INFINITO LIMPIO - Solo lo esencial */
+
 .slider {
   background: linear-gradient(
     31deg,
@@ -9,75 +11,52 @@
   background-size: cover;
   background-position: center;
   min-height: 20vh;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
 }
 
 .gallery-slider {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 2rem 0;
-  width: min(100%, 1320px);
-  margin-inline: auto;
-}
-
-.slider-btn {
-  position: absolute;
-  background-color: var(--color-secondary);
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  padding: 2px;
-  z-index: 10;
-  cursor: pointer;
-  transition: var(--transition);
-  
-  &:hover {
-    transform: scale(1.1);
-  }
-  
-  &.prev {
-    left: 0;
-  }
-  
-  &.next {
-    right: 0;
-  }
+  width: 100%;
+  max-width: 1320px;
+  overflow: hidden;
 }
 
 .slide-container {
   display: flex;
-  gap: 1em;
-  overflow: hidden;
-  padding: 2rem;
-  scroll-behavior: smooth;
-  
-  &.dragging {
-    cursor: grab;
-    scroll-behavior: auto;
-    
-    img {
-      pointer-events: none;
-    }
-  }
+  gap: 4rem;
+  width: max-content;
+  animation: slide 25s linear infinite;
+}
+
+.slide-container:hover {
+  animation-play-state: paused;
 }
 
 .slide-container figure {
+  flex: none;
+  margin: 0;
   display: grid;
   place-items: center;
-  flex: 0 0 auto;
-  width: min(100%, 296px);
-  
-  &:first-child {
-    margin-left: 0;
+}
+
+.slide-container img {
+  height: 120px;
+  width: auto;
+  max-width: 320px;
+  object-fit: contain;
+}
+
+/* Animación infinita */
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
   }
-  
-  img {
-    display: block;
-    margin: 0 auto;
-    max-height: 120px;
-    max-width: 100%;
-    object-fit: contain;
-    border-radius: 8px;
+}
+
+/* Responsive */
+@media (width <= 768px) {
+  .slide-container img {
+    height: 80px;
   }
 }

@@ -2,14 +2,15 @@
 
 document.addEventListener("DOMContentLoaded", function() {
   
-  // 1. WHATSAPP (optimizado pero mantiene lógica original)
+  // 1. WHATSAPP (CORREGIDO - Mensajes en español)
   const setupWhatsApp = () => {
     const isMobile = /iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent);
     const currentUrl = window.location.href;
     const whatsappLinks = document.querySelectorAll("a#lead_whatsapp");
     
     whatsappLinks.forEach(function(link) {
-      const message = "Hi! I need more info about this: " + encodeURIComponent(currentUrl);
+      // MENSAJE EN ESPAÑOL
+      const message = "¡Hola! Necesito más información sobre: " + encodeURIComponent(currentUrl);
       const mobileUrl = "https://wa.me/573214173420?text=" + message;
       const webUrl = "https://web.whatsapp.com/send?phone=573214173420&text=" + message;
       link.setAttribute("href", isMobile ? mobileUrl : webUrl);

@@ -34,60 +34,6 @@ layout: compress
   <!-- Functions Scripts -->
   <script src="{{ '/js/code.js' | relative_url }}" defer></script>
   <script src="{{ '/js/astronauts.js' | relative_url }}" defer></script>
-  
-  <!-- Slider Scripts -->
-  {% if page.slider %}
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-    const carousel = document.querySelector(".slide-container");
-    const buttons = document.querySelectorAll(".slider-btn");
-    
-    if (!carousel || !buttons.length) return;
-    
-    const firstImg = carousel.querySelector("img");
-    const itemWidth = firstImg.clientWidth + 16;
-    
-    buttons.forEach(btn => {
-      btn.addEventListener("click", () => {
-        const direction = btn.classList.contains("next") ? itemWidth : -itemWidth;
-        carousel.scrollLeft += direction;
-      });
-    });
-    
-    let isDragging = false;
-    let startX = 0;
-    let scrollStart = 0;
-    
-    const handleStart = (e) => {
-      isDragging = true;
-      startX = e.pageX || e.touches[0].pageX;
-      scrollStart = carousel.scrollLeft;
-      carousel.classList.add("dragging");
-    };
-    
-    const handleMove = (e) => {
-      if (!isDragging) return;
-      e.preventDefault();
-      const currentX = e.pageX || e.touches[0].pageX;
-      carousel.scrollLeft = scrollStart - (currentX - startX);
-    };
-    
-    const handleEnd = () => {
-      isDragging = false;
-      carousel.classList.remove("dragging");
-    };
-    
-    carousel.addEventListener("mousedown", handleStart);
-    carousel.addEventListener("touchstart", handleStart, { passive: true });
-    carousel.addEventListener("mousemove", handleMove);
-    carousel.addEventListener("touchmove", handleMove, { passive: false });
-    carousel.addEventListener("mouseup", handleEnd);
-    carousel.addEventListener("mouseleave", handleEnd);
-    carousel.addEventListener("touchend", handleEnd);
-    carousel.addEventListener("dragstart", e => e.preventDefault());
-  });
-  </script>
-  {% endif %}
 
   {% if page.url == "/nosotros/" %}
   <script src="https://cdn.lordicon.com/lordicon.js" defer></script>

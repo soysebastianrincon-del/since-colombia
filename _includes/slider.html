@@ -1,19 +1,33 @@
 <section class="slider">
-  <aside class="gallery-slider">
-    <span class="slider-btn prev">
-      <img src="{{ 'img/prev-black.svg' | relative_url }}" alt="Anterior" width="32" height="32">
-    </span>
+  <div class="gallery-slider">
     <div class="slide-container">
-      {% for data in page.slider %}
-        {% for item in data %}
+      
+      <!-- Set original -->
+      {% for client in page.slider %}
+        {% for item in client %}
           <figure>
-            <img src="{{ item[1] | relative_url }}" alt="{{ item[0] }}" loading="lazy" height="120" decoding="async">
+            <img 
+              src="{{ item[1] | relative_url }}" 
+              alt="{{ item[0] }}" 
+              loading="lazy"
+              decoding="async">
           </figure>
         {% endfor %}
       {% endfor %}
+      
+      <!-- Set duplicado para loop -->
+      {% for client in page.slider %}
+        {% for item in client %}
+          <figure>
+            <img 
+              src="{{ item[1] | relative_url }}" 
+              alt="{{ item[0] }}" 
+              loading="lazy"
+              decoding="async">
+          </figure>
+        {% endfor %}
+      {% endfor %}
+      
     </div>
-    <span class="slider-btn next">
-      <img src="{{ 'img/next-black.svg' | relative_url }}" alt="Siguiente" width="32" height="32">
-    </span>
-  </aside>
+  </div>
 </section>
