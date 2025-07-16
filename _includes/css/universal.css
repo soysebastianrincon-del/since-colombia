@@ -448,7 +448,7 @@ table {
 
 @media (max-width: 768px) {
   .whatsapp-floating-container {
-    inset-block-end: 15px;
+    inset-block-end: 80px;
     inset-inline-end: 15px;
   }
   
