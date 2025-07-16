@@ -286,6 +286,7 @@
     .partners_logos{
       position: absolute;
       top: 80px;
+      right: 0;
     }
   }
 }

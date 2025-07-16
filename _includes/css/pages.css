@@ -54,11 +54,11 @@
   .partners_content{
     width: min(100%, 600px);
   }
-
+  
   .partners_logos{
-    position: block;
-    top: 0;
-    right: 0;
+    object-position: center;
+    object-fit: fill;
+    height: auto;
   }
 }
 

@@ -1,20 +1,45 @@
-// astronauts.js OPTIMIZADO - Mantiene toda tu funcionalidad pero más eficiente
+/**
+ * SINCE MARKETING - Módulo Astronautas
+ * Funcionalidad específica para páginas de servicios con astronautas
+ */
 
-document.addEventListener('DOMContentLoaded', function() {
-  const servicesSection = document.querySelector('.space-services-individual');
-  if (!servicesSection) return;
-  
-  const isDesktop = window.matchMedia('(min-width: 1024px)').matches;
-  const astronauts = document.querySelectorAll('.astronaut-floating');
-  const serviceSections = document.querySelectorAll('.service-individual-section[data-service="1"], .service-individual-section[data-service="2"], .service-individual-section[data-service="3"], .service-individual-section[data-service="4"]');
-  
-  // Solo activar si hay astronautas y secciones válidas
-  if (!isDesktop || astronauts.length === 0 || serviceSections.length === 0) {
-    return;
+class AstronautsController {
+  constructor() {
+    this.astronauts = [];
+    this.serviceSections = [];
+    this.currentActiveService = null;
+    this.isDesktop = window.matchMedia('(min-width: 1024px)').matches;
+    this.observer = null;
+    this.scrollTimer = null;
+    this.resizeTimer = null;
+    this.isInitialized = false;
   }
 
-  // Precargar imágenes (optimizado)
-  const preloadImages = () => {
+  async init() {
+    if (this.isInitialized) return;
+    
+    const servicesSection = document.querySelector('.space-services-individual');
+    if (!servicesSection || !this.isDesktop) return;
+
+    this.astronauts = document.querySelectorAll('.astronaut-floating');
+    this.serviceSections = document.querySelectorAll('.service-individual-section[data-service]');
+    
+    if (this.astronauts.length === 0 || this.serviceSections.length === 0) return;
+
+    this.preloadImages();
+    this.setupObserver();
+    this.setupEventListeners();
+    this.setupCleanup();
+    
+    // Inicialización con delay mínimo
+    requestAnimationFrame(() => {
+      setTimeout(() => this.manualCheck(), 50);
+    });
+
+    this.isInitialized = true;
+  }
+
+  preloadImages() {
     const imageUrls = [
       'img/astronaut-1.avif',
       'img/astronaut-2.avif', 
@@ -30,24 +55,62 @@ document.addEventListener('DOMContentLoaded', function() {
       fragment.appendChild(link);
     });
     document.head.appendChild(fragment);
-  };
+  }
 
-  // Limpiar astronautas (optimizado)
-  const clearAllAstronauts = () => {
-    astronauts.forEach(astronaut => {
-      astronaut.classList.remove('active');
+  setupObserver() {
+    this.observer = new IntersectionObserver(
+      (entries) => this.handleServiceIntersection(entries),
+      {
+        threshold: [0.3, 0.5, 0.7],
+        rootMargin: '-10% 0px -10% 0px'
+      }
+    );
+
+    this.serviceSections.forEach(section => this.observer.observe(section));
+  }
+
+  setupEventListeners() {
+    const handleScroll = () => {
+      if (this.scrollTimer) return;
+      
+      this.scrollTimer = requestAnimationFrame(() => {
+        this.manualCheck();
+        this.scrollTimer = null;
+      });
+    };
+
+    const handleResize = () => {
+      clearTimeout(this.resizeTimer);
+      this.resizeTimer = setTimeout(() => {
+        this.isDesktop = window.matchMedia('(min-width: 1024px)').matches;
+        if (!this.isDesktop) {
+          this.clearAllAstronauts();
+          this.currentActiveService = null;
+        } else {
+          this.manualCheck();
+        }
+      }, 250);
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('resize', handleResize, { passive: true });
+  }
+
+  setupCleanup() {
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        this.clearAllAstronauts();
+        this.currentActiveService = null;
+      } else {
+        setTimeout(() => this.manualCheck(), 100);
+      }
     });
-  };
+  }
 
-  // Estado para evitar trabajo innecesario
-  let currentActiveService = null;
-
-  // Observer optimizado
-  const observer = new IntersectionObserver((entries) => {
+  handleServiceIntersection(entries) {
     let newActiveService = null;
-    
-    // Encontrar la sección más visible
     let maxRatio = 0;
+    
     entries.forEach(entry => {
       if (entry.isIntersecting && entry.intersectionRatio > maxRatio) {
         maxRatio = entry.intersectionRatio;
@@ -55,34 +118,19 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     });
     
-    // Solo actualizar si hay cambio
-    if (newActiveService !== currentActiveService) {
-      clearAllAstronauts();
-      
-      if (newActiveService) {
-        const astronaut = document.querySelector(`[data-service="${newActiveService}"].astronaut-floating`);
-        if (astronaut) {
-          astronaut.classList.add('active');
-        }
-      }
-      
-      currentActiveService = newActiveService;
-    }
-  }, {
-    threshold: [0.3, 0.5, 0.7], // Múltiples thresholds para mejor detección
-    rootMargin: '-10% 0px -10% 0px'
-  });
+    this.updateActiveService(newActiveService);
+  }
 
-  // Verificación manual optimizada (backup)
-  const manualCheck = () => {
+  manualCheck() {
+    if (!this.isDesktop) return;
+
     let newActiveService = null;
     let maxVisibility = 0;
     
-    serviceSections.forEach(section => {
+    this.serviceSections.forEach(section => {
       const rect = section.getBoundingClientRect();
       const viewHeight = window.innerHeight;
       
-      // Calcular visibilidad porcentual
       const visibilityTop = Math.max(0, Math.min(viewHeight, rect.bottom) - Math.max(0, rect.top));
       const visibilityPercentage = visibilityTop / viewHeight;
       
@@ -92,91 +140,82 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     });
     
-    // Solo actualizar si hay cambio
-    if (newActiveService !== currentActiveService) {
-      clearAllAstronauts();
-      
-      if (newActiveService) {
-        const astronaut = document.querySelector(`[data-service="${newActiveService}"].astronaut-floating`);
-        if (astronaut) {
-          astronaut.classList.add('active');
-        }
-      }
-      
-      currentActiveService = newActiveService;
-    }
-  };
+    this.updateActiveService(newActiveService);
+  }
 
-  // Event listeners optimizados con throttling
-  let scrollTimer = null;
-  const handleScroll = () => {
-    if (scrollTimer) return;
+  updateActiveService(newActiveService) {
+    if (newActiveService === this.currentActiveService) return;
     
-    scrollTimer = requestAnimationFrame(() => {
-      manualCheck();
-      scrollTimer = null;
+    this.clearAllAstronauts();
+    
+    if (newActiveService) {
+      const astronaut = document.querySelector(`[data-service="${newActiveService}"].astronaut-floating`);
+      if (astronaut) {
+        astronaut.classList.add('active');
+      }
+    }
+    
+    this.currentActiveService = newActiveService;
+  }
+
+  clearAllAstronauts() {
+    this.astronauts.forEach(astronaut => {
+      astronaut.classList.remove('active');
     });
-  };
+  }
 
-  let resizeTimer = null;
-  const handleResize = () => {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(() => {
-      const newIsDesktop = window.matchMedia('(min-width: 1024px)').matches;
-      if (!newIsDesktop) {
-        clearAllAstronauts();
-        currentActiveService = null;
-      } else {
-        manualCheck();
-      }
-    }, 250);
-  };
+  cleanup() {
+    if (this.observer) {
+      this.observer.disconnect();
+      this.observer = null;
+    }
 
-  // Agregar listeners con opciones optimizadas
-  window.addEventListener('scroll', handleScroll, { passive: true });
-  window.addEventListener('resize', handleResize, { passive: true });
+    if (this.scrollTimer) {
+      cancelAnimationFrame(this.scrollTimer);
+      this.scrollTimer = null;
+    }
 
-  // Observar secciones
-  serviceSections.forEach(section => {
-    observer.observe(section);
+    if (this.resizeTimer) {
+      clearTimeout(this.resizeTimer);
+      this.resizeTimer = null;
+    }
+
+    this.clearAllAstronauts();
+    this.currentActiveService = null;
+  }
+}
+
+// ================================
+// INICIALIZACIÓN AUTOMÁTICA
+// ================================
+
+const astronautsController = new AstronautsController();
+
+// Inicializar cuando DOM esté listo
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', () => {
+    // Limpiar astronautas inmediatamente (reemplaza el script inline)
+    document.querySelectorAll('.astronaut-floating').forEach(astronaut => {
+      astronaut.classList.remove('active');
+    });
+    
+    // Inicializar controlador
+    astronautsController.init();
   });
-
-  // Inicialización
-  preloadImages();
+} else {
+  // Limpiar astronautas inmediatamente
+  document.querySelectorAll('.astronaut-floating').forEach(astronaut => {
+    astronaut.classList.remove('active');
+  });
   
-  // Verificación inicial con delay mínimo
-  requestAnimationFrame(() => {
-    setTimeout(manualCheck, 50);
-  });
+  // Inicializar controlador
+  astronautsController.init();
+}
 
-  // Cleanup mejorado
-  const cleanup = () => {
-    window.removeEventListener('scroll', handleScroll);
-    window.removeEventListener('resize', handleResize);
-    observer.disconnect();
-    
-    if (scrollTimer) {
-      cancelAnimationFrame(scrollTimer);
-      scrollTimer = null;
-    }
-    
-    if (resizeTimer) {
-      clearTimeout(resizeTimer);
-      resizeTimer = null;
-    }
-  };
-
-  // Guardar cleanup global
-  window.astronautCleanup = cleanup;
-
-  // Auto-cleanup en visibilitychange
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) {
-      clearAllAstronauts();
-      currentActiveService = null;
-    } else {
-      // Re-verificar cuando vuelve a ser visible
-      setTimeout(manualCheck, 100);
-    }
-  });
+// Cleanup automático
+window.addEventListener('beforeunload', () => {
+  astronautsController.cleanup();
 });
+
+// Exportar globalmente para debugging
+window.astronautsController = astronautsController;
