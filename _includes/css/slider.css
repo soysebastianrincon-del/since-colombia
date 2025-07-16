@@ -1,4 +1,4 @@
-/* SLIDER INFINITO LIMPIO - Solo lo esencial */
+/* SLIDER INFINITO - Solo fixes esenciales para Safari/Opera */
 
 .slider {
   background: linear-gradient(
@@ -25,8 +25,13 @@
 .slide-container {
   display: flex;
   gap: 4rem;
-  width: max-content;
+  /* FIX Safari: Usar ancho fijo calculado en lugar de max-content */
+  width: calc(var(--items-count, 20) * 320px + var(--items-count, 20) * 4rem);
   animation: slide 25s linear infinite;
+  
+  /* FIX Opera: Forzar aceleración por hardware */
+  transform: translateZ(0);
+  will-change: transform;
 }
 
 .slide-container:hover {
@@ -38,6 +43,8 @@
   margin: 0;
   display: grid;
   place-items: center;
+  /* FIX Safari: Ancho fijo para evitar colapso */
+  width: 320px;
 }
 
 .slide-container img {
@@ -45,18 +52,32 @@
   width: auto;
   max-width: 320px;
   object-fit: contain;
+  
+  /* FIX Safari: Mejor rendering de imágenes */
+  image-rendering: -webkit-optimize-contrast;
+  transform: translateZ(0);
 }
 
-/* Animación infinita */
+/* Animación con translateZ para hardware acceleration */
 @keyframes slide {
   to {
-    transform: translateX(-50%);
+    transform: translateX(-50%) translateZ(0);
   }
 }
 
 /* Responsive */
 @media (width <= 768px) {
+  .slide-container {
+    gap: 2rem;
+    width: calc(var(--items-count, 20) * 200px + var(--items-count, 20) * 2rem);
+  }
+  
+  .slide-container figure {
+    width: 200px;
+  }
+  
   .slide-container img {
     height: 80px;
+    max-width: 200px;
   }
 }
