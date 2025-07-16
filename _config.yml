@@ -51,12 +51,6 @@ defaults:
       author: "Since Marketing"
       comments: true
 
-
-category_order:
-  - Primera Categoria de el blog
-  - Segunda Categoria de el blog
-  - Tercera Categoria de el blog
-
 # Excluir archivos no necesarios en la compilación
 exclude:
   - Gemfile
@@ -74,18 +68,14 @@ exclude:
 # Optimización de compilación
 keep_files:
   - .git
-  - .svn
+  - .avif
+  - .svg
 
 # Variables SEO adicionales
 logo: /img/since-logo.avif
 twitter:
   username: since
   card: summary_large_image
-
-# Incluir componentes dinámicos SEO
-include:
-  - _pages
-  - .htaccess
 
 # Para mejorar el sitemap
 sitemap:
