@@ -1,5 +1,6 @@
 /**
  * SINCE MARKETING - Sistema JavaScript Principal
+ * Funcionalidades core sin astronautas
  */
 
 class SinceApp {
@@ -158,6 +159,7 @@ class WhatsAppModule {
     if (links.length === 0) return;
 
     this.setupWhatsAppLinks(links);
+    this.setupFloatingButton();
     this.setupExitIntent();
     this.setupVisibilityTracking();
   }
@@ -179,6 +181,9 @@ class WhatsAppModule {
         this.hasClickedWhatsApp = true;
         this.trackWhatsAppClick();
         
+        // Ocultar tooltip si existe
+        this.hideTooltip();
+        
         // Para desktop, intentar protocolo nativo primero
         if (!this.isMobile) {
           e.preventDefault();
@@ -186,6 +191,82 @@ class WhatsAppModule {
         }
       });
     });
+  }
+
+  setupFloatingButton() {
+    // Buscar botón flotante de WhatsApp
+    const floatingButton = document.querySelector('.whatsapp-float, .whatsapp-floating, .floating-whatsapp, [class*="whatsapp"][class*="float"]');
+    
+    if (floatingButton) {
+      this.createFloatingTooltip(floatingButton);
+    }
+  }
+
+  createFloatingTooltip(button) {
+    // Crear tooltip
+    const tooltip = document.createElement('div');
+    tooltip.className = 'whatsapp-tooltip';
+    tooltip.innerHTML = `
+      <div class="whatsapp-tooltip-content">
+        <div class="whatsapp-tooltip-text">
+          <strong>¿Tienes preguntas?</strong><br>
+          <span>Escríbenos por WhatsApp</span>
+        </div>
+        <button class="whatsapp-tooltip-close" onclick="this.closest('.whatsapp-tooltip').remove()">×</button>
+      </div>
+      <div class="whatsapp-tooltip-arrow"></div>
+    `;
+
+    // Agregar al DOM
+    document.body.appendChild(tooltip);
+    
+    // Guardar referencia
+    this.tooltip = tooltip;
+    
+    // Agregar pulso después de 3 segundos
+    this.app.addTimer(() => {
+      if (tooltip.parentNode) {
+        tooltip.classList.add('pulse');
+      }
+    }, 3000);
+    
+    // Auto-hide después de 12 segundos
+    this.app.addTimer(() => {
+      if (tooltip.parentNode) {
+        tooltip.style.animation = 'tooltipSlideIn 0.3s ease-out reverse';
+        this.app.addTimer(() => tooltip.remove(), 300);
+      }
+    }, 12000);
+    
+    // Mostrar tooltip cuando el usuario haga scroll
+    this.setupTooltipTriggers();
+  }
+
+  setupTooltipTriggers() {
+    let hasScrolled = false;
+    
+    const showTooltipOnScroll = () => {
+      if (!hasScrolled && window.scrollY > 300) {
+        hasScrolled = true;
+        
+        // Si el tooltip ya fue removido, no hacer nada
+        if (this.tooltip && this.tooltip.parentNode) {
+          this.tooltip.style.animation = 'tooltipSlideIn 0.4s ease-out';
+          this.tooltip.classList.add('pulse');
+        }
+      }
+    };
+    
+    this.app.addEventListeners(window, {
+      scroll: showTooltipOnScroll
+    });
+  }
+
+  hideTooltip() {
+    if (this.tooltip && this.tooltip.parentNode) {
+      this.tooltip.style.animation = 'tooltipSlideIn 0.3s ease-out reverse';
+      this.app.addTimer(() => this.tooltip.remove(), 300);
+    }
   }
 
   tryNativeWhatsApp(message) {
@@ -206,7 +287,8 @@ class WhatsAppModule {
     let exitIntentTimer = null;
     
     document.addEventListener('mouseleave', (e) => {
-      if (e.clientY <= 0 && !this.hasClickedWhatsApp && !this.exitIntentShown) {
+      // Solo mostrar si YA hizo clic en WhatsApp pero no parece haber sido efectivo
+      if (e.clientY <= 0 && this.hasClickedWhatsApp && !this.exitIntentShown) {
         if (exitIntentTimer) {
           clearTimeout(exitIntentTimer);
         }
@@ -232,8 +314,8 @@ class WhatsAppModule {
       if (document.hidden) {
         const timeSpent = Date.now() - pageStartTime;
         
-        // Si pasó más de 30 segundos y no hizo clic en WhatsApp
-        if (timeSpent > 30000 && !this.hasClickedWhatsApp && !this.exitIntentShown) {
+        // Solo mostrar si YA hizo clic en WhatsApp, pasó tiempo suficiente, y vuelve a la pestaña
+        if (timeSpent > 30000 && this.hasClickedWhatsApp && !this.exitIntentShown) {
           this.app.addTimer(() => {
             if (!document.hidden) {
               this.showRecoveryPopup();
@@ -252,11 +334,12 @@ class WhatsAppModule {
     this.exitIntentShown = true;
     
     const modal = this.createWhatsAppModal({
-      title: "¡Espera! 🚀",
-      subtitle: "¿Tienes dudas sobre nuestros servicios?",
-      message: "Resuelve todas tus preguntas por WhatsApp",
-      buttonText: "Escribir por WhatsApp",
-      type: "exit-intent"
+      title: "¿Se te complicó abrir WhatsApp? 🤔",
+      subtitle: "Parece que tuviste problemas para contactarnos",
+      message: "Intentémoslo de nuevo o copia nuestro número",
+      buttonText: "Intentar de nuevo",
+      type: "exit-intent",
+      showCopyOption: true
     });
     
     document.body.appendChild(modal);
@@ -275,11 +358,12 @@ class WhatsAppModule {
     this.exitIntentShown = true;
     
     const modal = this.createWhatsAppModal({
-      title: "💬 ¿Necesitas ayuda?",
-      subtitle: "Veo que has estado viendo nuestros servicios",
-      message: "¿Te gustaría recibir información personalizada?",
-      buttonText: "Sí, quiero información",
-      type: "recovery"
+      title: "¿Te funcionó el enlace de WhatsApp? 📱",
+      subtitle: "Vemos que intentaste contactarnos hace un momento",
+      message: "Si no se abrió WhatsApp, aquí tienes otras opciones",
+      buttonText: "Abrir WhatsApp",
+      type: "recovery",
+      showCopyOption: true
     });
     
     document.body.appendChild(modal);
@@ -292,13 +376,20 @@ class WhatsAppModule {
     }, 20000);
   }
 
-  createWhatsAppModal({ title, subtitle, message, buttonText, type }) {
+  createWhatsAppModal({ title, subtitle, message, buttonText, type, showCopyOption = false }) {
     const currentUrl = window.location.href;
     const whatsappMessage = `¡Hola! ${subtitle} Necesito más información sobre los servicios que vi en: ${currentUrl}`;
     
     const url = this.isMobile 
       ? `https://wa.me/${this.phone}?text=${encodeURIComponent(whatsappMessage)}`
       : `https://web.whatsapp.com/send?phone=${this.phone}&text=${encodeURIComponent(whatsappMessage)}`;
+
+    const copyButtonHtml = showCopyOption ? `
+      <button onclick="navigator.clipboard.writeText('${this.phone}'); this.textContent='¡Copiado!'; setTimeout(() => this.textContent='Copiar número', 2000)" 
+              class="whatsapp-copy-button">
+        Copiar número: ${this.phone}
+      </button>
+    ` : '';
 
     const modal = document.createElement('div');
     modal.className = 'whatsapp-modal';
@@ -324,10 +415,12 @@ class WhatsAppModule {
             </svg>
             ${buttonText}
           </a>
+          
+          ${copyButtonHtml}
         </div>
         
         <div class="whatsapp-modal-footer">
-          <small>Respuesta rápida garantizada</small>
+          <small>Te respondemos en minutos</small>
         </div>
       </div>
       
@@ -385,17 +478,17 @@ class WhatsAppModule {
         .whatsapp-modal-header h3 {
           margin: 0 0 8px;
           color: #333;
-          font-size: 24px;
+          font-size: 22px;
         }
         
         .whatsapp-modal-header p {
           margin: 0 0 16px;
           color: #666;
-          font-size: 16px;
+          font-size: 15px;
         }
         
         .whatsapp-modal-body p {
-          margin: 0 0 24px;
+          margin: 0 0 20px;
           color: #555;
           line-height: 1.4;
         }
@@ -415,12 +508,31 @@ class WhatsAppModule {
           border: 2px solid #25D366;
           min-width: 200px;
           justify-content: center;
+          margin-bottom: 12px;
         }
         
         .whatsapp-modal-button:hover {
           background: #128C7E;
           border-color: #128C7E;
           transform: translateY(-2px);
+        }
+        
+        .whatsapp-copy-button {
+          display: block;
+          background: #f5f5f5;
+          color: #333;
+          padding: 10px 20px;
+          border-radius: 8px;
+          border: none;
+          cursor: pointer;
+          font-size: 14px;
+          transition: all 0.3s ease;
+          width: 100%;
+          margin-top: 8px;
+        }
+        
+        .whatsapp-copy-button:hover {
+          background: #e0e0e0;
         }
         
         .whatsapp-modal-footer {
