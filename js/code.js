@@ -149,7 +149,7 @@ class WhatsAppModule {
   constructor(app) {
     this.app = app;
     this.isMobile = /iPhone|Android|iPad|iPod|Windows Phone|webOS|BlackBerry|Opera Mini|IEMobile|Mobile/i.test(navigator.userAgent);
-    this.phone = "573214173420";
+    this.phone = "573208473268";
     this.hasClickedWhatsApp = false;
     this.exitIntentShown = false;
   }
