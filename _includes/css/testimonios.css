@@ -55,10 +55,6 @@
   margin-left: auto;
 }
 
-/* Ajuste responsive */
-@media (max-width: 768px) {
-}
-
 .testimonio-with-image {
   position: relative;
 
