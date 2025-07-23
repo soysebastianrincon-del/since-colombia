@@ -114,6 +114,11 @@
   .paquete-card {
     max-width: 100%;
   }
+
+  .space-services-individual::before {
+    background: url("../img/space-bg-tablet.avif") center/cover no-repeat;
+    background-attachment: fixed;
+}
 }
 
 /* Mobile - ocultar astronautas completamente */
