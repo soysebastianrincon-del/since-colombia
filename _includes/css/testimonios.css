@@ -109,30 +109,6 @@
   }
 }
 
-@media (max-width: 1200px) {
-  .testimonio-float {
-    position: relative;
-    left: auto;
-    right: auto;
-    top: auto;
-    transform: none;
-    width: 200px;
-    height: 250px;
-    margin: 0 auto 1.5rem;
-    display: block;
-    -webkit-animation: mobileFloat 4s ease-in-out infinite;
-    animation: mobileFloat 4s ease-in-out infinite;
-  }
-
-  .testimonio-float-left,
-  .testimonio-float-right {
-    left: auto;
-    right: auto;
-    top: auto;
-    transform: none;
-  }
-}
-
 @-webkit-keyframes mobileFloat {
   0%,
   100% {
