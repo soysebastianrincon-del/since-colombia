@@ -135,6 +135,8 @@ table {
     flex: 1 0 280px;
     inline-size: min(100%, 680px);
   }
+
+  iframe{width: min(100%, 600px);}
 }
 
 .two_columns_left {
