@@ -3,7 +3,7 @@
     flex: 0 0 120px;
     height: 60px;
   }
-  
+
   .slider-content {
     gap: 0.5rem;
   }
@@ -13,7 +13,7 @@
   .hero::before {
     background: rgba(1, 1, 1, 0.8);
   }
-  
+
   .hero-services::before {
     background: linear-gradient(
       to bottom,
@@ -21,7 +21,7 @@
       rgba(1, 1, 1, 0.6) 100%
     );
   }
-  
+
   .hero h1,
   .hero-services h1,
   .hero p,
@@ -29,7 +29,7 @@
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
     text-align: center;
   }
-  
+
   .highlight-card {
     flex-direction: column;
     align-items: center;
@@ -38,37 +38,48 @@
   .clients-slider {
     padding: 2rem 0;
   }
-  
+
   .slider-container {
     flex-direction: column;
     gap: 1.5rem;
   }
-  
+
   .slider-nav {
     position: static;
     order: 2;
   }
-  
+
   .slider-track {
     order: 1;
     width: 100%;
   }
-  
+
   .slider-content {
     gap: 1rem;
-    animation-duration: 20s;
+    -webkit-animation-duration: 20s;
+            animation-duration: 20s;
   }
-  
+
+  .tarjeta-testimonio {
+    height: auto;
+    min-height: 200px;
+  }
+
+  .imagen-testimonio {
+    width: 40%;
+    height: 100%;
+  }
+
   .client-logo {
     flex: 0 0 150px;
     height: 80px;
     padding: 0.5rem;
   }
-  
+
   .slider-title {
     margin-bottom: 2rem;
   }
-  
+
   /* Navegación móvil */
   .slider-nav-mobile {
     display: flex;
@@ -77,7 +88,7 @@
     order: 3;
   }
 
-  .post-content{
+  .post-content {
     display: grid;
     place-content: center;
     place-items: center;
@@ -110,7 +121,7 @@
   .paquetes-container {
     grid-template-columns: 1fr;
   }
-  
+
   .paquete-card {
     max-width: 100%;
   }
@@ -118,7 +129,7 @@
   .space-services-individual::before {
     background: url("../img/space-bg-tablet.avif") center/cover no-repeat;
     background-attachment: fixed;
-}
+  }
 }
 
 /* Mobile - ocultar astronautas completamente */
@@ -181,11 +192,11 @@
     span:nth-child(1) {
       transform: rotate(45deg) translate(7px, 7px);
     }
-    
+
     span:nth-child(2) {
       opacity: 0;
     }
-    
+
     span:nth-child(3) {
       transform: rotate(-45deg) translate(7px, -7px);
     }
@@ -207,7 +218,7 @@
   /* Submenú móvil optimizado */
   .submenu-item {
     position: static;
-    
+
     details {
       summary .submenu-trigger {
         padding: 1rem 0;
@@ -215,7 +226,7 @@
         justify-content: space-between;
         width: 100%;
       }
-      
+
       &[open] summary .arrow {
         transform: rotate(180deg);
       }
@@ -233,13 +244,13 @@
     border-left: 2px solid var(--color-primary);
     margin-top: 1rem;
     min-width: auto;
-    
+
     a {
       color: var(--text-grey-dark);
       padding: 0.5rem 0;
       font-size: 16px;
       border-bottom: none;
-      
+
       &:hover {
         color: var(--color-primary);
         transform: none;
@@ -252,7 +263,6 @@
   }
 }
 
-
 @media (min-width: 1024px) {
   .astronaut-floating {
     position: fixed;
@@ -262,7 +272,8 @@
     top: 50%;
     opacity: 0;
     visibility: hidden;
-    transition: opacity 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94), visibility 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    transition: opacity 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+      visibility 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     pointer-events: none;
     transform: translateY(-20%);
   }
@@ -286,7 +297,7 @@
   .astronaut-floating[data-service="3"] {
     right: 8%;
   }
-  
+
   .astronaut-floating[data-service="2"],
   .astronaut-floating[data-service="4"] {
     left: 8%;
@@ -294,41 +305,42 @@
 
   /* Animación de flotación */
   @-webkit-keyframes astronaut-gentle-float {
-    0%, 100% { 
-      transform: translateY(-50%) translateY(0) rotate(0deg); 
+    0%,
+    100% {
+      transform: translateY(-50%) translateY(0) rotate(0deg);
     }
-    25% { 
-      transform: translateY(-50%) translateY(-15px) rotate(3deg); 
+    25% {
+      transform: translateY(-50%) translateY(-15px) rotate(3deg);
     }
-    50% { 
-      transform: translateY(-50%) translateY(0) rotate(0deg); 
+    50% {
+      transform: translateY(-50%) translateY(0) rotate(0deg);
     }
-    75% { 
-      transform: translateY(-50%) translateY(-10px) rotate(-3deg); 
+    75% {
+      transform: translateY(-50%) translateY(-10px) rotate(-3deg);
     }
   }
   @keyframes astronaut-gentle-float {
-    0%, 100% { 
-      transform: translateY(-50%) translateY(0) rotate(0deg); 
+    0%,
+    100% {
+      transform: translateY(-50%) translateY(0) rotate(0deg);
     }
-    25% { 
-      transform: translateY(-50%) translateY(-15px) rotate(3deg); 
+    25% {
+      transform: translateY(-50%) translateY(-15px) rotate(3deg);
     }
-    50% { 
-      transform: translateY(-50%) translateY(0) rotate(0deg); 
+    50% {
+      transform: translateY(-50%) translateY(0) rotate(0deg);
     }
-    75% { 
-      transform: translateY(-50%) translateY(-10px) rotate(-3deg); 
+    75% {
+      transform: translateY(-50%) translateY(-10px) rotate(-3deg);
     }
   }
 }
 
 @media screen and (min-width: 1440px) {
-
-  .partners{
+  .partners {
     display: block;
-    
-    .partners_logos{
+
+    .partners_logos {
       position: absolute;
       top: 80px;
       right: 0;

@@ -51,27 +51,18 @@
   height: 100%;
   width: auto;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   margin-left: auto;
 }
 
 /* Ajuste responsive */
 @media (max-width: 768px) {
-  .tarjeta-testimonio {
-    height: auto;
-    min-height: 200px;
-  }
-  
-  .imagen-testimonio {
-    width: 40%;
-    height: 100%;
-  }
 }
 
 .testimonio-with-image {
   position: relative;
 
-  img{
+  img {
     opacity: 0.8;
   }
 }
@@ -80,9 +71,11 @@
   position: absolute;
   width: 280px;
   height: 350px;
+  -o-object-fit: cover;
   object-fit: cover;
   box-shadow: 0 20px 40px rgba(221, 179, 8, 0.2);
   z-index: 10;
+  -webkit-animation: float 6s ease-in-out infinite;
   animation: float 6s ease-in-out infinite;
 }
 
@@ -96,15 +89,27 @@
   right: -240px;
   top: 50%;
   transform: translateY(-50%);
+  -webkit-animation-delay: 3s;
   animation-delay: 3s;
 }
 
-@keyframes float {
-  0%, 100% { 
-    transform: translateY(-50%) rotate(-2deg); 
+@-webkit-keyframes float {
+  0%,
+  100% {
+    transform: translateY(-50%) rotate(-2deg);
   }
-  50% { 
-    transform: translateY(-60%) rotate(2deg); 
+  50% {
+    transform: translateY(-60%) rotate(2deg);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(-50%) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-60%) rotate(2deg);
   }
 }
 
@@ -119,9 +124,10 @@
     height: 250px;
     margin: 0 auto 1.5rem;
     display: block;
+    -webkit-animation: mobileFloat 4s ease-in-out infinite;
     animation: mobileFloat 4s ease-in-out infinite;
   }
-  
+
   .testimonio-float-left,
   .testimonio-float-right {
     left: auto;
@@ -131,11 +137,22 @@
   }
 }
 
-@keyframes mobileFloat {
-  0%, 100% { 
-    transform: translateY(0px); 
+@-webkit-keyframes mobileFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
   }
-  50% { 
-    transform: translateY(-10px); 
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes mobileFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
   }
 }

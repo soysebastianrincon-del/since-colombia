@@ -56,8 +56,10 @@
   }
   
   .partners_logos{
-    object-position: center;
-    object-fit: fill;
+    -o-object-position: center;
+       object-position: center;
+    -o-object-fit: fill;
+       object-fit: fill;
     height: auto;
   }
 }
