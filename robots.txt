@@ -1,7 +1,6 @@
 ---
 layout: null
 ---
-
 User-agent: *
 Disallow: /assets/raw/
 Disallow: /admin/
@@ -49,4 +48,3 @@ User-agent: CCBot
 Disallow: /
 
 Sitemap: https://agenciasincemarketing.com/sitemap.xml
-Sitemap: https://agenciasincemarketing.com/feed.xml
