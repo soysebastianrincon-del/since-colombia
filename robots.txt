@@ -1,49 +1,18 @@
----
-layout: null
----
 User-agent: *
 Disallow: /assets/raw/
 Disallow: /admin/
 Disallow: /cgi-bin/
 Disallow: /search
 Disallow: /tags/
+Disallow: /feed.xml$      # Solo feed XML
 Disallow: /*.json$
-Disallow: /*.xml$
 Disallow: /*.txt$
-Disallow: /*?*
-Allow: /
+Disallow: /*?session_id=  # Ejemplo parámetro sensible
+Allow: /                  # Siempre al final del bloque
 
 User-agent: Googlebot-Image
 Allow: /img/
-
-User-agent: Mediapartners-Google
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: AdsBot-Google
-Allow: /
-
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ChatGPT-User
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Bytespider
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
+Allow: /*.jpg$
+Allow: /*.png$
 
 Sitemap: https://agenciasincemarketing.com/sitemap.xml
