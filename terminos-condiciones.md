@@ -4,6 +4,7 @@ title: Términos y Condiciones - Since Agencia de Marketing Digital | Agencia Di
 description: "Conoce los términos y condiciones que regulan el uso de nuestros servicios y sitio web. Since Agencia de Marketing Digital, tu aliado en estrategias digitales en Colombia y Ecuador."
 hero: /img/terminos-condiciones-since-marketing-digital.avif
 h1: Términos y Condiciones
+noindex: true
 excerpt: Bases legales que regulan la relación con nuestros clientes y usuarios
 ---
 **Última actualización:** 15 de abril de 2025
@@ -103,7 +104,7 @@ Toda la información compartida entre el cliente y Since durante la prestación 
 
 ## 8. Protección de Datos
 
-El tratamiento de datos personales se regirá por nuestra [Política de Privacidad]({{'/politicas-privacidad/'|relative_url}}), que forma parte integrante de estos Términos.
+El tratamiento de datos personales se regirá por nuestra [Política de Privacidad]({{'/politica-privacidad/'|relative_url}}), que forma parte integrante de estos Términos.
 
 ## 9. Legislación Aplicable y Jurisdicción
 

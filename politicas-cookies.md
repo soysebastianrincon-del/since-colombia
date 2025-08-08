@@ -5,6 +5,7 @@ description: "Información detallada sobre el uso de cookies en nuestro sitio we
 hero: /img/politica-cookies-since-marketing-digital.avif
 h1: Política de Cookies
 excerpt: Conoce cómo utilizamos las cookies para mejorar tu experiencia en nuestro sitio
+noindex: true
 ---
 **Última actualización:** 15 de abril de 2025
 

@@ -5,6 +5,7 @@ description: "Información legal sobre Since Agencia de Marketing Digital, cumpl
 hero: /img/aviso-legal-since-marketing-digital.avif
 h1: Aviso Legal
 excerpt: Información legal y normativa sobre nuestra agencia y sus servicios
+noindex: true
 ---
 **Última actualización:** 15 de abril de 2025
 
@@ -18,7 +19,7 @@ En cumplimiento de la obligación de información general contenida en la normat
 - **Correo electrónico:** {{site.email}}
 - **Teléfono:** {{site.telefono}}
 
-Este sitio web es propiedad y está operado por Since Agencia de Marketing Digital. El acceso y uso del sitio web www.sincemarketingdigital.com (en adelante, el "Sitio Web") implica la aceptación del presente Aviso Legal y de nuestras [Política de Privacidad]({{'/politicas-privacidad/'|relative_url}}) y [Política de Cookies]({{'/politicas-cookies/'|relative_url}}).
+Este sitio web es propiedad y está operado por Since Agencia de Marketing Digital. El acceso y uso del sitio web www.sincemarketingdigital.com (en adelante, el "Sitio Web") implica la aceptación del presente Aviso Legal y de nuestras [Política de Privacidad]({{'/politica-privacidad/'|relative_url}}) y [Política de Cookies]({{'/politicas-cookies/'|relative_url}}).
 
 ## 2. Propiedad Intelectual e Industrial
 
