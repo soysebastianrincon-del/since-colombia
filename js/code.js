@@ -166,7 +166,7 @@ class WhatsAppModule {
 
   setupWhatsAppLinks(links) {
     const currentUrl = window.location.href;
-    const message = "¡Hola! Necesito más información sobre los servicios que vi en: " + encodeURIComponent(currentUrl);
+    const message = "¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐";
     
     const url = this.isMobile 
       ? `https://wa.me/${this.phone}?text=${message}`
