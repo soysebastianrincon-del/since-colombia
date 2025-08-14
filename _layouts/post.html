@@ -1,46 +1,93 @@
 ---
 layout: default
 ---
-<article class="post-content wrapper">
-  {{ content }}
 
-  <hr>
-</article>
-
-
-
-
-<section class="two_columns wrapper">
-  <div>
-    {% if site.related_posts.size > 0 %}
-    <div class="tarjeta-blog-container">
-      <div class="tarjeta-blog">
-        {% for post in site.related_posts limit: 6 %}
-        <div class="digital-item" style="background-image: url('{{ post.hero | relative_url }}');">
-          <div class="excerpt-overlay">
-            {{ post.excerpt }}
-            <a href="{{ post.url | relative_url }}" class="btn-glitch-primary">Leer más</a>
-          </div>
-        </div>
-        {% endfor %}
+<article class="wrapper" itemscope itemtype="http://schema.org/BlogPosting">
+  {% include blog-breadcrumbs.html %}
+  
+  <header class="text_center">
+    <div class="post-meta">
+      <a href="{{ '/blog/' | relative_url }}#{{ page.category }}">
+        {{ page.category | replace: '-', ' ' | capitalize }}
+      </a>
+      <span>{{ page.content | number_of_words | divided_by: 200 }} min lectura</span>
+    </div>
+    
+    <h1 itemprop="headline">{{ page.title }}</h1>
+    
+    {% if page.description %}
+    <p itemprop="description">{{ page.description }}</p>
+    {% endif %}
+    
+    <div class="post-author">
+      <img src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}" 
+           alt="{{ page.author | default: 'Sebastián Rincón' }}" 
+           width="60" height="60">
+      <div>
+        <strong itemprop="author">{{ page.author | default: "Sebastián Rincón" }}</strong>
+        <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+          {{ page.date | date: "%d de %B de %Y" }}
+        </time>
       </div>
     </div>
+    
+    {% if page.jpg %}
+    <img src="{{ page.jpg | relative_url }}" 
+         alt="{{ page.alt | default: page.title }}" 
+         itemprop="image">
     {% endif %}
+  </header>
+  
+  <div class="flow" itemprop="articleBody">
+    {{ content }}
+    
+    <div class="highlight-card">
+      <div class="card-content">
+        <h3>¿Te está funcionando este contenido?</h3>
+        <p>Imagina los resultados que podríamos generar trabajando directamente en tu empresa.</p>
+        <a href="{{ '/servicios/' | relative_url }}">Ver servicios</a>
+        <a href="{{ '/contacto/' | relative_url }}">Solicitar consultoría</a>
+      </div>
+    </div>
   </div>
-  <div>
-    <h2>Envía tu consulta a los expertos de Since</h2>
-    {% include formulario.html %}
+  
+  <footer class="two_columns">
+    {% if page.tags %}
+    <div>
+      <h4>Temas relacionados:</h4>
+      {% for tag in page.tags %}
+      <small>{{ tag | replace: '-', ' ' | capitalize }}</small>
+      {% endfor %}
+    </div>
+    {% endif %}
+    
+    <div>
+      <h4>Comparte:</h4>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank">LinkedIn</a>
+      <a href="https://wa.me/?text={{ page.title | uri_escape }}%20{{ page.url | absolute_url }}" target="_blank">WhatsApp</a>
+    </div>
+  </footer>
+</article>
+
+{% include blog-related-posts.html %}
+
+<section class="wrapper">
+  <div class="highlight-card">
+    <div class="card-content">
+      <h2>¿Listo para implementar estas estrategias?</h2>
+      <p>No necesitas más teoría. Necesitas ejecución profesional.</p>
+      <div class="two_columns">
+        <div>
+          <h3>Consultoría</h3>
+          <p>Análisis y plan personalizado</p>
+          <a href="{{ '/contacto/' | relative_url }}">Solicitar</a>
+        </div>
+        <div>
+          <h3>Implementación</h3>
+          <p>Ejecutamos mientras tú diriges</p>
+          <a href="{{ '/servicios/' | relative_url }}">Ver servicios</a>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
-
-<!-- _includes/floating-cta.html -->
-<div class="floating-message">
-  <div class="text_center">
-    <h4>🚀 Resultados reales</h4>
-    <p>Trabajamos con estrategias para <strong>{{ page.category }}</strong> que realmente funcionan</p>
-    {% include button.html text= "Clic y empecemos" %}
-  </div>
-  <button class="close-btn" aria-label="Cerrar" onclick="closeFloatingMessage()">×</button>
-</div>
-
-

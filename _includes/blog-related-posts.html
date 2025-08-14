@@ -1,0 +1,32 @@
+<section class="wrapper">
+  <div class="text_center">
+    <h2>Artículos relacionados</h2>
+  </div>
+  
+  {% assign related_posts = site.posts | where: "category", page.category | where_exp: "post", "post.url != page.url" | limit: 3 %}
+  
+  {% if related_posts.size == 0 %}
+    {% assign related_posts = site.posts | where_exp: "post", "post.url != page.url" | limit: 3 %}
+  {% endif %}
+  
+  <div class="three_columns">
+    {% for post in related_posts %}
+    <div>
+      {% if post.jpg %}
+      <img src="{{ post.jpg | relative_url }}" alt="{{ post.title }}" loading="lazy">
+      {% endif %}
+      
+      <h4><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h4>
+      <p>{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</p>
+      
+      <small>{{ post.category | replace: '-', ' ' | capitalize }}</small>
+      <small>{{ post.date | date: "%d %b %Y" }}</small>
+    </div>
+    {% endfor %}
+  </div>
+  
+  <div class="text_center">
+    <p>¿Te gustaría que implementáramos estas estrategias en tu empresa?</p>
+    <a href="{{ '/contacto/' | relative_url }}">Hablemos de tu proyecto</a>
+  </div>
+</section>

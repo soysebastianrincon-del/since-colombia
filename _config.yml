@@ -1,3 +1,4 @@
+# Configuración básica
 url: "https://agenciasincemarketing.com"
 baseurl: ""
 title: Since Marketing
@@ -6,13 +7,14 @@ lang: "es"
 email: contacto@agenciasincemarketing.com
 telefono: 3013291994
 
-
+# Social media
 social:
   instagram: https://www.instagram.com/sinceagenciamarketingdigital
   facebook: https://www.facebook.com/SinceAgenciaDigital?locale=es_LA
   linkedin: https://www.linkedin.com/company/since-agencia-marketing-digital
   tiktok: https://www.tiktok.com/@sincemarketingdigital
 
+# Jekyll configuración
 markdown: kramdown
 
 plugins:
@@ -23,6 +25,7 @@ paginate_path: "/blog/page/:num/"
 
 permalink: :slug/
 
+# Compresión HTML
 compress_html:
   clippings: []
   comments: []
@@ -33,6 +36,7 @@ compress_html:
   profile: false
   startings: []
 
+# Colecciones
 collections:
   redirects:
     output: true
@@ -43,7 +47,7 @@ collections:
     output: true
     permalink: /blog/:slug/
 
-# Opciones adicionales
+# Configuración por defecto
 defaults:
   - scope:
       path: ""
@@ -53,7 +57,40 @@ defaults:
       author: "Since Marketing"
       comments: true
 
-# Excluir archivos no necesarios en la compilación
+# Categorías del blog para Liquid
+blog_categories:
+  estrategias-marketing:
+    name: "Estrategias de Marketing Digital"
+    description: "Técnicas y tendencias que transforman negocios"
+    color: "#ddb308"
+    icon: "📈"
+    
+  casos-estudio:
+    name: "Casos de Éxito"
+    description: "Resultados reales de nuestros clientes"
+    color: "#2563eb"
+    icon: "🎯"
+    
+  herramientas-profesionales:
+    name: "Herramientas y Análisis"
+    description: "Evaluaciones profesionales para empresarios"
+    color: "#059669"
+    icon: "🔧"
+    
+  optimizacion-resultados:
+    name: "Optimización de Resultados"
+    description: "Soluciones avanzadas para empresas serias"
+    color: "#dc2626"
+    icon: "⚡"
+
+# Orden de categorías
+category_order:
+  - estrategias-marketing
+  - casos-estudio  
+  - herramientas-profesionales
+  - optimizacion-resultados
+
+# Excluir archivos
 exclude:
   - Gemfile
   - Gemfile.lock
@@ -67,19 +104,19 @@ exclude:
   - package-lock.json
   - gulpfile.js
 
-# Optimización de compilación
+# Mantener archivos
 keep_files:
   - .git
   - .avif
   - .svg
 
-# Variables SEO adicionales
+# Variables SEO
 logo: /img/since-logo.avif
 twitter:
   username: since
   card: summary_large_image
 
-# Para mejorar el sitemap
+# Sitemap
 sitemap:
   filename: sitemap.xml
   exclude:
