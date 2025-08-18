@@ -54,6 +54,7 @@
   max-width: min(100% - 2rem, 1000px);
   margin: 8em auto;
   border-width: 0.25rem;
+  align-items: center;
   
   .card-content {
     flex: 1 0 300px;
@@ -66,7 +67,8 @@
     flex: 0 0 300px;
     width: min(100%, 300px);
     height: auto;
-    object-fit: cover;
+    -o-object-fit: cover;
+       object-fit: cover;
     border-radius: 0 0 var(--radius-lg) 0;
   }
 }
@@ -143,8 +145,10 @@
   
   .partners_content { width: min(100%, 600px); }
   .partners_logos { 
-    object-position: center;
-    object-fit: fill; 
+    -o-object-position: center; 
+       object-position: center;
+    -o-object-fit: fill;
+       object-fit: fill; 
   }
 }
 
@@ -244,7 +248,8 @@
 .segunda-categoria-de-el-blog {
   background-color: var(--color-primary);
   box-shadow: 0 0 0 100vmax var(--color-primary);
-  clip-path: inset(0 -100vmax);
+  -webkit-clip-path: inset(0 -100vmax);
+          clip-path: inset(0 -100vmax);
   
   h3 { color: var(--color-dark); }
 }
@@ -266,15 +271,20 @@
   display: flex;
   gap: 20px;
   overflow-x: auto;
-  scroll-snap-type: x mandatory;
+  -ms-scroll-snap-type: x mandatory;
+      scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
   padding: 10px;
   transition: scroll-behavior 0.5s ease-in-out;
+  cursor: -webkit-grab;
   cursor: grab;
-  user-select: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
   
   &::-webkit-scrollbar { display: none; }
-  &:active { cursor: grabbing; }
+  &:active { cursor: -webkit-grabbing; cursor: grabbing; }
   
   scrollbar-width: none;
   -ms-overflow-style: none;
@@ -621,7 +631,8 @@
   img {
     width: 100%;
     height: 250px;
-    object-fit: cover;
+    -o-object-fit: cover;
+       object-fit: cover;
     transition: transform 0.3s ease;
   }
 }
@@ -678,7 +689,8 @@
     border-radius: 50%;
     width: 40px;
     height: 40px;
-    object-fit: cover;
+    -o-object-fit: cover;
+       object-fit: cover;
   }
   
   div {
@@ -804,7 +816,8 @@
   gap: 1.5rem;
   overflow-x: auto;
   scroll-behavior: smooth;
-  scroll-snap-type: x mandatory;
+  -ms-scroll-snap-type: x mandatory;
+      scroll-snap-type: x mandatory;
   padding: 1rem 0;
   
   &::-webkit-scrollbar {
@@ -837,7 +850,8 @@
 .slide-image img {
   width: 100%;
   height: 180px;
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .slide-content {
@@ -1104,7 +1118,8 @@
 /* Fallback para browsers sin soporte de container queries */
 @media (max-width: 768px) {
   .posts-slider {
-    scroll-snap-type: x mandatory;
+    -ms-scroll-snap-type: x mandatory;
+        scroll-snap-type: x mandatory;
     -webkit-overflow-scrolling: touch;
   }
   
