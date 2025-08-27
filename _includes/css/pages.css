@@ -66,10 +66,9 @@
   .team-img-card {
     flex: 0 0 300px;
     width: min(100%, 300px);
-    height: auto;
+    height: -webkit-fill-available;
     -o-object-fit: cover;
        object-fit: cover;
-    border-radius: 0 0 var(--radius-lg) 0;
   }
 }
 
