@@ -393,6 +393,7 @@
 .services_data {
   gap: 0;
   margin-bottom: 2em;
+  text-align: center;
   
   span {
     font-size: 4rem;
