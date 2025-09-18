@@ -25,6 +25,7 @@
   background-color: var(--text-primary);
   color: var(--text-black);
   box-shadow: var(--shadow-card);
+  border: 2px solid var(--color-primary);
 }
 
 .btn-secondary {

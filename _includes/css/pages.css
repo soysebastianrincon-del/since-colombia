@@ -350,34 +350,15 @@
   position: sticky;
   top: 120px;
   display: grid;
-  gap: 1em;
   justify-items: start;
-  border-left: 2px solid var(--color-secondary);
-  padding-top: 1rem;
-  padding-left: 1rem;
+  border-left: 2px solid var(--text-grey-dark);
+  box-shadow: var(--shadow-card);
+  padding-top: 1.5rem;
+  padding-left: 1.5rem;
 
-  h3 {
-    margin-top: 0;
-  }
+  p{font-size: 0.98rem;}
 
-  ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-
-    li {
-      margin-bottom: 0.5rem;
-
-      a {
-        color: var(--color-primary);
-        text-decoration: none;
-        font-weight: var(--fw-bold);
-        transition: color 0.2s ease;
-
-        &:hover { color: var(--color-secondary); }
-      }
-    }
-  }
+  .btn{margin-top: 2em;}
 }
 
 @media (max-width: 768px) {
@@ -1081,31 +1062,36 @@
 .breadcrumbs ol {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-start;
   list-style: none;
   gap: 1rem;
-  font-size: 0.9rem;
 }
 
-.breadcrumbs li:not(:last-child)::after {
-  content: "→";
-  margin-left: 1rem;
-  color: var(--text-grey);
+.breadcrumbs li{
+  margin: 0;
+  
+  &:last-child {
+    font-size: 0.95rem;
+    color: var(--text-grey);
+  }
+
+  &:not(:last-child)::after {
+    content: "→";
+    margin-left: 1rem;
+    color: var(--text-grey);
+  }
 }
 
 .breadcrumbs a {
   color: var(--color-primary);
   text-decoration: none;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
 }
 
 .breadcrumbs a:hover {
   text-decoration: underline;
 }
 
-.breadcrumbs li:last-child {
-  color: var(--text-grey);
-}
 
 /* Newsletter CTA */
 .blog-newsletter-cta {
