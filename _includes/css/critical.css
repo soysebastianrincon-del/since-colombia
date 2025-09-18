@@ -115,7 +115,10 @@ img {
   width: min(calc(100% - 2rem), 1320px);
   margin-inline: auto;
   position: relative;
-  overflow: hidden;
+
+  &:not:has(.post_content){
+    overflow: hidden;
+  }
 }
 
 .wrapper_no_padding {

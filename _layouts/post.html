@@ -6,10 +6,10 @@ layout: default
   {% include blog-breadcrumbs.html %}
   
   <div itemprop="articleBody" class="post_content">
-    <div>
+    <div class="flow">
       {{ content }}
       <div class="highlight-card">
-        
+
         <div class="card-content flow">
           <h3>¿Te está funcionando este contenido?</h3>
           <p>Imagina los resultados que podríamos generar trabajando directamente en tu empresa.</p>
@@ -21,31 +21,16 @@ layout: default
     <aside class="post_aside">
       <h3>¿Listo para implementar estas estrategias?</h3>
       <p>No necesitas más teoría. Necesitas ejecución profesional.</p>
-      <div class="two_columns">
-        <div>
-          <h4>Consultoría</h4>
-          <p>Análisis y plan personalizado</p>
-          <a href="{{ '/contacto/' | relative_url }}">Solicitar</a>
-        </div>
-        <div>
-          <h4>Implementación</h4>
-          <p>Ejecutamos mientras tú diriges</p>
-          <a href="{{ '/servicios/' | relative_url }}">Ver servicios</a>
-        </div>
-      </div>
+      <h4>Consultoría</h4>
+      <p>Análisis y plan personalizado</p>
+      <a href="{{ '/contacto/' | relative_url }}" class="btn btn-primary">Solicitar</a>
+      <h4>Implementación</h4>
+      <p>Ejecutamos mientras tú diriges</p>
+      <a href="{{ '/servicios/' | relative_url }}" class="btn btn-primary">Ver servicios</a>
     </aside>
   </div>
   
   <footer class="two_columns">
-    {% if page.tags %}
-    <div>
-      <h4>Temas relacionados:</h4>
-      {% for tag in page.tags %}
-      <small>{{ tag | replace: '-', ' ' | capitalize }}</small>
-      {% endfor %}
-    </div>
-    {% endif %}
-    
     <div>
       <h4>Comparte:</h4>
       <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" class="btn btn-secondary">LinkedIn</a>

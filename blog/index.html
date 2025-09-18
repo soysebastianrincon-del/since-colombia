@@ -135,9 +135,9 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
     <div class="posts-slider" data-category="{{ category }}">
       {% for post in category_posts %}
       <article class="post-slide">
-        {% if post.jpg %}
+        {% if post.hero %}
         <div class="slide-image">
-          <img src="{{ post.jpg | relative_url }}" alt="{{ post.title }}" loading="lazy" width="300" height="200">
+          <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" loading="lazy" width="300" height="200">
         </div>
         {% endif %}
         
@@ -162,9 +162,9 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
     <button class="slider-nav next" aria-label="Siguiente artículo">❯</button>
   </div>
 
-  <div class="category-cta">
-    <p>¿Necesitas implementar estas estrategias en tu empresa?</p>
-    <a href="{{ '/contacto/' | relative_url }}" class="category-cta-btn">Hablemos de tu proyecto</a>
+  <div class="category-cta flow">
+    <p class="text_center">¿Necesitas implementar estas estrategias en tu empresa?</p>
+    <a href="#" id="lead_whatsapp" class="btn btn-secondary">Hablemos de tu proyecto</a>
   </div>
 </section>
 
@@ -176,7 +176,7 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
   <div class="blog-newsletter-cta">
     <div class="newsletter-content">
       <h2>¿Listo para implementar estas estrategias?</h2>
-      <p>No necesitas más contenido teórico. Necesitas a alguien que implemente estas estrategias en tu empresa y genere resultados medibles.</p>
+      <p class="text_center">No necesitas más contenido teórico. Necesitas a alguien que implemente estas estrategias en tu empresa y genere resultados medibles.</p>
       
       <div class="cta-options">
         <div class="cta-option">

@@ -8,6 +8,7 @@ jpg: /img/optimizacion-roi-ads.jpg
 hero: /img/optimizacion-roi-ads.avif
 alt: Gráficas con el ROI optimizado de un cliente que hace publicidad en Google Ads de la agencia de marketing Since
 tags: [google-ads, facebook-ads, roi, optimizacion]
+h1: Optimización del ROI de tus campañas - Los pasos definitivos
 ---
 El mes pasado optimizamos las campañas de un cliente de ecommerce y aumentamos su ROI de 2.1x a 5.3x en 6 semanas. Este es el proceso exacto que seguimos.
 

@@ -9,6 +9,7 @@ hero: /img/post-redes-sociales-ventas.avif
 jpg: /img/post-redes-sociales-ventas.jpg
 alt: Administración de redes sociales para aumentar ventas
 tags: [redes-sociales, ventas, estrategias]
+h1: Con estas estrategias de marketing subimos las ventas de nuestros clientes
 ---
 
 La mayoría de empresas tienen redes sociales, pero pocas las utilizan para vender de verdad. Después de trabajar con más de 57 clientes, estas son las estrategias que realmente funcionan.

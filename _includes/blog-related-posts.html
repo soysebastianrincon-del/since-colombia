@@ -9,19 +9,23 @@
     {% assign related_posts = site.posts | where_exp: "post", "post.url != page.url" | limit: 3 %}
   {% endif %}
   
-  <div class="three_columns">
+  <div class="featured-posts-grid">
     {% for post in related_posts %}
-    <div>
-      {% if post.jpg %}
-      <img src="{{ post.jpg | relative_url }}" alt="{{ post.title }}" loading="lazy">
+    <article class="post-card">
+      {% if post.hero %}
+      <div class="post-image">
+        <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" loading="lazy">
+      </div>
       {% endif %}
-      
-      <h4><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h4>
-      <p>{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</p>
-      
-      <small>{{ post.category | replace: '-', ' ' | capitalize }}</small>
-      <small>{{ post.date | date: "%d %b %Y" }}</small>
-    </div>
+      <div class="post-content">
+        <div class="post-meta">
+          <small>{{ post.category | replace: '-', ' ' | capitalize }}</small>
+          <small>{{ post.date | date: "%d %b %Y" }}</small>
+        </div>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p>{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</p>
+      </div>
+    </article>
     {% endfor %}
   </div>
   
