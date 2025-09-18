@@ -5,7 +5,9 @@ description: "Descubre las 7 estrategias probadas que utilizamos en Since para c
 category: estrategias-marketing
 author: "Sebastián Rincón"
 destacado: true
-jpg: /img/post-redes-sociales-ventas.avif
+hero: /img/post-redes-sociales-ventas.avif
+jpg: /img/post-redes-sociales-ventas.jpg
+alt: Administración de redes sociales para aumentar ventas
 tags: [redes-sociales, ventas, estrategias]
 ---
 
