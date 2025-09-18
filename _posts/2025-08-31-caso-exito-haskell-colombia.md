@@ -5,8 +5,11 @@ description: "Descubre la estrategia exacta que utilizamos para multiplicar las 
 category: casos-estudio
 author: "Sebastián Rincón"
 destacado: true
-jpg: /img/caso-exito-haskell.avif
+jpg: /img/caso-exito-haskell.jpg
+hero: /img/caso-exito-haskell.avif
+alt: Página web del cliente Haskell de Colombia al que hacemos pauta publicitaria
 tags: [casos-exito, redes-sociales, resultados]
+h1: El éxito total de Haskell Colombia haciendo pauta con nuestra agencia
 ---
 
 Hace 3 años, Emilia Lizcano, CEO de Haskell Colombia, tenía un problema: sus ventas dependían 100% del boca a boca. Necesitaba diversificar sus canales de adquisición.
@@ -64,17 +67,20 @@ Crear un sistema de marketing digital que generara leads cualificados de forma p
 
 ### Métricas de crecimiento:
 
-**Ventas:**
+#### Ventas:
+
 - Mes 12: $45 millones COP promedio mensual
 - Crecimiento total: 300%
 - Diversificación: 60% marketing digital, 40% referidos
 
-**Digital:**
+#### Digital:
+
 - Seguidores: De 500 a 12,000 (orgánico)
 - Leads mensuales: 50 promedio
 - ROI del marketing digital: 4.2x
 
-**Operacional:**
+#### Operacional:
+
 - Nuevos empleados: 6
 - Oficinas: Expandió a 2 ciudades
 - Reconocimiento: Premio empresarial sectorial 2023

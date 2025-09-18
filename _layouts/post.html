@@ -5,50 +5,35 @@ layout: default
 <article class="wrapper" itemscope itemtype="http://schema.org/BlogPosting">
   {% include blog-breadcrumbs.html %}
   
-  <header class="text_center">
-    <div class="post-meta">
-      <a href="{{ '/blog/' | relative_url }}#{{ page.category }}">
-        {{ page.category | replace: '-', ' ' | capitalize }}
-      </a>
-      <span>{{ page.content | number_of_words | divided_by: 200 }} min lectura</span>
-    </div>
-    
-    <h1 itemprop="headline">{{ page.title }}</h1>
-    
-    {% if page.description %}
-    <p itemprop="description">{{ page.description }}</p>
-    {% endif %}
-    
-    <div class="post-author">
-      <img src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}" 
-           alt="{{ page.author | default: 'Sebastián Rincón' }}" 
-           width="60" height="60">
-      <div>
-        <strong itemprop="author">{{ page.author | default: "Sebastián Rincón" }}</strong>
-        <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-          {{ page.date | date: "%d de %B de %Y" }}
-        </time>
+  <div itemprop="articleBody" class="post_content">
+    <div>
+      {{ content }}
+      <div class="highlight-card">
+        
+        <div class="card-content flow">
+          <h3>¿Te está funcionando este contenido?</h3>
+          <p>Imagina los resultados que podríamos generar trabajando directamente en tu empresa.</p>
+          <a href="{{ '/servicios/' | relative_url }}" class="btn btn-primary">Ver servicios</a>
+          <a href="{{ '/contacto/' | relative_url }}" class="btn btn-primary">Solicitar consultoría</a>
+        </div>
       </div>
     </div>
-    
-    {% if page.jpg %}
-    <img src="{{ page.jpg | relative_url }}" 
-         alt="{{ page.alt | default: page.title }}" 
-         itemprop="image">
-    {% endif %}
-  </header>
-  
-  <div class="flow" itemprop="articleBody">
-    {{ content }}
-    
-    <div class="highlight-card">
-      <div class="card-content">
-        <h3>¿Te está funcionando este contenido?</h3>
-        <p>Imagina los resultados que podríamos generar trabajando directamente en tu empresa.</p>
-        <a href="{{ '/servicios/' | relative_url }}">Ver servicios</a>
-        <a href="{{ '/contacto/' | relative_url }}">Solicitar consultoría</a>
+    <aside class="post_aside">
+      <h3>¿Listo para implementar estas estrategias?</h3>
+      <p>No necesitas más teoría. Necesitas ejecución profesional.</p>
+      <div class="two_columns">
+        <div>
+          <h4>Consultoría</h4>
+          <p>Análisis y plan personalizado</p>
+          <a href="{{ '/contacto/' | relative_url }}">Solicitar</a>
+        </div>
+        <div>
+          <h4>Implementación</h4>
+          <p>Ejecutamos mientras tú diriges</p>
+          <a href="{{ '/servicios/' | relative_url }}">Ver servicios</a>
+        </div>
       </div>
-    </div>
+    </aside>
   </div>
   
   <footer class="two_columns">
@@ -63,31 +48,11 @@ layout: default
     
     <div>
       <h4>Comparte:</h4>
-      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank">LinkedIn</a>
-      <a href="https://wa.me/?text={{ page.title | uri_escape }}%20{{ page.url | absolute_url }}" target="_blank">WhatsApp</a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" class="btn btn-secondary">LinkedIn</a>
+      <a href="https://wa.me/?text={{ page.title | uri_escape }}%20{{ page.url | absolute_url }}" target="_blank" class="btn btn-secondary">WhatsApp</a>
     </div>
   </footer>
 </article>
 
 {% include blog-related-posts.html %}
 
-<section class="wrapper">
-  <div class="highlight-card">
-    <div class="card-content">
-      <h2>¿Listo para implementar estas estrategias?</h2>
-      <p>No necesitas más teoría. Necesitas ejecución profesional.</p>
-      <div class="two_columns">
-        <div>
-          <h3>Consultoría</h3>
-          <p>Análisis y plan personalizado</p>
-          <a href="{{ '/contacto/' | relative_url }}">Solicitar</a>
-        </div>
-        <div>
-          <h3>Implementación</h3>
-          <p>Ejecutamos mientras tú diriges</p>
-          <a href="{{ '/servicios/' | relative_url }}">Ver servicios</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>

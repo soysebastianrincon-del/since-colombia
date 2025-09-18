@@ -4,10 +4,11 @@ title: "Cómo optimizar el ROI de tus campañas de Facebook e Google Ads: Framew
 description: "El proceso exacto que usamos para optimizar campañas de publicidad digital. Casos reales con incrementos de 150% en ROI incluidos."
 category: optimizacion-resultados  
 author: "Sebastián Rincón"
-jpg: /img/optimizacion-roi-ads.avif
+jpg: /img/optimizacion-roi-ads.jpg
+hero: /img/optimizacion-roi-ads.avif
+alt: Gráficas con el ROI optimizado de un cliente que hace publicidad en Google Ads de la agencia de marketing Since
 tags: [google-ads, facebook-ads, roi, optimizacion]
 ---
-
 El mes pasado optimizamos las campañas de un cliente de ecommerce y aumentamos su ROI de 2.1x a 5.3x en 6 semanas. Este es el proceso exacto que seguimos.
 
 ## El framework ROCO para optimización
