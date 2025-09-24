@@ -10,61 +10,41 @@
       <span></span>
       <span></span>
     </label>
-
+    
     <ul class="navegacion">
-      <li class="submenu-item">
-        <details>
-          <summary>
-            <span class="submenu-trigger">
-              Servicios
-              <div class="arrow"></div>
-            </span>
-          </summary>
-          <div class="submenu">
-            <a href="{{ '/servicios/administracion-redes-sociales' | relative_url }}" title="Servicio de administración de redes sociales">Administración de redes sociales</a>
-            <a href="{{ '/servicios/creacion-paginas-web' | relative_url }}">Diseño páginas web</a>
-            <a href="{{ '/servicios/posicionamiento-web-seo' | relative_url }}">Posicionamiento SEO</a>
-            <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta' | relative_url }}">Publicidad digital</a>
-            <a href="{{ '/servicios/branding' | relative_url }}">Diseño y branding</a>
-            <a href="{{ '/servicios/creacion-audiovisual' | relative_url }}">Creación audiovisual</a>
-          </div>
-        </details>
+      <li class="dropdown">
+        <button class="dropdown-toggle" aria-expanded="false">
+          Servicios
+          <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
+            <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
+          </svg>
+        </button>
+        <ul class="dropdown-menu">
+          <li><a href="{{ '/servicios/administracion-redes-sociales' | relative_url }}">Administración de redes sociales</a></li>
+          <li><a href="{{ '/servicios/creacion-paginas-web' | relative_url }}">Diseño páginas web</a></li>
+          <li><a href="{{ '/servicios/posicionamiento-web-seo' | relative_url }}">Posicionamiento SEO</a></li>
+          <li><a href="{{ '/servicios/campanas-ads-y-embudos-de-venta' | relative_url }}">Publicidad digital</a></li>
+          <li><a href="{{ '/servicios/branding' | relative_url }}">Diseño y branding</a></li>
+          <li><a href="{{ '/servicios/creacion-audiovisual' | relative_url }}">Creación audiovisual</a></li>
+        </ul>
       </li>
-      <li class="submenu-item">
-        <details>
-          <summary>
-            <span class="submenu-trigger">
-              Zonas
-              <div class="arrow"></div>
-            </span>
-          </summary>
-          <div class="submenu">
-            <a href="{{ '/publicidad-digital-tunja' | relative_url }}" title="Servicio de administración de redes sociales">Publicidad Tunja</a>
-            <a href="{{ '/publicidad-digital-zipaquira' | relative_url }}" title="Servicio de administración de redes sociales">Publicidad Zipaquirá</a>
-          </div>
-        </details>
+      
+      <li class="dropdown">
+        <button class="dropdown-toggle" aria-expanded="false">
+          Zonas
+          <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
+            <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
+          </svg>
+        </button>
+        <ul class="dropdown-menu">
+          <li><a href="{{ '/publicidad-digital-tunja' | relative_url }}">Publicidad Tunja</a></li>
+          <li><a href="{{ '/publicidad-digital-zipaquira' | relative_url }}">Publicidad Zipaquirá</a></li>
+        </ul>
       </li>
-
+      
       <li><a href="{{ '/contacto' | relative_url }}">Contacto</a></li>
       <li><a href="{{ '/nosotros' | relative_url }}">Nosotros</a></li>
-      <!-- <li><a href="{{ '/blog' | relative_url }}">Blog</a></li> -->
-       <li>
-         <a href="{{ '/testimonios-de-clientes' | relative_url }}">Testimonios</a>
-        </li>
-      
-      <!-- <li class="submenu-item">
-        <details>
-          <summary>
-            <span class="submenu-trigger">
-              Garantías
-              <div class="arrow"></div>
-            </span>
-          </summary>
-          <div class="submenu">
-            <a href="{{ '/casos-de-exito' | relative_url }}">Casos de éxito</a>
-          </div>
-        </details>
-      </li> -->
+      <li><a href="{{ '/testimonios-de-clientes' | relative_url }}">Testimonios</a></li>
     </ul>
   </div>
 </nav>
