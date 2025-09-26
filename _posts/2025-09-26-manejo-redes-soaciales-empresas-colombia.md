@@ -1,21 +1,68 @@
 ---
+# === CONFIGURACIÓN BÁSICA ===
 layout: post
 title: "Manejo de redes sociales para empresas: guía completa Colombia 2024"
 description: "Guía definitiva del manejo de redes sociales para empresas en Colombia. Estrategias, herramientas, precios y casos de éxito reales. Todo lo que necesitas saber."
+
+# === CATEGORIZACIÓN Y SEO ===
 category: estrategias-marketing
+slug: manejo-redes-sociales-empresas-colombia-guia
+
+# === AUTOR Y FECHAS ===
 author: "Sebastián Rincón"
 date: 2024-03-15 09:00:00 -0500
-jpg: /img/manejo-redes-sociales-empresas-colombia-guia.avif
-featured_image: /img/manejo-redes-sociales-empresas-colombia-guia.avif
+
+# === IMÁGENES Y VISUAL ===
+hero: /img/manejo-redes-sociales-empresas-colombia-guia.avif
+jpg: /img/manejo-redes-sociales-empresas-colombia-guia.jpg
 alt: "Guía completa manejo de redes sociales para empresas colombianas"
-excerpt: Guía definitiva del manejo de redes sociales para empresas en Colombia con estrategias probadas, análisis de precios y casos de éxito reales.
+featured_image: /img/manejo-redes-sociales-empresas-colombia-guia.avif
+
+# === DESTACADO Y PROMOCIÓN ===
 destacado: true
-tags: [manejo-redes-sociales, empresas-colombia, administracion-redes-sociales, estrategias-marketing]
+
+# === TAGS Y KEYWORDS ===
+tags: 
+  - manejo-redes-sociales
+  - empresas-colombia
+  - administracion-redes-sociales
+  - estrategias-marketing
+
+# === SEO AVANZADO ===
 sitemap:
   changefreq: monthly
   priority: 0.9
-related_services: [administracion-redes-sociales, campanas-ads-y-embudos-de-venta]
+  exclude: false
+
+# === SOCIAL MEDIA ===
+og_image: /img/manejo-redes-sociales-empresas-colombia-guia-1200x630.avif
+twitter_card: summary_large_image
+
+# === SCHEMA.ORG ===
+schema_type: "BlogPosting"
+wordcount: 2500
+reading_time: 12
+
+# === CONTENIDO RELACIONADO ===
+related_services:
+  - administracion-redes-sociales
+  - campanas-ads-y-embudos-de-venta
+
+related_categories:
+  - optimizacion-resultados
+
+# === ANALYTICS Y TRACKING ===
+utm_source: blog
+utm_medium: organic
 utm_campaign: manejo-redes-empresas-2024
+
+# === CONFIGURACIÓN AVANZADA ===
+comments: true
+toc: true
+
+# === EXCLUSIONES ===
+noindex: false
+nofollow: false
 ---
 
 El manejo de redes sociales para empresas en Colombia ha dejado de ser opcional para convertirse en una necesidad estratégica que determina el éxito o fracaso comercial. Según nuestro análisis de más de 200 empresas colombianas, las que implementan un manejo profesional de redes sociales incrementan sus ventas promedio en 280% durante el primer año.
