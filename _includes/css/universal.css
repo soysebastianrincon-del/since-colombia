@@ -127,7 +127,7 @@ table {
   position: relative;
   display: flex;
   flex-wrap: wrap;
-  gap: 2rem;
+  gap: 3rem;
   align-items: center;
   z-index: 0;
   
