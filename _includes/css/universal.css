@@ -57,15 +57,16 @@ table {
   border-collapse: collapse;
   
   tr {
-    border-block-end: 2px dotted var(--grey-1);
+    border-block-end: 2px dotted var(--color-secondary);
     display: flex;
     padding-block: 1.2em;
+    padding-inline: 1rem;
     flex-wrap: wrap;
     gap: 1em;
     inline-size: 100%;
     
     &:nth-child(even) {
-      background-color: var(--bg-grey);
+      background-color: var(--text-grey);
     }
   }
   

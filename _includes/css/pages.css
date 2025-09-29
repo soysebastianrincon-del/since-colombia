@@ -726,6 +726,31 @@
       &:hover { color: var(--color-primary); }
     }
   }
+
+  .table_blog {
+  position: relative;
+  
+  tr {
+    border-block-end: 2px dotted var(--grey-1);
+    display: flex;
+    padding-block: 1.2em;
+    flex-wrap: wrap;
+    gap: 1em;
+    inline-size: 100%;
+    
+    &:nth-child(even) {
+      background-color: var(--bg-grey);
+    }
+  }
+  
+  th {
+    font-weight: 900;
+  }
+  
+  td, th {
+    flex: 1 0 200px;
+  }
+}
 }
 
 .post-meta {

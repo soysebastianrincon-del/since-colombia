@@ -1,8 +1,9 @@
 ---
 # === CONFIGURACIÓN BÁSICA ===
 layout: post
-title: "Manejo de redes sociales para empresas: guía completa Colombia 2024"
+title: "Manejo de redes sociales para empresas: guía completa Colombia 2025"
 description: "Guía definitiva del manejo de redes sociales para empresas en Colombia. Estrategias, herramientas, precios y casos de éxito reales. Todo lo que necesitas saber."
+h1: Así es como una agencia administra redes sociales para empresas
 
 # === CATEGORIZACIÓN Y SEO ===
 category: estrategias-marketing
@@ -10,7 +11,7 @@ slug: manejo-redes-sociales-empresas-colombia-guia
 
 # === AUTOR Y FECHAS ===
 author: "Sebastián Rincón"
-date: 2024-03-15 09:00:00 -0500
+date: 2025-09-26 09:00:00 -0500
 
 # === IMÁGENES Y VISUAL ===
 hero: /img/manejo-redes-sociales-empresas-colombia-guia.avif
@@ -54,7 +55,7 @@ related_categories:
 # === ANALYTICS Y TRACKING ===
 utm_source: blog
 utm_medium: organic
-utm_campaign: manejo-redes-empresas-2024
+utm_campaign: manejo-redes-empresas-2025
 
 # === CONFIGURACIÓN AVANZADA ===
 comments: true
@@ -178,7 +179,7 @@ Los servicios profesionales incluyen:
 
 ## Manejo de redes sociales precios Colombia: inversión vs retorno
 
-### Realidad del mercado colombiano 2024:
+### Realidad del mercado colombiano 2025:
 
 **Freelancers individuales:** $300,000 - $800,000 COP
 - Ventaja: Precio económico
@@ -301,7 +302,7 @@ Conoce quién trabajará específicamente en tu cuenta. El "community manager to
 - B2C: Jueves a sábado (decisiones de compra weekend)
 - B2B: Martes a jueves (horarios laborales optimizados)
 
-## Tendencias 2024: el futuro del manejo de redes sociales empresas
+## Tendencias 2025: el futuro del manejo de redes sociales empresas
 
 ### Cambios algorítmicos que impactan resultados:
 
@@ -309,22 +310,19 @@ Conoce quién trabajará específicamente en tu cuenta. El "community manager to
 Los algoritmos favorecen contenido que genere conversaciones significativas sobre productos/servicios.
 
 **2. Importancia creciente del video corto**
-Reels, TikToks y Shorts representan 60% del alcance orgánico en 2024.
+Reels, TikToks y Shorts representan 60% del alcance orgánico en 2025.
 
 **3. Social commerce integrado**
 Funciones de compra directa dentro de las redes sociales se vuelven estándar.
 
-### Adaptaciones estratégicas necesarias:
+### Adaptaciones estratégicas necesarias
 
-**Para empresas B2B:**
-- Integración LinkedIn + WhatsApp Business para nurturing de leads
-- Webinars y eventos virtuales como pilares de contenido
-- Certificaciones y case studies como social proof
-
-**Para empresas B2C:**
-- Stories y contenido efímero para urgencia de compra
-- User-generated content como validación social
-- Influencer marketing micro-localizado
+| **Para empresas B2B:**| **Para empresas B2C:** |
+|---|---|
+| Integración LinkedIn + WhatsApp Business para nurturing de leads | Stories y contenido efímero para urgencia de compra |
+| Webinars y eventos virtuales como pilares de contenido | User-generated content como validación social |
+| Certificaciones y case studies como social proof | Influencer marketing micro-localizado |
+{:class="table_blog"}
 
 ## Conclusión: inversión inteligente en manejo de redes sociales
 
