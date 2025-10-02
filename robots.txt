@@ -1,18 +1,4 @@
 User-agent: *
-Disallow: /assets/raw/
-Disallow: /admin/
-Disallow: /cgi-bin/
-Disallow: /search
-Disallow: /tags/
-Disallow: /feed.xml$      # Solo feed XML
-Disallow: /*.json$
-Disallow: /*.txt$
-Disallow: /*?session_id=  # Ejemplo parámetro sensible
-Allow: /                  # Siempre al final del bloque
-
-User-agent: Googlebot-Image
-Allow: /img/
-Allow: /*.jpg$
-Allow: /*.png$
+Allow: /
 
 Sitemap: https://agenciasincemarketing.com/sitemap.xml
