@@ -70,7 +70,7 @@ En el caso de que en nuestro Sitio Web se dispusieran enlaces o hipervínculos h
 
 ## 5. Protección de Datos Personales
 
-La información sobre el tratamiento de datos personales puede consultarse en nuestra [Política de Privacidad]({{'/politicas-privacidad/'|relative_url}}).
+La información sobre el tratamiento de datos personales puede consultarse en nuestra [Política de Privacidad]({{'/politica-privacidad/'|relative_url}}).
 
 ## 6. Legislación Aplicable y Jurisdicción
 
