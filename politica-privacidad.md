@@ -17,7 +17,7 @@ En Since Agencia de Marketing Digital (en adelante, "Since", "nosotros" o "la ag
 
 - **Nombre de la empresa:** Since Agencia de Marketing Digital
 - **Dirección:** {{site.direccion}}
-- **Correo electrónico:** privacidad@sincemarketingdigital.com
+- **Correo electrónico:** {{site.email}}
 - **Teléfono:** {{site.telefono}}
 
 ## 3. Datos que Recopilamos
@@ -78,7 +78,7 @@ De acuerdo con las leyes de protección de datos aplicables, tienes los siguient
 - **Limitación:** Derecho a solicitar la restricción del tratamiento.
 - **Portabilidad:** Derecho a recibir tus datos en un formato estructurado.
 
-Para ejercer estos derechos, puedes contactarnos a través de privacidad@sincemarketingdigital.com.
+Para ejercer estos derechos, puedes contactarnos a través de {{site.email}}.
 
 ## 10. Cookies y Tecnologías Similares
 
