@@ -134,6 +134,7 @@
 /* Containers de imágenes */
 :is(.image-container, .partners) img {
   width: min(100%, 600px);
+  max-width: max-content;
   height: auto;
 }
 
