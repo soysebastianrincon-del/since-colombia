@@ -25,7 +25,7 @@ layout: null
     {% if page.sitemap and page.sitemap.exclude == "yes" %}
       {% assign exclude_page = true %}
     {% endif %}
-    {% if page.url contains "/admin/" or page.url contains "/cgi-bin/" or page.url contains "/search" or page.url contains "/tags/" or page.url contains "?" or page.url contains ".json" or page.url contains ".xml" or page.url contains ".txt" or page.url contains "404" or page.layout == null %}
+    {% if page.url contains "/admin/" or page.url contains "/cgi-bin/" or page.url contains "/search" or page.url contains "/tags/" or page.url contains "?" or page.url contains ".json" or page.url contains ".xml" or page.url contains ".txt" or page.url contains "404" or page.layout == null or page.url contains "/css/" or page.url contains "/js/" %}
       {% assign exclude_page = true %}
     {% endif %}
     {% unless exclude_page %}
