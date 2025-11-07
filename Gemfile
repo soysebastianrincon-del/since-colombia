@@ -7,7 +7,7 @@ gem "webrick", "~> 1.8"
 gem "jekyll-paginate"
 
 # Platform specific
-platforms :mingw, :mswin do
+platforms :windows do
   gem "wdm", ">= 0.1.0"
 end
 
