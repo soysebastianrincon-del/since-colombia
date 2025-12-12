@@ -155,7 +155,7 @@ class WhatsAppModule {
   }
 
   async init() {
-    const links = document.querySelectorAll("a#lead_whatsapp");
+    const links = document.querySelectorAll("[data-whatsapp-link]");
     if (links.length === 0) return;
 
     this.setupWhatsAppLinks(links);
@@ -574,11 +574,24 @@ class WhatsAppModule {
   }
 
   trackWhatsAppClick() {
-    // Tracking para analytics
+    // Push event to GTM dataLayer for proper tracking
+    if (window.dataLayer) {
+      window.dataLayer.push({
+        event: 'whatsapp_contact',
+        event_category: 'engagement',
+        event_label: 'whatsapp_link_click',
+        page_path: window.location.pathname,
+        page_title: document.title,
+        timestamp: new Date().toISOString()
+      });
+    }
+    
+    // Fallback for older gtag implementation
     if (typeof gtag !== 'undefined') {
-      gtag('event', 'whatsapp_click', {
-        event_category: 'conversion',
-        event_label: window.location.pathname,
+      gtag('event', 'whatsapp_contact', {
+        event_category: 'engagement',
+        event_label: 'whatsapp_link_click',
+        page_path: window.location.pathname,
         value: 1
       });
     }
