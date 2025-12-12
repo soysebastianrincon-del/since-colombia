@@ -134,6 +134,8 @@
 /* Containers de imágenes */
 :is(.image-container, .partners) img {
   width: min(100%, 600px);
+  max-width: -webkit-max-content;
+  max-width: -moz-max-content;
   max-width: max-content;
   height: auto;
 }
@@ -209,6 +211,7 @@
       transform: translateX(0);
     }
   }
+
   
   .numbered-section {
     transition-delay: calc(var(--section-index, 0) * 0.15s);
@@ -217,6 +220,10 @@
     &:nth-of-type(2) { --section-index: 2; }
     &:nth-of-type(3) { --section-index: 3; }
   }
+}
+
+.right {
+  display: grid;
 }
 
 /* Backgrounds y espacios */
@@ -348,6 +355,7 @@
 }
 
 .post_aside{
+  position: -webkit-sticky;
   position: sticky;
   top: 120px;
   display: grid;
@@ -732,7 +740,8 @@
   position: relative;
   
   tr {
-    border-block-end: 2px dotted var(--grey-1);
+    -webkit-border-after: 2px dotted var(--grey-1);
+            border-block-end: 2px dotted var(--grey-1);
     display: flex;
     padding-block: 1.2em;
     flex-wrap: wrap;
