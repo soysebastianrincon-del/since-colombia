@@ -54,7 +54,8 @@ h5 {
   width: 0;
   height: 0;
   border-inline: 4px solid transparent;
-  border-block-start: 4px solid currentColor;
+  -webkit-border-before: 4px solid currentColor;
+          border-block-start: 4px solid currentColor;
   transition: transform 0.3s ease;
 }
 
@@ -64,7 +65,8 @@ h5 {
 
 /* Listas optimizadas */
 ol li {
-  margin-inline-start: 3em;
+  -webkit-margin-start: 3em;
+          margin-inline-start: 3em;
   list-style: none;
 }
 
@@ -93,7 +95,8 @@ table {
   border-collapse: collapse;
   
   tr {
-    border-block-end: 2px dotted var(--color-secondary);
+    -webkit-border-after: 2px dotted var(--color-secondary);
+            border-block-end: 2px dotted var(--color-secondary);
     display: flex;
     padding-block: 1.2em;
     padding-inline: 1rem;
@@ -128,7 +131,8 @@ table {
   h2 {
     color: var(--text-black);
     position: relative;
-    margin-block-end: 1.5rem;
+    -webkit-margin-after: 1.5rem;
+            margin-block-end: 1.5rem;
     
     &::after {
       content: "";
@@ -186,7 +190,8 @@ table {
   gap: 3em;
   justify-content: center;
   align-items: flex-start;
-  margin-block-end: 4em;
+  -webkit-margin-after: 4em;
+          margin-block-end: 4em;
   
   > div {
     position: relative;
@@ -235,10 +240,16 @@ table {
   text-align: center;
 }
 
+.center_content {
+  display: grid;
+  place-content: center;
+}
+
 .lista-desordenada li {
   color: var(--text-primary);
   list-style-type: disc;
-  margin-inline-start: 2em;
+  -webkit-margin-start: 2em;
+          margin-inline-start: 2em;
 }
 
 .text-black {
@@ -283,7 +294,8 @@ table {
   text-decoration: none;
   box-shadow: 0 8px 24px rgb(37 211 102 / 0.3);
   transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  animation: whatsappFloat 3s ease-in-out infinite;
+  -webkit-animation: whatsappFloat 3s ease-in-out infinite;
+          animation: whatsappFloat 3s ease-in-out infinite;
   
   &:hover {
     transform: scale(1.1) translateY(-2px);
@@ -310,18 +322,38 @@ table {
     inset: 0;
     border-radius: 50%;
     background: rgb(37 211 102 / 0.4);
-    animation: whatsappPulse 2s infinite;
+    -webkit-animation: whatsappPulse 2s infinite;
+            animation: whatsappPulse 2s infinite;
     z-index: -1;
   }
 }
 
 /* Animaciones optimizadas */
+@-webkit-keyframes whatsappFloat {
+  0%, 100% { 
+    transform: translateY(0px) scale(1);
+  }
+  50% { 
+    transform: translateY(-10px) scale(1.05);
+  }
+}
 @keyframes whatsappFloat {
   0%, 100% { 
     transform: translateY(0px) scale(1);
   }
   50% { 
     transform: translateY(-10px) scale(1.05);
+  }
+}
+
+@-webkit-keyframes whatsappPulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
   }
 }
 
@@ -345,12 +377,14 @@ table {
   border-radius: 12px;
   box-shadow: 0 8px 24px rgb(0 0 0 / 0.15);
   z-index: 9999;
-  animation: tooltipSlideIn 0.4s ease-out;
+  -webkit-animation: tooltipSlideIn 0.4s ease-out;
+          animation: tooltipSlideIn 0.4s ease-out;
   max-inline-size: 260px;
   border: 2px solid #25D366;
   
   &.pulse {
-    animation: tooltipPulse 2s infinite;
+    -webkit-animation: tooltipPulse 2s infinite;
+            animation: tooltipPulse 2s infinite;
   }
 }
 
@@ -367,7 +401,8 @@ table {
   strong {
     font-size: 14px;
     display: block;
-    margin-block-end: 4px;
+    -webkit-margin-after: 4px;
+            margin-block-end: 4px;
   }
   
   span {
@@ -405,10 +440,21 @@ table {
   inline-size: 0;
   block-size: 0;
   border-inline: 8px solid transparent;
-  border-block-start: 8px solid #25D366;
+  -webkit-border-before: 8px solid #25D366;
+          border-block-start: 8px solid #25D366;
 }
 
 /* Animaciones del tooltip */
+@-webkit-keyframes tooltipSlideIn {
+  from {
+    transform: translateY(20px) scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
 @keyframes tooltipSlideIn {
   from {
     transform: translateY(20px) scale(0.8);
@@ -417,6 +463,15 @@ table {
   to {
     transform: translateY(0) scale(1);
     opacity: 1;
+  }
+}
+
+@-webkit-keyframes tooltipPulse {
+  0%, 100% { 
+    transform: scale(1); 
+  }
+  50% { 
+    transform: scale(1.05); 
   }
 }
 
@@ -478,7 +533,8 @@ table {
 .whatsapp-float,
 .scroll-to-top {
   will-change: transform;
-  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+          backface-visibility: hidden;
 }
 
 /* ===================================
@@ -537,12 +593,14 @@ table {
   .whatsapp-float,
   .scroll-to-top,
   .three_columns img {
-    animation: none !important;
+    -webkit-animation: none !important;
+            animation: none !important;
     transition: none !important;
   }
   
   .whatsapp-float::before {
-    animation: none !important;
+    -webkit-animation: none !important;
+            animation: none !important;
   }
 }
 
