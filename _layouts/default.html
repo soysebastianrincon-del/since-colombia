@@ -38,12 +38,29 @@ layout: compress
   </button>
 
   <!-- Functions Scripts -->
+  
   <script src="{{ '/js/code.js' | relative_url }}" defer></script>
   <script src="{{ '/js/astronauts.js' | relative_url }}" defer></script>
 
   {% if page.url == "/nosotros/" %}
   <script src="https://cdn.lordicon.com/lordicon.js" defer></script>
   {% endif %}
+  <script>
+  const parallaxCta = document.getElementById('parallaxCta');
+  
+  if (parallaxCta) {
+    window.addEventListener('scroll', () => {
+      const scrolled = window.pageYOffset;
+      const ctaTop = parallaxCta.offsetTop;
+      const ctaRect = parallaxCta.getBoundingClientRect();
+      
+      if (ctaRect.top < window.innerHeight && ctaRect.bottom > 0) {
+        const offset = (scrolled - ctaTop) * -0.5;
+        parallaxCta.style.setProperty('--parallax-y', `${offset}px`);
+      }
+    });
+  }
+</script>
 </body>
 
 </html>

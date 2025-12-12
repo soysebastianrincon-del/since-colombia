@@ -12,7 +12,10 @@
   text-decoration: none;
   cursor: pointer;
   transition: background-color 0.4s ease;
-  animation: astronaut-gentle-float 5s ease-in-out infinite;
+  -webkit-animation: astronaut-gentle-float 5s ease-in-out infinite;
+          animation: astronaut-gentle-float 5s ease-in-out infinite;
+  max-width: -webkit-max-content;
+  max-width: -moz-max-content;
   max-width: max-content;
 }
 
@@ -29,8 +32,8 @@
 }
 
 .btn-secondary {
-  background-color: var(--color-secondary);
-  color: var(--text-primary);
+  background-color: var(--text-grey-dark);
+  color: var(--color-secondary);
 }
 
 .btn-secondary:hover {
