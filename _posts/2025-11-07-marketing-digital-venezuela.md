@@ -452,7 +452,7 @@ No son vanity metrics. Cada uno impacta directamente el negocio:
 - **22 leads/día** da volumen suficiente para que equipo de ventas trabaje full-time solo con leads digitales.
 - **28% tasa de conversión** significa que el proceso de calificación está funcionando. No son leads fríos.
 
-Puedes ver el perfil real: [@haskellvenezuela](https://instagram.com/haskellvenezuela). El crecimiento es verificable.
+Puedes ver el perfil real: [@haskellvenezuela](https://instagram.com/haskellvenezuela){:rel="nofollow noopener noreferrer" target="_blank"}. El crecimiento es verificable. Lee el <a href="{{ '/blog/caso-haskell-venezuela/' | relative_url }}">caso completo con análisis mes a mes aquí</a>.
 
 ### Testimonio: palabras de Emilia Lizcano (CEO Haskell)
 
@@ -549,8 +549,11 @@ Hemos configurado marketing digital en Venezuela para 3 empresas diferentes. Sab
 
 Si quieres entender mejor cómo funciona el marketing B2B (que es el modelo que mejor funciona para restricciones venezolanas), revisa:
 
-- <a href="{{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}">Marketing B2B: estrategias que generan leads cualificados</a> - Fundamentos completos
-- <a href="{{ '/casos-exito-latinoamerica/' | relative_url }}">Casos de éxito Latinoamérica</a> - Incluye el caso completo de Haskell Venezuela
+- <a href="{{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}">Marketing B2B: estrategias que generan leads cualificados</a> - Fundamentos completos de marketing B2B
+- <a href="{{ '/blog/caso-haskell-venezuela/' | relative_url }}">Caso completo Haskell Venezuela: ROAS 5x</a> - Análisis detallado mes a mes con todas las métricas
+- <a href="{{ '/blog/caso-exito-haskell-colombia/' | relative_url }}">Caso Haskell Colombia: 300% crecimiento</a> - El caso que precedió la expansión a Venezuela
+- <a href="{{ '/blog/marketing-empresas-b2b/' | relative_url }}">Marketing digital para empresas B2B</a> - Estrategias específicas y casos reales
+- <a href="{{ '/casos-exito-latinoamerica/' | relative_url }}">Casos de éxito Latinoamérica</a> - Incluye casos de Venezuela, Colombia y Ecuador
 
 **Servicios relacionados:**
 - <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}">Campañas publicitarias y embudos de venta</a>

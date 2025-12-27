@@ -154,7 +154,7 @@ Existe el mito de que "Facebook es solo para B2C". Falso. Los gerentes de compra
 - Creativos: Videos de 15-30 seg con problema→solución clara
 - Presupuesto: Mínimo USD $20/día para tener volumen
 
-**Caso Haskell Venezuela:** Generan 20+ leads diarios con Meta Ads enviando a WhatsApp. Ticket promedio USD $1,200. ROAS 5x. No usan LinkedIn, solo Meta.
+**Caso Haskell Venezuela:** Generan 20+ leads diarios con Meta Ads enviando a WhatsApp. Ticket promedio USD $1,200. ROAS 5x. No usan LinkedIn, solo Meta. Puedes ver el <a href="{{ '/blog/caso-haskell-venezuela/' | relative_url }}">caso completo de Haskell Venezuela aquí</a> con análisis mes a mes.
 
 Moraleja: No descartes Meta para B2B por prejuicio.
 
@@ -411,7 +411,7 @@ Presupuesto para B2B con operación más grande o ticket alto.
 - 27 ventas mes 6 (vs 6 mes 1)
 - Tasa de conversión: 28%
 
-**Ver caso completo:** Próximamente publicaremos análisis detallado mes a mes.
+**Ver caso completo:** Lee el <a href="{{ '/blog/caso-haskell-venezuela/' | relative_url }}">análisis detallado del caso Haskell Venezuela</a> con proceso completo mes a mes y métricas verificables.
 
 ### Caso 3: Pequeña empresa servicios B2B (USD $800/mes presupuesto)
 
@@ -539,8 +539,10 @@ Enfocas energía en cerrar ventas y dirigir empresa. Nosotros manejamos generaci
 
 Si quieres profundizar en marketing B2B, revisa estos contenidos:
 
-- <a href="{{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}">Marketing B2B: estrategias que generan leads cualificados</a> - Guía fundamental sobre cómo funciona B2B
-- <a href="{{ '/blog/empresas-marketing-digital-colombia-como-elegir/' | relative_url }}">Empresas de marketing digital en Colombia: cómo elegir</a> - Criterios para evaluar agencias
+- <a href="{{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}">Marketing B2B: estrategias que generan leads cualificados</a> - Guía completa y detallada sobre marketing B2B
+- <a href="{{ '/blog/empresas-marketing-digital-colombia/' | relative_url }}">Empresas de marketing digital en Colombia: cómo elegir</a> - Criterios para evaluar agencias profesionales
+- <a href="{{ '/blog/caso-exito-haskell-colombia/' | relative_url }}">Caso Haskell Colombia: 300% crecimiento en ventas</a> - Proceso completo de transformación digital B2B
+- <a href="{{ '/blog/marketing-digital-venezuela/' | relative_url }}">Marketing digital en Venezuela 2025</a> - Superar restricciones técnicas de Meta Ads
 
 **Servicios que te ayudan a implementar esto:**
 - <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}">Campañas publicitarias y embudos</a>
