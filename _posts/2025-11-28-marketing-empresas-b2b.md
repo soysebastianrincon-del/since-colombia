@@ -535,7 +535,7 @@ Enfocas energía en cerrar ventas y dirigir empresa. Nosotros manejamos generaci
 
 ---
 
-## Recursos relacionados
+### Recursos relacionados
 
 Si quieres profundizar en marketing B2B, revisa estos contenidos:
 

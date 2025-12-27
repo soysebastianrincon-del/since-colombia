@@ -246,9 +246,9 @@ Con la infraestructura técnica lista, diseñamos la estrategia de contenido y a
 
 ### Pilares de contenido orgánico
 
-Antes de invertir fuerte en publicidad, necesitábamos contenido base sólido en perfil de Instagram [@haskellvenezuela](https://instagram.com/haskellvenezuela).
+Antes de invertir fuerte en publicidad, necesitábamos contenido base sólido en perfil de Instagram [@haskellvenezuela](https://instagram.com/haskellvenezuela){:rel="nofollow noopener noreferrer" target="_blank"}.
 
-**Contenido publicado (pre-launch):**
+#### Contenido publicado (pre-launch)
 
 1. **Carrusel presentación:** "Quiénes somos + Por qué traemos productos desde Colombia"
 2. **Posts de productos:** 15 productos clave con especificaciones y precios en dólares
@@ -262,7 +262,7 @@ Antes de invertir fuerte en publicidad, necesitábamos contenido base sólido en
 
 **Presupuesto inicial:** USD $600 (USD $20/día)
 
-**Estructura de campañas:**
+#### Estructura de campañas
 
 <div class="table_blog">
   <table>
@@ -291,7 +291,7 @@ Antes de invertir fuerte en publicidad, necesitábamos contenido base sólido en
   </table>
 </div>
 
-**Creativos (Campaña 1 - mejor performer):**
+#### Creativos (Campaña 1 - mejor performer)
 
 - Formato: Carrusel 5 imágenes
 - Imagen 1: Producto específico (cable, herramienta, material)
@@ -299,7 +299,7 @@ Antes de invertir fuerte en publicidad, necesitábamos contenido base sólido en
 - Copy: "¿Necesitas [producto] en Venezuela? Stock disponible. Envío a toda Venezuela. Cotiza ahora por WhatsApp."
 - CTA: "Enviar mensaje"
 
-**Segmentación específica:**
+#### Segmentación específica
 - Ubicación: Venezuela (todas las ciudades principales)
 - Edad: 25-55
 - Intereses: Ferretería, construcción, electricidad, herramientas, negocios
@@ -307,20 +307,21 @@ Antes de invertir fuerte en publicidad, necesitábamos contenido base sólido en
 
 ### Qué aprendimos en las primeras 2 semanas
 
-**Lo que SÍ funcionó desde el inicio:**
+#### Lo que SÍ funcionó desde el inicio
 
 1. **Productos con precio visible convertían 3x mejor** que "cotiza por WhatsApp" genérico
 2. **Carruseles > Imagen estática > Video** (contraintuitivo, pero los datos no mienten)
 3. **Horario 10am-2pm y 7pm-9pm** (hora Venezuela) generaba 60% de leads del día
 4. **Respuesta en <5 minutos** aumentaba tasa de conversión 2.8x vs respuesta en >30 min
 
-**Lo que NO funcionó al inicio:**
+#### Lo que NO funcionó al inicio
 
 1. **Audiencia "Gerentes de compra":** CTR bajo (1.2%), leads poco calificados
 2. **Videos de 30+ segundos:** La gente no los terminaba de ver
 3. **Mensajes automatizados muy largos:** Confundían en vez de ayudar
 
-**Ajustes hechos (semana 3):**
+#### Ajustes hechos (semana 3)
+
 - Eliminamos audiencia de gerentes, enfocamos 100% en dueños de negocio
 - Cambiamos videos largos por videos de 10-15 seg (producto + precio + CTA)
 - Simplificamos mensaje automatizado a: "¡Hola! Gracias por contactarnos. ¿Qué producto específico necesitas? Te envío cotización en minutos."
@@ -329,7 +330,8 @@ Antes de invertir fuerte en publicidad, necesitábamos contenido base sólido en
 
 ### Mes 1: Setup y validación (USD $600 inversión)
 
-**Métricas clave:**
+#### Métricas clave
+
 - Conversaciones iniciadas WhatsApp: 89
 - Leads cualificados: 24 (empresa real con necesidad)
 - Ventas cerradas: 6
@@ -337,22 +339,23 @@ Antes de invertir fuerte en publicidad, necesitábamos contenido base sólido en
 - Revenue: USD $7,200
 - **ROAS Mes 1: 6x**
 
-**Análisis:**  
-Superó expectativas. Proyectábamos breakeven mes 1, logramos 6x. Esto validó que el modelo funcionaba y que podíamos escalar con confianza.
+**Análisis:** Superó expectativas. Proyectábamos breakeven mes 1, logramos 6x. Esto validó que el modelo funcionaba y que podíamos escalar con confianza.
 
-**Obstáculos:**
+##### Obstáculos
+
 - Sistema de calificación de leads no estaba fino. Perdimos tiempo con leads no calificados.
 - Respuestas tardaban a veces >2 horas (no teníamos persona dedicada).
 
 ### Mes 2: Optimización temprana (USD $800 inversión)
 
-**Cambios implementados:**
+#### Cambios implementados
+
 - Aumentamos presupuesto USD $20/día → $27/día
 - Agregamos campaña de remarketing para visitantes de perfil
 - Contratamos asistente part-time para responder WhatsApp 10am-6pm
 - Implementamos calificación con 3 preguntas: ¿Qué necesitas? ¿Para cuándo? ¿Presupuesto aproximado?
 
-**Métricas:**
+#### Métricas
 - Conversaciones: 124
 - Leads cualificados: 38
 - Ventas cerradas: 11
@@ -364,13 +367,15 @@ Superó expectativas. Proyectábamos breakeven mes 1, logramos 6x. Esto validó 
 
 ### Mes 3-4: Escala controlada (USD $1,200/mes c/u)
 
-**Cambios:**
+#### Cambios
+
 - Presupuesto USD $27/día → $40/día (USD $1,200/mes)
 - Agregamos Google Search Ads piloto (USD $15/día) para keywords "[producto] Venezuela"
 - Creamos 8 creativos nuevos basados en productos más vendidos
 - Implementamos secuencia de WhatsApp para leads que no respondían en 48 horas
 
-**Métricas consolidadas Mes 3-4:**
+#### Métricas consolidadas Mes 3-4
+
 - Conversaciones: 312 (156/mes promedio)
 - Leads cualificados: 86 (43/mes)
 - Ventas cerradas: 25 total (12-13/mes)
@@ -378,7 +383,8 @@ Superó expectativas. Proyectábamos breakeven mes 1, logramos 6x. Esto validó 
 - Revenue total Mes 3-4: USD $32,000
 - **ROAS Mes 3-4: 6.7x**
 
-**Por qué ROAS bajó vs Mes 2:**  
+#### Por qué ROAS bajó vs Mes 2
+
 Al escalar, es normal que eficiencia baje ligeramente. Alcanzamos audiencias menos cálidas. Aún así, 6.7x es excelente. Lo importante: volumen absoluto de ventas subió (11→25 ventas totales).
 
 <div class="highlight-card">
@@ -400,13 +406,15 @@ Al escalar, es normal que eficiencia baje ligeramente. Alcanzamos audiencias men
 
 ### Mes 5-6: Consolidación y máxima eficiencia (USD $2,100/mes c/u)
 
-**Cambios finales:**
+#### Cambios finales
+
 - Presupuesto Meta: USD $55/día
 - Google Ads: USD $15/día
 - Activamos programa de referidos: cliente que refiere otro recibe descuento 5% en próxima compra
 - Creamos contenido educativo: "Cómo elegir el cable correcto para tu instalación" → Generó tráfico orgánico adicional
 
-**Métricas consolidadas Mes 5-6:**
+#### Métricas consolidadas Mes 5-6
+
 - Conversaciones: 468 (234/mes promedio)
 - Leads cualificados: 142 (71/mes)
 - Ventas cerradas: 47 (23-24/mes)
@@ -414,7 +422,8 @@ Al escalar, es normal que eficiencia baje ligeramente. Alcanzamos audiencias men
 - Revenue total: USD $66,270
 - **ROAS Mes 5-6: 7.9x**
 
-**Por qué ROAS mejoró nuevamente:**
+#### Por qué ROAS mejoró nuevamente
+
 1. Creativos ultra-optimizados después de 5 meses de testing
 2. Remarketing más sofisticado (3 capas: visitantes perfil, interactuaron con content, abandonaron WhatsApp)
 3. Programa referidos empezó a generar leads orgánicos (0 costo adquisición)
@@ -518,39 +527,48 @@ Al escalar, es normal que eficiencia baje ligeramente. Alcanzamos audiencias men
 
 ### Lo que SÍ funcionó (y por qué)
 
-**1. Resolver el problema técnico primero**  
+#### 1. Resolver el problema técnico prime 
+
 Sin WhatsApp habilitado, nada hubiera funcionado. Los USD $600 invertidos en setup técnico fueron la mejor inversión del proyecto.
 
-**2. Respuesta ultra-rápida**  
+#### 2. Respuesta ultra-rápida
+
 Promediar 8 minutos de respuesta vs competencia en 2-4 horas fue ventaja competitiva directa. Lead caliente que recibe respuesta inmediata compra más rápido.
 
-**3. Transparencia brutal en precios**  
+#### 3. Transparencia brutal en precios
+
 Mostrar precios en USD desde el ad eliminó leads sin presupuesto. Mejor calificar pronto que perder tiempo después.
 
-**4. Remarketing multi-capa**  
+#### 4. Remarketing multi-capa
+
 El 40% de ventas Mes 5-6 venían de personas que interactuaron 2-3 veces antes de contactar. El remarketing sostenido pagó con creces.
 
-**5. Optimización continua (no "set and forget")**  
+#### 5. Optimización continua (no "set and forget")
+
 Cada semana ajustábamos algo: audiencias, creativos, copy, horarios. La mejora incremental acumulada hizo la diferencia.
 
 ### Lo que NO funcionó (y qué aprendimos)
 
-**1. Videos largos (>30 seg)**  
+#### 1. Videos largos (>30 seg)
+
 La gente en Venezuela no tiene paciencia para videos largos de productos industriales. Videos de 10-15 seg con mensaje directo convertían mejor.
 
 **Lección:** Brevedad > producción sofisticada.
 
-**2. Audiencias muy amplias**  
+#### 2. Audiencias muy amplias
+
 Intentamos targetear "Todos los interesados en negocios en Venezuela". CTR bajísimo. Audiencias ultra-específicas (ferreterías, talleres, construcción) ganaron siempre.
 
 **Lección:** Específico > amplio, incluso si la audiencia es más pequeña.
 
-**3. Contenido "educativo" que era publicidad disfrazada**  
+#### 3. Contenido "educativo" que era publicidad disfrazada
+
 Hicimos posts tipo "5 razones para elegir Haskell". Engagement: pésimo. Cuando hicimos contenido genuinamente útil ("Cómo calcular el calibre de cable para tu instalación"), engagement subió 4x.
 
 **Lección:** Si vas a educar, educa de verdad. La gente detecta publicidad disfrazada al instante.
 
-**4. Esperar que WhatsApp Business gratuito fuera suficiente**  
+#### 4. Esperar que WhatsApp Business gratuito fuera suficiente
+
 Inicialmente probamos con la app gratuita. Limitaciones: no podías conectar con Meta Ads, mensajes automatizados básicos, reporteo inexistente. Migrar a WhatsApp Business API fue esencial.
 
 **Lección:** Herramientas gratuitas tienen límites. Si vas en serio, invierte en herramientas profesionales.
@@ -578,16 +596,20 @@ Inicialmente probamos con la app gratuita. Limitaciones: no podías conectar con
 
 El caso no termina en Mes 6. Estos son los siguientes pasos que Haskell está implementando para escalar más:
 
-**1. Expansión de catálogo digital**  
+### 1. Expansión de catálogo digital
+
 Actualmente promocionan 25 productos principales. Plan: Subir catálogo completo (200+ productos) con precios y especificaciones. Objetivo: Capturar long-tail keywords.
 
-**2. Programa de fidelización**  
+### 2. Programa de fidelización
+
 Clientes recurrentes (3+ compras) recibirán descuentos automáticos + prioridad en envíos. Objetivo: Aumentar LTV (lifetime value) de cliente.
 
-**3. Contenido educativo escalado**  
+### 3. Contenido educativo escalado
+
 Crear biblioteca de 50+ tutoriales cortos: "Cómo hacer X con Y producto". Objetivo: Tráfico orgánico + posicionamiento como expertos.
 
-**4. Expansión a otras plataformas**  
+### 4. Expansión a otras plataformas
+
 Testear TikTok (Videos cortos de productos) + LinkedIn (para clientes B2B más grandes). Presupuesto piloto: USD $500/mes por 3 meses.
 
 **Proyección 2025:** Duplicar ventas Venezuela (180 ventas/mes), mantener ROAS >6x, expandir equipo dedicado Venezuela de 2 a 4 personas.
