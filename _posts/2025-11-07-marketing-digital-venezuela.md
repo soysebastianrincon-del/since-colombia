@@ -561,30 +561,3 @@ Si quieres entender mejor cómo funciona el marketing B2B (que es el modelo que 
 **Última actualización:** Febrero 2025  
 **Autor:** Sebastián Rincón, CEO Since Marketing Digital  
 **Basado en:** 3 años de experiencia específica en mercado venezolano
-
----
-
-## Imágenes necesarias para este post
-
-**Imagen principal (hero):**
-- `marketing-digital-venezuela-restricciones-meta.avif`
-- Concepto: Mapa Venezuela con iconos Meta (Facebook, Instagram, WhatsApp) algunos con símbolo de restricción, otros con check verde
-- Dimensiones: 1200x630px
-- Ubicación: Hero del post
-
-**Imágenes complementarias opcionales:**
-
-1. `proceso-setup-whatsapp-venezuela.avif`
-- Concepto: Infografía proceso 4 pasos para habilitar WhatsApp Business API en Venezuela
-- Dimensiones: 800x1000px (vertical)
-- Ubicación: Sección de solución técnica
-
-2. `metricas-haskell-venezuela-dashboard.avif`
-- Concepto: Screenshot anonimizado de dashboard mostrando ROAS, leads diarios, CTR (datos reales difuminados sensibles)
-- Dimensiones: 1000x600px
-- Ubicación: Sección de caso Haskell
-
-3. `comparativa-herramientas-marketing-venezuela.avif`
-- Concepto: Tabla visual mostrando qué herramientas digitales funcionan vs cuáles tienen restricciones en Venezuela
-- Dimensiones: 800x600px
-- Ubicación: Sección de herramientas que funcionan

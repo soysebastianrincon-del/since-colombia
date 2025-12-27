@@ -550,26 +550,3 @@ Si quieres profundizar en marketing B2B, revisa estos contenidos:
 
 **Última actualización:** Marzo 2025  
 **Autor:** Sebastián Rincón, CEO Since Marketing Digital
-
----
-
-## Imágenes necesarias para este post
-
-**Imagen principal (hero):**
-- `marketing-digital-empresas-b2b-leads.avif`
-- Concepto: Embudo de ventas B2B con fases: Awareness → Consideration → Decision, con iconos de leads entrando y convirtiéndose
-- Dimensiones: 1200x630px
-
-**Imágenes complementarias:**
-
-1. `proceso-calificacion-leads-b2b.avif`
-- Concepto: Diagrama flujo: Lead → MQL → SQL → Oportunidad → Cliente, con criterios de calificación en cada etapa
-- Dimensiones: 800x800px
-
-2. `presupuestos-marketing-b2b-comparativa.avif`
-- Concepto: Tabla visual comparando qué logras con USD $500, $1,500 y $3,000/mes en marketing B2B
-- Dimensiones: 1000x600px
-
-3. `nurturing-secuencia-emails-b2b.avif`
-- Concepto: Timeline visual de secuencia de 6 emails en 30 días con objetivo de cada email
-- Dimensiones: 800x1000px (vertical)
