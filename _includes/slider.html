@@ -12,11 +12,13 @@
       {% for client in page.slider %}
         {% for item in client %}
           <figure>
-            <img 
-              src="{{ item[1] | relative_url }}" 
-              alt="{{ item[0] }}" 
+            <img
+              src="{{ item[1] | relative_url }}"
+              alt="{{ item[0] }}"
               loading="lazy"
-              decoding="async">
+              decoding="async"
+              width="120"
+              height="120">
           </figure>
         {% endfor %}
       {% endfor %}
@@ -25,11 +27,13 @@
       {% for client in page.slider %}
         {% for item in client %}
           <figure>
-            <img 
-              src="{{ item[1] | relative_url }}" 
-              alt="{{ item[0] }}" 
+            <img
+              src="{{ item[1] | relative_url }}"
+              alt="{{ item[0] }}"
               loading="lazy"
-              decoding="async">
+              decoding="async"
+              width="120"
+              height="120">
           </figure>
         {% endfor %}
       {% endfor %}
