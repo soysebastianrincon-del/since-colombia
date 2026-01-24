@@ -19,6 +19,7 @@ markdown: kramdown
 
 plugins:
   - jekyll-paginate
+  - jekyll-redirect-from
 
 paginate: 10
 paginate_path: "/blog/page/:num/"
@@ -61,34 +62,20 @@ defaults:
 blog_categories:
   estrategias-marketing:
     name: "Estrategias de Marketing Digital"
-    description: "Técnicas y tendencias que transforman negocios"
+    description: "Técnicas, tendencias y optimización que transforman negocios"
     color: "#ddb308"
     icon: "📈"
-    
+
   casos-estudio:
     name: "Casos de Éxito"
     description: "Resultados reales de nuestros clientes"
     color: "#2563eb"
     icon: "🎯"
-    
-  herramientas-profesionales:
-    name: "Herramientas y Análisis"
-    description: "Evaluaciones profesionales para empresarios"
-    color: "#059669"
-    icon: "🔧"
-    
-  optimizacion-resultados:
-    name: "Optimización de Resultados"
-    description: "Soluciones avanzadas para empresas serias"
-    color: "#dc2626"
-    icon: "⚡"
 
 # Orden de categorías
 category_order:
   - estrategias-marketing
-  - casos-estudio  
-  - herramientas-profesionales
-  - optimizacion-resultados
+  - casos-estudio
 
 # Excluir archivos
 exclude:

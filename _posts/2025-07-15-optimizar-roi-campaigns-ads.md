@@ -2,7 +2,7 @@
 layout: post
 title: "Cómo optimizar el ROI de tus campañas de Facebook e Google Ads: Framework completo"
 description: "El proceso exacto que usamos para optimizar campañas de publicidad digital. Casos reales con incrementos de 150% en ROI incluidos."
-category: optimizacion-resultados  
+category: estrategias-marketing
 author: "Sebastián Rincón"
 jpg: /img/optimizacion-roi-ads.jpg
 hero: /img/optimizacion-roi-ads.avif
