@@ -247,3 +247,22 @@
     }
   }
 }
+
+@media (max-width: 768px) {
+  .equipo-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 1.5rem;
+  }
+  
+  .equipo-card-content {
+    padding: 1rem;
+    
+    h3 {
+      font-size: 1.1rem;
+    }
+    
+    .equipo-cargo {
+      font-size: 0.85rem;
+    }
+  }
+}
