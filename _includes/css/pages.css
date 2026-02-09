@@ -1,7 +1,7 @@
 /* Variables CSS personalizadas para valores repetitivos */
 :root {
-  --transition-standard: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-  --transition-hover: all 0.3s ease-in-out;
+  --transition-standard: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), border-color 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --transition-hover: transform 0.3s ease-in-out;
   --shadow-hover: 0 8px 24px rgba(0,0,0,0.12);
   --shadow-card-hover: 0 12px 32px rgba(0,0,0,0.15);
   --transform-lift: translateY(-5px);
@@ -637,8 +637,6 @@
     transform: var(--transform-scale);
     box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
     border-color: var(--color-primary);
-    
-    a { transform: translateY(-4px); }
   }
 }
 
