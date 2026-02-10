@@ -102,7 +102,7 @@
   
   {% if jekyll.environment == 'production' %}
 
-  <!-- Google Tag Manager - Deferred for performance -->
+  <!-- Google Tag Manager - Deferred until user interaction or 5s -->
   <script>
   window.dataLayer = window.dataLayer || [];
   function loadGTM() {
@@ -114,11 +114,13 @@
     j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-M8WXMRJW';
     document.head.appendChild(j);
   }
-  if ('requestIdleCallback' in window) {
-    requestIdleCallback(loadGTM, { timeout: 3500 });
-  } else {
-    setTimeout(loadGTM, 2500);
+  var gtmEvents = ['scroll', 'click', 'touchstart', 'mousemove', 'keydown'];
+  function onUserInteraction() {
+    gtmEvents.forEach(function(e) { window.removeEventListener(e, onUserInteraction, {passive: true}); });
+    loadGTM();
   }
+  gtmEvents.forEach(function(e) { window.addEventListener(e, onUserInteraction, {passive: true}); });
+  setTimeout(loadGTM, 5000);
   </script>
   <!-- End Google Tag Manager -->
   {% endif %}

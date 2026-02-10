@@ -6,6 +6,14 @@
   min-height: 85dvh;
 }
 
+.hero picture,
+.hero-services picture,
+.hero-space picture {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
 .hero-background {
   position: absolute;
   inset: 0;
@@ -13,7 +21,6 @@
   height: 100%;
   object-fit: cover;
   object-position: center bottom;
-  z-index: -1;
 }
 
 .hero-services {
