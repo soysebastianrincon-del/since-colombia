@@ -76,6 +76,8 @@ blog_categories:
 category_order:
   - estrategias-marketing
   - casos-estudio
+  - herramientas-profesionales
+  - optimizacion-resultados
 
 # Excluir archivos
 exclude:
