@@ -206,6 +206,11 @@
     
     &.slide-from-left { transform: translateX(-50px); }
     &.slide-from-right { transform: translateX(50px); }
+    
+    &.is-hidden {
+      opacity: 0;
+    }
+    
     &.is-visible {
       opacity: 1;
       transform: translateX(0);
