@@ -28,3 +28,21 @@
 
 - title: Contacto
   url: /contacto/
+
+- title: Ciudades
+  url: #
+  submenu:
+    - title: Bogotá
+      url: /publicidad-digital-bogota/
+    - title: Medellín
+      url: /publicidad-digital-medellin/
+    - title: Cali
+      url: /publicidad-digital-cali/
+    - title: Bucaramanga
+      url: /publicidad-digital-bucaramanga/
+    - title: Manizales
+      url: /publicidad-digital-manizales/
+    - title: Tunja
+      url: /publicidad-digital-tunja/
+    - title: Zipaquirá
+      url: /publicidad-digital-zipaquira/
