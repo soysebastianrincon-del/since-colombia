@@ -9,8 +9,8 @@ description: Análisis de competencia en SERPs para una keyword específica. Se 
 Analizar qué está rankeando en top 10 de Google para una keyword específica y encontrar gaps de oportunidad para superarlos.
 
 ## Input requerido
-- **Keyword específica** a analizar (ej: "rinoplastia Cali", "abogado laboral Bogotá")
-- **Ubicación geográfica** si es búsqueda local (ej: "co" para Colombia, "us" para USA)
+- **Keyword específica** a analizar (ej: "agencia marketing digital Bogotá", "publicidad digital Medellín", "manejo redes sociales Colombia")
+- **Ubicación geográfica** si es búsqueda local (ej: "co" para Colombia, "ec" para Ecuador, "ve" para Venezuela)
 - *(Opcional)* Número de resultados a analizar (default: top 5, máximo: top 10)
 
 ## Proceso de análisis
@@ -260,12 +260,12 @@ Imágenes: 12-15 (más que promedio)
 
 **Oportunidad de diferenciación:**
 ```
-Propuesta: "[Keyword] [Ciudad]: [Beneficio Específico] + Precios 2026"
+Propuesta: "[Keyword] [Ciudad]: [Beneficio Específico] + [Año]"
 
-Ejemplo: "Rinoplastia Cali: Cirujanos Certificados + Precios 2026"
-vs genérico: "Rinoplastia en Cali: Guía Completa 2026"
+Ejemplo: "Marketing Digital Bogotá: Resultados Medibles + Casos 2026"
+vs genérico: "Agencia de Marketing Digital en Bogotá: Guía Completa 2026"
 
-Diferenciador: Menciona "Cirujanos Certificados" (credibilidad) + mantiene precios
+Diferenciador: Menciona "Resultados Medibles" (credibilidad) + casos reales
 ```
 
 ---
@@ -288,11 +288,11 @@ Diferenciador: Menciona "Cirujanos Certificados" (credibilidad) + mantiene preci
 ```
 Propuesta: "[Beneficio] + [Datos concretos] + [CTA claro]"
 
-Ejemplo: "Rinoplastia en Cali desde $8M. Compara cirujanos certificados, 
-ve resultados reales y cotiza gratis. →"
+Ejemplo: "Marketing digital en Bogotá con resultados medibles. Campañas Ads,
+SEO y redes sociales que generan clientes reales. Cotiza ahora →"
 
-vs genérico: "Descubre todo sobre rinoplastia en Cali. Precios, 
-procedimientos y más información aquí."
+vs genérico: "Descubre todo sobre marketing digital en Bogotá. Servicios,
+información y más aquí."
 ```
 
 ---
@@ -301,17 +301,17 @@ procedimientos y más información aquí."
 
 Basado en este análisis, la acción recomendada es:
 
-**Opción A - Crear contenido superior:**
+**Opción A - Crear contenido superior (post de blog):**
 ```
-/new-post "[keyword principal]"
+/copywriter "[keyword principal]"
 ```
-Con estos elementos diferenciadores ya identificados.
+Con estos elementos diferenciadores ya identificados. Archivo se crea en `_posts/`.
 
-**Opción B - Crear brief detallado primero:**
+**Opción B - Crear landing page de ciudad:**
 ```
-"Crea un content brief para '[keyword]' basado en este análisis 
-de competencia, incluyendo los gaps de oportunidad identificados"
+"Crea landing page para publicidad digital en [ciudad]"
 ```
+Seguir estructura de `publicidad-digital-tunja.html` o `publicidad-digital-zipaquira.html`.
 
 **Opción C - Profundizar en un competidor específico:**
 ```

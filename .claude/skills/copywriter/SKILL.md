@@ -30,13 +30,13 @@ Crear contenido NUEVO optimizado para SEO y persuasión. Esta skill genera conte
 
 - Keyword principal objetivo
 - Tipo de contenido (blog post / página servicio / landing page)
-- Cliente específico (leer `.claude/CLAUDE.md` del proyecto para contexto)
+- Contexto del proyecto (leer `.claude/CLAUDE.md` → Since Marketing, agencia de marketing digital en Latinoamérica)
 
 **Altamente recomendado:**
 
 - Keywords secundarias (de keyword-research)
 - Análisis de competencia (de competitor-analysis)
-- Tono/voz del cliente (referencia `.claude/assets/ejemplos/tono-voz.md`)
+- Tono/voz de Since Marketing: directo, conversacional, orientado a resultados, con datos concretos
 
 **Opcional:**
 
@@ -49,14 +49,20 @@ Crear contenido NUEVO optimizado para SEO y persuasión. Esta skill genera conte
 **SIEMPRE revisar antes de escribir:**
 
 ```
-.claude/assets/ejemplos/
-├── post-ejemplo-1.md       ← Estilo de posts del cliente
-├── post-ejemplo-2.md       ← Más ejemplos de redacción
-├── servicio-ejemplo.md     ← Estilo de páginas de servicio
-└── tono-voz.md             ← Guía de tono y voz del cliente
+.claude/CLAUDE.md              ← Contexto completo del proyecto Since Marketing
+.claude/assets/ejemplos/       ← Ejemplos de posts y páginas
+.claude/docs/
+├── frontmatter-variables.md   ← Referencia de variables front matter
+├── plan-enlazado-interno.md   ← Estrategia de enlaces internos
+└── guia-tablas-blog.md        ← Guía de tablas en blog
+
+Referencia directa del sitio:
+_servicios/                    ← Páginas de servicios existentes (layout: servicios)
+_posts/                        ← Posts de blog existentes (layout: post)
+publicidad-digital-*.html      ← Landing pages por ciudad (layout: general)
 ```
 
-**Propósito:** Replicar el estilo, tono y estructura que el cliente ya usa exitosamente.
+**Propósito:** Replicar el estilo, tono y estructura de Since Marketing. El tono es directo, conversacional, con datos concretos y enfocado en resultados. NUNCA ofrecer descuentos ni sonar corporativo.
 
 ## Proceso de creación
 
@@ -192,69 +198,57 @@ image: /assets/images/[keyword-slug]-featured.webp
 
 ```markdown
 ---
-layout: page
-title: "[Servicio] en [Ciudad] | [Nombre Cliente]"
-description: "[Servicio] profesional en [Ciudad]. [Beneficio principal]. Solicita cotización gratis →"
-permalink: /servicios/[servicio-slug]/
-image: /img/[servicio-slug]-hero.webp
+layout: servicios
+title: "Posicionamiento SEO en Bogotá | Agencia Since"
+description: "Posicionamiento web SEO que genera resultados. Auditoría técnica de 200+ puntos, estrategia de contenidos y autoridad ética. Cotiza ahora →"
+h1: "Posicionamiento web SEO que genera resultados"
+hero: /img/posicionamiento-web-seo.avif
+jpg: /img/posicionamiento-web-seo-1440.jpg
+excerpt: "Más visibilidad, más tráfico cualificado, más ventas"
+sitemap: {changefreq: monthly, priority: 0.9}
 ---
 
-# [H1: Servicio + Beneficio Único]
+# [H1: Servicio + Beneficio Diferencial]
 
 [INTRO: 100-150 palabras]
-- Qué es el servicio (50 palabras)
-- Por qué elegir este profesional/empresa (beneficio diferencial)
-- Keyword principal presente
+- Qué resuelve el servicio (50 palabras)
+- Dato concreto que valide la propuesta
+- Keyword principal en primeras 100 palabras
 
-## [H2: ¿Qué incluye nuestro servicio de [Keyword]?]
+## [H2: ¿Qué incluye nuestro servicio?]
 
-[Lista de características o paquetes]
-- Bullet points concretos
-- Evitar vaguedades ("servicio de calidad" NO, "atención en 24hrs" SÍ)
+[Lista de entregables concretos]
+- Bullet points específicos
+- Evitar vaguedades ("servicio de calidad" NO, "auditoría técnica de 200+ puntos" SÍ)
 
-## [H2: Beneficios de contratar [Servicio] profesional]
+## [H2: Resultados que puedes esperar]
 
-[3-5 beneficios con H3]
+[3-5 beneficios con datos concretos]
 
-### [H3: Beneficio #1]
-[100 palabras explicando beneficio]
+### [H3: Beneficio #1 con dato]
+[100 palabras con caso de éxito o métrica]
 
-### [H3: Beneficio #2]
-[100 palabras explicando beneficio]
+### [H3: Beneficio #2 con dato]
+[100 palabras con caso de éxito o métrica]
 
-## [H2: Proceso / ¿Cómo funciona?]
+## [H2: Proceso de trabajo]
 
 [Paso a paso numerado]
 
-1. **Paso 1**: [Descripción]
-2. **Paso 2**: [Descripción]
-3. **Paso 3**: [Descripción]
-
-## [H2: Precios de [Servicio] en [Ciudad]]
-
-[Tabla de precios o rangos]
-- Transparencia genera confianza
-- Si no puede mostrar precios, explicar por qué ("depende de X factores")
+1. **Diagnóstico**: [Descripción con entregable]
+2. **Estrategia**: [Descripción con entregable]
+3. **Ejecución**: [Descripción con entregable]
+4. **Medición**: [Descripción con entregable]
 
 ## [H2: Preguntas Frecuentes]
 
-[5-8 FAQs]
+[5-8 FAQs relevantes al servicio]
 
-## [H2: Solicita tu cotización gratis]
+## [H2: CTA Final]
 
-[CTA FUERTE]
-- Formulario embebido
-- Teléfono/WhatsApp visible
-- Horario de atención
-
----
-
-**Agregar schema LocalBusiness o Service:**
-
-```liquid
-{% raw %}
-{% include schema-local-business.html %}
-{% endraw %}
+[Formulario embebido con {% include formulario.html %}]
+- WhatsApp visible
+- Sin presión pero con urgencia sutil
 ````
 
 ````
@@ -397,91 +391,85 @@ image: /img/[servicio-slug]-hero.webp
 **Input:**
 
 ```
-Keyword: "recuperación de rinoplastia"
-Cliente: Cirujano plástico en Cali
+Keyword: "estrategias marketing digital colombia"
+Proyecto: Since Marketing
 Intent: Informacional
-Competencia: Promedio 1,800 palabras
+Competencia: Promedio 2,000 palabras
 ```
 
 **Estructura generada:**
 
 ```markdown
 ---
-title: "Recuperación de Rinoplastia: Cronograma Completo 2026"
-description: "Recuperación de rinoplastia día a día. Descubre cuánto dura, cuidados esenciales y qué esperar en cada etapa. Guía completa →"
+layout: post
+title: "Estrategias de Marketing Digital en Colombia: Guía 2026"
+description: "Las 7 estrategias de marketing digital que realmente funcionan en Colombia. Datos reales, casos de éxito y pasos accionables →"
+h1: "Estrategias de Marketing Digital en Colombia que Generan Resultados"
+category: estrategias-marketing
+author: "Sebastián Rincón"
+date: 2026-02-17 09:00:00 -0500
+hero: /img/estrategias-marketing-digital-colombia.avif
+jpg: /img/estrategias-marketing-digital-colombia.jpg
+alt: "Estrategias de marketing digital en Colombia"
+tags: [marketing-digital-colombia, estrategias-marketing, agencia-marketing]
+sitemap: {changefreq: monthly, priority: 0.8}
+related_services: [campanas-ads-y-embudos-de-venta, posicionamiento-web-seo]
 ---
 
-# Recuperación de Rinoplastia: Qué Esperar en Cada Etapa
+# Estrategias de Marketing Digital en Colombia que Generan Resultados
 
-La recuperación de rinoplastia es el periodo más importante después de tu cirugía. Los primeros 7 días determinarán el 70% del resultado final, y seguir las indicaciones al pie de la letra puede reducir la inflamación hasta en 40%.
+El 70% de las búsquedas locales en Colombia terminan en una visita o contacto en las primeras 24 horas. Sin embargo, menos del 3% de las empresas colombianas invierten en una estrategia digital real.
 
-En esta guía encontrarás el cronograma exacto de recuperación, cuidados esenciales para cada etapa, y señales de alerta que debes conocer.
+En esta guía encontrarás las estrategias que realmente funcionan en el mercado colombiano, con datos concretos y casos de éxito.
 
-## Cronograma de Recuperación: Semana a Semana
+## Campañas de Ads Segmentadas por Ciudad
 
-[Contenido detallado...]
+[Contenido detallado con datos de Bogotá, Medellín, Cali...]
 
-## Cuidados Esenciales en los Primeros 7 Días
+## SEO Local: Domina las Búsquedas en tu Ciudad
 
-[Contenido detallado...]
+[Contenido con estrategias locales...]
 
-## Preguntas Frecuentes sobre Recuperación
+## Preguntas Frecuentes
 
-### ¿Cuánto dura la inflamación después de una rinoplastia?
+### ¿Cuánto cuesta una estrategia de marketing digital en Colombia?
 
-[Respuesta concisa...]
+[Respuesta con rangos reales...]
 
 [8 FAQs más]
 
 ## Tu Siguiente Paso
 
-Si estás considerando una rinoplastia en Cali, agenda una valoración con cirujanos certificados. [Enlace a página de servicios]
+Si necesitas una estrategia digital que genere resultados medibles, [agenda una consultoría](/contacto). Analizamos tu caso sin compromiso.
 ```
 
 ---
 
-### Ejemplo 2: Página de servicio
+### Ejemplo 2: Landing page de ciudad
 
 **Input:**
 
 ```
-Servicio: "Abogado laboral en Bogotá"
-Cliente: Firma de abogados
-Intent: Transaccional
+Ciudad: Cali
+Tipo: Landing page local
+Intent: Comercial/Transaccional
 ```
 
 **Estructura generada:**
 
-```markdown
+```html
 ---
-title: "Abogado Laboral Bogotá: Defensa Profesional | [Firma]"
-description: "Abogado laboral en Bogotá con 15 años de experiencia. Despidos injustificados, liquidaciones y más. Primera consulta sin costo →"
+layout: general
+title: "Publicidad Digital en Cali | Agencia Since Marketing"
+description: "Estrategias digitales para la capital de la salsa. Con solo 3 agencias especializadas para 3 millones de personas, tu oportunidad es ahora."
+hero: /img/publicidad-digital-cali.avif
+h1: "Publicidad Digital en Cali con la energía de la capital mundial de la salsa"
+excerpt: "Una ciudad de 3 millones con solo 3 agencias digitales especializadas"
+canonical: /publicidad-digital-cali
 ---
 
-# Abogado Laboral en Bogotá: Protege tus Derechos
-
-¿Te despidieron sin justa causa? ¿Tu liquidación no te parece correcta? En [Firma], defendemos a trabajadores en Bogotá desde 2009, con un 94% de casos ganados en conciliaciones.
-
-## ¿Qué Incluye Nuestra Asesoría Laboral?
-
-- Análisis completo de tu caso en 24 horas
-- Cálculo exacto de tu liquidación
-- Representación en conciliaciones y demandas
-- Sin honorarios hasta ganar tu caso\*
-
-## Casos que Manejamos
-
-[Lista de casos específicos con resultados...]
-
-## Proceso de Trabajo
-
-1. **Consulta inicial gratuita**: Revisamos tu caso [...]
-2. **Estrategia legal**: Diseñamos plan de acción [...]
-3. **Ejecución**: Representamos tus intereses [...]
-
-## Agenda tu Consulta Gratuita
-
-[Formulario + WhatsApp + Teléfono]
+[Secciones: razones, highlight card, servicios, resultados, diferenciadores, sectores, CTA con formulario]
+[Seguir estructura de publicidad-digital-tunja.html o publicidad-digital-zipaquira.html]
 ```
 
 ---
@@ -520,7 +508,7 @@ description: "Abogado laboral en Bogotá con 15 años de experiencia. Despidos i
 ✅ **Correcto:** "La rinoplastia en Cali tiene un costo promedio de $8M-$15M. Esta guía te mostrará..."
 
 ❌ **"¡Aprovecha nuestra promoción del 50%!"**
-✅ **Correcto:** "Agenda tu valoración profesional. Disponibilidad limitada este mes."
+✅ **Correcto:** "Agenda tu consultoría. Disponibilidad limitada este mes."
 
-❌ **Contenido genérico que aplica a cualquier cliente**
-✅ **Correcto:** "Dr. [Nombre] ha realizado más de 300 rinoplastias en Cali, con certificación XYZ" (específico del cliente)
+❌ **Contenido genérico que aplica a cualquier agencia**
+✅ **Correcto:** "Since Marketing ha posicionado más de 50 empresas en Colombia con estrategias de SEO y campañas Ads con ROAS medible" (específico de Since)

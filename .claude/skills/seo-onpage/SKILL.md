@@ -24,13 +24,15 @@ Optimizar contenido YA PUBLICADO para mejor posicionamiento en buscadores. Esta 
 ## Input requerido
 
 **Obligatorio:**
-- URL o ruta del archivo a optimizar (ej: `_posts/2024-01-15-titulo.md`)
+- URL o ruta del archivo a optimizar (ej: `_posts/2026-01-27-seo-para-agencias-marketing-colombia.md` o `publicidad-digital-cali.html`)
 - Keyword objetivo principal
 
 **Opcional pero recomendado:**
 - Datos de Google Search Console si están disponibles (clicks, impresiones, CTR, posición)
 - Keywords secundarias relacionadas
 - URLs de competencia en top 3 de Google para esa keyword
+
+**Contexto del proyecto:** Since Marketing es una agencia de marketing digital para Latinoamérica. Ver `.claude/CLAUDE.md` para servicios, URLs y estructura completa.
 
 ## Proceso de optimización
 
@@ -180,12 +182,12 @@ Tráfico bonus que podemos capitalizar:
 
 **Actual:**
 ```yaml
-title: "Rinoplastia en Cali: Todo lo que Necesitas Saber Sobre la Cirugía Estética"
+title: "Agencia de Marketing Digital en Colombia: Todo lo que Necesitas Saber para tu Empresa"
 ```
 
 **Sugerido:**
 ```yaml
-title: "Rinoplastia Cali: Precios y Cirujanos 2026"
+title: "Agencia Marketing Digital Colombia | Since Marketing"
 ```
 
 **Impacto esperado:** +2-3% CTR en SERPs (más visible y directo)
@@ -197,12 +199,12 @@ title: "Rinoplastia Cali: Precios y Cirujanos 2026"
 
 **Actual:**
 ```markdown
-# Todo sobre la cirugía nasal
+# Servicios de publicidad para empresas
 ```
 
 **Sugerido:**
 ```markdown
-# Rinoplastia en Cali: Guía Completa 2026
+# Agencia de Marketing Digital en Colombia con Resultados Medibles
 ```
 
 **Impacto esperado:** Mejora relevancia para algoritmo, puede subir 3-5 posiciones
@@ -214,15 +216,15 @@ title: "Rinoplastia Cali: Precios y Cirujanos 2026"
 
 **Actual:**
 ```yaml
-description: "Información sobre rinoplastia en Cali"
+description: "Servicios de marketing digital en Colombia"
 ```
 
 **Sugerido:**
 ```yaml
-description: "Rinoplastia en Cali desde $8M. Compara cirujanos certificados, revisa resultados reales y cotiza gratis. Guía actualizada 2026 →"
+description: "Agencia de marketing digital en Colombia. Campañas Ads, SEO, redes sociales y web con resultados medibles. Cotiza tu estrategia →"
 ```
 
-**Impacto esperado:** +1-2% CTR por ser más específico y tener precio
+**Impacto esperado:** +1-2% CTR por ser más específico y tener CTA claro
 
 ---
 
@@ -233,12 +235,12 @@ description: "Rinoplastia en Cali desde $8M. Compara cirujanos certificados, rev
 
 **Actual:**
 ```markdown
-La cirugía nasal es un procedimiento estético común que ayuda a...
+Queremos ayudarte a crecer en el mundo digital...
 ```
 
 **Sugerido:**
 ```markdown
-La rinoplastia en Cali se ha convertido en uno de los procedimientos más solicitados, con precios desde $8M y cirujanos certificados. Esta guía te ayudará a...
+El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. Sin embargo, el 91% de las empresas son PyMEs que aún no aprovechan las estrategias digitales correctas...
 ```
 
 **Impacto esperado:** Mejora relevancia inicial de la página
@@ -248,29 +250,31 @@ La rinoplastia en Cali se ha convertido en uno de los procedimientos más solici
 ### 5. Solo 2 enlaces internos (mínimo: 4-6)
 **Problema:** Pierde oportunidad de distribución de autoridad interna
 
-**Acción:** Agregar enlaces naturales a:
+**Acción:** Agregar enlaces naturales a servicios y posts relacionados:
 ```markdown
-- [Precios de cirugía plástica en Cali](/servicios/precios-cirugia-plastica-cali "Incluir un título según la keyword aquí")
-- [Recuperación de rinoplastia: cronograma completo](/blog/recuperacion-rinoplastia "Incluir un título según la keyword aquí")
-- [Antes y después de rinoplastia: galería](/antes-despues/rinoplastia "Incluir un título según la keyword aquí")
-- [Contactar cirujanos certificados](/contacto "Incluir un título según la keyword aquí")
+- [campañas digitales y embudos de venta](/servicios/campanas-ads-y-embudos-de-venta/)
+- [posicionamiento web SEO](/servicios/posicionamiento-web-seo/)
+- [administración de redes sociales](/servicios/administracion-redes-sociales/)
+- [creación de páginas web](/servicios/creacion-paginas-web/)
+- [publicidad digital en Bogotá](/publicidad-digital-bogota/)
 ```
 
+**Referencia:** Ver `.claude/docs/plan-enlazado-interno.md` para la estrategia completa de enlaces internos.
+
 **Dónde insertarlos:**
-- Párrafo 3: Link a precios
-- Sección "Proceso de recuperación": Link a guía de recuperación
-- Antes del CTA final: Link a antes/después
-- CTA final: Link a contacto
+- En contexto natural dentro del contenido
+- Anchor text descriptivo con keywords (no "click aquí")
+- Distribuidos a lo largo del texto, no todos al final
 
 ---
 
 ### 6. Densidad de keyword: 0.8% (objetivo: 1.5-2%)
 **Problema:** Keyword aparece solo 6 veces en 750 palabras
 
-**Acción:** Agregar 3-4 menciones naturales de "rinoplastia en Cali" en:
-- H2 de sección "Precios"
-- Párrafo de conclusión
-- En descripción de proceso
+**Acción:** Agregar 3-4 menciones naturales de "marketing digital Colombia" en:
+- H2 de sección de servicios
+- Párrafo de conclusión/CTA
+- En descripción de resultados
 - En FAQ si existe
 
 **Importante:** NO forzar, debe ser natural
@@ -285,10 +289,10 @@ La rinoplastia en Cali se ha convertido en uno de los procedimientos más solici
 **Acción:**
 ```html
 <!-- Antes -->
-<img src="foto1.jpg" alt="imagen1">
+<img src="foto1.avif" alt="imagen1">
 
 <!-- Después -->
-<img src="foto1.jpg" alt="Resultado de rinoplastia en Cali - antes y después" width="800" height="600">
+<img src="foto1.avif" alt="Resultados de marketing digital para empresas en Colombia" width="800" height="600">
 ```
 
 ---
@@ -303,12 +307,11 @@ La rinoplastia en Cali se ha convertido en uno de los procedimientos más solici
 
 **Sugerido (No utilizar siempre la misma estructura. Es mejor ser disruptivo al redactar, pero siempre utilizando keywords):**
 ```markdown
-## ¿Qué es la rinoplastia y cuándo considerarla?
-## Beneficios de la rinoplastia en Cali
-## Precios de rinoplastia en Cali 2026
-## Proceso de recuperación
-## Preguntas frecuentes
-## Conclusión: Tu próximo paso
+## Por qué necesitas marketing digital en Colombia
+## Estrategias que generan resultados medibles
+## Campañas Ads vs SEO: ¿Qué conviene más?
+## Preguntas frecuentes sobre marketing digital
+## Tu siguiente paso
 ```
 
 ---
@@ -339,19 +342,19 @@ Estos elementos están bien optimizados, no cambiar:
 ```yaml
 ---
 # ANTES
-title: "Todo sobre la cirugía nasal"
-description: "Información sobre rinoplastia en Cali"
-date: 2024-01-15
-image: /assets/img/cirugia-nasal.jpg
+title: "Servicios de publicidad para empresas en Colombia"
+description: "Servicios de marketing digital en Colombia"
+date: 2025-08-03
 
 # DESPUÉS (optimizado)
-title: "Rinoplastia Cali: Precios y Cirujanos 2026"
-description: "Rinoplastia en Cali desde $8M. Compara cirujanos certificados, revisa resultados reales y cotiza gratis. Guía actualizada 2026 →"
-og_title: "Rinoplastia en Cali 👃"
-og_description: "Hora de mejorar tu perfil: Rinoplastia en Cali desde $8M. Cirujanos certificados."
-date: 2026-02-05  # Fecha de actualización
-last_modified_at: 2026-02-05
-image: /assets/img/rinoplastia-cali-precios.webp
+title: "Agencia Marketing Digital Colombia | Since Marketing"
+description: "Agencia de marketing digital en Colombia. Campañas Ads, SEO, redes sociales y web con resultados medibles. Cotiza tu estrategia →"
+h1: "Agencia de Marketing Digital en Colombia con Resultados Medibles"
+date: 2026-02-17
+last_modified_at: 2026-02-17
+hero: /img/marketing-digital-colombia.avif
+jpg: /img/marketing-digital-colombia.jpg
+alt: "Marketing digital para empresas en Colombia"
 ---
 ```
 
@@ -359,14 +362,14 @@ image: /assets/img/rinoplastia-cali-precios.webp
 
 ```markdown
 # ANTES
-# Todo sobre la cirugía nasal
+# Servicios de publicidad para empresas
 
-La cirugía nasal es un procedimiento estético común...
+Queremos ayudarte a crecer en el mundo digital...
 
 # DESPUÉS (optimizado)
-# Rinoplastia en Cali: Precios y recomendaciones 2026
+# Agencia de Marketing Digital en Colombia con Resultados Medibles
 
-La rinoplastia en Cali se ha convertido en uno de los procedimientos más solicitados, con precios desde $8M y cirujanos certificados que realizan más de 200 procedimientos anuales...
+El marketing digital en Colombia ha crecido un 49% en inversión publicitaria. Sin embargo, el 91% de las empresas son PyMEs que aún no aprovechan las estrategias digitales correctas. En Since Marketing convertimos esa brecha en oportunidad para tu negocio...
 ```
 
 ---

@@ -31,24 +31,29 @@ Maquetación profesional y desarrollo front-end en Jekyll usando HTML moderno, C
 _includes/
 └── css/
     ├── critical.css      ← CSS crítico above-the-fold (inline en head)
-    ├── header.css        ← Estilos del header
-    ├── footer.css        ← Estilos del footer
+    ├── universal.css     ← Variables globales, base, tipografía
+    ├── header.css        ← Hero, h1-h6, excerpt
     ├── nav.css           ← Navegación
-    ├── universal.css     ← Estilos globales base
-    ├── blog.css          ← Estilos específicos de blog
-    ├── styles-home.css   ← Estilos específicos del home
-    ├── styles-landing.css     ← Estilos de landing pages
-    ├── styles-services.css    ← Estilos de páginas de servicios
-    └── styles-corporate.css   ← Estilos corporativos/institucionales
+    ├── footer.css        ← Footer, links, social icons
+    ├── buttons.css       ← Variantes de botones
+    ├── pages.css         ← Blog, servicios, utilidades de layout
+    ├── slider.css        ← Carousel/slider
+    ├── testimonios.css   ← Tarjetas de testimonios
+    └── queries.css       ← Media queries, responsive
 
-assets/
-└── css/
-    ├── styles-blog.css        ← Importa blog.css + dependencias
-    ├── styles-home.css        ← Importa home.css + dependencias
-    ├── styles-landing.css     ← Importa landing.css + dependencias
-    ├── styles-services.css    ← Importa services.css + dependencias
-    └── styles-corporate.css   ← Importa corporate.css + dependencias
+css/                       ← Archivos CSS compilados en raíz
+├── styles.css             ← CSS principal
+├── styles-home.css        ← Específico del home (preloaded, lazy)
+└── styles-pages.css       ← Páginas no-home (lazy)
 ```
+
+**Colores de marca (variables en universal.css):**
+- Primario: #16262e (azul oscuro)
+- Secundario: #111313 (negro)
+- Acción: #b3953b / #ddb308 (dorado)
+- Grises: #797b84, #c1c4ce
+- Blanco: #fbfbfb
+- Border radius: 24px
 
 **Propósito de la arquitectura:**
 - **Separación por componente:** Cada CSS es un módulo (header, footer, nav, etc.)
@@ -58,50 +63,31 @@ assets/
 
 ---
 
-### Ejemplo de assets/css/styles-blog.css:
+### Carga de CSS en Since Marketing:
 
-**IMPORTANTE: NO usar @import (falla en Jekyll). Usar {% render %} con front matter.**
-
-```css
----
----
-{% render "css/universal.css" %}
-{% render "css/header.css" %}
-{% render "css/nav.css" %}
-{% render "css/footer.css" %}
-{% render "css/blog.css" %}
-```
-
-**Explicación:**
-- Las `---` al inicio activan el procesamiento de Liquid
-- `{% render "path/archivo" %}` inserta el contenido del archivo (sin necesidad de .css)
-- Jekyll procesa todo y genera un solo archivo CSS compilado
-- **NUNCA usar `@import`** de CSS nativo (no funciona correctamente)
-- **`{% include %}` está DEPRECATED**, usar `{% render %}` siempre
-
-### Carga condicional en _includes/head.html:
+**El CSS se carga a través de `_includes/styles.html`** que es incluido en los layouts.
 
 ```html
-<!-- CSS crítico inline -->
-<style>
-  {% render "css/critical.css" %}
-</style>
+<!-- CSS principal siempre cargado -->
+<link rel="stylesheet" href="{{ '/css/styles.css' | relative_url }}">
 
-<!-- CSS específico según layout -->
-{% if page.layout == "post" or page.layout == "blog" %}
-  <link rel="stylesheet" href="{{ '/assets/css/styles-blog.css' | relative_url }}">
-{% elsif page.layout == "home" %}
-  <link rel="stylesheet" href="{{ '/assets/css/styles-home.css' | relative_url }}">
-{% elsif page.layout == "landing" %}
-  <link rel="stylesheet" href="{{ '/assets/css/styles-landing.css' | relative_url }}">
-{% elsif page.layout == "service" %}
-  <link rel="stylesheet" href="{{ '/assets/css/styles-services.css' | relative_url }}">
-{% else %}
-  <link rel="stylesheet" href="{{ '/assets/css/styles-corporate.css' | relative_url }}">
+<!-- CSS del home (solo en homepage, con preload + lazy load) -->
+{% if page.url == "/" %}
+  <link rel="preload" href="{{ '/css/styles-home.css' | relative_url }}" as="style" onload="this.onload=null;this.rel='stylesheet'">
 {% endif %}
+
+<!-- CSS de páginas (no-home, lazy loaded) -->
+{% unless page.url == "/" %}
+  <link rel="stylesheet" href="{{ '/css/styles-pages.css' | relative_url }}">
+{% endunless %}
 ```
 
-**REGLA DE ORO:** Nunca cargar todo el CSS en todas las páginas. Solo lo necesario.
+**Estructura de compilación CSS:**
+- `css/styles.css` → Incluye módulos base: critical, universal, header, nav, footer, buttons
+- `css/styles-home.css` → Incluye módulos específicos del home
+- `css/styles-pages.css` → Incluye módulos de páginas: pages, slider, testimonios, queries
+
+**REGLA DE ORO:** El CSS se divide entre home y no-home para optimizar carga.
 
 ---
 
@@ -693,13 +679,28 @@ document.addEventListener('DOMContentLoaded', () => {
 **SIEMPRE consultar antes de maquetar:**
 
 ```
-.claude/assets/plantillas/
-├── post.html         ← Layout actual de posts del cliente
-├── page.html         ← Layout actual de páginas del cliente
-└── head.html         ← Include del head con CSS condicional
+Layouts existentes en _layouts/:
+├── default.html      ← Layout maestro (head, nav, header, content, footer, scripts)
+├── post.html         ← Blog posts (breadcrumbs, article, sidebar, related posts)
+├── servicios.html    ← Páginas de servicios (breadcrumbs, content, servicios relacionados)
+├── general.html      ← Landing pages de ciudades (minimal, solo content)
+├── legal.html        ← Páginas legales
+├── categoria.html    ← Páginas de categoría del blog
+├── compress.html     ← Compresión HTML
+└── redirections.html ← Redirecciones de URLs
+
+Componentes reutilizables en _includes/:
+├── head.html, nav.html, header.html, footer.html  ← Estructura
+├── formulario.html                                  ← Formulario de contacto
+├── button.html, button-secondary.html               ← Botones CTA
+├── blog-post-card.html, blog-related-posts.html     ← Cards de blog
+├── slider.html, testimonios.html                    ← UI components
+├── schema.html                                      ← Structured data
+└── cookie-banner.html                               ← GDPR consent
 ```
 
-**Propósito:** Mantener consistencia con el diseño existente del cliente.
+**Propósito:** Mantener consistencia con el diseño existente de Since Marketing.
+**Referencia:** Ver `.claude/docs/frontmatter-variables.md` para todas las variables disponibles.
 
 ---
 
@@ -728,45 +729,47 @@ document.addEventListener('DOMContentLoaded', () => {
 3. **CSS en módulo apropiado**
 4. **JS solo si es necesario**
 
-**Ejemplo: Crear página de servicio**
+**Ejemplo: Crear landing page de ciudad (layout: general)**
 
 ```html
 ---
-layout: page
-title: "Rinoplastia en Cali"
-description: "Cirugía de rinoplastia profesional en Cali"
-permalink: /servicios/rinoplastia-cali/
+layout: general
+title: "Publicidad Digital en [Ciudad] | Agencia Since Marketing"
+description: "Meta description con propuesta de valor local (150-155 chars)"
+hero: /img/publicidad-digital-[ciudad].avif
+h1: "Publicidad Digital en [Ciudad] que [beneficio único]"
+excerpt: "Hook persuasivo con dato concreto"
+canonical: /publicidad-digital-[ciudad]
 ---
 
-<article class="service">
-  <header class="service__header">
-    <h1>{{ page.title }}</h1>
-    {% if page.subtitle %}
-      <p class="service__subtitle">{{ page.subtitle }}</p>
-    {% endif %}
-  </header>
-  
-  <section class="service__intro">
-    {{ content }}
-  </section>
-  
-  <section class="service__features">
-    <h2>¿Qué incluye el servicio?</h2>
-    <div class="features-grid">
-      {% for feature in page.features %}
-        <div class="feature-card">
-          <h3>{{ feature.title }}</h3>
-          <p>{{ feature.description }}</p>
-        </div>
-      {% endfor %}
+<section class="scroll-animations">
+  <div class="wrapper two_columns">
+    <article class="flow">
+      <header class="highlighted-title animate-element slide-from-left">
+        <h2>Por esto somos la mejor opción para tu publicidad digital en [Ciudad]</h2>
+      </header>
+      <!-- Secciones numeradas con datos específicos de la ciudad -->
+    </article>
+    <div class="image-container">
+      <img src="{{ 'img/publicidad-digital-[ciudad].avif' | relative_url }}" width="600" height="400" alt="Publicidad digital en [Ciudad]" loading="lazy" class="animate-element slide-from-right">
     </div>
-  </section>
-  
-  <section class="service__cta">
-    {% render "components/cta-contacto.html" %}
-  </section>
-</article>
+  </div>
+</section>
+
+<!-- Seguir estructura de publicidad-digital-tunja.html:
+     highlight-card → services → resultados → diferenciadores → sectores → CTA con formulario -->
+
+<section class="wrapper">
+  <div class="two_columns">
+    <div class="highlighted-title">
+      <h2>CTA Final</h2>
+    </div>
+    {% include formulario.html %}
+  </div>
+</section>
 ```
+
+**Nota:** Las páginas de ciudades usan `{% include formulario.html %}` (no render) porque el proyecto aún usa include en estos archivos.
 
 ---
 
@@ -865,37 +868,30 @@ permalink: /servicios/rinoplastia-cali/
 
 ### 1. Imágenes
 
-```html
-<!-- Lazy loading nativo -->
-<img src="imagen.avif" 
-     alt="Descripción" 
-     width="800" 
-     height="600"
-     loading="lazy">
-
-<!-- Responsive con picture -->
-<picture>
-  <source srcset="imagen-large.avif" media="(min-width: 1024px)" type="image/avif">
-  <source srcset="imagen-medium.avif" media="(min-width: 768px)" type="image/avif">
-  <source srcset="imagen-small.avif" type="image/avif">
-  <img src="imagen-medium.jpg" alt="Descripción" width="800" height="600" loading="lazy">
-</picture>
-```
-
-### 2. CSS crítico inline
+**El proyecto usa formato AVIF con sufijos de tamaño responsive:**
 
 ```html
-<!-- En head.html -->
-<style>
-  {% render "css/critical.css" %}
-</style>
+<!-- Imagen estándar con Liquid relative_url -->
+<img src="{{ 'img/nombre-imagen.avif' | relative_url }}"
+     width="600" height="400"
+     alt="Descripción con keyword"
+     loading="lazy"
+     class="animate-element slide-from-right">
+
+<!-- El proyecto tiene imágenes en múltiples tamaños: -->
+<!-- nombre.avif, nombre-440.avif, nombre-768.avif, nombre-1024.avif, nombre-1440.avif, nombre-1920.avif -->
+<!-- Usar el tamaño apropiado según el contexto -->
+
+<!-- Fallback JPG para OG images (front matter) -->
+<!-- hero: /img/nombre.avif -->
+<!-- jpg: /img/nombre-1440.jpg -->
 ```
 
-**critical.css debe contener SOLO:**
-- Reset básico
-- Estilos above-the-fold
-- Tipografía base
-- Layout principal
+### 2. CSS crítico
+
+**El proyecto carga CSS principal en `css/styles.css` y divide entre home y no-home.**
+
+El CSS crítico está integrado en `styles.css` a través de los módulos `_includes/css/critical.css` y `_includes/css/universal.css`.
 
 ### 3. Defer/Async scripts
 
@@ -944,7 +940,7 @@ permalink: /servicios/rinoplastia-cali/
 - Media queries cuando Grid/Flex con propiedades modernas funcionan
 
 ### ⚠️ Advertencias:
-- **GitHub Pages solo soporta plugins whitelist:** No instalar plugins custom
+- **Plugins del proyecto:** jekyll-paginate y jekyll-redirect-from. No instalar plugins adicionales sin verificar compatibilidad
 - **CSS anidado:** Verificar compatibilidad de navegador si usas anidación nativa
 - **:has() selector:** Safari 15.4+, Chrome 105+ (considerar fallback)
 

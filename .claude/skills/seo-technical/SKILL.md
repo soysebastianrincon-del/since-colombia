@@ -27,144 +27,89 @@ Setup técnico del sitio y auditorías de infraestructura SEO. Garantizar que el
 
 ### 1. Configuración _config.yml (Jekyll)
 
+**Configuración actual de Since Marketing (`_config.yml`):**
+
 ```yaml
-# === CONFIGURACIÓN BÁSICA OBLIGATORIA ===
+# URLs
+url: "https://agenciasincemarketing.com"
+baseurl: ""
 
-# URLs (CRÍTICO - sin esto no funcionan canonicals ni sitemaps)
-url: "https://sitiodelcliente.com"  # URL completa CON protocolo
-baseurl: ""  # Vacío si es dominio principal, "/subdir" si es subdirectorio
+# Identidad
+title: Since Marketing
+description: "Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Latinoamérica."
+lang: "es"
+email: contacto@agenciasincemarketing.com
+telefono: 3160520942
+logo: /img/since-logo.avif
 
-# Permalinks (URLs limpias sin .html)
-permalink: /:categories/:title/  # Ejemplo: /blog/titulo-del-post/
-# Alternativas:
-# permalink: /:year/:month/:day/:title/  # Para blogs con fecha
-# permalink: pretty  # Similar a /:categories/:year/:month/:day/:title/
+# Social Media
+social:
+  instagram: https://www.instagram.com/sinceagenciamarketingdigital
+  facebook: https://www.facebook.com/SinceAgenciaDigital
+  linkedin: https://www.linkedin.com/company/since-agencia-marketing-digital
+  tiktok: https://www.tiktok.com/@sincemarketingdigital
 
-# === SEO ESENCIAL ===
-
-title: "Marca del Cliente - Descripción Breve del Negocio"
-description: "Meta description del sitio general (máx 155 caracteres)"
-author: "Nombre del Profesional o Empresa"
-logo: "/assets/images/logo.png"  # Path al logo para schema Organization
-
-# === SOCIAL MEDIA ===
-
-twitter:
-  username: handle_sin_arroba  # sin @
-  card: summary_large_image  # Mostrar imagen grande en tweets
-
-facebook:
-  app_id: 123456789  # Si tiene Facebook App ID
-  publisher: https://www.facebook.com/paginadelcliente  # URL página de Facebook
-
-# === PLUGINS (Jekyll en GitHub Pages) ===
-
+# Plugins
 plugins:
-  - jekyll-sitemap  # Genera sitemap.xml automático
-  - jekyll-seo-tag  # Meta tags automáticos (opcional si usas includes/seo.html manual)
-  - jekyll-feed  # RSS feed (opcional)
+  - jekyll-paginate
+  - jekyll-redirect-from
 
-# Nota: GitHub Pages solo soporta plugins whitelist
-# Ver: https://pages.github.com/versions/
+# Permalinks
+permalink: :slug/
 
-# === DEFAULTS (Front Matter automático) ===
+# Colecciones
+collections:
+  servicios:
+    output: true
+    permalink: /servicios/:path/
+  posts:
+    output: true
+    permalink: /blog/:slug/
 
+# Defaults
 defaults:
-  # Posts
   - scope:
       path: ""
       type: "posts"
     values:
       layout: "post"
-      author: "Nombre Default"
-      comments: false
-      
-  # Páginas
-  - scope:
-      path: ""
-      type: "pages"
-    values:
-      layout: "page"
+      author: "Since Marketing"
+      comments: true
 
-# === CONFIGURACIÓN DE BUILD ===
-
-exclude:
-  - Gemfile
-  - Gemfile.lock
-  - node_modules/
-  - vendor/
-  - .sass-cache/
-  - .jekyll-cache/
-  - README.md
-
-# Timezone (importante para fechas de posts)
-timezone: America/Bogota  # Ajustar según ubicación del cliente
+# Paginación
+paginate: 10
+paginate_path: "/blog/page/:num/"
 ```
 
 **Validación obligatoria:**
 - [ ] `url` tiene protocolo https:// y NO termina en /
-- [ ] `baseurl` está vacío o sin / al final
-- [ ] `permalink` no tiene .html al final
+- [ ] `baseurl` está vacío
+- [ ] `permalink` genera URLs limpias (`:slug/`)
 - [ ] `title` y `description` están completos
-- [ ] `logo` existe en la ruta especificada
+- [ ] `logo` existe en `/img/since-logo.avif`
+- [ ] Colecciones `servicios` y `posts` con permalinks correctos
 
 ---
 
 ### 2. Meta Tags (en _includes/head.html o _includes/seo.html)
 
-**Estructura recomendada para _includes/seo.html:**
+**El proyecto ya tiene `_includes/head.html` completo con:**
 
-```html
-<!-- SEO Meta Tags -->
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+- Meta tags dinámicos (charset, viewport, robots, geo.region=CO)
+- Title dinámico con fallback a `site.title`
+- Meta description con fallback (page.description → page.excerpt → site.description)
+- Canonical URL
+- Open Graph completo (og:type, og:title, og:description, og:image con fallback: jpg → hero → image → site.logo)
+- Twitter Cards (summary_large_image)
+- DNS Prefetch y Preconnect para Google Fonts, GTM, AmoCRM
+- Prefetch de `/servicios/` y `/contacto/`
+- Google Tag Manager (GTM-M8WXMRJW) con carga diferida (scroll/click/touch/5s timeout)
+- Google Fonts: Roboto (400, 700, 900) lazy loaded
+- Schema markup (Article para posts, LocalBusiness, Breadcrumbs)
+- Favicons múltiples tamaños
+- Theme color: #ddb308
 
-<!-- Title dinámico -->
-{% if page.title %}
-  <title>{{ page.title }} | {{ site.title }}</title>
-{% else %}
-  <title>{{ site.title }} - {{ site.description }}</title>
-{% endif %}
-
-<!-- Meta Description -->
-{% if page.description %}
-  <meta name="description" content="{{ page.description }}">
-{% elsif page.excerpt %}
-  <meta name="description" content="{{ page.excerpt | strip_html | truncate: 155 }}">
-{% else %}
-  <meta name="description" content="{{ site.description }}">
-{% endif %}
-
-<!-- Canonical URL (CRÍTICO) -->
-<link rel="canonical" href="{{ page.url | absolute_url }}">
-
-<!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
-<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-<meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
-<meta property="og:description" content="{% if page.description %}{{ page.description }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | truncate: 155 }}{% else %}{{ site.description }}{% endif %}">
-<meta property="og:url" content="{{ page.url | absolute_url }}">
-<meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:image" content="{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ site.logo | absolute_url }}{% endif %}">
-
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@{{ site.twitter.username }}">
-<meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
-<meta name="twitter:description" content="{% if page.description %}{{ page.description }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | truncate: 155 }}{% else %}{{ site.description }}{% endif %}">
-<meta name="twitter:image" content="{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ site.logo | absolute_url }}{% endif %}">
-
-<!-- Author -->
-{% if page.author %}
-  <meta name="author" content="{{ page.author }}">
-{% elsif site.author %}
-  <meta name="author" content="{{ site.author }}">
-{% endif %}
-
-<!-- Robots (solo si necesitas bloquear algo) -->
-{% if page.noindex %}
-  <meta name="robots" content="noindex, follow">
-{% endif %}
-```
+**Referencia:** Ver `_includes/head.html` y `.claude/docs/frontmatter-variables.md` para variables disponibles.
 
 **Validación obligatoria:**
 - [ ] Canonical tag presente en TODAS las páginas
@@ -179,80 +124,18 @@ timezone: America/Bogota  # Ajustar según ubicación del cliente
 
 **Schema Organization (OBLIGATORIO en todas las páginas)**
 
-Crear en _includes/schema-organization.html:
+**El proyecto ya tiene `_includes/schema.html` (6,182 bytes) con:**
 
-```html
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "{{ site.title }}",
-  "url": "{{ site.url }}",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "{{ site.logo | absolute_url }}",
-    "width": "600",
-    "height": "60"
-  },
-  "description": "{{ site.description }}",
-  "sameAs": [
-    {% if site.facebook.publisher %}"{{ site.facebook.publisher }}",{% endif %}
-    {% if site.twitter.username %}"https://twitter.com/{{ site.twitter.username }}",{% endif %}
-    "https://instagram.com/{{ site.instagram.username }}"
-  ],
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "{{ site.phone }}",
-    "contactType": "Customer Service",
-    "areaServed": "{{ site.country }}"
-  }
-}
-</script>
-```
+- Schema BlogPosting para posts (dentro de `_layouts/post.html`)
+- Schema LocalBusiness en `_includes/footer.html`
+- Schema BreadcrumbList dinámico
 
-**Schema Article (para posts de blog)**
+**Schema existentes en el proyecto:**
+- **Organization/LocalBusiness:** En footer.html (automático en todas las páginas)
+- **BlogPosting/Article:** En post.html layout (automático en todos los posts)
+- **BreadcrumbList:** En head.html (basado en variable `breadcrumb` del front matter)
 
-Crear en _includes/schema-article.html:
-
-```html
-{% if page.layout == "post" %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "{{ page.title }}",
-  "description": "{% if page.description %}{{ page.description }}{% else %}{{ page.excerpt | strip_html | truncate: 155 }}{% endif %}",
-  "image": "{{ page.image | absolute_url }}",
-  "author": {
-    "@type": "Person",
-    "name": "{% if page.author %}{{ page.author }}{% else %}{{ site.author }}{% endif %}"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "{{ site.title }}",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "{{ site.logo | absolute_url }}"
-    }
-  },
-  "datePublished": "{{ page.date | date_to_xmlschema }}",
-  "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "{{ page.url | absolute_url }}"
-  }
-}
-</script>
-{% endif %}
-```
-
-**Schema LocalBusiness (para páginas de servicios locales)**
-
-Referencia en .claude/assets/schemas/local-business.json del proyecto.
-
-**Schema FAQ (para preguntas frecuentes)**
-
-Referencia en .claude/assets/schemas/faq.json del proyecto.
+**Referencia:** Ver `_includes/schema.html` y `_includes/footer.html` para implementación actual.
 
 **Validación obligatoria:**
 - [ ] Organization schema en todas las páginas
@@ -264,28 +147,17 @@ Referencia en .claude/assets/schemas/faq.json del proyecto.
 
 ### 4. Archivos técnicos requeridos
 
-**robots.txt** (crear en raíz del proyecto):
+**robots.txt** (ya existe en raíz del proyecto):
 
-```txt
-User-agent: *
-Allow: /
-
-# Bloquear directorios que no queremos indexar
-Disallow: /admin/
-Disallow: /gracias/
-Disallow: /404.html
-
-# Crawl-delay (opcional, solo si el servidor tiene problemas)
-# Crawl-delay: 10
-
-# Sitemap
-Sitemap: {{ site.url }}/sitemap.xml
-```
+Verificar que:
+- Permite acceso a todas las páginas importantes
+- Bloquea /404.html y páginas de gracias
+- Incluye referencia al sitemap: `Sitemap: https://agenciasincemarketing.com/sitemap.xml`
 
 **Validación:**
-- [ ] Sitemap URL es absoluta (con https://)
-- [ ] No está bloqueando páginas importantes por error
-- [ ] Accesible en https://sitio.com/robots.txt
+- [ ] Sitemap URL es absoluta (con https://agenciasincemarketing.com)
+- [ ] No está bloqueando servicios, posts ni landing pages de ciudades
+- [ ] Accesible en https://agenciasincemarketing.com/robots.txt
 
 ---
 
@@ -354,19 +226,17 @@ noindex: true
 **LCP (Largest Contentful Paint) < 2.5s**
 
 ```html
-<!-- Preload recursos críticos above the fold -->
-<link rel="preload" as="image" href="/assets/images/hero.webp">
-<link rel="preload" as="font" href="/assets/fonts/font.woff2" type="font/woff2" crossorigin>
+<!-- El proyecto usa formato AVIF (más eficiente que WebP) -->
+<!-- Con fallback JPG para OG images -->
+
+<!-- Preload recursos críticos (ya configurado en head.html) -->
+<link rel="preload" as="image" href="/img/hero-imagen.avif">
 
 <!-- Lazy load imágenes below the fold -->
-<img src="imagen.webp" loading="lazy" width="800" height="600" alt="Descripción">
+<img src="{{ 'img/nombre.avif' | relative_url }}" loading="lazy" width="800" height="600" alt="Descripción">
 
-<!-- Usar formato WebP para imágenes -->
-<picture>
-  <source srcset="imagen.webp" type="image/webp">
-  <source srcset="imagen.jpg" type="image/jpeg">
-  <img src="imagen.jpg" alt="Descripción" width="800" height="600">
-</picture>
+<!-- El proyecto usa imágenes responsive con sufijos de tamaño -->
+<!-- Ejemplo: imagen.avif, imagen-440.avif, imagen-768.avif, imagen-1024.avif, imagen-1440.avif, imagen-1920.avif -->
 ```
 
 **CLS (Cumulative Layout Shift) < 0.1**
@@ -417,11 +287,11 @@ img {
 
 ```yaml
 # En _config.yml
-url: "https://sitiodelcliente.com"  # Siempre HTTPS
+url: "https://agenciasincemarketing.com"  # Siempre HTTPS
 
 # Verificar:
 # - Certificado SSL válido y activo
-# - Redirect HTTP → HTTPS (en configuración de GitHub Pages automático)
+# - Redirect HTTP → HTTPS automático
 # - Mixed content warnings = 0 (verificar en consola del navegador)
 ```
 

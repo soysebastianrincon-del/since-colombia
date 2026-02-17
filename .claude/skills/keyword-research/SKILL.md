@@ -9,9 +9,9 @@ description: Investigación de keywords ANTES de crear contenido. Se activa con 
 Encontrar y priorizar keywords ANTES de crear contenido nuevo para posicionamiento SEO.
 
 ## Input esperado
-- Tema o servicio del cliente (ej: "cirugía plástica Cali", "abogado laboral Bogotá")
+- Tema o servicio (ej: "marketing digital Bogotá", "publicidad digital Medellín", "manejo redes sociales empresas")
 - CSV de Ubersuggest (columnas: Keyword, Vol, CPC, PD, SD)
-- Nicho del cliente (referencia .claude/CLAUDE.md del proyecto)
+- Contexto del proyecto: Since Marketing, agencia de marketing digital en Latinoamérica (referencia `.claude/CLAUDE.md`)
 
 ## Proceso de análisis
 
@@ -111,8 +111,8 @@ Estas keywords tienen el mejor balance volumen/dificultad para resultados rápid
 
 | Keyword | Vol | SD | Intent | CPC | Acción Recomendada |
 |---------|-----|----|----|-----|-------------------|
-| [keyword] | 480 | 28 | Comercial | $3.20 | Landing: "Precios Rinoplastia Cali 2026" |
-| [keyword] | 350 | 22 | Informacional | $1.80 | Post: "Recuperación Rinoplastia: Guía 2026" |
+| publicidad digital manizales | 480 | 28 | Comercial | $3.20 | Landing: publicidad-digital-manizales.html |
+| estrategias marketing digital colombia | 350 | 22 | Informacional | $1.80 | Post: "Estrategias Marketing Digital Colombia 2026" |
 
 **Estrategia Quick Wins:**
 - Crear contenido en los próximos 7-14 días
@@ -126,8 +126,8 @@ Keywords más competitivas que requieren autoridad de dominio.
 
 | Keyword | Vol | SD | Intent | CPC | Acción Recomendada |
 |---------|-----|----|----|-----|-------------------|
-| [keyword] | 2400 | 58 | Transaccional | $8.50 | Landing principal de servicio |
-| [keyword] | 1200 | 52 | Comercial | $5.20 | Comparativa con competencia |
+| agencia marketing digital bogota | 2400 | 58 | Transaccional | $8.50 | Página servicio: /servicios/campanas-ads-y-embudos-de-venta/ |
+| empresas marketing digital colombia | 1200 | 52 | Comercial | $5.20 | Post blog: comparativa con competencia |
 
 **Estrategia Medio Plazo:**
 - Construir autoridad con Quick Wins primero
@@ -141,8 +141,8 @@ Alto potencial de conversión por especificidad, bajo volumen.
 
 | Keyword | Vol | SD | Intent | Acción Recomendada |
 |---------|-----|----|----|-------------------|
-| [keyword long-tail específica] | 90 | 15 | Informacional | FAQ / Sección en post principal |
-| [keyword long-tail específica] | 60 | 12 | Comercial | Landing micro-nicho |
+| cómo elegir agencia de marketing digital | 90 | 15 | Informacional | FAQ / Sección en post principal |
+| publicidad digital zipaquirá | 60 | 12 | Comercial | Landing: publicidad-digital-zipaquira.html |
 
 **Estrategia Long-Tail:**
 - Usar como H2/H3 en contenido principal
@@ -183,14 +183,15 @@ Esto te dirá QUÉ hace la competencia en top 5 de Google.
 
 **Opción B - Crear contenido directamente:**
 ```
-/new-post "[keyword principal]"
+/copywriter "[keyword principal]"
 ```
-Si ya tienes claridad de la estrategia de contenido.
+Si ya tienes claridad de la estrategia de contenido. El post se crea en `_posts/`.
 
-**Opción C - Crear brief detallado:**
+**Opción C - Crear landing page de ciudad:**
 ```
-"Crea un content brief para '[keyword principal]' basado en este keyword research"
+"Crea landing page para publicidad digital en [ciudad]"
 ```
+Seguir estructura de `publicidad-digital-tunja.html` (layout: general).
 ```
 
 ## Reglas obligatorias
@@ -212,15 +213,15 @@ Si ya tienes claridad de la estrategia de contenido.
 ### ⚠️ Advertencias críticas:
 - **No confundir volumen con oportunidad:** Una keyword de 5000/mes con SD 85 es peor que una de 400/mes con SD 25
 - **Intent > Volumen:** Una keyword transaccional de 200/mes vale más que una informacional de 2000/mes
-- **Contexto del cliente importa:** Revisa .claude/CLAUDE.md para entender nicho y objetivos antes de recomendar
+- **Contexto del proyecto importa:** Revisa `.claude/CLAUDE.md` para entender que Since Marketing es una agencia de marketing digital para Latinoamérica
 
 ## Formato de datos esperado (CSV Ubersuggest)
 
 ```csv
 Keyword,Vol,CPC,PD,SD
-precio rinoplastia cali,480,3.20,45,28
-rinoplastia cali,2400,8.50,78,58
-recuperacion rinoplastia cuantos dias,90,1.80,12,15
+publicidad digital manizales,480,3.20,45,28
+agencia marketing digital bogota,2400,8.50,78,58
+como elegir agencia marketing digital,90,1.80,12,15
 ```
 
 Si el CSV tiene columnas diferentes, adaptar el parsing automáticamente e informar al usuario.
