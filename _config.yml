@@ -74,6 +74,18 @@ blog_categories:
     color: "#2563eb"
     icon: "🎯"
 
+  herramientas-profesionales:
+    name: "Herramientas Profesionales"
+    description: "Las mejores herramientas de marketing digital evaluadas y recomendadas"
+    color: "#525151"
+    icon: "🔧"
+
+  optimizacion-resultados:
+    name: "Optimización de Resultados"
+    description: "Análisis, métricas y estrategias para mejorar el rendimiento de tus campañas"
+    color: "#16a34a"
+    icon: "⚡"
+
 # Orden de categorías
 category_order:
   - estrategias-marketing
