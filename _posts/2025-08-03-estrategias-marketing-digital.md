@@ -1,42 +1,25 @@
 ---
 layout: post
 title: "Estrategias Efectivas de Marketing Digital para 2025"
-date: 2023-10-15
-update_date: 2025-08-03
-author: "Sebastián Rincón"
-author_title: "CEO de Since Marketing Digital"
-author_image: "img/sebastian-rincon.avif"
-categories: [Segunda Categoria de el blog]
-tags: [tendencias, redes-sociales, seo, analytics]
-h1: "Estrategias de Marketing Digital que Generarán Resultados en 2025"
 description: "Descubre las estrategias de marketing digital que realmente funcionarán en 2025, respaldadas por datos y la experiencia de expertos en el sector."
-hero: 'img/marketing-digital-con-since.avif'
-hero_alt: "Estrategias de marketing digital efectivas para 2025 ilustradas con gráficos de crecimiento"
-excerpt: "El marketing digital está en constante evolución. Descubre las estrategias que realmente funcionarán en 2025 y cómo implementarlas en tu negocio."
-reading_time: "8 minutos"
-table_of_contents: true
-schema: {
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Estrategias Efectivas de Marketing Digital para 2025",
-  "image": "https://www.agenciasincemarketing.com/img/marketing-digital-con-since.avif",
-  "author": {
-    "@type": "Person",
-    "name": "Sebastián Rincón",
-    "jobTitle": "CEO de Since Marketing Digital"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Since Marketing Digital",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.agenciasincemarketing.com/img/since-logo.avif"
-    }
-  },
-  "datePublished": "2023-10-15",
-  "dateModified": "2025-08-03",
-  "mainEntityOfPage": "https://www.agenciasincemarketing.com/blog/estrategias-marketing-digital/"
-}
+h1: "Estrategias de Marketing Digital que Generarán Resultados en 2025"
+category: estrategias-marketing
+author: "Sebastián Rincón"
+date: 2023-10-15 09:00:00 -0500
+last_modified_at: 2025-08-03
+hero: /img/marketing-digital-con-since.avif
+jpg: /img/marketing-digital-con-since.jpg
+alt: "Estrategias de marketing digital efectivas para 2025 ilustradas con gráficos de crecimiento"
+tags: [tendencias, redes-sociales, seo, analytics]
+reading_time: 8
+sitemap:
+  changefreq: monthly
+  priority: 0.8
+related_services:
+  - campanas-ads-y-embudos-de-venta
+  - posicionamiento-web-seo
+related_categories:
+  - estrategias-marketing
 ---
 ## Las nuevas reglas del marketing digital en 2025
 

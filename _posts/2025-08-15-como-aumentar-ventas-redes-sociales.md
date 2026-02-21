@@ -2,14 +2,23 @@
 layout: post
 title: "Cómo aumentar las ventas a través de redes sociales: 7 estrategias que funcionan"
 description: "Descubre las 7 estrategias probadas que utilizamos en Since para convertir seguidores en clientes reales. Casos reales incluidos."
+h1: Con estas estrategias de marketing subimos las ventas de nuestros clientes
 category: estrategias-marketing
 author: "Sebastián Rincón"
+date: 2025-08-15 09:00:00 -0500
 destacado: true
 hero: /img/post-redes-sociales-ventas.avif
 jpg: /img/post-redes-sociales-ventas.jpg
 alt: Administración de redes sociales para aumentar ventas
 tags: [redes-sociales, ventas, estrategias]
-h1: Con estas estrategias de marketing subimos las ventas de nuestros clientes
+sitemap:
+  changefreq: monthly
+  priority: 0.8
+related_services:
+  - administracion-redes-sociales
+  - campanas-ads-y-embudos-de-venta
+related_categories:
+  - estrategias-marketing
 ---
 
 La mayoría de empresas tienen redes sociales, pero pocas las utilizan para vender de verdad. Después de trabajar con más de 57 clientes, estas son las estrategias que realmente funcionan.
