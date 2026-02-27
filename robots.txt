@@ -1,4 +1,28 @@
+---
+layout: null
+---
 User-agent: *
 Allow: /
 
-Sitemap: https://agenciasincemarketing.com/sitemap.xml
+# AI Bots - Access with Caution
+User-agent: GPTBot
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+User-agent: ClaudeBot
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+User-agent: Google-Extended
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+User-agent: CCBot
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+User-agent: Meta-ExternalAgent
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+Sitemap: {{ site.url }}/sitemap.xml

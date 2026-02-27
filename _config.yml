@@ -107,6 +107,10 @@ exclude:
   - package-lock.json
   - gulpfile.js
 
+# Incluir archivos
+include:
+  - .well-known
+
 # Mantener archivos
 keep_files:
   - .git
