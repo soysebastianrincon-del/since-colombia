@@ -11,7 +11,7 @@
   text-align: center;
   text-decoration: none;
   cursor: pointer;
-  transition: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
   -webkit-animation: astronaut-gentle-float 5s ease-in-out infinite;
           animation: astronaut-gentle-float 5s ease-in-out infinite;
   max-width: -webkit-max-content;
@@ -19,16 +19,21 @@
   max-width: max-content;
 }
 
+.btn:hover {
+  -webkit-animation-play-state: paused;
+          animation-play-state: paused;
+  transform: translateY(-4px) scale(1.03);
+}
+
 .btn-primary {
   background-color: var(--color-primary);
-  color: var(--text-primary);
+  color: var(--color-dark);
 }
 
 .btn-primary:hover {
-  background-color: var(--text-primary);
-  color: var(--text-black);
-  box-shadow: var(--shadow-card);
-  border: 2px solid var(--color-primary);
+  background-color: #f0c420;
+  color: var(--color-dark);
+  box-shadow: 0 8px 28px rgba(221, 179, 8, 0.45);
 }
 
 .btn-secondary {
@@ -37,7 +42,7 @@
 }
 
 .btn-secondary:hover {
-  background-color: var(--text-grey-dark);
-  color: var(--text-black);
-  box-shadow: var(--shadow-card);
+  background-color: #ffffff;
+  color: var(--color-dark);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15);
 }

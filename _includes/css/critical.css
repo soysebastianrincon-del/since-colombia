@@ -1,8 +1,11 @@
 :root {
   --color-primary: #ddb308;
   --color-secondary: #525151;
-  --color-dark: #010101;
-  --bg-main: #18181a;
+  --color-dark: #0d1117;
+  --bg-main: #141820;
+  --bg-content: #f8f6f2;
+  --bg-grey: #1c2030;
+  --color-white: #f8f6f2;
   --text-primary: #fefefe;
   --text-grey: #f3f3f3;
   --text-grey-dark: #e7e7e7;

@@ -209,7 +209,7 @@ class WhatsAppModule {
     tooltip.innerHTML = `
       <div class="whatsapp-tooltip-content">
         <div class="whatsapp-tooltip-text">
-          <strong>¿Tienes preguntas?</strong><br>
+          <strong>¿Tienes preguntas?</strong>
           <span>Escríbenos por WhatsApp</span>
         </div>
         <button class="whatsapp-tooltip-close" onclick="this.closest('.whatsapp-tooltip').remove()">×</button>
