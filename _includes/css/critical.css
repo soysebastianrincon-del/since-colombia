@@ -11,10 +11,8 @@
   --radius-sm: 12px;
   --radius-lg: 6rem;
   --font: "Roboto", sans-serif;
-  --fw-regular: 400;
   --fw-bold: 700;
   --fw-black: 900;
-  --transition-standard: all 0.3s ease;
 }
 
 *,
@@ -66,6 +64,10 @@ h2 {
   font-size: clamp(2rem, 1.692rem + 1.54vw, 3rem);
   color: var(--text-primary);
   width: min(100%, 24ch);
+}
+
+h3 {
+  font-size: clamp(1.5rem, 1.26rem + 1.2vw, 2.25rem);
 }
 
 /* Navegación base */
