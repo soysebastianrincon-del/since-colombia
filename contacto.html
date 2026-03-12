@@ -1,27 +1,17 @@
 ---
 layout: general
-title: Contacto Agencia de Marketing Digital | Since
-description: Conéctate con Since Marketing Digital. Estrategias profesionales en Colombia para hacer crecer tu negocio en el entorno digital.
-author: "Sebastián Rincón"
-date: 2023-01-01
-last_modified_at: 2025-11-07
+title: Contacto | Agencia de Marketing Digital Since
+description: Conéctate con Since Marketing. Respuesta en menos de 2 horas. Primera sesión gratuita para empresas en Colombia y Latinoamérica.
 hero: /img/since-contacto.avif
 jpg: /img/since-contacto-1440.jpg
-alt: "Formulario de contacto de la agencia de marketing digital Since"
-category: contact
-tags: [contacto, agencia, colombia]
-wordcount: 800
-reading_time: 4
-h1: Contacta nuestra agencia de marketing digital en Colombia
+alt: "Equipo de la agencia de marketing digital Since listo para hablar de tu proyecto"
+h1: Hablemos de tu proyecto
+excerpt: La primera sesión es gratuita. Sin presión. Solo una conversación honesta sobre cómo podemos crecer juntos.
 button: true
-testimonios:
-  - title: Sección de testimonios
-    image: team-since-marketin-digital.avif
-    alt: Testimonio 1
-  - title: Sección de testimonios
-    image: team-since-marketin-digital.avif
-    alt: Testimonio 2
+canonical: /contacto
+sitemap: {changefreq: monthly, priority: 0.8}
 ---
+
 <div class="business-info" itemscope itemtype="http://schema.org/LocalBusiness">
   <meta itemprop="name" content="{{ site.title }}">
   <meta itemprop="image" content="{{ '/img/since-logo.avif' | absolute_url }}">
@@ -39,14 +29,31 @@ testimonios:
   </div>
 </div>
 
-<section class="wrapper highlighted-title text_center">
-  <h2>Elige cómo prefieres contactarnos</h2>
-  <p>Respuesta inmediata por WhatsApp o agenda una llamada con nuestro equipo</p>
+<section class="wrapper">
+  <div class="three_columns">
+    <div class="experience-item">
+      <h3 class="text-primary">-2h</h3>
+      <p>Tiempo de respuesta promedio</p>
+    </div>
+    <div class="experience-item">
+      <h3 class="text-primary">+57</h3>
+      <p>Empresas que confían en nosotros</p>
+    </div>
+    <div class="experience-item">
+      <h3 class="text-primary">100%</h3>
+      <p>Diagnóstico inicial gratuito</p>
+    </div>
+  </div>
 </section>
 
 <section class="contact-options-section">
   <div class="wrapper">
+    <div class="highlighted-title text_center">
+      <h2>Elige cómo prefieres iniciar</h2>
+      <p>Todos los canales llevan al mismo lugar: resultados reales para tu negocio.</p>
+    </div>
     <div class="contact-options-grid">
+
       <a href="#" data-whatsapp-link class="contact-option contact-option--whatsapp">
         <div class="contact-option__icon">
           <svg viewBox="0 0 24 24" fill="currentColor" width="48" height="48">
@@ -54,8 +61,8 @@ testimonios:
           </svg>
         </div>
         <h3>WhatsApp</h3>
-        <p>Escríbenos y te respondemos en minutos</p>
-        <span class="contact-option__cta">Abrir chat</span>
+        <p>La forma más rápida. Respondemos en minutos, no en días.</p>
+        <span class="contact-option__cta">Escribir ahora</span>
       </a>
 
       <a href="tel:+57{{site.telefono}}" class="contact-option contact-option--phone">
@@ -64,9 +71,9 @@ testimonios:
             <path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/>
           </svg>
         </div>
-        <h3>Colombia</h3>
-        <p>+57 {{site.telefono}}</p>
-        <span class="contact-option__cta">Iniciar llamada</span>
+        <h3>Llámanos</h3>
+        <p>Colombia: +57 {{site.telefono}}</p>
+        <span class="contact-option__cta">Llamar ahora</span>
       </a>
 
       <a href="mailto:{{site.email}}" class="contact-option contact-option--email">
@@ -79,47 +86,110 @@ testimonios:
         <p>{{site.email}}</p>
         <span class="contact-option__cta">Enviar correo</span>
       </a>
+
     </div>
   </div>
 </section>
 
-<section class="wrapper" id="formulario">
-  <div class="two_columns">
-    <div class="highlighted-title">
-      <h2>
-        O cuéntanos sobre tu proyecto
-      </h2>
-
-      <p>¿Estás listo para llevar tu negocio al siguiente nivel? En Since Agencia de Marketing Digital somos expertos en transformar ideas en estrategias digitales que generan resultados medibles. No creemos en fórmulas mágicas ni en soluciones genéricas; cada proyecto es único y merece un enfoque personalizado.</p>
-
-      <p>Nuestro equipo multidisciplinario está preparado para entender tu negocio, identificar oportunidades y desarrollar las estrategias que realmente necesitas.</p>
-
+<section class="highlight-card">
+  <div class="card-content flow">
+    <div class="logo-rating">
+      <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo Since Marketing Digital" loading="lazy">
+      <div class="stars">★★★★★</div>
     </div>
-    {% include formulario.html %}
-
+    <h3>Primera sesión gratuita, sin letra pequeña</h3>
+    <p>Analizamos tu situación, identificamos oportunidades reales y te decimos con honestidad si podemos ayudarte. Sin presión de cierre, sin tiempo límite artificial. Solo conversación estratégica entre profesionales.</p>
+    {% include button.html text="Agenda tu sesión gratuita" %}
   </div>
 </section>
+
+<section class="scroll-animations">
+  <div class="wrapper two_columns">
+    <article class="flow">
+      <header class="highlighted-title animate-element slide-from-left">
+        <h2>Lo que pasa después de que nos escribas</h2>
+      </header>
+
+      <section class="numbered-section animate-element">
+        <div class="content">
+          <h3>Respondemos antes de 2 horas</h3>
+          <p>No hay formularios que se pierden ni correos sin respuesta. Cuando nos escribes, un estratega senior te atiende personalmente.</p>
+          <p>Sin bots. Sin practicantes. Sin esperas de días.</p>
+        </div>
+        <div class="background-number" aria-hidden="true">1</div>
+      </section>
+
+      <section class="numbered-section animate-element">
+        <div class="content">
+          <h3>Diagnóstico honesto de tu situación</h3>
+          <p>Analizamos dónde está tu negocio hoy: qué funciona, qué no, y qué oportunidades estás perdiendo frente a tu competencia.</p>
+          <p>Si no podemos ayudarte, te lo decimos. Así de directo.</p>
+        </div>
+        <div class="background-number" aria-hidden="true">2</div>
+      </section>
+
+      <section class="numbered-section animate-element">
+        <div class="content">
+          <h3>Propuesta específica para tu negocio</h3>
+          <p>Nada de paquetes genéricos. Construimos una estrategia basada en tu industria, tu presupuesto y tus objetivos reales.</p>
+          <p>Tú decides si avanzamos. Sin presión.</p>
+        </div>
+        <div class="background-number" aria-hidden="true">3</div>
+      </section>
+    </article>
+
+    <div class="image-container animate-element slide-from-right">
+      <img src="{{ 'img/contacto-since.avif' | relative_url }}" width="600" height="800" alt="Equipo de Since Marketing Digital" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<main class="space-services">
+  <div class="wrapper services">
+    <div class="text-left highlighted-title">
+      <h2>¿En qué área necesitas crecer?</h2>
+      <p>Cuéntanos cuál es tu mayor desafío. Construimos la estrategia correcta para tu negocio.</p>
+    </div>
+
+    <div class="hover">
+      <h3>Publicidad digital que genera clientes</h3>
+      <p>Google Ads, Meta Ads y LinkedIn Ads con supervisión directa del CEO. Cada peso invertido, auditado y optimizado semana a semana.</p>
+    </div>
+
+    <div class="text-left flow">
+      <div class="hover">
+        <h3>Posicionamiento en Google (SEO)</h3>
+        <p>Aparece cuando tus clientes te buscan. Estrategia de contenido y SEO técnico que genera tráfico calificado sin pagar por cada clic.</p>
+      </div>
+
+      <div class="hover">
+        <h3>Redes sociales con estrategia real</h3>
+        <p>No publicar por publicar. Contenido que construye comunidad, genera confianza y convierte seguidores en clientes que pagan.</p>
+      </div>
+
+      <div class="hover">
+        <h3>Página web diseñada para vender</h3>
+        <p>Landing pages, e-commerce y sitios corporativos optimizados para conversión. Tu web como el vendedor que trabaja 24/7.</p>
+      </div>
+    </div>
+
+    <div class="hover">
+      <h3>Marca que te diferencia de la competencia</h3>
+      <p>Branding estratégico y producción audiovisual para empresas que quieren destacar, no seguir a la multitud.</p>
+    </div>
+  </div>
+</main>
+
+{% include cta-gradient.html
+title="¿Cuánto tiempo llevas pensando en invertir en marketing que realmente funcione? Cada día que pasa es mercado que tu competencia está capturando. Una conversación de 30 minutos puede cambiar la dirección de tu negocio."
+%}
 
 <section class="two_columns wrapper">
   <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.2932977378114!2d-74.03598269999999!3d4.719031!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f8530b31dcf4b%3A0x601e2469bd3972c!2sSince%20%7C%20Agencia%20de%20marketing%20digital!5e0!3m2!1ses-419!2sco!4v1753275892980!5m2!1ses-419!2sco" width="600" height="480" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <div class="highlighted-title">
-    <h3>
-      Presencia internacional a tu servicio
-    </h3>
-
-    <p>Con oficinas en Colombia, ofrecemos nuestros servicios a empresas en toda Latinoamérica. Nuestra perspectiva internacional nos permite entender las particularidades de cada mercado, adaptando nuestras estrategias para maximizar resultados sin importar dónde te encuentres.</p>
-
-    <p>Ya sea que necesites posicionamiento web, campañas digitales, diseño de páginas web, branding o producción audiovisual, contamos con el equipo y la experiencia para ayudarte a destacar en el competitivo mundo digital. Estamos a solo una llamada o mensaje de distancia, listos para convertir tus desafíos en oportunidades de crecimiento.</p>
-  </div>
-</section>
-
-<section class="wrapper">
   <div class="highlighted-title flow">
-    <h3>¿Por qué elegir Since Agencia de Marketing Digital?</h3>
-
-    <p>Nos diferenciamos por nuestro enfoque estratégico y orientado a resultados. No nos conformamos con métricas superficiales; nos comprometemos con el crecimiento real de tu negocio. Entendemos que cada peso invertido en marketing debe generar un retorno, y trabajamos incansablemente para que así sea.</p>
-
-    <p>Nuestro director se involucra personalmente en cada proyecto, asegurando que recibas la atención y los resultados que mereces. La transparencia es nuestro sello: siempre sabrás exactamente qué estamos haciendo y por qué lo estamos haciendo, con informes claros y comprensibles.</p>
-    {% include button.html text= "Clic y empecemos!" %}
+    <h3>Presencia en toda Latinoamérica</h3>
+    <p>Trabajamos con empresas en Colombia, Ecuador, Venezuela y Panamá. Sede principal en Bogotá, impacto sin fronteras.</p>
+    <p>Más de 57 empresas han confiado en nuestras estrategias para crecer en mercados locales e internacionales. El tuyo puede ser el próximo.</p>
+    {% include button.html text="Empecemos hoy" %}
   </div>
 </section>

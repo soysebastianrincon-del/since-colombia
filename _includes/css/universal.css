@@ -2,7 +2,7 @@
 
 h3 {
   font-size: clamp(1.8rem, 2.5vw, 2.5rem);
-  color: var(--color-primary);
+  color: var(--text-grey-dark);
 }
 
 p,
@@ -17,15 +17,25 @@ li {
 
 a {
   font-size: clamp(1.5rem, 1.1vw, 1.8rem);
-  color: var(--color-primary);
+  color: var(--text-grey-dark);
   text-decoration: underline;
   text-decoration-thickness: 2.4px;
   text-underline-offset: 0.4em;
   font-weight: 700;
-  transition: transform 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  transition: all 0.3s ease;
 
   &:hover {
-    transform: translateY(-4px);
+    color: var(--color-primary);
+    transform: translateY(-2px);
+  }
+}
+
+/* Enlaces en secciones con fondo claro */
+:is(.post_content, .paquete-content, .cta-option, .bg_white) a {
+  color: var(--text-black);
+  
+  &:hover {
+    color: var(--color-primary);
   }
 }
 
