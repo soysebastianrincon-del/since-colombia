@@ -135,3 +135,8 @@ El SEO no es gasto – es inversión en visibilidad constante. En un mercado com
 ¿Listo para que tu agencia brille en Google? En Since, entendemos las frustraciones del SEO porque las hemos vivido.
 
 [Descubre nuestros servicios de posicionamiento SEO]({{ '/servicios/posicionamiento-web-seo.html' | relative_url }}) que han posicionado decenas de agencias. O [contáctanos para una auditoría SEO gratuita](https://agenciasincemarketing.com/contacto.html) – el primer paso hacia leads constantes.
+
+---
+
+**También hacemos SEO en estas ciudades de Colombia:**
+[Bogotá](/publicidad-digital-bogota/) · [Medellín](/publicidad-digital-medellin/) · [Cali](/publicidad-digital-cali/) · [Bucaramanga](/publicidad-digital-bucaramanga/) · [Manizales](/publicidad-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)

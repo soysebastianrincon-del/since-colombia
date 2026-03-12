@@ -84,3 +84,8 @@ Tu propuesta de valor debe ser la misma en Instagram, LinkedIn y Facebook. Cambi
 Los clientes que implementan estas 7 estrategias ven resultados en las primeras 4 semanas. No es magia, es método.
 
 ¿Quieres que implementemos estas estrategias en tu empresa? El primer paso es una consultoría donde analizamos tu situación actual y te damos un plan específico.
+
+---
+
+**También trabajamos en estas ciudades de Colombia:**
+[Bogotá](/publicidad-digital-bogota/) · [Medellín](/publicidad-digital-medellin/) · [Cali](/publicidad-digital-cali/) · [Bucaramanga](/publicidad-digital-bucaramanga/) · [Manizales](/publicidad-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)

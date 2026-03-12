@@ -121,3 +121,8 @@ LinkedIn Ads no es opcional para empresas colombianas que venden a empresas. Es 
 ¿Listo para dejar de gastar y empezar a generar leads cualificados? En Since, transformamos presupuestos en resultados medibles.
 
 [Descubre nuestras estrategias de campañas publicitarias]({{ '/servicios/campanas-ads-y-embudos-de-venta.html' | relative_url }}) que incluyen LinkedIn Ads. O [agenda una consulta gratuita](https://agenciasincemarketing.com/contacto.html) para revolucionar tu marketing B2B.
+
+---
+
+**También hacemos LinkedIn Ads en estas ciudades de Colombia:**
+[Bogotá](/publicidad-digital-bogota/) · [Medellín](/publicidad-digital-medellin/) · [Cali](/publicidad-digital-cali/) · [Bucaramanga](/publicidad-digital-bucaramanga/) · [Manizales](/publicidad-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)
