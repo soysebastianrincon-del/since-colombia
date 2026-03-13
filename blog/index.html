@@ -33,71 +33,29 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
   </div>
 </section>
 
-<!-- Posts Destacados por Performance -->
-{% assign featured_posts = site.posts | where: "destacado", true | sort: "date" | reverse | limit: 3 %}
-{% if featured_posts.size > 0 %}
+<!-- Filtros dinámicos por categoría -->
+{% assign all_categories = site.posts | map: "category" | uniq | compact %}
 <section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Estrategias que están generando resultados ahora</h2>
-    <p>Los artículos más leídos y aplicados por empresarios como tú</p>
-  </div>
-
-  <div class="blog-posts-grid">
-    {% for post in featured_posts %}
-    <article class="blog-post-card card-visible" data-category="{{ post.category }}">
-      {% if post.hero %}
-      <div class="blog-card-image">
-        <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
-          <img
-            src="{{ post.hero | relative_url }}"
-            alt="{{ post.alt | default: post.title }}"
-            loading="lazy"
-            width="400"
-            height="240"
-          />
-        </a>
-        <span class="blog-card-category">{{ post.category | replace: '-', ' ' | capitalize }}</span>
-      </div>
-      {% endif %}
-      <div class="blog-card-body">
-        <div class="blog-card-meta">
-          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
-          <span>·</span>
-          <span>{{ post.content | number_of_words | divided_by: 200 }} min lectura</span>
-        </div>
-        <h2 class="blog-card-title">
-          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </h2>
-        <p class="blog-card-desc">{{ post.description | truncate: 130 }}</p>
-        <div class="blog-card-footer">
-          <img
-            src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}"
-            alt="Sebastián Rincón"
-            width="32"
-            height="32"
-            class="blog-card-avatar"
-          />
-          <span>{{ post.author | default: "Sebastián Rincón" }}</span>
-          <a href="{{ post.url | relative_url }}" class="blog-card-link">Leer artículo →</a>
-        </div>
-      </div>
-    </article>
-    {% endfor %}
-  </div>
-
-  <div class="blog-load-more-wrap">
-    <button id="btnVerTodos" class="btn btn-secondary" type="button">
-      Ver todos los artículos
+  <div class="blog-filters">
+    <button class="blog-filter-btn active" data-filter="all">Todos <span class="filter-count">{{ site.posts | size }}</span></button>
+    {% for cat in all_categories %}
+    <button class="blog-filter-btn" data-filter="{{ cat }}">
+      {% case cat %}
+        {% when 'estrategias-marketing' %}Estrategias de Marketing
+        {% when 'casos-estudio' %}Casos de Éxito
+        {% else %}{{ cat | replace: '-', ' ' | capitalize }}
+      {% endcase %}
+      <span class="filter-count">{{ site.posts | where: "category", cat | size }}</span>
     </button>
+    {% endfor %}
   </div>
 </section>
-{% endif %}
 
-<!-- Todos los posts (ocultos hasta que el usuario hace clic) -->
-<section class="wrapper" id="todos-los-articulos" hidden>
-  <div class="blog-posts-grid">
+<!-- Grid de artículos -->
+<section class="wrapper">
+  <div class="blog-posts-grid" id="blog-posts-grid">
     {% for post in site.posts %}
-    <article class="blog-post-card card-visible" data-category="{{ post.category }}">
+    <article class="blog-post-card" data-category="{{ post.category }}">
       {% if post.hero %}
       <div class="blog-card-image">
         <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
@@ -109,7 +67,13 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
             height="240"
           />
         </a>
-        <span class="blog-card-category">{{ post.category | replace: '-', ' ' | capitalize }}</span>
+        <span class="blog-card-category">
+          {% case post.category %}
+            {% when 'estrategias-marketing' %}Estrategias de Marketing
+            {% when 'casos-estudio' %}Casos de Éxito
+            {% else %}{{ post.category | replace: '-', ' ' | capitalize }}
+          {% endcase %}
+        </span>
       </div>
       {% endif %}
       <div class="blog-card-body">
@@ -137,43 +101,9 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
     </article>
     {% endfor %}
   </div>
-</section>
 
-<script>
-document.getElementById('btnVerTodos').addEventListener('click', function () {
-  var seccion = document.getElementById('todos-los-articulos');
-  seccion.hidden = false;
-  seccion.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  this.hidden = true;
-});
-</script>
-
-<!-- Navegación por Categorías -->
-<section class="wrapper">
-  <div class="categories-navigation">
-    <h2>Explora por área de interés</h2>
-    <div class="category-tabs">
-      <button class="category-tab active" data-target="estrategias-marketing">
-        <span class="tab-icon">📈</span>
-        <span class="tab-text">Estrategias de Marketing</span>
-        <span class="tab-count">{{ site.posts | where: "category", "estrategias-marketing" | size }}</span>
-      </button>
-      <button class="category-tab" data-target="casos-estudio">
-        <span class="tab-icon">🎯</span>
-        <span class="tab-text">Casos de Éxito</span>
-        <span class="tab-count">{{ site.posts | where: "category", "casos-estudio" | size }}</span>
-      </button>
-      <button class="category-tab" data-target="herramientas-profesionales">
-        <span class="tab-icon">🔧</span>
-        <span class="tab-text">Herramientas y Análisis</span>
-        <span class="tab-count">{{ site.posts | where: "category", "herramientas-profesionales" | size }}</span>
-      </button>
-      <button class="category-tab" data-target="optimizacion-resultados">
-        <span class="tab-icon">⚡</span>
-        <span class="tab-text">Optimización de Resultados</span>
-        <span class="tab-count">{{ site.posts | where: "category", "optimizacion-resultados" | size }}</span>
-      </button>
-    </div>
+  <div class="blog-load-more-wrap" id="blog-load-more-wrap">
+    <button id="btn-cargar-mas" class="btn btn-secondary" type="button">Cargar más artículos</button>
   </div>
 </section>
 
@@ -201,3 +131,45 @@ document.getElementById('btnVerTodos').addEventListener('click', function () {
   </div>
 </section>
 
+<script>
+(function () {
+  var POSTS_PER_PAGE = 7;
+  var currentFilter = 'all';
+  var visibleCount = 0;
+  var grid = document.getElementById('blog-posts-grid');
+  if (!grid) return;
+  var loadMoreWrap = document.getElementById('blog-load-more-wrap');
+  var btnCargarMas = document.getElementById('btn-cargar-mas');
+  var allCards = Array.from(grid.querySelectorAll('.blog-post-card'));
+
+  function getFiltered() {
+    if (currentFilter === 'all') return allCards;
+    return allCards.filter(function (c) { return c.getAttribute('data-category') === currentFilter; });
+  }
+
+  function render(reset) {
+    if (reset) {
+      allCards.forEach(function (c) { c.classList.remove('card-visible'); });
+      visibleCount = 0;
+    }
+    var filtered = getFiltered();
+    var batch = filtered.slice(visibleCount, visibleCount + POSTS_PER_PAGE);
+    batch.forEach(function (c) { c.classList.add('card-visible'); });
+    visibleCount += batch.length;
+    loadMoreWrap.style.display = visibleCount >= filtered.length ? 'none' : '';
+  }
+
+  render(true);
+
+  document.querySelectorAll('.blog-filter-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.blog-filter-btn').forEach(function (b) { b.classList.remove('active'); });
+      this.classList.add('active');
+      currentFilter = this.getAttribute('data-filter');
+      render(true);
+    });
+  });
+
+  btnCargarMas.addEventListener('click', function () { render(false); });
+})();
+</script>
