@@ -17,6 +17,7 @@
   max-width: -webkit-max-content;
   max-width: -moz-max-content;
   max-width: max-content;
+  margin-top: 2em;
 }
 
 .btn:hover {
