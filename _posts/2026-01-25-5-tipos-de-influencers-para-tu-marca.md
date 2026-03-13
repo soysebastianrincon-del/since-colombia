@@ -106,7 +106,7 @@ Olvídate de "el que tenga más seguidores". Piensa en **transformación, no tra
 - **¿Presupuesto limitado?** Nano influencers – máxima eficiencia
 - **¿Lanzamiento revolucionario?** Mega o celebrity – explosión controlada
 
-En Colombia, considera: *idioma español*, cultura local, plataformas preferidas (Instagram, TikTok, LinkedIn para B2B).
+En Colombia, considera: *idioma español*, cultura local, plataformas preferidas (Instagram, TikTok, [LinkedIn para B2B]({{ '/blog/estrategias-efectivas-linkedin-ads-colombia/' | relative_url }})).
 
 ## Estrategias que rompen el paradigma de colaboración
 
