@@ -115,7 +115,7 @@ layout: null
   <!-- Categorías de blog -->
   {% for category in site.category_order %}
     <url>
-      <loc>https://agenciasincemarketing.com/blog/categoria/{{ category | slugify }}/</loc>
+      <loc>https://agenciasincemarketing.com/blog/{{ category | slugify }}/</loc>
       <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.6</priority>
