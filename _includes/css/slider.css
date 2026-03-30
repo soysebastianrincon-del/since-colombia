@@ -25,19 +25,16 @@
 .slide-container {
   display: flex;
   gap: 4rem;
-  /* FIX Safari: Usar ancho fijo calculado en lugar de max-content */
   width: calc(var(--items-count, 20) * 320px + var(--items-count, 20) * 4rem);
   -webkit-animation: slide 25s linear infinite;
-          animation: slide 25s linear infinite;
-  
-  /* FIX Opera: Forzar aceleración por hardware */
+  animation: slide 25s linear infinite;
   transform: translateZ(0);
   will-change: transform;
 }
 
 .slide-container:hover {
   -webkit-animation-play-state: paused;
-          animation-play-state: paused;
+  animation-play-state: paused;
 }
 
 .slide-container figure {
@@ -45,21 +42,19 @@
   margin: 0;
   display: grid;
   place-items: center;
-  /* FIX Safari: Ancho fijo para evitar colapso */
   width: 320px;
 }
 
 .slide-container img {
-  height: 120px;
+  height: 200px;
   width: auto;
   max-width: 320px;
   -o-object-fit: contain;
-     object-fit: contain;
-  
-  /* FIX Safari: Mejor rendering de imágenes */
+  object-fit: contain;
   image-rendering: -webkit-optimize-contrast;
   transform: translateZ(0);
 }
+
 .equipo-img {
     height: auto;
   width: auto;
