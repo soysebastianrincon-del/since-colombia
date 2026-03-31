@@ -165,9 +165,8 @@ class WhatsAppModule {
   }
 
   setupWhatsAppLinks(links) {
-    const currentUrl = window.location.href;
     const message = "¡Hola! Necesito más información sobre los servicios que vi en tu página web 🌐";
-    
+
     const url = this.isMobile
       ? `https://wa.me/${this.phone}?text=${encodeURIComponent(message)}`
       : `https://web.whatsapp.com/send?phone=${this.phone}&text=${encodeURIComponent(message)}`;
@@ -176,19 +175,11 @@ class WhatsAppModule {
       link.setAttribute("href", url);
       link.setAttribute("target", "_blank");
       link.setAttribute("rel", "noopener noreferrer");
-      
-      link.addEventListener('click', (e) => {
+
+      link.addEventListener('click', () => {
         this.hasClickedWhatsApp = true;
         this.trackWhatsAppClick();
-        
-        // Ocultar tooltip si existe
         this.hideTooltip();
-        
-        // Para desktop, intentar protocolo nativo primero
-        if (!this.isMobile) {
-          e.preventDefault();
-          this.tryNativeWhatsApp(message);
-        }
       });
     });
   }
