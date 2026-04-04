@@ -221,4 +221,4 @@ Este proceso requiere dedicación diaria y conocimiento técnico específico. La
 
 Si prefieres que nosotros lo implementemos en tus campañas mientras tú te enfocas en dirigir tu empresa, podemos ayudarte.
 
-El primer paso es una auditoría completa de tus campañas actuales donde identificamos oportunidades específicas.
+El primer paso es una auditoría completa de tus campañas actuales donde identificamos oportunidades específicas. Si quieres entender el proceso antes de dar ese paso, descarga gratis nuestra [guía de pautas publicitarias](/recursos-gratuitos/ "Recursos gratuitos de marketing digital") — cubre segmentación, presupuestos y métricas con ejemplos reales.
