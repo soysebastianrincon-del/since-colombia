@@ -69,4 +69,4 @@ El marketing digital en 2025 requerirá un enfoque más estratégico, personaliz
 
 En Since Marketing Digital, estamos comprometidos con mantenernos a la vanguardia de estas tendencias para ofrecer a nuestros clientes las estrategias más efectivas y los resultados más impactantes.
 
-¿Estás listo para llevar tu marketing digital al siguiente nivel en 2025?
+¿Estás listo para llevar tu marketing digital al siguiente nivel en 2025? Si quieres un punto de partida concreto, descarga gratis nuestra [guía de estrategia de marketing digital](/recursos-gratuitos/ "Recursos gratuitos de marketing digital") — resume exactamente el proceso que aplicamos con cada cliente nuevo.

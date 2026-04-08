@@ -26,7 +26,7 @@ related_categories:
 
 ¿Sabías que el 80% de las campañas de LinkedIn Ads fracasan no por falta de presupuesto, sino por estrategias obsoletas que tratan LinkedIn como "Facebook para profesionales"? Como agencia que ha generado ROAS de 5x para empresas colombianas, te revelo la verdad disruptiva: LinkedIn Ads no es publicidad – es **ingeniería de leads cualificados**.
 
-En Colombia, donde el B2B representa el 60% del mercado digital, LinkedIn Ads puede ser tu arma secreta. Pero solo si rompes con las convenciones. Esta guía no es teoría – es el playbook que usamos para convertir presupuestos en resultados medibles.
+En Colombia, donde el [B2B representa el 60% del mercado digital]({{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}), LinkedIn Ads puede ser tu arma secreta. Pero solo si rompes con las convenciones. Esta guía no es teoría – es el playbook que usamos para convertir presupuestos en resultados medibles.
 
 ## La realidad disruptiva de LinkedIn Ads en Colombia
 
