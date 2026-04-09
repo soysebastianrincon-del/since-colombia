@@ -8,7 +8,8 @@
       "Bash(grep:*)",
       "Bash(done)",
       "Bash(wc:*)",
-      "Bash(xargs:*)"
+      "Bash(xargs:*)",
+      "Bash(find /d/github/since-web -maxdepth 1 -type f \\\\\\( -name \"*.html\" -o -name \"*.md\" \\\\\\) -exec grep -l -i \"ecuador\\\\|guayaquil\" {} \\\\;)"
     ]
   }
 }
