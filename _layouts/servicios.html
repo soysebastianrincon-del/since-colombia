@@ -26,8 +26,8 @@ layout: default
 </div>
 
 {{ content }}
-{% if page.slider %}
-{% include slider.html %}
+{% if page.logo_group %}
+{% include logos-slider.html group=page.logo_group %}
 {% endif %}
 {% assign related_services = site.servicios | where_exp: "item", "item.url != page.url" | sample: 3 %}
 {% if related_services.size > 0 %}
