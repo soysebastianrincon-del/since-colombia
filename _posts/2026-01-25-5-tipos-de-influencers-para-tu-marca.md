@@ -122,4 +122,4 @@ Los influencers no son herramientas – son **catalizadores de cambio**. Elige s
 
 ¿Listo para revolucionar tu marketing con influencers? En Since, no solo conectamos – *transformamos*.
 
-[Descubre cómo nuestros servicios de administración de redes sociales]({{ '/servicios/administracion-redes-sociales.html' | relative_url }}) potencian estrategias con influencers. O [contáctanos ahora](https://agenciasincemarketing.com/contacto.html) para una consulta gratuita que cambiará tu perspectiva.
+[Descubre cómo nuestros servicios de administración de redes sociales]({{ '/servicios/administracion-redes-sociales/' | relative_url }}) potencian estrategias con influencers. O [contáctanos ahora]({{ '/contacto/' | relative_url }}) para una consulta gratuita que cambiará tu perspectiva.

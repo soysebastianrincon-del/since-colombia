@@ -1,6 +1,10 @@
 ---
 name: email-copywriter-salud
-description: Redacta emails persuasivos para especialistas de la salud en Colombia y Latinoamérica. Actívalo para escribir correos dirigidos a pacientes (fidelización, reactivación, boca a boca) o a médicos (prospección B2B). Estilo conversacional directo, sin descuentos, sin lenguaje corporativo. Lee un plan de contenido en CSV o tabla si existe en el proyecto.
+layout: general
+title: "Email Copywriter para Salud"
+description: "Guía para redactar emails persuasivos dirigidos a pacientes y especialistas de salud con tono directo, empático y profesional."
+h1: "Email Copywriter para Especialistas de Salud"
+sitemap: false
 ---
 
 # Email Copywriter — Especialistas de Salud
