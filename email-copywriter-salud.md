@@ -1,13 +1,12 @@
 ---
 name: email-copywriter-salud
 layout: general
-title: "Email Copywriter para Salud"
-description: "Guía para redactar emails persuasivos dirigidos a pacientes y especialistas de salud con tono directo, empático y profesional."
+title: "Email Copywriter para Salud | Since Marketing"
+description: "Guía para redactar emails persuasivos dirigidos a pacientes y especialistas de salud con tono directo y profesional."
 h1: "Email Copywriter para Especialistas de Salud"
+hero: /img/blog-since.avif
 sitemap: false
 ---
-
-# Email Copywriter — Especialistas de Salud
 
 Skill para redactar emails que suenan como persona real: directos, con historia, sin relleno.
 El estilo base es conversacional y con criterio propio — inspirado en Isra Bravo, adaptado para

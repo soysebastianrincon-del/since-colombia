@@ -1,7 +1,7 @@
 ---
 layout: legal
-title: Aviso Legal - Since Agencia de Marketing Digital | Agencia Digital en Latinoamérica
-description: "Información legal sobre Since Agencia de Marketing Digital, cumplimiento normativo y propiedad intelectual de nuestra agencia de marketing en Latinoamérica."
+title: Aviso Legal | Since Marketing Digital
+description: "Información legal sobre Since Marketing Digital, cumplimiento normativo y propiedad intelectual de nuestra agencia en Latinoamérica."
 hero: /img/aviso-legal-since-marketing-digital.avif
 h1: Aviso Legal
 excerpt: Información legal y normativa sobre nuestra agencia y sus servicios
