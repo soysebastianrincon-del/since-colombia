@@ -1,13 +1,13 @@
 ---
 # === CONFIGURACIÓN BÁSICA ===
 layout: post
-title: "Manejo de redes sociales para empresas: guía completa Colombia 2025"
-description: "Guía definitiva del manejo de redes sociales para empresas en Colombia. Estrategias, herramientas, precios y casos de éxito reales. Todo lo que necesitas saber."
-h1: Así es como una agencia administra redes sociales para empresas
+title: "Cómo funciona el manejo de redes sociales para empresas en Colombia"
+description: "Aprende cómo trabaja un equipo de social media para empresas en Colombia: estrategia, contenido, campañas y métricas. Guía práctica con casos reales."
+h1: Cómo funciona el manejo de redes sociales para empresas (por dentro)
 
 # === CATEGORIZACIÓN Y SEO ===
 category: estrategias-marketing
-slug: manejo-redes-sociales-empresas-colombia-guia
+slug: como-funciona-manejo-redes-sociales-empresas-colombia
 
 # === AUTOR Y FECHAS ===
 author: "Sebastián Rincón"
@@ -32,7 +32,7 @@ tags:
 # === SEO AVANZADO ===
 sitemap:
   changefreq: monthly
-  priority: 0.9
+  priority: 0.7
   exclude: false
 
 # === SOCIAL MEDIA ===
