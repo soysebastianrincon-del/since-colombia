@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ site.lang | default: 'es-CO' }}">
+<html lang="{{ site.lang | default: 'es' }}-CO">
   <head>
     <meta charset="utf-8" />
     <meta
@@ -64,7 +64,7 @@
     <!-- Idioma -->
     <meta
       property="og:locale"
-      content="{{ site.lang | default: 'es' }}_{% if site.lang == 'es' %}ES{% else %}US{% endif %}"
+      content="{{ site.lang | default: 'es' }}_CO"
     />
 
     <!-- Favicon y App Icons -->
@@ -172,7 +172,7 @@
     />
     <meta
       property="og:image:type"
-      content="image/{% if page.jpg or page.featured_image contains '.jpg' %}jpeg{% elsif page.featured_image contains '.png' %}png{% else %}avif{% endif %}"
+      content="image/{% if page.jpg %}jpeg{% elsif page.featured_image contains '.png' %}png{% elsif page.featured_image contains '.jpg' %}jpeg{% else %}avif{% endif %}"
     />
     {% endif %}
 
