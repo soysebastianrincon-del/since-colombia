@@ -2,3 +2,6 @@ _site/
 claude/
 .claude/
 plans/
+.jekyll-metadata
+.playwright-mcp/
+.agents/
