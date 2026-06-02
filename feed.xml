@@ -36,8 +36,8 @@ layout: null
       {% if post.category %}
       <category>{{ post.category | xml_escape }}</category>
       {% endif %}
-      {% if post.featured_image %}
-      <enclosure url="{{ site.url }}{{ post.featured_image }}" type="image/jpeg" />
+      {% if post.jpg or post.hero %}
+      <enclosure url="{{ site.url }}{% if post.jpg %}{{ post.jpg }}{% else %}{{ post.hero }}{% endif %}" type="image/{% if post.jpg %}jpeg{% else %}avif{% endif %}" />
       {% endif %}
     </item>
     {% endfor %}
