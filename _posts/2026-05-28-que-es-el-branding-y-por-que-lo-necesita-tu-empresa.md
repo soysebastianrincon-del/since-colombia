@@ -5,7 +5,7 @@ description: "Descubre qué es el branding, sus tipos, elementos clave y por qu�
 h1: "¿Qué es el branding y por qué lo necesita tu empresa en Colombia?"
 category: estrategias-marketing
 author: "Sebastián Rincón"
-date: 2026-05-28 11:00:00 -0500
+date: 2026-05-07 09:00:00 -0500
 hero: /img/que-es-branding-empresas-colombia.avif
 jpg: /img/que-es-branding-empresas-colombia.jpg
 alt: "Qué es el branding y por qué las empresas colombianas lo necesitan"

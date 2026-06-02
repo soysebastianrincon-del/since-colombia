@@ -79,14 +79,18 @@ exclude:
   - node_modules
   - vendor
   - .jekyll-cache
+  - .jekyll-metadata
   - .git
   - README.md
   - LICENSE
   - package.json
   - package-lock.json
   - gulpfile.js
-  - email-copywriter-salud.md
   - plans
+  - .agents
+  - .claude
+  - .playwright-mcp
+  - .vscode
 
 # Incluir archivos
 include:

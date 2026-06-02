@@ -5,7 +5,7 @@ description: "Aprende a hacer publicidad en Google Ads en Colombia: configuraci�
 h1: "Cómo hacer publicidad en Google Ads en Colombia: Guía Completa 2026"
 category: estrategias-marketing
 author: "Sebastián Rincón"
-date: 2026-05-28 10:00:00 -0500
+date: 2026-05-22 09:00:00 -0500
 hero: /img/publicidad-google-ads-colombia.avif
 jpg: /img/publicidad-google-ads-colombia.jpg
 alt: "Guía completa para hacer publicidad en Google Ads en Colombia 2026"

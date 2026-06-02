@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cómo aumentar las ventas a través de redes sociales: 7 estrategias que funcionan"
+title: "Cómo Aumentar Ventas a través de Redes Sociales"
 description: "Descubre las 7 estrategias probadas que utilizamos en Since para convertir seguidores en clientes reales. Casos reales incluidos."
 h1: Con estas estrategias de marketing subimos las ventas de nuestros clientes
 category: estrategias-marketing

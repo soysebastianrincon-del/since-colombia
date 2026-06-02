@@ -8,7 +8,7 @@ layout: null
     <description>Servicios de marketing digital ofrecidos por {{ site.title }}</description>
     <link>{{ site.url }}/servicios/</link>
     <atom:link href="{{ site.url }}/servicios-feed.xml" rel="self" type="application/rss+xml" />
-    <language>{{ site.lang }}</language>
+    <language>{{ site.lang }}-co</language>
     <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
     
     {% for service in site.servicios %}

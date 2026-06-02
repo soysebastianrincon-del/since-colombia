@@ -1,161 +1,180 @@
 <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "{{ site.url }}/#organization",
-        "name": "{{ site.title }}",
-        "url": "{{ site.url }}",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "{{ '/img/since-logo.avif' | absolute_url }}"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "LocalBusiness"],
+      "@id": "{{ site.url }}/#organization",
+      "name": "{{ site.title }}",
+      "url": "{{ site.url }}",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "{{ '/img/since-logo.avif' | absolute_url }}",
+        "width": 148,
+        "height": 48
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bogotá",
+        "addressCountry": "CO"
+      },
+      "telephone": "+573160520942",
+      "email": "{{ site.email }}",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "https://schema.org/Monday",
+            "https://schema.org/Tuesday",
+            "https://schema.org/Wednesday",
+            "https://schema.org/Thursday",
+            "https://schema.org/Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ],
+      "sameAs": [
+        "{{ site.social.facebook }}",
+        "{{ site.social.instagram }}",
+        "{{ site.social.linkedin }}"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+573160520942",
+          "contactType": "customer service",
+          "areaServed": "CO",
+          "availableLanguage": "Spanish"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "url": "{{ site.url }}",
+      "name": "{{ site.title }}",
+      "description": "{{ site.description }}",
+      "publisher": {
+        "@id": "{{ site.url }}/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "{{ site.url }}/search?q={search_term_string}"
         },
-        "sameAs": [
-          "{{ site.social.facebook }}",
-          "{{ site.social.instagram }}",
-          "{{ site.social.linkedin }}"
-        ],
-        "contactPoint": [
+        "query-input": "required name=search_term_string"
+      }
+    }{% if page.layout == 'post' %},
+    {
+      "@type": "BlogPosting",
+      "headline": "{{ page.title }}",
+      "description": "{{ page.description | default: site.description }}",
+      "keywords": "{{ page.tags | join: ', ' }}",
+      "url": "{{ page.url | absolute_url }}",
+      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
+      "author": {
+        "@type": "Person",
+        "name": "{{ page.author | default: site.author }}"
+      },
+      "publisher": {
+        "@id": "{{ site.url }}/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "{% if page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% else %}{{ '/img/since-logo.avif' | absolute_url }}{% endif %}",
+        "width": 1200,
+        "height": 630
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "{{ page.url | absolute_url }}"
+      },
+      "articleSection": "{{ page.category | default: 'Marketing Digital' }}",
+      "wordCount": {{ page.content | number_of_words }}
+    }{% elsif page.layout == 'servicios' %},
+    {
+      "@type": "Service",
+      "name": "{{ page.title | remove: 'Since Marketing Digital' | remove: '-' | strip }}",
+      "description": "{{ page.description }}",
+      "provider": {
+        "@id": "{{ site.url }}/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Colombia"
+        }
+      ],
+      "serviceType": "Marketing Digital",
+      "url": "{{ page.url | absolute_url }}"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "{{ page.url | absolute_url }}",
+      "url": "{{ page.url | absolute_url }}",
+      "name": "{{ page.title }}",
+      "description": "{{ page.description }}",
+      "isPartOf": {
+        "@id": "{{ site.url }}/#website"
+      },
+      "about": {
+        "@type": "Service",
+        "name": "{{ page.title | remove: 'Since Marketing Digital' | remove: '-' | strip }}"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
           {
-            "@type": "ContactPoint",
-            "telephone": "+573160520942",
-            "contactType": "customer service",
-            "areaServed": "CO",
-            "availableLanguage": "Spanish"
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "{{ site.url }}"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Servicios",
+            "item": "{{ site.url }}/servicios/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "{{ page.title }}",
+            "item": "{{ page.url | absolute_url }}"
           }
         ]
+      }
+    }{% else %},
+    {
+      "@type": "WebPage",
+      "@id": "{{ page.url | absolute_url }}",
+      "url": "{{ page.url | absolute_url }}",
+      "name": "{{ page.title }}",
+      "description": "{{ page.description }}",
+      "isPartOf": {
+        "@id": "{{ site.url }}/#website"
       },
-      {
-        "@type": "WebSite",
-        "@id": "{{ site.url }}/#website",
-        "url": "{{ site.url }}",
-        "name": "{{ site.title }}",
-        "description": "{{ site.description }}",
-        "publisher": {
-          "@id": "{{ site.url }}/#organization"
-        },
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "{{ site.url }}/search?q={search_term_string}",
-          "query-input": "required name=search_term_string"
-        }
-      }{% if page.layout == 'post' %},
-      {
-        "@type": "BlogPosting",
-        "headline": "{{ page.title }}",
-        "description": "{{ page.description | default: site.description }}",
-        "keywords": "{{ page.tags | join: ', ' }}",
-        "url": "{{ page.url | absolute_url }}",
-        "datePublished": "{{ page.date | date_to_xmlschema }}",
-        "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
-        "author": {
-          "@type": "Person",
-          "name": "{{ page.author | default: site.author }}",
-          "url": "{{ site.url }}/author/{{ page.author | slugify }}"
-        },
-        "publisher": {
-          "@id": "{{ site.url }}/#organization"
-        },
-        "image": {
-          "@type": "ImageObject",
-          "url": "{% if page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% else %}{{ '/img/since-logo.avif' | absolute_url }}{% endif %}",
-          "width": 1200,
-          "height": 630
-        },
-        "mainEntityOfPage": {
-          "@type": "WebPage",
-          "@id": "{{ page.url | absolute_url }}"
-        },
-        "articleSection": "{{ page.category | default: 'Marketing Digital' }}",
-        "wordCount": "{{ page.wordcount | default: 1500 }}",
-        "timeRequired": "PT{{ page.reading_time | default: 8 }}M"
-      }{% elsif page.layout == 'servicios' %},
-      {
-        "@type": "Service",
-        "name": "{{ page.title | remove: 'Since Marketing Digital' | remove: '-' | strip }}",
-        "description": "{{ page.description }}",
-        "provider": {
-          "@id": "{{ site.url }}/#organization"
-        },
-        "areaServed": [
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
           {
-            "@type": "Country",
-            "name": "Colombia"
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "{{ site.url }}"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "{{ page.title }}",
+            "item": "{{ page.url | absolute_url }}"
           }
-        ],
-        "serviceType": "Marketing Digital",
-        "url": "{{ page.url | absolute_url }}",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "COP",
-          "availability": "https://schema.org/InStock"
-        }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "{{ page.url | absolute_url }}",
-        "url": "{{ page.url | absolute_url }}",
-        "name": "{{ page.title }}",
-        "description": "{{ page.description }}",
-        "isPartOf": {
-          "@id": "{{ site.url }}/#website"
-        },
-        "about": {
-          "@type": "Service",
-          "name": "{{ page.title | remove: 'Since Marketing Digital' | remove: '-' | strip }}"
-        },
-        "breadcrumb": {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Inicio",
-              "item": "{{ site.url }}"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Servicios",
-              "item": "{{ site.url }}/servicios/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "{{ page.title }}",
-              "item": "{{ page.url | absolute_url }}"
-            }
-          ]
-        }
-      }{% else %},
-      {
-        "@type": "WebPage",
-        "@id": "{{ page.url | absolute_url }}",
-        "url": "{{ page.url | absolute_url }}",
-        "name": "{{ page.title }}",
-        "description": "{{ page.description }}",
-        "isPartOf": {
-          "@id": "{{ site.url }}/#website"
-        },
-        "breadcrumb": {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Inicio",
-              "item": "{{ site.url }}"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "{{ page.title }}",
-              "item": "{{ page.url | absolute_url }}"
-            }
-          ]
-        }
-      }{% endif %}
-    ]
-  }
-  </script>
+        ]
+      }
+    }{% endif %}
+  ]
+}
+</script>

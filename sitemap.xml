@@ -25,35 +25,15 @@ layout: null
     {% if page.sitemap == false or page.sitemap.exclude == "yes" %}
       {% assign exclude_page = true %}
     {% endif %}
-    {% if page.url contains "/admin/" or page.url contains "/cgi-bin/" or page.url contains "/search" or page.url contains "/tags/" or page.url contains "?" or page.url contains ".json" or page.url contains ".xml" or page.url contains ".txt" or page.url contains "404" or page.layout == null or page.url contains "/css/" or page.url contains "/js/" or page.layout == "redirections" %}
+    {% if page.url == "/" or page.url contains "/admin/" or page.url contains "/cgi-bin/" or page.url contains "/search" or page.url contains "/tags/" or page.url contains "?" or page.url contains ".json" or page.url contains ".xml" or page.url contains ".txt" or page.url contains "404" or page.layout == null or page.url contains "/css/" or page.url contains "/js/" or page.layout == "redirections" %}
       {% assign exclude_page = true %}
     {% endif %}
     {% unless exclude_page %}
       <url>
         <loc>https://agenciasincemarketing.com{{ page.url | remove: "index.html" }}</loc>
-        <lastmod>
-          {% if page.last_modified_at %}
-            {{ page.last_modified_at | date_to_xmlschema }}
-          {% elsif page.date %}
-            {{ page.date | date_to_xmlschema }}
-          {% else %}
-            {{ site.time | date_to_xmlschema }}
-          {% endif %}
-        </lastmod>
-        <changefreq>
-          {% if page.sitemap and page.sitemap.changefreq %}
-            {{ page.sitemap.changefreq }}
-          {% else %}
-            monthly
-          {% endif %}
-        </changefreq>
-        <priority>
-          {% if page.sitemap and page.sitemap.priority %}
-            {{ page.sitemap.priority }}
-          {% else %}
-            0.7
-          {% endif %}
-        </priority>
+        <lastmod>{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% elsif page.date %}{{ page.date | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</lastmod>
+        <changefreq>{% if page.sitemap and page.sitemap.changefreq %}{{ page.sitemap.changefreq }}{% else %}monthly{% endif %}</changefreq>
+        <priority>{% if page.sitemap and page.sitemap.priority %}{{ page.sitemap.priority }}{% else %}0.7{% endif %}</priority>
         {% if page.hero %}
           <image:image>
             <image:loc>https://agenciasincemarketing.com{{ page.hero }}</image:loc>
@@ -68,18 +48,12 @@ layout: null
   {% for post in site.posts %}
     <url>
       <loc>https://agenciasincemarketing.com{{ post.url }}</loc>
-      <lastmod>
-        {% if post.last_modified_at %}
-          {{ post.last_modified_at | date_to_xmlschema }}
-        {% else %}
-          {{ post.date | date_to_xmlschema }}
-        {% endif %}
-      </lastmod>
+      <lastmod>{% if post.last_modified_at %}{{ post.last_modified_at | date_to_xmlschema }}{% else %}{{ post.date | date_to_xmlschema }}{% endif %}</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
-      {% if post.featured_image %}
+      {% if post.hero %}
         <image:image>
-          <image:loc>https://agenciasincemarketing.com{{ post.featured_image }}</image:loc>
+          <image:loc>https://agenciasincemarketing.com{{ post.hero }}</image:loc>
           <image:title>{{ post.title }}</image:title>
           <image:caption>{{ post.excerpt | strip_html | truncatewords: 20 }}</image:caption>
         </image:image>
@@ -91,15 +65,7 @@ layout: null
   {% for service in site.servicios %}
     <url>
       <loc>https://agenciasincemarketing.com{{ service.url }}</loc>
-      <lastmod>
-        {% if service.last_modified_at %}
-          {{ service.last_modified_at | date_to_xmlschema }}
-        {% elsif service.date %}
-          {{ service.date | date_to_xmlschema }}
-        {% else %}
-          {{ site.time | date_to_xmlschema }}
-        {% endif %}
-      </lastmod>
+      <lastmod>{% if service.last_modified_at %}{{ service.last_modified_at | date_to_xmlschema }}{% elsif service.date %}{{ service.date | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.9</priority>
       {% if service.hero %}
@@ -112,13 +78,4 @@ layout: null
     </url>
   {% endfor %}
   
-  <!-- Categorías de blog -->
-  {% for category in site.category_order %}
-    <url>
-      <loc>https://agenciasincemarketing.com/blog/{{ category | slugify }}/</loc>
-      <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.6</priority>
-    </url>
-  {% endfor %}
 </urlset>

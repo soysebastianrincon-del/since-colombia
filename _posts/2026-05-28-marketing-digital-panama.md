@@ -5,7 +5,7 @@ description: "Cómo hacer marketing digital en Panamá: plataformas más usadas,
 h1: "Marketing Digital en Panamá 2026: Guía Completa para Empresas"
 category: estrategias-marketing
 author: "Sebastián Rincón"
-date: 2026-05-28 10:00:00 -0500
+date: 2026-05-19 09:00:00 -0500
 hero: /img/marketing-digital-panama.avif
 jpg: /img/marketing-digital-panama.jpg
 alt: "Estrategias de marketing digital para empresas en Panamá 2026"
