@@ -7,24 +7,21 @@ todos:
   - { alt: "Camargo y Fonseca",        src: "/img/logos-pauta/camargo-y-fonseca.avif" }
   - { alt: "Cirugía Plástica Renacer", src: "/img/logos-pauta/cirujia-plastica-renacer.avif" }
   - { alt: "Cristhian Figueroa",       src: "/img/logos-pauta/cristhian-figueroa.avif" }
-  - { alt: "DermArte",                 src: "/img/logos-pauta/demarte.avif" }
   - { alt: "Dra. Laura Pérez",         src: "/img/logos-pauta/dra-laura-perez.avif" }
   - { alt: "Dra. Olga Cuello",         src: "/img/logos-pauta/dra-olga-cuello.avif" }
-  - { alt: "Frida Lencería",           src: "/img/logos-pauta/frida-lenceria.avif" }
   - { alt: "Mafe Gutiérrez",           src: "/img/logos-pauta/mafe-gutierrez.avif" }
-  - { alt: "Margarita Arregocés",      src: "/img/logos-pauta/margarita-arregoces.avif" }
-  - { alt: "Piel Sin Vello",           src: "/img/logos-pauta/piel-sin-bello.avif" }
   - { alt: "Rinasci",                  src: "/img/logos-pauta/rinasci.avif" }
   - { alt: "Smart Cerrajerías",        src: "/img/logos-pauta/smart-cerrajerias.avif" }
-  - { alt: "Abby Coffee",              src: "/img/logos-social-media/abby-coffee.avif" }
   - { alt: "Aledico",                  src: "/img/logos-social-media/aledico.avif" }
+  - { alt: "Almo",                     src: "/img/logos-social-media/almo.avif" }
   - { alt: "Ballet Creativo",          src: "/img/logos-social-media/ballet-creativo.avif" }
   - { alt: "Belleza Vital",            src: "/img/logos-social-media/belleza-vital.avif" }
+  - { alt: "Ceslac",                   src: "/img/logos-social-media/ceslac.avif" }
   - { alt: "Dr. Daniel Cardona",       src: "/img/logos-social-media/dr-daniel-cardona.avif" }
-  - { alt: "Dr. Edgar Chávez",         src: "/img/logos-social-media/dr-edgar-chavez.avif" }
   - { alt: "Dra. Flor Arias",          src: "/img/logos-social-media/dra-flor-arias.avif" }
   - { alt: "Dra. Jazmín Landazábal",   src: "/img/logos-social-media/dra-jazmin-landazabal.avif" }
   - { alt: "Dra. Lauren Castañeda",    src: "/img/logos-social-media/dra-lauren-castaneda.avif" }
+  - { alt: "Dra. Paola",               src: "/img/logos-social-media/dra-paola.avif" }
   - { alt: "Dra. Tatiana Leal",        src: "/img/logos-social-media/dra-tatiana-leal.avif" }
   - { alt: "Holographic",              src: "/img/logos-social-media/holographic.avif" }
   - { alt: "Improinde Energy",         src: "/img/logos-social-media/improinde-energy.avif" }
@@ -49,12 +46,15 @@ pauta:
 
 redes:
   - { alt: "Aledico",                  src: "/img/logos-social-media/aledico.avif" }
+  - { alt: "Almo",                     src: "/img/logos-social-media/almo.avif" }
   - { alt: "Ballet Creativo",          src: "/img/logos-social-media/ballet-creativo.avif" }
   - { alt: "Belleza Vital",            src: "/img/logos-social-media/belleza-vital.avif" }
+  - { alt: "Ceslac",                   src: "/img/logos-social-media/ceslac.avif" }
   - { alt: "Dr. Daniel Cardona",       src: "/img/logos-social-media/dr-daniel-cardona.avif" }
   - { alt: "Dra. Flor Arias",          src: "/img/logos-social-media/dra-flor-arias.avif" }
   - { alt: "Dra. Jazmín Landazábal",   src: "/img/logos-social-media/dra-jazmin-landazabal.avif" }
   - { alt: "Dra. Lauren Castañeda",    src: "/img/logos-social-media/dra-lauren-castaneda.avif" }
+  - { alt: "Dra. Paola",               src: "/img/logos-social-media/dra-paola.avif" }
   - { alt: "Dra. Tatiana Leal",        src: "/img/logos-social-media/dra-tatiana-leal.avif" }
   - { alt: "Holographic",              src: "/img/logos-social-media/holographic.avif" }
   - { alt: "Improinde Energy",         src: "/img/logos-social-media/improinde-energy.avif" }
