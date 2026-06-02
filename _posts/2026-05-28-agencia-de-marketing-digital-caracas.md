@@ -5,7 +5,7 @@ description: "Marketing digital para empresas en Caracas con estrategias que sup
 h1: "Agencia de Marketing Digital en Caracas con Resultados Reales"
 category: estrategias-marketing
 author: "Sebastián Rincón"
-date: 2026-05-28 11:00:00 -0500
+date: 2026-05-14 09:00:00 -0500
 hero: /img/marketing-digital-caracas.avif
 jpg: /img/marketing-digital-caracas.jpg
 alt: "Agencia de marketing digital para empresas en Caracas Venezuela"

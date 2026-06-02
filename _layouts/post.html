@@ -39,5 +39,33 @@ layout: default
   </footer>
 </article>
 
+{% if page.author %}
+<section class="wrapper author-bio" itemscope itemtype="https://schema.org/Person">
+  <div class="highlight-card">
+    <div class="card-content flow">
+      <div class="author-bio__header">
+        <img
+          src="{{ '/img/sebastian-rincon-since-marketing.avif' | relative_url }}"
+          alt="Foto de {{ page.author }}, especialista en marketing digital"
+          width="80"
+          height="80"
+          loading="lazy"
+          decoding="async"
+          class="author-bio__photo"
+          onerror="this.style.display='none'"
+        >
+        <div>
+          <p class="author-bio__label">Escrito por</p>
+          <strong itemprop="name">{{ page.author }}</strong>
+          <p itemprop="jobTitle">Especialista en Marketing Digital | Since Marketing</p>
+        </div>
+      </div>
+      <p itemprop="description">Sebastián Rincón es especialista en estrategia digital con más de 5 años trabajando con pymes y startups en Colombia y Latinoamérica. Ha gestionado campañas de Google Ads, Meta Ads y SEO para más de 50 empresas en sectores como salud, tecnología, e-commerce y servicios profesionales. En Since Marketing lidera la creación de contenido educativo sobre marketing digital aplicado al mercado colombiano.</p>
+      <a href="https://www.linkedin.com/in/sebastian-rincon-pe%C3%B1a/" rel="nofollow noreferrer noopener" target="_blank" class="btn btn-secondary" itemprop="sameAs" title="Ver perfil en LinkedIn">Ver perfil en LinkedIn</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
 {% include blog-related-posts.html %}
 
