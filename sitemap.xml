@@ -25,7 +25,7 @@ layout: null
     {% if page.sitemap == false or page.sitemap.exclude == "yes" %}
       {% assign exclude_page = true %}
     {% endif %}
-    {% if page.url contains "/admin/" or page.url contains "/cgi-bin/" or page.url contains "/search" or page.url contains "/tags/" or page.url contains "?" or page.url contains ".json" or page.url contains ".xml" or page.url contains ".txt" or page.url contains "404" or page.layout == null or page.url contains "/css/" or page.url contains "/js/" or page.layout == "redirections" %}
+    {% if page.url == "/" or page.url contains "/admin/" or page.url contains "/cgi-bin/" or page.url contains "/search" or page.url contains "/tags/" or page.url contains "?" or page.url contains ".json" or page.url contains ".xml" or page.url contains ".txt" or page.url contains "404" or page.layout == null or page.url contains "/css/" or page.url contains "/js/" or page.layout == "redirections" %}
       {% assign exclude_page = true %}
     {% endif %}
     {% unless exclude_page %}
@@ -78,13 +78,4 @@ layout: null
     </url>
   {% endfor %}
   
-  <!-- Categorías de blog -->
-  {% for category in site.category_order %}
-    <url>
-      <loc>https://agenciasincemarketing.com/blog/{{ category | slugify }}/</loc>
-      <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.6</priority>
-    </url>
-  {% endfor %}
 </urlset>

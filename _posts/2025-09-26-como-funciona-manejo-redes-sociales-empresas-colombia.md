@@ -1,7 +1,7 @@
 ---
 # === CONFIGURACIÓN BÁSICA ===
 layout: post
-title: "Cómo funciona el manejo de redes sociales para empresas en Colombia"
+title: "Manejo de Redes Sociales para Empresas en Colombia"
 description: "Aprende cómo trabaja un equipo de social media para empresas en Colombia: estrategia, contenido, campañas y métricas. Guía práctica con casos reales."
 h1: Cómo funciona el manejo de redes sociales para empresas (por dentro)
 
