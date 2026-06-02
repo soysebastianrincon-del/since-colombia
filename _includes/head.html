@@ -9,14 +9,21 @@
     <meta name="robots" content="index, follow" />
     <meta name="geo.region" content="CO" />
     <meta name="geo.placename" content="Bogotá" />
+    {% assign seo_title = page.seo_title | default: page.title %}
+    {% capture rendered_title %}
+      {% if seo_title %}
+        {% if seo_title contains site.title or seo_title contains 'Since' %}{{ seo_title }}{% else %}{{ seo_title }} | {{ site.title }}{% endif %}
+      {% else %}
+        {{ site.title }} - {{ site.description }}
+      {% endif %}
+    {% endcapture %}
     <title>
-      {% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{
-      site.title }} - {{ site.description }}{% endif %}
+      {{ rendered_title | strip | truncate: 58 }}
     </title>
 
     <meta
       name="description"
-      content="{% if page.description %}{{ page.description | strip_html }}{% else %}{{ site.description }}{% endif %}"
+      content="{% if page.description %}{{ page.description | strip_html | strip_newlines | truncate: 155 }}{% else %}{{ site.description | strip_html | strip_newlines | truncate: 155 }}{% endif %}"
     />
     <link
       rel="canonical"
@@ -26,6 +33,7 @@
     <!-- DNS Prefetch y Preconexiones -->
     <link rel="dns-prefetch" href="//fonts.googleapis.com" />
     <link rel="dns-prefetch" href="//www.googletagmanager.com" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
     <link rel="dns-prefetch" href="//forms.kommo.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,14 +54,6 @@
       title="{{ site.title }} - Servicios"
       href="{{ '/servicios-feed.xml' | absolute_url }}"
     />
-    {% if page.category %}
-    <link
-      rel="alternate"
-      type="application/rss+xml"
-      title="{{ site.title }} - {{ page.category | capitalize }}"
-      href="{{ '/feeds/' | append: page.category | append: '.xml' | absolute_url }}"
-    />
-    {% endif %}
     <link
       rel="sitemap"
       type="application/xml"
@@ -234,6 +234,19 @@
 
     <!-- Structured Data -->
     {% include schema.html %}
+
+    <!-- Consent Mode v2 — DEBE IR ANTES DEL SNIPPET DE GTM -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('consent', 'default', {
+        'ad_storage':         'denied',
+        'analytics_storage':  'denied',
+        'ad_user_data':       'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update':    500
+      });
+    </script>
 
     <!-- Google Tag Manager -->
     <script>

@@ -112,37 +112,41 @@ function getCookie(name) {
   return null;
 }
 
-function acceptCookies() {
-  setCookie('cookie-consent', 'full', 365);
-  document.getElementById('cookie-banner').style.display = 'none';
-  
+function updateConsent(status) {
+  // gtag() está definida en el script inline del head — siempre existe
+  gtag('consent', 'update', {
+    'ad_storage':         status,
+    'ad_user_data':       status,
+    'ad_personalization': status,
+    'analytics_storage':  status
+  });
+  // Evento auxiliar para triggers en GTM
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({
-      'event': 'cookieConsentFull',
-      'cookieConsent': 'accepted'
+    event:  'cookie_consent_choice',
+    choice: status
   });
+}
+
+function acceptCookies() {
+  setCookie('cookie-consent', 'granted', 365);
+  document.getElementById('cookie-banner').style.display = 'none';
+  updateConsent('granted');
 }
 
 function rejectCookies() {
-  setCookie('cookie-consent', 'essential', 365);
+  setCookie('cookie-consent', 'denied', 365);
   document.getElementById('cookie-banner').style.display = 'none';
-  
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
-      'event': 'cookieConsentEssential',
-      'cookieConsent': 'rejected'
-  });
+  updateConsent('denied');
 }
 
 window.onload = function() {
-  if (!getCookie('cookie-consent')) {
-      document.getElementById('cookie-banner').style.display = 'block';
+  var saved = getCookie('cookie-consent');
+  if (!saved) {
+    document.getElementById('cookie-banner').style.display = 'block';
   } else {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-          'event': 'cookieConsentExisting',
-          'cookieConsent': getCookie('cookie-consent')
-      });
+    // Restaurar elección de visita anterior
+    updateConsent(saved);
   }
 };
 </script>

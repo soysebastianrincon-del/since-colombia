@@ -120,7 +120,7 @@ LinkedIn Ads no es opcional para empresas colombianas que venden a empresas. Es 
 
 ¿Listo para dejar de gastar y empezar a generar leads cualificados? En Since, transformamos presupuestos en resultados medibles.
 
-[Descubre nuestras estrategias de campañas publicitarias]({{ '/servicios/campanas-ads-y-embudos-de-venta.html' | relative_url }}) que incluyen LinkedIn Ads. O [agenda una consulta gratuita](https://agenciasincemarketing.com/contacto.html) para revolucionar tu marketing B2B.
+[Descubre nuestras estrategias de campañas publicitarias]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}) que incluyen LinkedIn Ads. O [agenda una consulta gratuita]({{ '/contacto/' | relative_url }}) para revolucionar tu marketing B2B.
 
 ---
 

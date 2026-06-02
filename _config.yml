@@ -2,7 +2,7 @@
 url: "https://agenciasincemarketing.com"
 baseurl: ""
 title: Since Marketing
-description: Since Marketing - Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Latinoamérica.
+description: Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Latinoamérica.
 lang: "es"
 email: contacto@agenciasincemarketing.com
 telefono: 3160520942
@@ -67,24 +67,10 @@ blog_categories:
     color: "#2563eb"
     icon: "🎯"
 
-  herramientas-profesionales:
-    name: "Herramientas Profesionales"
-    description: "Las mejores herramientas de marketing digital evaluadas y recomendadas"
-    color: "#525151"
-    icon: "🔧"
-
-  optimizacion-resultados:
-    name: "Optimización de Resultados"
-    description: "Análisis, métricas y estrategias para mejorar el rendimiento de tus campañas"
-    color: "#16a34a"
-    icon: "⚡"
-
 # Orden de categorías
 category_order:
   - estrategias-marketing
   - casos-estudio
-  - herramientas-profesionales
-  - optimizacion-resultados
 
 # Excluir archivos
 exclude:
@@ -99,6 +85,8 @@ exclude:
   - package.json
   - package-lock.json
   - gulpfile.js
+  - email-copywriter-salud.md
+  - plans
 
 # Incluir archivos
 include:
