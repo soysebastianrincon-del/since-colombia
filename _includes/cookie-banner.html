@@ -113,14 +113,12 @@ function getCookie(name) {
 }
 
 function updateConsent(status) {
-  // gtag() está definida en el script inline del head — siempre existe
   gtag('consent', 'update', {
     'ad_storage':         status,
     'ad_user_data':       status,
     'ad_personalization': status,
     'analytics_storage':  status
   });
-  // Evento auxiliar para triggers en GTM
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({
     event:  'cookie_consent_choice',
@@ -145,7 +143,6 @@ window.onload = function() {
   if (!saved) {
     document.getElementById('cookie-banner').style.display = 'block';
   } else {
-    // Restaurar elección de visita anterior
     updateConsent(saved);
   }
 };
