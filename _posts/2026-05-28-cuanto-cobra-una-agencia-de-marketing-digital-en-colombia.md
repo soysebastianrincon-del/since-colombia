@@ -32,6 +32,15 @@ Pero "depende" no te ayuda a tomar decisiones. Por eso en esta guía desglosamos
 
 Los datos provienen de nuestra experiencia trabajando con más de 50 empresas en Colombia y del análisis de precios de la competencia en Bogotá, Medellín, Cali y otras ciudades.
 
+<figure class="wrapper">
+  <img src="{{ '/img/precios-agencia-marketing-digital-colombia-2026.avif' | relative_url }}"
+       alt="Precios agencia marketing digital Colombia 2026 rangos servicios"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Precios reales del mercado colombiano por servicio de marketing digital en 2026.</figcaption>
+</figure>
+
 ## ¿Cuánto cobra una agencia de marketing digital en Colombia por servicio?
 
 ### Administración de redes sociales
@@ -110,6 +119,15 @@ No todas las agencias cobran igual por el mismo servicio. Estos son los factores
 
 **Equipo vs freelancer:** Una agencia con equipo multidisciplinario (estratega, diseñador, copywriter, community manager) cuesta más que un freelancer que hace todo solo. La ventaja: consistencia y respaldo.
 
+<figure class="wrapper">
+  <img src="{{ '/img/factores-precio-agencia-marketing-colombia.avif' | relative_url }}"
+       alt="Factores precio agencia marketing Colombia experiencia especialización herramientas"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Los principales factores que determinan el precio de una agencia de marketing digital en Colombia.</figcaption>
+</figure>
+
 ## ¿Cómo elegir agencia según tu presupuesto?
 
 ### Presupuesto menor a $1,500,000 COP/mes
@@ -125,6 +143,15 @@ Puedes combinar 2 servicios: redes sociales + campañas ads, o SEO + creación d
 Ya puedes considerar una estrategia integral: SEO + redes sociales + ads + email marketing + branding. En este rango, la coordinación entre servicios genera sinergias que multiplican resultados.
 
 Si no estás seguro por dónde empezar, podemos revisar tu caso y recomendarte la mejor estrategia según tu presupuesto y objetivos. Sin compromiso.
+
+<figure class="wrapper">
+  <img src="{{ '/img/eleccion-agencia-segun-presupuesto-colombia.avif' | relative_url }}"
+       alt="Elección agencia marketing Colombia según presupuesto servicios recomendados"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Guía para elegir la agencia de marketing digital adecuada según tu presupuesto disponible.</figcaption>
+</figure>
 
 ## Preguntas frecuentes sobre precios de marketing digital en Colombia
 
@@ -143,6 +170,15 @@ Depende del servicio: campañas ads pueden generar ROI en 30-60 días, SEO toma 
 **¿Los precios incluyen IVA?**
 
 En Colombia, los servicios de marketing digital están gravados con IVA del 19%. Algunas agencias lo incluyen en el precio publicado, otras lo cobran aparte. Siempre pregunta si el precio es antes o después de IVA.
+
+<figure class="wrapper">
+  <img src="{{ '/img/roi-inversion-marketing-digital-colombia.avif' | relative_url }}"
+       alt="ROI inversión marketing Colombia tiempo recuperación costos beneficios"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Tiempo de recuperación del ROI según el tipo de inversión en marketing digital Colombia.</figcaption>
+</figure>
 
 ## Tu siguiente paso
 

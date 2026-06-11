@@ -29,6 +29,15 @@ Esto crea una oportunidad única para empresas que quieran destacar digitalmente
 
 Trabajamos con clientes en Panamá desde 2023 y hemos identificado patrones claros de qué funciona y qué no en el mercado panameño. Esta guía recoge ese aprendizaje.
 
+<figure class="wrapper">
+  <img src="{{ '/img/panorama-digital-panama-estadisticas.avif' | relative_url }}"
+       alt="Panorama digital Panamá 2026 internet PIB per cápita WhatsApp Instagram"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Estadísticas del ecosistema digital en Panamá 2026: penetración, plataformas y comportamiento de consumo.</figcaption>
+</figure>
+
 ## El panorama digital en Panamá 2026
 
 Panamá tiene un ecosistema digital particular que cualquier estrategia de marketing debe considerar.
@@ -85,6 +94,15 @@ El SEO local en Panamá tiene baja competencia. Optimizar tu Google Business Pro
 
 Si necesitas una <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}">página web optimizada para SEO</a>, nuestro desarrollo incluye estructura semántica, meta etiquetas y velocidad de carga superior al 90% en PageSpeed.
 
+<figure class="wrapper">
+  <img src="{{ '/img/estrategias-marketing-panama-sectores.avif' | relative_url }}"
+       alt="Estrategias marketing digital Panamá sectores logística turismo finanzas bienes raíces"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Las 4 estrategias digitales más efectivas para sectores clave en Panamá: logística, turismo, servicios financieros y bienes raíces.</figcaption>
+</figure>
+
 ## Precios del marketing digital en Panamá (2026)
 
 Al ser una economía dolarizada, los precios en Panamá son más altos que en Colombia pero más bajos que en Estados Unidos.
@@ -126,6 +144,15 @@ No exactamente. Aunque hay similitudes culturales, Panamá tiene particularidade
 El mercado panameño ofrece una ventana de oportunidad que no durará para siempre. Con baja competencia digital, alto poder adquisitivo y una economía estable, las empresas que inviertan ahora en marketing digital estarán posicionadas para dominar sus nichos cuando la competencia llegue.
 
 Nosotros ya tenemos experiencia en Panamá trabajando con clientes de logística y servicios. Sabemos qué funciona y qué no.
+
+<figure class="wrapper">
+  <img src="{{ '/img/oportunidad-marketing-digital-panama.avif' | relative_url }}"
+       alt="Oportunidad marketing digital Panamá baja competencia inversión extranjera"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Ventana de oportunidad para empresas panameñas: baja competencia digital, alto poder adquisitivo y economía estable.</figcaption>
+</figure>
 
 Si quieres una estrategia de marketing digital diseñada específicamente para el mercado panameño, podemos ayudarte. Contáctanos y revisamos tu caso sin compromiso.
 
