@@ -40,13 +40,14 @@ layout: default
 </article>
 
 {% if page.author %}
+{% assign author = site.data.authors[page.author] %}
 <section class="wrapper author-bio" itemscope itemtype="https://schema.org/Person">
   <div class="highlight-card">
     <div class="card-content flow">
       <div class="author-bio__header">
         <img
-          src="{{ '/img/sebastian-rincon-since-marketing.avif' | relative_url }}"
-          alt="Foto de {{ page.author }}, especialista en marketing digital"
+          src="{{ author.photo }}"
+          alt="Foto de {{ page.author }}, {{ author.job_title }}"
           width="80"
           height="80"
           loading="lazy"
@@ -56,12 +57,17 @@ layout: default
         >
         <div>
           <p class="author-bio__label">Escrito por</p>
-          <strong itemprop="name">{{ page.author }}</strong>
-          <p itemprop="jobTitle">Especialista en Marketing Digital | Since Marketing</p>
+          <a href="{{ author.page | relative_url }}" title="Ver página de {{ page.author }}"><strong itemprop="name">{{ page.author }}</strong></a>
+          <p itemprop="jobTitle">{{ author.job_title }}</p>
         </div>
       </div>
-      <p itemprop="description">Sebastián Rincón es especialista en estrategia digital con más de 5 años trabajando con pymes y startups en Colombia y Latinoamérica. Ha gestionado campañas de Google Ads, Meta Ads y SEO para más de 50 empresas en sectores como salud, tecnología, e-commerce y servicios profesionales. En Since Marketing lidera la creación de contenido educativo sobre marketing digital aplicado al mercado colombiano.</p>
-      <a href="https://www.linkedin.com/in/sebastian-rincon-pe%C3%B1a/" rel="nofollow noreferrer noopener" target="_blank" class="btn btn-secondary" itemprop="sameAs" title="Ver perfil en LinkedIn">Ver perfil en LinkedIn</a>
+      <p itemprop="description">{{ author.description }}</p>
+      {% if author.linkedin %}
+      <a href="{{ author.linkedin }}" rel="nofollow noreferrer noopener" target="_blank" class="btn btn-secondary" itemprop="sameAs" title="Perfil de {{ page.author }} en LinkedIn">Ver perfil en LinkedIn</a>
+      {% endif %}
+      {% if author.website %}
+      <a href="{{ author.website }}" rel="noopener noreferrer" target="_blank" class="btn btn-primary" itemprop="url" title="Mira la web del SEO Julián Franco">Mira la web del SEO Julián Franco</a>
+      {% endif %}
     </div>
   </div>
 </section>
