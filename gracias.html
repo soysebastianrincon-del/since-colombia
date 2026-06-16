@@ -183,25 +183,3 @@ sitemap: false
     <span class="decoration">📖</span>
   </a>
 </section>
-
-<!-- Schema markup para ContactPoint -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ContactPoint",
-  "contactType": "customer service",
-  "areaServed": ["CO", "EC", "LATAM"],
-  "availableLanguage": "Spanish",
-  "telephone": "+57{{ site.telefono }}",
-  "email": "{{ site.email }}",
-  "url": "{{ site.url }}{{ page.url }}",
-  "hoursAvailable": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "09:00",
-      "closes": "18:00"
-    }
-  ]
-}
-</script>

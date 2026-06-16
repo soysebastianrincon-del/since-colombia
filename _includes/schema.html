@@ -24,8 +24,9 @@
 {%- assign page_url = page.url | absolute_url -%}
 {%- assign org_id = site.url | append: '/#organization' -%}
 {%- assign website_id = site.url | append: '/#website' -%}
-{%- assign person_id = site.url | append: '/#person-sebastian' -%}
 {%- assign page_img = page.jpg | default: page.hero -%}
+{%- assign author = site.data.authors[page.author] -%}
+{%- if author -%}{%- assign person_id = site.url | append: author.page | append: '#person' -%}{%- endif -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -95,17 +96,24 @@
       "description": {{ site.description | jsonify }},
       "inLanguage": "es",
       "publisher": { "@id": "{{ org_id }}" }
-    },
+    }
+    {%- comment -%} ===================== PERSON (autor del post, desde _data/authors) ===================== {%- endcomment -%}
+    {%- if page.layout == 'post' and author -%},
     {
       "@type": "Person",
       "@id": "{{ person_id }}",
-      "name": "Sebastián Rincón",
-      "jobTitle": "Especialista en Marketing Digital",
-      "image": "{{ '/img/sebastian-rincon-since-marketing.avif' | absolute_url }}",
-      "description": "Especialista en estrategia digital con más de 5 años trabajando con pymes y startups en Colombia y Latinoamérica. Ha gestionado campañas de Google Ads, Meta Ads y SEO para más de 50 empresas en sectores como salud, tecnología, e-commerce y servicios profesionales.",
+      "name": {{ page.author | jsonify }},
+      "url": "{{ site.url }}{{ author.page }}",
+      "jobTitle": {{ author.job_title | jsonify }},
+      "image": "{{ author.photo | absolute_url }}",
+      "description": {{ author.description | jsonify }},
       "worksFor": { "@id": "{{ org_id }}" },
-      "sameAs": [ "https://www.linkedin.com/in/sebastian-rincon-pe%C3%B1a/" ]
+      "knowsAbout": {{ author.expertise | jsonify }}
+      {%- if author.linkedin or author.website %},
+      "sameAs": [ {% if author.linkedin %}"{{ author.linkedin }}"{% endif %}{% if author.linkedin and author.website %}, {% endif %}{% if author.website %}"{{ author.website }}"{% endif %} ]
+      {%- endif %}
     }
+    {%- endif -%}
     {%- comment -%} ===================== SERVICE (layout: servicios) ===================== {%- endcomment -%}
     {%- if page.schema.service_name -%},
     {
@@ -175,7 +183,7 @@
       "inLanguage": "es",
       "datePublished": "{{ page.date | date_to_xmlschema }}",
       "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
-      "author": {%- if page.author contains 'Sebast' %} { "@id": "{{ person_id }}" }{%- else %} { "@id": "{{ org_id }}" }{%- endif %},
+      "author": {%- if author %} { "@id": "{{ person_id }}" }{%- else %} { "@id": "{{ org_id }}" }{%- endif %},
       "publisher": { "@id": "{{ org_id }}" },
       "image": "{% if page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% else %}{{ '/img/since-logo.avif' | absolute_url }}{% endif %}",
       "mainEntityOfPage": { "@id": "{{ page_url }}#webpage" },
