@@ -4,7 +4,7 @@ title: "SEO para Agencias de Marketing en Colombia: La Guía que te Entiende 202
 description: "SEO para agencias de marketing digital en Colombia. Estrategias on-page, off-page y local SEO que generan leads constantes. Posicionamiento web Bogotá, Medellín, Cali."
 h1: "SEO para Agencias de Marketing: Estrategias que Generan Resultados en Colombia"
 category: estrategias-marketing
-author: "Sebastián Rincón"
+author: "Julián Franco"
 date: 2026-01-27 09:00:00 -0500
 hero: /img/seo-agencias-marketing-colombia-since.avif
 jpg: /img/seo-agencias-marketing-colombia-since.jpg
