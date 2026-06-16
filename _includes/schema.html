@@ -1,180 +1,241 @@
+{%- comment -%}
+  ============================================================================
+  FUENTE ÚNICA DE DATOS ESTRUCTURADOS (JSON-LD)
+  ----------------------------------------------------------------------------
+  Este es el ÚNICO emisor de schema del sitio. No agregar bloques
+  <script type="application/ld+json"> en páginas individuales: todo se
+  parametriza desde el frontmatter.
+
+  Frontmatter soportado por página:
+    schema:
+      service_name: "..."          # nombre del servicio (layout: servicios)
+      service_type: "..."          # serviceType
+      area_served: [Ciudad, ...]   # opcional; default = Colombia (país)
+      offers:
+        - name: "..."
+          price: "1200000"
+          description: "..."        # opcional
+    ciudad: "Bogotá"               # páginas de ciudad (layout: general)
+    faqs:
+      - q: "¿...?"
+        a: "..."
+  ============================================================================
+{%- endcomment -%}
+{%- assign page_url = page.url | absolute_url -%}
+{%- assign org_id = site.url | append: '/#organization' -%}
+{%- assign website_id = site.url | append: '/#website' -%}
+{%- assign person_id = site.url | append: '/#person-sebastian' -%}
+{%- assign page_img = page.jpg | default: page.hero -%}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["Organization", "LocalBusiness"],
-      "@id": "{{ site.url }}/#organization",
-      "name": "{{ site.title }}",
+      "@type": "Organization",
+      "@id": "{{ org_id }}",
+      "name": {{ site.title | jsonify }},
       "url": "{{ site.url }}",
+      "description": {{ site.description | jsonify }},
       "logo": {
         "@type": "ImageObject",
         "url": "{{ '/img/since-logo.avif' | absolute_url }}",
         "width": 148,
         "height": 48
       },
+      "image": "{{ '/img/since-logo.avif' | absolute_url }}",
+      "email": "{{ site.email }}",
+      "priceRange": "$$",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Bogotá",
+        "addressRegion": "Cundinamarca",
         "addressCountry": "CO"
       },
-      "telephone": "+573160520942",
-      "email": "{{ site.email }}",
-      "openingHoursSpecification": [
+      "areaServed": [
+        { "@type": "Country", "name": "Colombia" },
+        { "@type": "Country", "name": "Ecuador" },
+        { "@type": "Country", "name": "Venezuela" },
+        { "@type": "Country", "name": "Panamá" }
+      ],
+      "contactPoint": [
         {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": [
-            "https://schema.org/Monday",
-            "https://schema.org/Tuesday",
-            "https://schema.org/Wednesday",
-            "https://schema.org/Thursday",
-            "https://schema.org/Friday"
-          ],
-          "opens": "09:00",
-          "closes": "18:00"
+          "@type": "ContactPoint",
+          "telephone": "+57{{ site.telefono }}",
+          "contactType": "customer service",
+          "areaServed": "CO",
+          "availableLanguage": "Spanish"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "{{ site.telefono_ec }}",
+          "contactType": "customer service",
+          "areaServed": "EC",
+          "availableLanguage": "Spanish"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "{{ site.telefono_ve }}",
+          "contactType": "customer service",
+          "areaServed": "VE",
+          "availableLanguage": "Spanish"
         }
       ],
       "sameAs": [
         "{{ site.social.facebook }}",
         "{{ site.social.instagram }}",
-        "{{ site.social.linkedin }}"
-      ],
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+573160520942",
-          "contactType": "customer service",
-          "areaServed": "CO",
-          "availableLanguage": "Spanish"
-        }
+        "{{ site.social.linkedin }}",
+        "{{ site.social.tiktok }}"
       ]
     },
     {
       "@type": "WebSite",
-      "@id": "{{ site.url }}/#website",
+      "@id": "{{ website_id }}",
       "url": "{{ site.url }}",
-      "name": "{{ site.title }}",
-      "description": "{{ site.description }}",
-      "publisher": {
-        "@id": "{{ site.url }}/#organization"
-      },
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": {
-          "@type": "EntryPoint",
-          "urlTemplate": "{{ site.url }}/search?q={search_term_string}"
-        },
-        "query-input": "required name=search_term_string"
-      }
-    }{% if page.layout == 'post' %},
-    {
-      "@type": "BlogPosting",
-      "headline": "{{ page.title }}",
-      "description": "{{ page.description | default: site.description }}",
-      "keywords": "{{ page.tags | join: ', ' }}",
-      "url": "{{ page.url | absolute_url }}",
-      "datePublished": "{{ page.date | date_to_xmlschema }}",
-      "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
-      "author": {
-        "@type": "Person",
-        "name": "{{ page.author | default: site.author }}"
-      },
-      "publisher": {
-        "@id": "{{ site.url }}/#organization"
-      },
-      "image": {
-        "@type": "ImageObject",
-        "url": "{% if page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% else %}{{ '/img/since-logo.avif' | absolute_url }}{% endif %}",
-        "width": 1200,
-        "height": 630
-      },
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "{{ page.url | absolute_url }}"
-      },
-      "articleSection": "{{ page.category | default: 'Marketing Digital' }}",
-      "wordCount": {{ page.content | number_of_words }}
-    }{% elsif page.layout == 'servicios' %},
-    {
-      "@type": "Service",
-      "name": "{{ page.title | remove: 'Since Marketing Digital' | remove: '-' | strip }}",
-      "description": "{{ page.description }}",
-      "provider": {
-        "@id": "{{ site.url }}/#organization"
-      },
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "Colombia"
-        }
-      ],
-      "serviceType": "Marketing Digital",
-      "url": "{{ page.url | absolute_url }}"
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "inLanguage": "es",
+      "publisher": { "@id": "{{ org_id }}" }
     },
     {
-      "@type": "WebPage",
-      "@id": "{{ page.url | absolute_url }}",
-      "url": "{{ page.url | absolute_url }}",
-      "name": "{{ page.title }}",
-      "description": "{{ page.description }}",
-      "isPartOf": {
-        "@id": "{{ site.url }}/#website"
-      },
-      "about": {
-        "@type": "Service",
-        "name": "{{ page.title | remove: 'Since Marketing Digital' | remove: '-' | strip }}"
-      },
-      "breadcrumb": {
-        "@type": "BreadcrumbList",
+      "@type": "Person",
+      "@id": "{{ person_id }}",
+      "name": "Sebastián Rincón",
+      "jobTitle": "Especialista en Marketing Digital",
+      "image": "{{ '/img/sebastian-rincon-since-marketing.avif' | absolute_url }}",
+      "description": "Especialista en estrategia digital con más de 5 años trabajando con pymes y startups en Colombia y Latinoamérica. Ha gestionado campañas de Google Ads, Meta Ads y SEO para más de 50 empresas en sectores como salud, tecnología, e-commerce y servicios profesionales.",
+      "worksFor": { "@id": "{{ org_id }}" },
+      "sameAs": [ "https://www.linkedin.com/in/sebastian-rincon-pe%C3%B1a/" ]
+    }
+    {%- comment -%} ===================== SERVICE (layout: servicios) ===================== {%- endcomment -%}
+    {%- if page.schema.service_name -%},
+    {
+      "@type": "Service",
+      "@id": "{{ page_url }}#service",
+      "name": {{ page.schema.service_name | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": "{{ page_url }}",
+      "serviceType": {{ page.schema.service_type | default: 'Marketing Digital' | jsonify }},
+      "category": "Marketing Digital",
+      "provider": { "@id": "{{ org_id }}" },
+      "areaServed": [
+        {%- if page.schema.area_served -%}
+          {%- for c in page.schema.area_served -%}
+          { "@type": "City", "name": {{ c | jsonify }}, "containedInPlace": { "@type": "Country", "name": "Colombia" } }{%- unless forloop.last -%},{%- endunless -%}
+          {%- endfor -%}
+        {%- else -%}
+          { "@type": "Country", "name": "Colombia" }
+        {%- endif -%}
+      ]
+      {%- if page.schema.offers -%},
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": {{ page.schema.service_name | append: ' - Planes' | jsonify }},
         "itemListElement": [
+          {%- for o in page.schema.offers -%}
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "{{ site.url }}"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Servicios",
-            "item": "{{ site.url }}/servicios/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "{{ page.title }}",
-            "item": "{{ page.url | absolute_url }}"
-          }
+            "@type": "Offer",
+            "name": {{ o.name | jsonify }},
+            {%- if o.description %}"description": {{ o.description | jsonify }},{%- endif %}
+            "price": "{{ o.price }}",
+            "priceCurrency": "COP",
+            "availability": "https://schema.org/InStock"
+          }{%- unless forloop.last -%},{%- endunless -%}
+          {%- endfor -%}
         ]
       }
-    }{% else %},
+      {%- endif -%}
+    }
+    {%- endif -%}
+    {%- comment -%} ===================== SERVICE (páginas de ciudad) ===================== {%- endcomment -%}
+    {%- if page.ciudad -%},
+    {
+      "@type": "Service",
+      "@id": "{{ page_url }}#service",
+      "name": "Publicidad Digital en {{ page.ciudad }}",
+      "description": {{ page.description | jsonify }},
+      "url": "{{ page_url }}",
+      "serviceType": "Publicidad Digital",
+      "category": "Marketing Digital",
+      "provider": { "@id": "{{ org_id }}" },
+      "areaServed": {
+        "@type": "City",
+        "name": {{ page.ciudad | jsonify }},
+        "containedInPlace": { "@type": "Country", "name": "Colombia" }
+      }
+    }
+    {%- endif -%}
+    {%- comment -%} ===================== BLOGPOSTING (layout: post) ===================== {%- endcomment -%}
+    {%- if page.layout == 'post' -%},
+    {
+      "@type": "BlogPosting",
+      "@id": "{{ page_url }}#article",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | default: site.description | jsonify }},
+      "url": "{{ page_url }}",
+      "inLanguage": "es",
+      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
+      "author": {%- if page.author contains 'Sebast' %} { "@id": "{{ person_id }}" }{%- else %} { "@id": "{{ org_id }}" }{%- endif %},
+      "publisher": { "@id": "{{ org_id }}" },
+      "image": "{% if page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% else %}{{ '/img/since-logo.avif' | absolute_url }}{% endif %}",
+      "mainEntityOfPage": { "@id": "{{ page_url }}#webpage" },
+      "articleSection": {{ page.category | default: 'Marketing Digital' | jsonify }},
+      "wordCount": {{ page.content | number_of_words }}
+      {%- if page.tags %}, "keywords": {{ page.tags | join: ', ' | jsonify }}{%- endif %}
+    }
+    {%- endif -%}
+    {%- comment -%} ===================== FAQPAGE (cualquier página con faqs) ===================== {%- endcomment -%}
+    {%- if page.faqs -%},
+    {
+      "@type": "FAQPage",
+      "@id": "{{ page_url }}#faq",
+      "isPartOf": { "@id": "{{ page_url }}#webpage" },
+      "mainEntity": [
+        {%- for faq in page.faqs -%}
+        {
+          "@type": "Question",
+          "name": {{ faq.q | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ faq.a | jsonify }} }
+        }{%- unless forloop.last -%},{%- endunless -%}
+        {%- endfor -%}
+      ]
+    }
+    {%- endif -%}
+    {%- comment -%} ===================== WEBPAGE (todas) ===================== {%- endcomment -%}
+    ,
     {
       "@type": "WebPage",
-      "@id": "{{ page.url | absolute_url }}",
-      "url": "{{ page.url | absolute_url }}",
-      "name": "{{ page.title }}",
-      "description": "{{ page.description }}",
-      "isPartOf": {
-        "@id": "{{ site.url }}/#website"
-      },
-      "breadcrumb": {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Inicio",
-            "item": "{{ site.url }}"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "{{ page.title }}",
-            "item": "{{ page.url | absolute_url }}"
-          }
-        ]
-      }
-    }{% endif %}
+      "@id": "{{ page_url }}#webpage",
+      "url": "{{ page_url }}",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | default: site.description | jsonify }},
+      "inLanguage": "es",
+      "isPartOf": { "@id": "{{ website_id }}" },
+      {%- if page_img %}
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "{{ page_img | absolute_url }}" },
+      {%- endif %}
+      {%- if page.schema.service_name or page.ciudad %}
+      "about": { "@id": "{{ page_url }}#service" },
+      {%- endif %}
+      "breadcrumb": { "@id": "{{ page_url }}#breadcrumb" }
+    },
+    {%- comment -%} ===================== BREADCRUMB (todas) ===================== {%- endcomment -%}
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ page_url }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "{{ site.url }}/" }
+        {%- if page.layout == 'servicios' -%},
+        { "@type": "ListItem", "position": 2, "name": "Servicios", "item": "{{ '/servicios/' | absolute_url }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.h1 | default: page.title | jsonify }}, "item": "{{ page_url }}" }
+        {%- elsif page.layout == 'post' -%},
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "{{ '/blog/' | absolute_url }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.h1 | default: page.title | jsonify }}, "item": "{{ page_url }}" }
+        {%- else -%},
+        { "@type": "ListItem", "position": 2, "name": {{ page.h1 | default: page.title | jsonify }}, "item": "{{ page_url }}" }
+        {%- endif -%}
+      ]
+    }
   ]
 }
 </script>
