@@ -29,6 +29,15 @@ Branding es la percepción que construye tu empresa en la mente de las personas.
 
 En Colombia, donde el 99.5% de las empresas son pymes compitiendo por la misma atención, el branding no es un lujo. Es la diferencia entre ser una opción más o ser la opción que eligen.
 
+<figure class="wrapper">
+  <img src="{{ '/img/branding-definicion-identidad-marca.avif' | relative_url }}"
+       alt="Branding definición identidad marca percepción valor empresas"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>El branding va más allá del logo: se trata de la percepción que construyes en la mente de tus clientes.</figcaption>
+</figure>
+
 ## ¿Qué es realmente el branding?
 
 El branding es el proceso estratégico de definir, construir y gestionar la identidad de una marca. Incluye:
@@ -60,6 +69,15 @@ Cada vez más relevante en Colombia. Profesionales independientes, consultores y
 ### Branding digital
 
 La identidad de tu marca en el entorno digital: redes sociales, página web, email marketing, anuncios. Este tipo de branding debe ser consistente con el branding corporativo pero adaptado al medio digital.
+
+<figure class="wrapper">
+  <img src="{{ '/img/inversion-branding-empresas-colombia.avif' | relative_url }}"
+       alt="Inversión branding Colombia empresa ROI diferenciación reconocimiento"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>El branding es la inversión que diferencia tu empresa y genera ROI a través del reconocimiento de marca.</figcaption>
+</figure>
 
 ## Elementos clave de un branding profesional
 
@@ -113,6 +131,15 @@ El branding no es para gustarle a todos. Es para atraer al cliente ideal. Cuando
 | Estrategia | No hay | ADN de marca definido |
 
 La mayoría de empresas colombianas operan con branding básico. Pueden sobrevivir, pero difícilmente destacan. Invertir en branding profesional es lo que separa a los negocios que crecen de los que se estancan.
+
+<figure class="wrapper">
+  <img src="{{ '/img/elementos-brandbook-profesional.avif' | relative_url }}"
+       alt="Elementos brandbook profesional logo colores tipografía aplicaciones"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Los elementos clave de un brandbook profesional: identidad visual completa y guías de aplicación.</figcaption>
+</figure>
 
 ## Preguntas frecuentes sobre branding
 

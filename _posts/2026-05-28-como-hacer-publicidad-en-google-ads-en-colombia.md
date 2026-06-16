@@ -29,6 +29,15 @@ Pero hay una trampa: si configuras mal tu primera campaña, puedes gastar $500,0
 
 Esta guía te muestra exactamente cómo hacer publicidad en Google Ads en Colombia, desde la configuración inicial hasta la optimización avanzada, con ejemplos y presupuestos reales del mercado colombiano.
 
+<figure class="wrapper">
+  <img src="{{ '/img/google-ads-colombia-campanas-efectivas.avif' | relative_url }}"
+       alt="Google Ads Colombia campañas efectivas intención compra tráfico"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Campañas de Google Ads efectivas para Colombia que generan tráfico cualificado con intención de compra inmediata.</figcaption>
+</figure>
+
 ## ¿Por qué Google Ads funciona en Colombia?
 
 Google Ads tiene ventajas específicas para el mercado colombiano que otras plataformas no ofrecen:
@@ -68,6 +77,15 @@ Anuncios en video antes, durante o después de videos de YouTube. Muy efectivos 
 Ideales para e-commerce. Muestran tus productos con imagen, precio y nombre directamente en los resultados de búsqueda.
 
 **CPC promedio Colombia:** $1,000 - $4,000 COP.
+
+<figure class="wrapper">
+  <img src="{{ '/img/tipos-campanas-google-ads-colombia.avif' | relative_url }}"
+       alt="Tipos campañas Google Ads Colombia Search Display Shopping YouTube"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Los 4 tipos de campañas de Google Ads más efectivos para empresas colombianas según tu objetivo de negocio.</figcaption>
+</figure>
 
 ## Paso a paso: cómo configurar Google Ads en Colombia
 
@@ -145,6 +163,15 @@ Para dominar keywords competitivas y escalar rápido. Recomendado para: empresas
 **Error #3: Sin extensiones de anuncio:** Las extensiones mejoran el CTR entre 10-15%. Siempre añade: enlace a sitio web, llamada telefónica, reseñas y precios si aplica.
 
 **Error #4: No hacer seguimiento de conversiones:** Si no configuras el tracking, no sabes qué campañas generan ventas. Instala Google Tag Manager y configura conversiones antes de lanzar cualquier campaña.
+
+<figure class="wrapper">
+  <img src="{{ '/img/errores-google-ads-colombia-guia.avif' | relative_url }}"
+       alt="Errores comunes Google Ads Colombia evitar quemar presupuesto"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Los errores más comunes en Google Ads Colombia que hacen quemar presupuesto sin obtener ventas.</figcaption>
+</figure>
 
 ## Google Ads vs Meta Ads: ¿cuál conviene más en Colombia?
 

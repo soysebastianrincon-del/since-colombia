@@ -30,6 +30,17 @@ Las restricciones de Meta Ads para Venezuela, la inestabilidad cambiaria y la de
 
 Trabajamos con empresas en Venezuela desde 2022, incluyendo el caso de éxito de Haskell con ROAS 5x en 6 meses. Esta guía está basada en esa experiencia.
 
+Te muestro a continuación las claves para que tu estrategia de marketing digital en Caracas genere resultados reales, no solo métricas bonitas.
+
+<figure class="wrapper">
+  <img src="{{ '/img/exelentes-estrategias-caracas.avif' | relative_url }}"
+       alt="Estrategias marketing digital Caracas Venezuela WhatsApp leads"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Estrategias efectivas de marketing digital para empresas en Caracas con foco en WhatsApp y generación de leads cualificados.</figcaption>
+</figure>
+
 ## Por qué Caracas merece una estrategia de marketing digital propia
 
 Caracas no es "Venezuela en general". Es un mercado específico con características únicas:
@@ -58,6 +69,15 @@ En Caracas, el 95% de las transacciones comerciales digitales pasan por WhatsApp
 
 Esto permite que cualquier campaña publicitaria que genere tráfico a WhatsApp tenga un proceso de ventas estructurado, no improvisado.
 
+<figure class="wrapper">
+  <img src="{{ '/img/caracas-whatsapp-business.avif' | relative_url }}"
+       alt="WhatsApp Business API Caracas Venezuela integración CRM leads"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Implementación de WhatsApp Business API en Caracas con integración CRM para maximizar conversiones de leads.</figcaption>
+</figure>
+
 ### Google Ads para captura de demanda activa
 
 Google Ads no tiene las restricciones de Meta en Venezuela. Las campañas de Google Search Ads para keywords de intención de compra en Caracas generan resultados inmediatos.
@@ -69,6 +89,15 @@ Ejemplo: keywords como "comprar [producto] Caracas" o "servicio de [industria] V
 Caracas es el centro corporativo de Venezuela. LinkedIn Ads está infrautilizado en el mercado venezolano, lo que significa bajos costos por clic y audiencias sin saturar.
 
 Segmenta por ubicación (Caracas, Miranda), industria (petróleo, finanzas, comercio) y cargo (gerentes, directores) para llegar a los tomadores de decisiones que necesitan tus servicios.
+
+<figure class="wrapper">
+  <img src="{{ '/img/google-ads-caracas.avif' | relative_url }}"
+       alt="Google Ads WhatsApp Caracas resultados CPC bajo conversión alta"
+       width="600"
+       height="400"
+       loading="lazy">
+  <figcaption>Google Ads en Caracas genera resultados inmediatos con costos por clic bajos ($0.30-$0.80) y alta conversión a WhatsApp.</figcaption>
+</figure>
 
 ## Caso real: resultados medibles en Venezuela
 
