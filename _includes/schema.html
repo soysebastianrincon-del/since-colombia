@@ -174,7 +174,26 @@
           }
         ]
       }
-    }{% endif %}
+    }
+    {% endif %}
+    {% if page.faq %},
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {% for item in page.faq %}
+        {
+          "@type": "Question",
+          "name": "{{ item.pregunta }}",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "{{ item.respuesta }}"
+          }
+        }{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    }
+    {% endif %}
   ]
 }
 </script>
