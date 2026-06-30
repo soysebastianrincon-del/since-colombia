@@ -51,7 +51,7 @@ El precio del manejo de redes sociales en Colombia varía según el número de p
 |---|---|---|
 | Básico (1 red, 6 posts/mes) | $750,000 - $1,000,000 COP | Diseños, copies, programación |
 | Intermedio (2-3 redes, 15 posts/mes) | $1,150,000 - $1,500,000 COP | + Community management + 1 campaña |
-| Premium (3-4 redes, 25+ posts/mes) | $1,500,000 - $3,500,000 COP | + Embudos + grabación de contenido |
+| Premium (3-4 redes, 25+ posts/mes) | $1,500,000 - $3,500,000 COP | + Embudos de venta + optimización avanzada |
 
 En Since ofrecemos <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}">planes de administración de redes sociales</a> desde $750,000 COP con resultados medibles.
 
