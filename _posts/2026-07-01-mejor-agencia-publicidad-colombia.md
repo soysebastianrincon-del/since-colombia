@@ -64,7 +64,7 @@ Son las más contratadas hoy. Manejan Google Ads, redes sociales, SEO, diseño w
 
 ### Agencias de publicidad tradicional
 
-Trabajan con TV, radio, prensa, vallas y producción audiovisual. Son más costosas pero tienen alcance masivo. Ideales para grandes empresas con presupuestos de marca.
+Trabajan con TV, radio, prensa y vallas. Son más costosas pero tienen alcance masivo. Ideales para grandes empresas con presupuestos de marca.
 
 **Perfil de cliente ideal:** Grandes empresas, marcas consolidadas, campañas de Branding nacional.
 

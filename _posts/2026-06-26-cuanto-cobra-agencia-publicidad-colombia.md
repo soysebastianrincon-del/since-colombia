@@ -139,7 +139,7 @@ Una campaña completa (estrategia, creatividad, producción y pauta) cuesta entr
 
 **¿Cuánto cobra una agencia de publicidad por una sola pieza?**
 
-Diseñar una pieza gráfica cuesta entre $200,000 y $800,000 COP. Un video corporativo de 60 segundos entre $2,000,000 y $8,000,000 COP. Una landing page entre $1,500,000 y $4,000,000 COP.
+Diseñar una pieza gráfica cuesta entre $200,000 y $800,000 COP. Una landing page entre $1,500,000 y $4,000,000 COP.
 
 **¿Los precios incluyen IVA?**
 
