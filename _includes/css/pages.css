@@ -577,18 +577,18 @@
 }
 
 /* Precio mensual con descuento (tarjetas de planes) */
+.precio-antes {
+  text-decoration: line-through;
+  color: var(--text-black);
+  opacity: 0.5;
+  font-size: 1.1rem;
+}
+
 .precio-plan {
   display: flex;
   align-items: baseline;
   gap: 0.75rem;
   margin: 0.5rem 0 1rem;
-
-  .precio-antes {
-    text-decoration: line-through;
-    color: var(--text-black);
-    opacity: 0.5;
-    font-size: 1.1rem;
-  }
 
   .precio-actual {
     font-size: 2.25rem;
@@ -598,6 +598,7 @@
     small {
       font-size: 1rem;
       font-weight: var(--fw-bold);
+      color: var(--text-black);
       opacity: 0.7;
     }
   }

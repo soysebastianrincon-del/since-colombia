@@ -23,6 +23,7 @@ a {
   text-underline-offset: 0.4em;
   font-weight: 700;
   transition: all 0.3s ease;
+  overflow-wrap: anywhere;
 
   &:hover {
     color: var(--color-primary);
