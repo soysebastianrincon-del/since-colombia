@@ -576,6 +576,67 @@
   line-height: 1.4;
 }
 
+/* Precio mensual con descuento (tarjetas de planes) */
+.precio-plan {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin: 0.5rem 0 1rem;
+
+  .precio-antes {
+    text-decoration: line-through;
+    color: var(--text-black);
+    opacity: 0.5;
+    font-size: 1.1rem;
+  }
+
+  .precio-actual {
+    font-size: 2.25rem;
+    font-weight: var(--fw-black);
+    color: var(--text-black);
+
+    small {
+      font-size: 1rem;
+      font-weight: var(--fw-bold);
+      opacity: 0.7;
+    }
+  }
+}
+
+/* Banner de oferta en implementación */
+.implementacion-banner {
+  display: grid;
+  gap: 0.5rem;
+  place-items: center;
+  max-width: min(100%, 620px);
+  margin: 2rem auto 3rem;
+  padding: 1.5rem 2rem;
+  background: var(--bg-content);
+  border: 2px dashed var(--color-primary);
+  border-radius: var(--radius-sm);
+  text-align: center;
+
+  .implementacion-banner__label {
+    color: var(--color-primary);
+    font-weight: var(--fw-bold);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    margin: 0;
+  }
+
+  .implementacion-banner__precio {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin: 0;
+
+    strong {
+      font-size: 1.75rem;
+      color: var(--text-black);
+    }
+  }
+}
+
 /* Space services - páginas de ciudades */
 .space-services {
   background: var(--bg-main);
