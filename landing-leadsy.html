@@ -536,7 +536,7 @@ section[id]{scroll-margin-top:24px}
 }
 
 /* ============ Logo Leadsy del hero (aparece tras la demo de chat) ============ */
-.leadsy-logo-showcase{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);width:min(440px,90%);
+.leadsy-logo-showcase{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);width:min(300px,80%);
   z-index:4;opacity:0;filter:blur(4px);transition:all 800ms cubic-bezier(.34,1.56,.64,1);pointer-events:none}
 .leadsy-logo-showcase.active{opacity:1;filter:blur(0)}
 .leadsy-logo-showcase img{width:100%;height:auto;display:block;border-radius:var(--radius-lg);
@@ -606,7 +606,7 @@ section[id]{scroll-margin-top:24px}
     padding:.7rem var(--pad) calc(.7rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.7);
     -webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);
     border-top:1px solid rgba(255,255,255,.6);box-shadow:0 -6px 20px -12px rgba(13,17,23,.3)}
-  .mobile-cta .btn{flex:none;min-height:50px;padding:.7em 1em;font-size:.95rem}
+  .mobile-cta .btn{flex:1;min-width:0;white-space:normal;min-height:50px;padding:.7em 1em;font-size:.95rem}
   body{padding-bottom:76px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -1100,8 +1100,8 @@ section[id]{scroll-margin-top:24px}
       if(i >= script.length){
         if(badge) badge.classList.add("show");
         var leadsyLogo = document.getElementById("leadsyLogo");
-        if(leadsyLogo) setTimeout(function(){ leadsyLogo.classList.add("active"); }, 200);
-        if(!reduce) setTimeout(reset, 4200);
+        if(leadsyLogo) setTimeout(function(){ leadsyLogo.classList.add("active"); }, 2200);
+        if(!reduce) setTimeout(reset, 5400);
         return;
       }
       var m = script[i];
