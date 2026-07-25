@@ -73,7 +73,7 @@
         "@type": "Service",
         "name": "Agente de IA de Ventas",
         "serviceType": "Agente comercial de inteligencia artificial",
-        "description": "Diseño, entrenamiento e implementación de un agente de IA que atiende, califica y convierte clientes 24/7 por WhatsApp y otros canales, con CRM Go High Level incluido.",
+        "description": "Diseño, entrenamiento e implementación de un agente de IA que atiende, califica y convierte clientes 24/7 por WhatsApp, con CRM Go High Level incluido para organizar cada conversación y lead.",
         "provider": {"@id": "https://agenciasincemarketing.com/#org"},
         "areaServed": [
           {"@type": "Country", "name": "Colombia"},
@@ -91,7 +91,7 @@
         "@type": "FAQPage",
         "mainEntity": [
           {"@type": "Question", "name": "¿En cuánto tiempo queda listo mi agente?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de la complejidad de tu negocio, pero la mayoría de agentes quedan entrenados y en producción en pocos días. Te acompañamos en cada paso."}},
-          {"@type": "Question", "name": "¿Funciona con mi número de WhatsApp actual?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Integramos WhatsApp API además de correo, SMS y redes sociales, todo centralizado en tu CRM."}},
+          {"@type": "Question", "name": "¿Funciona con mi número de WhatsApp actual?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Integramos el agente directo con tu número de WhatsApp Business mediante la API oficial, todo centralizado en tu CRM Go High Level."}},
           {"@type": "Question", "name": "¿Con qué información se entrena?", "acceptedAnswer": {"@type": "Answer", "text": "Con tu catálogo, precios, promociones, preguntas frecuentes, manejo de objeciones y el tono de tu marca."}},
           {"@type": "Question", "name": "¿Sirve para mi industria?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Trabajamos con clínicas, e-commerce, hoteles, inmobiliarias, servicios legales y empresas B2B, entre otros."}},
           {"@type": "Question", "name": "¿Qué es el CRM Go High Level?", "acceptedAnswer": {"@type": "Answer", "text": "Es la plataforma donde se organizan todas tus conversaciones y leads en un embudo de ventas. Viene incluida en el servicio."}},
@@ -619,10 +619,10 @@ section[id]{scroll-margin-top:24px}
     <div class="hero-copy reveal">
       <span class="hero-badge">Responde en menos de 30 segundos, 24/7</span>
       <h1 id="hero-title">Un agente de IA que <span class="grad-text">vende por ti</span> las 24 horas en Colombia</h1>
-      <p class="lede">Diseñamos, entrenamos e implementamos tu agente comercial de IA para que <b>atienda, califique y convierta</b> clientes automáticamente por WhatsApp y todos tus canales.</p>
+      <p class="lede">Diseñamos, entrenamos e implementamos tu agente comercial de IA para que <b>atienda, califique y convierta</b> clientes automáticamente por WhatsApp, tu canal de ventas más importante.</p>
       <div class="hero-cta">
-        {% include button.html text="Agenda tu demo por WhatsApp" %}
-        {% include button.html text="Solicitar información" %}
+        {% include button.html text="Agenda tu demo por WhatsApp" class="btn-wa btn-lg" icon="whatsapp" href="https://wa.me/573160520942?text=Hola%20Leadsy%2C%20quiero%20agendar%20una%20demo%20gratis%20del%20agente%20de%20IA%20de%20ventas" blank=true %}
+        <a href="#planes" class="btn btn-outline">Ver planes y precios</a>
       </div>
       <div class="trust-inline">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> 14 días gratis</span>
@@ -667,7 +667,7 @@ section[id]{scroll-margin-top:24px}
       <div class="metric"><b>24/7</b><span>Atención sin descanso</span></div>
       <div class="metric"><b>&lt;30s</b><span>Tiempo de respuesta</span></div>
       <div class="metric"><b>70+</b><span>Empresas usan Leadsy</span></div>
-      <div class="metric"><b>10+</b><span>Canales integrados</span></div>
+      <div class="metric"><b>100%</b><span>Leads organizados en tu CRM</span></div>
     </div>
   </div>
 </section>
@@ -677,36 +677,16 @@ section[id]{scroll-margin-top:24px}
   <div class="wrap"><p>Empresas que usan Leadsy</p></div>
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-1-almo-clinic.avif' | relative_url }}" alt="" loading="lazy" height="40">
+      <img class="mq-logo" src="{{ '/img/landing/dr-hermes-gamba.avif' | relative_url }}" alt="" loading="lazy" height="40">
       <img class="mq-logo" src="{{ '/img/landing/logo-mq-2-camargo-y-fonseca.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-3-cirujia-plastica-renacer.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-4-cristhian-figueroa.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-5-dra-laura-perez.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-6-dra-olga-cuello.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-7-mafe-gutierrez.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-8-rinasci.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-9-smart-cerrajerias.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-10-holographic.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-11-belleza-vital.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-12-ceslac.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-13-lympha.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-14-ivlu.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-15-leadsy.avif' | relative_url }}" alt="" loading="lazy" height="40">
+      <img class="mq-logo" src="{{ '/img/landing/dra-tatiana-leal.avif' | relative_url }}" alt="" loading="lazy" height="40">
+      <img class="mq-logo" src="{{ '/img/landing/dr-zerpa.avif' | relative_url }}" alt="" loading="lazy" height="40">
       <img class="mq-logo" src="{{ '/img/landing/logo-mq-1-almo-clinic.avif' | relative_url }}" alt="" loading="lazy" height="40">
+      <img class="mq-logo" src="{{ '/img/landing/dr-hermes-gamba.avif' | relative_url }}" alt="" loading="lazy" height="40">
       <img class="mq-logo" src="{{ '/img/landing/logo-mq-2-camargo-y-fonseca.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-3-cirujia-plastica-renacer.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-4-cristhian-figueroa.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-5-dra-laura-perez.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-6-dra-olga-cuello.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-7-mafe-gutierrez.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-8-rinasci.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-9-smart-cerrajerias.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-10-holographic.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-11-belleza-vital.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-12-ceslac.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-13-lympha.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-14-ivlu.avif' | relative_url }}" alt="" loading="lazy" height="40">
-      <img class="mq-logo" src="{{ '/img/landing/logo-mq-15-leadsy.avif' | relative_url }}" alt="" loading="lazy" height="40">
+      <img class="mq-logo" src="{{ '/img/landing/dra-tatiana-leal.avif' | relative_url }}" alt="" loading="lazy" height="40">
+      <img class="mq-logo" src="{{ '/img/landing/dr-zerpa.avif' | relative_url }}" alt="" loading="lazy" height="40">
+      <img class="mq-logo" src="{{ '/img/landing/logo-mq-1-almo-clinic.avif' | relative_url }}" alt="" loading="lazy" height="40">
     </div>
   </div>
 </section>
@@ -753,7 +733,7 @@ section[id]{scroll-margin-top:24px}
     <div class="steps">
       <div class="step reveal"><div class="num"></div><h3>Diagnóstico y diseño</h3><p>Analizamos tu negocio, tus objeciones frecuentes y tu flujo de ventas para diseñar el agente ideal.</p></div>
       <div class="step reveal"><div class="num"></div><h3>Entrenamiento</h3><p>Lo entrenamos con tu catálogo, precios, promociones y el tono de tu marca. Habla como tu mejor vendedor.</p></div>
-      <div class="step reveal"><div class="num"></div><h3>Integración con CRM</h3><p>Conectamos WhatsApp y tus canales al CRM Go High Level para centralizar cada conversación y lead.</p></div>
+      <div class="step reveal"><div class="num"></div><h3>Integración con CRM</h3><p>Conectamos tu WhatsApp al CRM Go High Level para centralizar cada conversación y lead en un solo lugar.</p></div>
       <div class="step reveal"><div class="num"></div><h3>Lanzamiento y mejora</h3><p>Salimos a producción y optimizamos continuamente con datos reales para vender cada vez más.</p></div>
     </div>
   </div>
@@ -789,7 +769,7 @@ section[id]{scroll-margin-top:24px}
       </div>
     </div>
     <div class="reveal u-center-2">
-      {% include button.html text="Quiero vender 24/7 con IA" %}
+      {% include button.html text="Quiero vender 24/7 con IA" class="btn-wa" icon="whatsapp" href="https://wa.me/573160520942?text=Hola%2C%20vi%20la%20comparaci%C3%B3n%20y%20quiero%20empezar%20a%20vender%2024%2F7%20con%20un%20agente%20de%20IA" blank=true %}
     </div>
   </div>
 </section>
@@ -818,8 +798,8 @@ section[id]{scroll-margin-top:24px}
       <div class="card reveal">
         <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M6 5v14M18 5v14"/><path d="M6 10h6M6 14h4"/><path d="M15 13l2 2 3-3"/></svg></div>
         <h3>CRM Go High Level incluido</h3>
-        <p>Cada conversación queda organizada en un embudo. WhatsApp, correo, SMS y redes centralizados en un solo lugar.</p>
-        <div class="mini"><span class="chip">Embudo automático</span><span class="chip">10+ canales</span></div>
+        <p>Cada conversación por WhatsApp queda organizada en un embudo de ventas dentro de tu CRM, lista para que tu equipo la gestione sin perder ningún lead.</p>
+        <div class="mini"><span class="chip">Embudo automático</span><span class="chip">CRM incluido</span></div>
       </div>
     </div>
   </div>
@@ -942,7 +922,7 @@ section[id]{scroll-margin-top:24px}
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Captura de leads</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Analítica básica</li>
         </ul>
-        {% include button.html text="Empezar gratis" %}
+        {% include button.html text="Empezar gratis" class="btn-wa" icon="whatsapp" href="https://wa.me/573160520942?text=Hola%2C%20quiero%20empezar%20gratis%20con%20el%20plan%20Starter%20de%20Leadsy" blank=true %}
       </div>
       <div class="plan featured reveal">
         <span class="plan-badge">★ Más popular</span>
@@ -955,7 +935,7 @@ section[id]{scroll-margin-top:24px}
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Analítica de rendimiento</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Chat web incluido</li>
         </ul>
-        {% include button.html text="Empezar gratis" %}
+        {% include button.html text="Empezar gratis" class="btn-wa" icon="whatsapp" href="https://wa.me/573160520942?text=Hola%2C%20quiero%20empezar%20gratis%20con%20el%20plan%20Growth%20de%20Leadsy" blank=true %}
       </div>
       <div class="plan reveal">
         <h3>Pro</h3>
@@ -967,7 +947,7 @@ section[id]{scroll-margin-top:24px}
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Soporte prioritario</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Asesor dedicado</li>
         </ul>
-        {% include button.html text="Empezar gratis" %}
+        {% include button.html text="Empezar gratis" class="btn-wa" icon="whatsapp" href="https://wa.me/573160520942?text=Hola%2C%20quiero%20empezar%20gratis%20con%20el%20plan%20Pro%20de%20Leadsy" blank=true %}
       </div>
     </div>
     <p class="plan-note">Implementación <b class="u-ink">$500.000 COP</b> <span class="u-strike">$1.000.000</span> — 50% de descuento por tiempo limitado.</p>
@@ -983,7 +963,7 @@ section[id]{scroll-margin-top:24px}
         <h3>Pruébalo 14 días gratis. El riesgo es cero.</h3>
         <p>Empieza sin tarjeta de crédito y sin permanencia. Si no te convence, no pagas nada. Así de seguros estamos de los resultados.</p>
       </div>
-      {% include button.html text="Activar mi prueba gratis" %}
+      {% include button.html text="Activar mi prueba gratis" class="btn-wa" icon="whatsapp" href="https://wa.me/573160520942?text=Hola%2C%20quiero%20activar%20mi%20prueba%20gratis%20de%2014%20d%C3%ADas%20de%20Leadsy" blank=true %}
     </div>
   </div>
 </section>
@@ -997,7 +977,7 @@ section[id]{scroll-margin-top:24px}
     </div>
     <div class="faq">
       <details class="faq-item reveal"><summary class="faq-q"><span>¿En cuánto tiempo queda listo mi agente?</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="faq-a"><p>Depende de la complejidad de tu negocio, pero la mayoría de agentes quedan entrenados y en producción en pocos días. Te acompañamos en cada paso.</p></div></details>
-      <details class="faq-item reveal"><summary class="faq-q"><span>¿Funciona con mi número de WhatsApp actual?</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="faq-a"><p>Sí. Integramos WhatsApp API además de correo, SMS y redes sociales, todo centralizado en tu CRM. Tus clientes te escriben al mismo lugar de siempre.</p></div></details>
+      <details class="faq-item reveal"><summary class="faq-q"><span>¿Funciona con mi número de WhatsApp actual?</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="faq-a"><p>Sí. Integramos el agente directo con tu número de WhatsApp Business mediante la API oficial, todo centralizado en tu CRM Go High Level. Tus clientes te siguen escribiendo al mismo lugar de siempre.</p></div></details>
       <details class="faq-item reveal"><summary class="faq-q"><span>¿Con qué información se entrena?</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="faq-a"><p>Con tu catálogo, precios, promociones, preguntas frecuentes, manejo de objeciones y el tono de tu marca. Entre más nos compartas, mejor vende.</p></div></details>
       <details class="faq-item reveal"><summary class="faq-q"><span>¿Sirve para mi industria?</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="faq-a"><p>Sí. Trabajamos con clínicas, e-commerce, hoteles, inmobiliarias, servicios legales y empresas B2B, entre otros. El agente se adapta a tu flujo de ventas.</p></div></details>
       <details class="faq-item reveal"><summary class="faq-q"><span>¿Qué es el CRM Go High Level?</span><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><div class="faq-a"><p>Es la plataforma donde se organizan todas tus conversaciones y leads en un embudo de ventas. Viene incluida para que no pierdas ningún cliente.</p></div></details>
@@ -1023,7 +1003,7 @@ section[id]{scroll-margin-top:24px}
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Sin registros ni datos que llenar</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Hablas directo con nuestro equipo</li>
         </ul>
-        {% include button.html text="Quiero mi demo gratis" %}
+        {% include button.html text="Quiero mi demo gratis" class="btn-wa" icon="whatsapp" href="https://wa.me/573160520942?text=Hola%20Leadsy%2C%20quiero%20agendar%20una%20*demo%20gratis*%20del%20agente%20de%20IA%20de%20ventas%20%F0%9F%91%8B" blank=true %}
       </div>
       <aside class="contact-side reveal">
         <h3>Prefieres escribir directo</h3>
@@ -1058,8 +1038,8 @@ section[id]{scroll-margin-top:24px}
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
 </a>
 <div class="mobile-cta">
-  {% include button.html text="WhatsApp" %}
-  {% include button.html text="Demo gratis" %}
+  {% include button.html text="Agenda tu demo" class="btn-wa" icon="whatsapp" href="https://wa.me/573160520942?text=Hola%20Leadsy%2C%20quiero%20agendar%20una%20demo%20gratis%20del%20agente%20de%20IA%20de%20ventas" blank=true %}
+  <a href="#planes" class="btn btn-outline">Ver planes</a>
 </div>
 
 <script>
