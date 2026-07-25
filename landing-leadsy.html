@@ -41,74 +41,33 @@
   <link rel="apple-touch-icon" href="{{ '/img/landing/logo-leadsy.png' | relative_url }}">
   <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://agenciasincemarketing.com/#org",
-        "name": "Leadsy",
-        "url": "https://agenciasincemarketing.com/",
-        "description": "Agente de IA de ventas que atiende, califica y convierte clientes automáticamente 24/7 por WhatsApp.",
-        "telephone": "+573160520942",
-        "email": "contacto@agenciasincemarketing.com",
-        "areaServed": "CO",
-        "address": {"@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO"},
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+573160520942",
-          "contactType": "sales",
-          "areaServed": "CO",
-          "availableLanguage": ["Spanish"]
-        },
-        "sameAs": [
-          "https://www.facebook.com/SinceAgenciaDigital",
-          "https://www.instagram.com/sinceagenciamarketingdigital",
-          "https://www.tiktok.com/@sincemarketingdigital",
-          "https://www.linkedin.com/company/since-agencia-marketing-digital"
-        ]
-      },
-      {
-        "@type": "Service",
-        "name": "Agente de IA de Ventas",
-        "serviceType": "Agente comercial de inteligencia artificial",
-        "description": "Diseño, entrenamiento e implementación de un agente de IA que atiende, califica y convierte clientes 24/7 por WhatsApp, con CRM Go High Level incluido para organizar cada conversación y lead.",
-        "provider": {"@id": "https://agenciasincemarketing.com/#org"},
-        "areaServed": [
-          {"@type": "Country", "name": "Colombia"},
-          {"@type": "City", "name": "Bogotá"},
-          {"@type": "City", "name": "Medellín"},
-          {"@type": "City", "name": "Cali"}
-        ],
-        "offers": [
-          {"@type": "Offer", "name": "Starter", "price": "110", "priceCurrency": "USD", "description": "1 agente de IA, automatización básica, captura de leads."},
-          {"@type": "Offer", "name": "Growth", "price": "165", "priceCurrency": "USD", "description": "2 agentes de IA, automatización avanzada, analítica y chat web."},
-          {"@type": "Offer", "name": "Pro", "price": "315", "priceCurrency": "USD", "description": "4 agentes de IA, funciones avanzadas, soporte prioritario y asesor dedicado."}
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {"@type": "Question", "name": "¿En cuánto tiempo queda listo mi agente?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de la complejidad de tu negocio, pero la mayoría de agentes quedan entrenados y en producción en pocos días. Te acompañamos en cada paso."}},
-          {"@type": "Question", "name": "¿Funciona con mi número de WhatsApp actual?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Integramos el agente directo con tu número de WhatsApp Business mediante la API oficial, todo centralizado en tu CRM Go High Level."}},
-          {"@type": "Question", "name": "¿Con qué información se entrena?", "acceptedAnswer": {"@type": "Answer", "text": "Con tu catálogo, precios, promociones, preguntas frecuentes, manejo de objeciones y el tono de tu marca."}},
-          {"@type": "Question", "name": "¿Sirve para mi industria?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Trabajamos con clínicas, e-commerce, hoteles, inmobiliarias, servicios legales y empresas B2B, entre otros."}},
-          {"@type": "Question", "name": "¿Qué es el CRM Go High Level?", "acceptedAnswer": {"@type": "Answer", "text": "Es la plataforma donde se organizan todas tus conversaciones y leads en un embudo de ventas. Viene incluida en el servicio."}},
-          {"@type": "Question", "name": "¿Necesito saber de tecnología?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nosotros diseñamos, entrenamos e implementamos todo por ti. Tú solo apruebas y empiezas a recibir clientes calificados."}}
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://agenciasincemarketing.com/"},
-          {"@type": "ListItem", "position": 2, "name": "Servicios", "item": "https://agenciasincemarketing.com/servicios/"},
-          {"@type": "ListItem", "position": 3, "name": "Agente de IA de Ventas", "item": "https://agenciasincemarketing.com/servicios/agente-ia-ventas/"}
-        ]
-      }
-    ]
-  }
+  <!-- Consent Mode v2 — DEBE IR ANTES DEL SNIPPET DE GTM -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      'ad_storage':         'denied',
+      'analytics_storage':  'denied',
+      'ad_user_data':       'denied',
+      'ad_personalization': 'denied',
+      'wait_for_update':    500
+    });
   </script>
+
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != "dataLayer" ? "&l=" + l : "";
+      j.async = true;
+      j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-M8WXMRJW");
+  </script>
+  <!-- End Google Tag Manager -->
 
   <style>
 @font-face{
@@ -618,6 +577,11 @@ section[id]{scroll-margin-top:24px}
   </style>
 </head>
 <body id="top">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8WXMRJW"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+{% include cookie-banner.html %}
 <main>
 <!-- ==================== HERO ==================== -->
 <section class="hero" id="inicio" aria-labelledby="hero-title">
@@ -1157,6 +1121,33 @@ section[id]{scroll-margin-top:24px}
     }, {threshold:0.5});
     counters.forEach(function(el){ countIO.observe(el); });
   }
+
+  /* ---- Tracking de clics a WhatsApp (evento whatsapp_contact vía GTM) ---- */
+  function waLabel(link){
+    if(link.classList.contains("wa-float")) return "floating_button";
+    if(link.closest(".mobile-cta")) return "mobile_sticky_cta";
+    var plan = link.closest(".plan");
+    if(plan){
+      var h3 = plan.querySelector("h3");
+      return "plan_" + (h3 ? h3.textContent.trim().toLowerCase() : "unknown");
+    }
+    var section = link.closest("section");
+    if(section) return section.id || section.getAttribute("aria-labelledby") || "unknown_section";
+    return "unknown";
+  }
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function(link){
+    link.addEventListener("click", function(){
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: "whatsapp_contact",
+        event_category: "engagement",
+        event_label: waLabel(link),
+        cta_text: (link.textContent || "").trim().replace(/\s+/g, " "),
+        page_path: window.location.pathname,
+        page_title: document.title
+      });
+    });
+  });
 })();
 </script>
 </body>
