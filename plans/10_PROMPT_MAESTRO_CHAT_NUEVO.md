@@ -227,11 +227,10 @@ HOME (autoridad central)
 │   ├── POST #5 (B2B Empresas) → POST #1, Servicios
 │   └── POST #6 (Caso Haskell) → POST #4, Casos, Servicios
 │
-└── SERVICIOS (6 páginas existentes)
+└── SERVICIOS (5 páginas existentes)
     ├── Administración Redes Sociales
     ├── Branding
     ├── Campañas Ads y Embudos
-    ├── Creación Audiovisual
     ├── Creación Páginas Web
     └── Posicionamiento Web SEO
 ```

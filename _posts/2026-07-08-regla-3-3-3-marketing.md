@@ -6,6 +6,7 @@ h1: "¿Qué es la regla 3-3-3 en marketing? Guía práctica para aplicarla en tu
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-07-08 09:00:00 -0500
+last_modified_at: 2026-07-10
 hero: /img/regla-3-3-3-marketing-guia.avif
 jpg: /img/regla-3-3-3-marketing-guia.jpg
 alt: "Qué es la regla 3-3-3 en marketing guía práctica para empresas colombianas"
@@ -35,7 +36,8 @@ faq:
     respuesta: "Porque la capacidad de atención del usuario en internet es limitada. Estudios de Microsoft revelan que el lapso de atención promedio bajó de 12 segundos (2000) a 8 segundos (2024). La regla 3-3-3 obliga a tu marca a ser clara, directa y memorable en el poco tiempo que tienes para comunicar tu mensaje."
 ---
 
-La regla 3-3-3 en marketing es un principio de comunicación que responde a cómo las personas procesan información en entornos digitales: tienes ventanas de atención muy cortas para captar interés, comunicar tu mensaje y generar una acción.
+**En resumen:** La regla 3-3-3 en marketing es un principio de comunicación que responde a cómo las personas procesan información en entornos digitales: tienes ventanas de atención muy cortas para captar interés, comunicar tu mensaje y generar una acción.
+{: .resumen}
 
 Entender y aplicar esta regla puede marcar la diferencia entre una campaña que convierte y una que pasa desapercibida.
 

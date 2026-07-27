@@ -6,6 +6,7 @@ h1: "Marketing Digital B2B: Estrategias para Generar Leads Cualificados [Guía 2
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date:  2025-11-28 09:00:00 -0500
+last_modified_at: 2026-07-10
 hero: /img/marketing-digital-empresas-b2b-leads.avif
 jpg: /img/marketing-digital-empresas-b2b-leads.jpg
 alt: "Estrategias de marketing digital para empresas B2B que generan leads"
@@ -23,6 +24,9 @@ related_services:
 related_categories:
   - casos-estudio
 ---
+
+**En resumen:** El marketing digital para empresas B2B consiste en atraer tomadores de decisión con contenido técnico, campañas segmentadas en LinkedIn y Google Ads, y un embudo que acompañe ciclos de venta de semanas o meses. Aplicar tácticas B2C a ventas empresariales fracasa: el comprador B2B decide en comité y justifica cada compra con ROI.
+{: .resumen}
 
 El marketing digital para empresas B2B no es marketing B2C con traje y corbata. Es un animal completamente diferente. Si aplicas estrategias de e-commerce o retail a ventas empresariales, fracasarás rápido y caro.
 
@@ -87,6 +91,8 @@ Tu marketing debe hablar a ambos: emoción (confianza, seguridad, estatus) + raz
     <p><strong>Resultado:</strong> CTR 7% (vs 1-2% industria), 15+ leads/día, tasa de conversión 18%</p>
   </div>
 </div>
+
+Si necesitas primero la base conceptual, empieza por [qué es B2B: significado y ejemplos en Colombia]({{ '/blog/que-es-b2b-significado-ejemplos-colombia/' | relative_url }}).
 
 ## Redes sociales para empresas B2B: cuáles usar y cómo
 

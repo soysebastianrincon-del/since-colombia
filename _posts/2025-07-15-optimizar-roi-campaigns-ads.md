@@ -6,6 +6,7 @@ h1: Optimización del ROI de tus campañas - Los pasos definitivos
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2025-07-15 09:00:00 -0500
+last_modified_at: 2026-07-10
 jpg: /img/optimizacion-roi-ads.jpg
 hero: /img/optimizacion-roi-ads.avif
 alt: Gráficas con el ROI optimizado de un cliente que hace publicidad en Google Ads de la agencia de marketing Since
@@ -18,6 +19,10 @@ related_services:
 related_categories:
   - estrategias-marketing
 ---
+
+**En resumen:** Para optimizar el ROI de tus campañas de Google y Facebook Ads sigue 4 fases en orden: auditoría completa de cuenta (research), optimización de segmentación y creativos, mejora de la conversión post-clic y escalado de lo que funciona. Con este framework llevamos a un ecommerce de un ROI de 2.1x a 5.3x en 6 semanas.
+{: .resumen}
+
 El mes pasado optimizamos las campañas de un cliente de ecommerce y aumentamos su ROI de 2.1x a 5.3x en 6 semanas. Este es el proceso exacto que seguimos.
 
 ## El framework ROCO para optimización
@@ -183,6 +188,8 @@ Sin benchmark claro, no puedes medir progreso real.
 - ROAS: 1.9x → 4.6x
 - Volumen: +67% más conversiones
 - CPA: $35.60 → $23.20
+
+Si manejas presupuestos pequeños, complementa este framework con la guía de [Google Ads para PYMES en Colombia]({{ '/blog/google-ads-pymes-colombia-guia/' | relative_url }}).
 
 ## Los errores que evitamos
 

@@ -6,6 +6,7 @@ h1: "Caso Haskell Colombia: 300% Crecimiento en Ventas con Marketing Digital [An
 category: casos-estudio
 author: "Sebastián Rincón"
 date: 2025-08-31 10:00:00 -0500
+last_modified_at: 2026-07-10
 destacado: true
 jpg: /img/caso-exito-haskell-colombia.jpg
 hero: /img/caso-exito-haskell-colombia.avif
@@ -26,6 +27,9 @@ related_categories:
   - estrategias-marketing
   - optimizacion-resultados
 ---
+
+**En resumen:** Haskell Colombia pasó de $15 a $45 millones COP en ventas mensuales (300% de crecimiento) en 12 meses con una estrategia de marketing digital B2B: campañas de Google Ads orientadas a intención de compra, un embudo de ventas estructurado y seguimiento comercial de cada lead.
+{: .resumen}
 
 De $15 millones COP mensuales a $45 millones en 12 meses no es casualidad. Es el resultado de aplicar <a href="{{ '/blog/marketing-empresas-b2b/' | relative_url }}">estrategias de marketing B2B</a> específicas, optimización continua y entender profundamente cómo funciona la adquisición digital en distribución industrial.
 

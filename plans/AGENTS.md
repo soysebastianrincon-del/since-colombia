@@ -10,7 +10,6 @@ Since Marketing es una agencia de marketing digital especializada en estrategias
 - **Posicionamiento Web SEO** → `/servicios/posicionamiento-web-seo/`
 - **Creación de Páginas Web** (Landing, Corporativa, E-commerce) → `/servicios/creacion-paginas-web/`
 - **Branding** (Brandbook y Manual de Marca) → `/servicios/branding/`
-- **Creación Audiovisual** → `/servicios/creacion-audiovisual/`
 
 **Cobertura geográfica:**
 - Colombia (principal): Bogotá, Medellín, Cali, Bucaramanga, Manizales, Tunja, Zipaquirá

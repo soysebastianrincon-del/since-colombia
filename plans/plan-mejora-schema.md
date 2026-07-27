@@ -87,7 +87,6 @@ Conteo de tipos en el sitio: 42 `Question`, 10 `FAQPage`, 14 `Service`, 18 `Offe
 ### Fase 4 — Nuevas oportunidades (alineadas con el plan de contenido por sectores)
 - [ ] **Páginas de sector** (salud, inmobiliaria, B2B, etc. del plan de embudo): `Service` con `serviceType` del sector + `areaServed` + `audience` (`Audience.audienceType` = el gremio) + `FAQPage` con las dudas profundas → ideal para AI Overviews.
 - [ ] **Páginas de ciudad**: `Service`/`ProfessionalService` con `areaServed: {City + geo}` y `provider` enlazado a `#organization`. Convierte cada ciudad en señal local fuerte.
-- [ ] **`creacion-audiovisual`**: `VideoObject` para piezas de portafolio.
 - [ ] **Testimonios reales**: si se recopilan reseñas verificables (los `testimonios` del frontmatter), modelar `Review` individuales con autor real → habilita `AggregateRating` legítimo.
 - [ ] **`OfferCatalog` a nivel Organization**: catálogo de servicios enlazado, en vez de Offers con precio por página.
 - [ ] Evaluar `BreadcrumbList` autogenerado por la jerarquía de URL (un solo include).

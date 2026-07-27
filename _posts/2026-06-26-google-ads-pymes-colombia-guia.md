@@ -6,6 +6,7 @@ h1: "Google Ads para PYMES en Colombia: guía definitiva con presupuestos reales
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-06-26 09:00:00 -0500
+last_modified_at: 2026-07-10
 hero: /img/google-ads-pymes-colombia-guia.avif
 jpg: /img/google-ads-pymes-colombia-guia.jpg
 alt: "Guía definitiva de Google Ads para PYMES en Colombia con presupuestos y estrategias 2026"
@@ -35,7 +36,8 @@ faq:
     respuesta: "Sí, y muchas veces mejor que en ciudades grandes. En Bucaramanga, Manizales o Pereira la competencia es menor y el CPC es más bajo. Una PYME en una ciudad intermedia puede conseguir leads a la mitad del costo que en Bogotá."
 ---
 
-Google Ads para PYMES en Colombia puede ser la diferencia entre un negocio que sobrevive y uno que crece. Con la campaña correcta, un presupuesto de $300,000 COP al mes puede generar leads calificados desde el día uno. El problema es que la mayoría de guías están escritas para grandes empresas con presupuestos de $10,000,000 COP mensuales. Esta no.
+**En resumen:** Google Ads para PYMES en Colombia puede ser la diferencia entre un negocio que sobrevive y uno que crece. Con la campaña correcta, un presupuesto de $300,000 COP al mes puede generar leads calificados desde el día uno. El problema es que la mayoría de guías están escritas para grandes empresas con presupuestos de $10,000,000 COP mensuales. Esta no.
+{: .resumen}
 
 <figure class="wrapper">
   <img src="{{ '/img/google-ads-pymes-colombia-presupuestos.avif' | relative_url }}"
@@ -78,6 +80,8 @@ No todos los tipos de campaña sirven para presupuestos pequeños. Esta es la pr
        loading="lazy">
   <figcaption>Tipos de campaña de Google Ads ordenados por efectividad para PYMES colombianas según su presupuesto mensual.</figcaption>
 </figure>
+
+Si aún no has montado tu primera campaña, sigue antes el paso a paso de [cómo hacer publicidad en Google Ads en Colombia]({{ '/blog/como-hacer-publicidad-en-google-ads-en-colombia/' | relative_url }}).
 
 ## ¿Cómo elegir las palabras clave correctas sin quemar presupuesto?
 

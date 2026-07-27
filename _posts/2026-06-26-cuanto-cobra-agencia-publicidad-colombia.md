@@ -6,6 +6,7 @@ h1: "¿Cuánto cobra una agencia de publicidad en Colombia? Guía de precios 202
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-06-26 09:00:00 -0500
+last_modified_at: 2026-07-10
 hero: /img/cuanto-cobra-agencia-publicidad-colombia.avif
 jpg: /img/cuanto-cobra-agencia-publicidad-colombia.jpg
 alt: "Precios de agencias de publicidad en Colombia 2026 por tipo de servicio"
@@ -36,7 +37,8 @@ faq:
     respuesta: "Un freelancer cobra entre $500,000 y $1,500,000 COP mensuales pero depende de una sola persona. Una agencia ofrece equipo multidisciplinario. Si tu inversión mensual es menor a $2,000,000 COP, un freelancer puede ser suficiente. Por encima de eso, una agencia recupera su costo en eficiencia."
 ---
 
-¿Cuánto cobra una agencia de publicidad en Colombia? La respuesta corta: entre $1,500,000 y $12,000,000 COP mensuales, dependiendo del tipo de agencia, los servicios que incluye y la ciudad donde operes.
+**En resumen:** ¿Cuánto cobra una agencia de publicidad en Colombia? La respuesta corta: entre $1,500,000 y $12,000,000 COP mensuales, dependiendo del tipo de agencia, los servicios que incluye y la ciudad donde operes.
+{: .resumen}
 
 Pero esa respuesta no te ayuda a decidir. Por eso aquí desglosamos los precios reales del mercado colombiano por tipo de agencia y servicio, para que sepas exactamente qué esperar antes de pedir una cotización.
 
@@ -121,6 +123,8 @@ Tres factores explican por qué una agencia puede cobrar $800,000 y otra $8,000,
 
 Para la mayoría de PYMES colombianas, una agencia de publicidad digital ofrece mejor retorno de inversión. Puedes empezar con $1,500,000 COP mensuales, medir resultados en tiempo real y escalar según lo que funcione.
 
+Si prefieres empezar por tu cuenta antes de contratar, aquí está la guía completa de [cómo hacer publicidad en Google Ads en Colombia]({{ '/blog/como-hacer-publicidad-en-google-ads-en-colombia/' | relative_url }}).
+
 ## Factores que afectan el precio de una agencia de publicidad en Colombia
 
 **La ciudad donde operas:** Las agencias en Bogotá y Medellín suelen cobrar 20-30% más que en ciudades intermedias como Bucaramanga, Pereira o Manizales.
@@ -139,7 +143,7 @@ Una campaña completa (estrategia, creatividad, producción y pauta) cuesta entr
 
 **¿Cuánto cobra una agencia de publicidad por una sola pieza?**
 
-Diseñar una pieza gráfica cuesta entre $200,000 y $800,000 COP. Un video corporativo de 60 segundos entre $2,000,000 y $8,000,000 COP. Una landing page entre $1,500,000 y $4,000,000 COP.
+Diseñar una pieza gráfica cuesta entre $200,000 y $800,000 COP. Una landing page entre $1,500,000 y $4,000,000 COP.
 
 **¿Los precios incluyen IVA?**
 
@@ -152,6 +156,8 @@ Una PYME puede contratar una agencia digital desde $1,200,000 COP mensuales. En 
 **¿Vale la pena contratar una agencia de publicidad o mejor un freelancer?**
 
 Un freelancer cobra entre $500,000 y $1,500,000 COP mensuales, pero depende de una sola persona. Una agencia ofrece un equipo multidisciplinario. Si tu inversión mensual en publicidad es menor a $2,000,000 COP, un freelancer puede ser suficiente. Por encima de eso, una agencia recupera su costo en eficiencia.
+
+Con los precios claros, el siguiente paso es comparar perfiles: nuestra guía de la [mejor agencia de publicidad en Colombia]({{ '/blog/mejor-agencia-publicidad-colombia/' | relative_url }}) desglosa qué tipo de agencia conviene según tu negocio.
 
 ## ¿Cómo elegir la agencia de publicidad correcta para tu negocio?
 

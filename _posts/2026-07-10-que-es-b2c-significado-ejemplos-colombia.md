@@ -6,6 +6,7 @@ h1: "¿Qué es B2C? Significado, ejemplos en Colombia y diferencias con B2B"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-07-10 09:00:00 -0500
+last_modified_at: 2026-07-10
 hero: /img/que-es-b2c-ejemplos-colombia.avif
 jpg: /img/que-es-b2c-ejemplos-colombia.jpg
 alt: "Qué es B2C significado ejemplos empresas Colombia diferencias con B2B guía 2026"
@@ -39,7 +40,8 @@ faq:
 
 Lectura de 5 minutos
 
-B2C (Business-to-Consumer) es el modelo de negocio donde una empresa vende productos o servicios directamente al consumidor final. Es el comercio que todos conocemos: supermercados, restaurantes, tiendas de ropa, aplicaciones de domicilios y cualquier negocio que venda a personas como tú. Si tu empresa vende al público general, eres B2C.
+**En resumen:** B2C (Business-to-Consumer) es el modelo de negocio donde una empresa vende productos o servicios directamente al consumidor final. Es el comercio que todos conocemos: supermercados, restaurantes, tiendas de ropa, aplicaciones de domicilios y cualquier negocio que venda a personas como tú. Si tu empresa vende al público general, eres B2C.
+{: .resumen}
 
 En Colombia, el modelo B2C representa más del 90% del comercio y la mayoría de las estrategias de [marketing digital]({{ '/servicios/' | relative_url }}) están diseñadas para este tipo de negocio.
 

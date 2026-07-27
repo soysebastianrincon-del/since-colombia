@@ -93,7 +93,11 @@
         "@id": "{{ page.url | absolute_url }}"
       },
       "articleSection": "{{ page.category | default: 'Marketing Digital' }}",
-      "wordCount": {{ page.content | number_of_words }}
+      "wordCount": {{ page.content | number_of_words }},
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".resumen", ".post_content .flow > p:first-of-type"]
+      }
     }{% elsif page.layout == 'servicios' %},
     {
       "@type": "Service",
@@ -123,6 +127,10 @@
       "about": {
         "@type": "Service",
         "name": "{{ page.title | remove: 'Since Marketing Digital' | remove: '-' | strip }}"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".resumen"]
       },
       "breadcrumb": {
         "@type": "BreadcrumbList",
@@ -176,18 +184,18 @@
       }
     }
     {% endif %}
-    {% if page.faq %},
+    {% assign faq_items = page.faq | default: page.faqs %}
+    {% if faq_items %},
     {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
-        {% for item in page.faq %}
+        {% for item in faq_items %}
         {
           "@type": "Question",
-          "name": "{{ item.pregunta }}",
+          "name": {{ item.pregunta | default: item.q | jsonify }},
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "{{ item.respuesta }}"
+            "text": {{ item.respuesta | default: item.a | jsonify }}
           }
         }{% unless forloop.last %},{% endunless %}
         {% endfor %}

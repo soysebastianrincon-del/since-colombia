@@ -6,6 +6,7 @@ h1: "CRM para agencias de marketing en Colombia: guía para elegir el mejor 2026
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-06-29 09:00:00 -0500
+last_modified_at: 2026-07-10
 hero: /img/crm-agencias-marketing-colombia.avif
 jpg: /img/crm-agencias-marketing-colombia.jpg
 alt: "CRM para agencias de marketing en Colombia comparativa de herramientas y precios 2026"
@@ -35,7 +36,8 @@ faq:
     respuesta: "Excel funciona cuando tienes menos de 10 clientes. A partir de 15 clientes activos, un CRM te ahorra 10+ horas semanales en tareas administrativas, elimina errores de datos duplicados y automatiza seguimientos que en Excel simplemente se pierden."
 ---
 
-Un CRM para agencias de marketing en Colombia ya no es un lujo: es una necesidad operativa. Cuando tu agencia pasa de 5 a 15 clientes, el número de tareas administrativas se multiplica y el Excel deja de funcionar.
+**En resumen:** Un CRM para agencias de marketing en Colombia ya no es un lujo: es una necesidad operativa. Cuando tu agencia pasa de 5 a 15 clientes, el número de tareas administrativas se multiplica y el Excel deja de funcionar.
+{: .resumen}
 
 Esta guía te muestra las mejores opciones de CRM para agencias de marketing en Colombia, con precios reales en COP, integraciones clave y criterios de selección según el tamaño de tu agencia.
 
