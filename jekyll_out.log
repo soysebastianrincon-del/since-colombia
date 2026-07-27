@@ -1,0 +1,13 @@
+Configuration file: C:/dev/since-web/_config.yml
+            Source: C:/dev/since-web
+       Destination: C:/dev/since-web/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+                    done in 2.979 seconds.
+ Auto-regeneration: enabled for 'C:/dev/since-web'
+    Server address: http://127.0.0.1:4000/
+  Server running... press ctrl-c to stop.
+      Regenerating: 1 file(s) changed at 2026-07-03 16:10:11
+                    _includes/css/universal.css
+                    ...done in 2.244995 seconds.
+                    
