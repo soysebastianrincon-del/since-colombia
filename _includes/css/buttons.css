@@ -26,6 +26,14 @@
   transform: translateY(-4px) scale(1.03);
 }
 
+.btn svg {
+  width: 20px;
+  height: 20px;
+  vertical-align: -5px;
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
 .btn-primary {
   background-color: var(--color-primary);
   color: var(--color-dark);
@@ -46,4 +54,16 @@
   background-color: #ffffff;
   color: var(--color-dark);
   box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15);
+}
+
+/* Botón de contacto por WhatsApp — mismo verde que .whatsapp-float */
+.btn-wa {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: #fff;
+}
+
+.btn-wa:hover {
+  background: linear-gradient(135deg, #2be374 0%, #12a58d 100%);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
 }
