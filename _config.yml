@@ -34,8 +34,6 @@ compress_html:
 
 # Colecciones
 collections:
-  redirects:
-    output: true
   servicios:
     output: true
     permalink: /servicios/:path/
@@ -91,10 +89,14 @@ exclude:
   - .claude
   - .playwright-mcp
   - .vscode
+  - "*.log"
+  - _site_test
+  - _site_test2
 
 # Incluir archivos
 include:
   - .well-known
+  - _redirects
 
 # Mantener archivos
 keep_files:

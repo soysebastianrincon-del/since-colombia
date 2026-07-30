@@ -1,6 +1,9 @@
 _site/
+_site_test/
+_site_test2/
 claude/
 .claude/
 .jekyll-metadata
 .playwright-mcp/
 .agents/
+*.log

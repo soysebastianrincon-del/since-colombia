@@ -12,7 +12,7 @@ slug: como-funciona-manejo-redes-sociales-empresas-colombia
 # === AUTOR Y FECHAS ===
 author: "Sebastián Rincón"
 date: 2025-09-26 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-07-30
 
 # === IMÁGENES Y VISUAL ===
 hero: /img/manejo-redes-sociales-empresas-colombia-guia.avif
@@ -181,7 +181,7 @@ Los servicios profesionales incluyen:
 
 ## Manejo de redes sociales precios Colombia: inversión vs retorno
 
-### Realidad del mercado colombiano 2025:
+### Realidad del mercado colombiano 2026:
 
 **Freelancers individuales:** $300,000 - $800,000 COP
 - Ventaja: Precio económico
@@ -308,7 +308,7 @@ Conoce quién trabajará específicamente en tu cuenta. El "community manager to
 - B2C: Jueves a sábado (decisiones de compra weekend)
 - B2B: Martes a jueves (horarios laborales optimizados)
 
-## Tendencias 2025: el futuro del manejo de redes sociales empresas
+## Tendencias 2026: el futuro del manejo de redes sociales empresas
 
 ### Cambios algorítmicos que impactan resultados:
 
@@ -316,7 +316,7 @@ Conoce quién trabajará específicamente en tu cuenta. El "community manager to
 Los algoritmos favorecen contenido que genere conversaciones significativas sobre productos/servicios.
 
 **2. Importancia creciente del video corto**
-Reels, TikToks y Shorts representan 60% del alcance orgánico en 2025.
+Reels, TikToks y Shorts representan más del 60% del alcance orgánico en 2026.
 
 **3. Social commerce integrado**
 Funciones de compra directa dentro de las redes sociales se vuelven estándar.
