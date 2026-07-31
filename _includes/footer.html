@@ -30,6 +30,9 @@
     <div class="text_center">
       <small>©Agencia Since Marketing {{ "now" | date:"%Y"}} Todos los derechos reservados</small>
       <small>También estamos en Ecuador: <a href="https://agenciamarketingecuador.com/" rel="noopener noreferrer" style="font-size: 16px;">agenciamarketingecuador.com</a></small>
+      {% if page.url == "/" %}
+      <small>Página web desarrollada por <a href="https://juli.com.co" target="_blank">Juli.Com.Co</a></small>
+      {% endif %}
     </div>
   </section>
 </footer>
