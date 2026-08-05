@@ -93,7 +93,7 @@ La mayoría de estas tácticas aplican a negocios que venden al consumidor final
 
 Los clientes que implementan estas 7 estrategias ven resultados en las primeras 4 semanas. No es magia, es método.
 
-¿Quieres que implementemos estas estrategias en tu empresa? El primer paso es una consultoría donde analizamos tu situación actual y te damos un plan específico.
+¿Quieres que implementemos estas estrategias en tu empresa? Conoce nuestro [servicio de administración de redes sociales]({{ '/servicios/administracion-redes-sociales/' | relative_url }}) — el primer paso es una consultoría donde analizamos tu situación actual y te damos un plan específico.
 
 ---
 

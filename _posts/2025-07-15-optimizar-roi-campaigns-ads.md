@@ -226,6 +226,6 @@ Si manejas presupuestos pequeños, complementa este framework con la guía de [G
 
 Este proceso requiere dedicación diaria y conocimiento técnico específico. La mayoría de empresas no tienen el tiempo ni la experiencia para ejecutarlo correctamente.
 
-Si prefieres que nosotros lo implementemos en tus campañas mientras tú te enfocas en dirigir tu empresa, podemos ayudarte.
+Si prefieres que nosotros lo implementemos en tus campañas mientras tú te enfocas en dirigir tu empresa, conoce nuestro [servicio de campañas ads y embudos de venta]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}).
 
 El primer paso es una auditoría completa de tus campañas actuales donde identificamos oportunidades específicas. Si quieres entender el proceso antes de dar ese paso, descarga gratis nuestra [guía de pautas publicitarias](/recursos-gratuitos/ "Recursos gratuitos de marketing digital") — cubre segmentación, presupuestos y métricas con ejemplos reales.

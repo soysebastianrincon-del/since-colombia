@@ -115,6 +115,6 @@ El consumidor B2C confía más en otros consumidores que en la publicidad tradic
 | Canales principales | Meta Ads, TikTok, Google Shopping | LinkedIn Ads, Google Search, Email |
 | Fidelización | Programas de lealtad, ofertas | Contratos, cuentas dedicadas, soporte |
 
-Si no estás seguro de cuál modelo aplica a tu negocio, piensa en esto: ¿tu cliente compra para sí mismo (B2C) o compra para su empresa (B2B)?
+Si no estás seguro de cuál modelo aplica a tu negocio, piensa en esto: ¿tu cliente compra para sí mismo (B2C) o compra para su empresa (B2B)? Si tu negocio es B2B, revisa nuestra guía de [qué es B2B, significado y ejemplos en Colombia]({{ '/blog/que-es-b2b-significado-ejemplos-colombia/' | relative_url }}). Si es B2C, conoce nuestro [servicio de campañas ads y embudos de venta]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}).
 
 > **Última actualización: 10 de julio de 2026**

@@ -123,6 +123,8 @@ Tres factores explican por qué una agencia puede cobrar $800,000 y otra $8,000,
 
 Para la mayoría de PYMES colombianas, una agencia de publicidad digital ofrece mejor retorno de inversión. Puedes empezar con $1,500,000 COP mensuales, medir resultados en tiempo real y escalar según lo que funcione.
 
+Si quieres el desglose específico por servicio (redes sociales, Google Ads, SEO, diseño web), revisa nuestra guía de [cuánto cobra una agencia de marketing digital en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}).
+
 Si prefieres empezar por tu cuenta antes de contratar, aquí está la guía completa de [cómo hacer publicidad en Google Ads en Colombia]({{ '/blog/como-hacer-publicidad-en-google-ads-en-colombia/' | relative_url }}).
 
 ## Factores que afectan el precio de una agencia de publicidad en Colombia

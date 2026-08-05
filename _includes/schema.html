@@ -130,7 +130,7 @@
       },
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": [".resumen"]
+        "cssSelector": [".resumen", "h1"]
       },
       "breadcrumb": {
         "@type": "BreadcrumbList",
@@ -164,7 +164,11 @@
       "description": "{{ page.description }}",
       "isPartOf": {
         "@id": "{{ site.url }}/#website"
-      },
+      }{% if page.resumen %},
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".resumen"]
+      }{% endif %},
       "breadcrumb": {
         "@type": "BreadcrumbList",
         "itemListElement": [
@@ -182,7 +186,28 @@
           }
         ]
       }
-    }
+    }{% if page.ciudad %},
+    {
+      "@type": "LocalBusiness",
+      "@id": "{{ page.url | absolute_url }}#localbusiness",
+      "name": "Since Marketing - {{ page.ciudad }}",
+      "image": "{% if page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% endif %}",
+      "url": "{{ page.url | absolute_url }}",
+      "telephone": "+573160520942",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "{{ page.ciudad }}",
+        "addressCountry": "CO"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "{{ page.ciudad }}"
+      },
+      "parentOrganization": {
+        "@id": "{{ site.url }}/#organization"
+      }
+    }{% endif %}
     {% endif %}
     {% assign faq_items = page.faq | default: page.faqs %}
     {% if faq_items %},

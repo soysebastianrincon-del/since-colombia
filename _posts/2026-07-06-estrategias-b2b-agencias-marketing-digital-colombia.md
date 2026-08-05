@@ -175,6 +175,8 @@ Resta tu inversión total en marketing (ads + herramientas + personal) del ingre
 
 Si tu agencia tiene más de 5 personas, vale la pena tener una persona dedicada a marketing B2B interno. Si eres una agencia pequeña, intercambia servicios con otra agencia o contrata a un freelancer especializado en B2B.
 
-En Since Marketing ayudamos a agencias y empresas B2B a diseñar estrategias de adquisición de clientes. Si quieres llevar tu agencia al siguiente nivel, contáctanos.
+Si tu negocio no es una agencia sino una empresa que vende a otras empresas, nuestra guía de [marketing B2B: estrategias que generan leads cualificados]({{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}) tiene tácticas aplicables a cualquier sector B2B, no solo a agencias.
+
+En Since Marketing ayudamos a agencias y empresas B2B a diseñar estrategias de adquisición de clientes. Si quieres llevar tu agencia al siguiente nivel, contáctanos. Conoce también nuestro <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}">servicio de campañas ads y embudos de venta</a>, la base de la adquisición B2B que describimos en esta guía.
 
 {% include button.html text="Solicitar asesoría B2B para tu agencia" %}

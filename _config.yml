@@ -117,6 +117,7 @@ sitemap:
     - "/404.html"
     - "/css/**/*"
     - "/js/**/*"
+    - "/blog/optimizacion-resultados/"
   include_posts:
     - "/blog/"
   change_frequency_name: "change_frequency"

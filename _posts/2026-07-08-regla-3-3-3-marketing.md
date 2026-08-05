@@ -163,6 +163,6 @@ Una prueba simple: muestra tu anuncio, post o landing page a alguien durante 3 s
 
 Indirectamente, sí. Google premia las páginas que comunican claramente su propuesta de valor. Un título claro, una meta description directa y un contenido bien estructurado con H2s descriptivos mejoran el CTR y las señales de engagement, que son factores de posicionamiento.
 
-Si quieres ayuda para aplicar la regla 3-3-3 en tu estrategia de marketing digital, en Since Marketing diseñamos campañas y contenidos optimizados para captar atención, comunicar valor y generar conversiones.
+Si quieres ayuda para aplicar la regla 3-3-3 en tu estrategia de marketing digital, en Since Marketing diseñamos campañas y contenidos optimizados para captar atención, comunicar valor y generar conversiones a través de nuestro [servicio de administración de redes sociales]({{ '/servicios/administracion-redes-sociales/' | relative_url }}).
 
 {% include button.html text="Solicitar asesoría en estrategia digital" %}

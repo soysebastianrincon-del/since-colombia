@@ -8,7 +8,7 @@
     />
     <meta name="robots" content="{% if page.noindex %}noindex, nofollow{% else %}index, follow{% endif %}" />
     <meta name="geo.region" content="CO" />
-    <meta name="geo.placename" content="Bogotá" />
+    <meta name="geo.placename" content="{% if page.geo_placename %}{{ page.geo_placename }}{% else %}Bogotá{% endif %}" />
     {% assign seo_title = page.seo_title | default: page.title %}
     {% capture rendered_title %}
       {% if seo_title %}
@@ -27,7 +27,7 @@
     />
     <link
       rel="canonical"
-      href="{{ page.url | replace:'index.html','' | absolute_url }}"
+      href="{% if page.canonical %}{{ page.canonical }}{% else %}{{ page.url | replace:'index.html','' | absolute_url }}{% endif %}"
     />
 
     <!-- DNS Prefetch y Preconexiones -->

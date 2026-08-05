@@ -156,7 +156,9 @@ La agencia debe explicar claramente qué incluye y qué no incluye su honorario.
 
 La estrategia más efectiva para la mayoría de empresas colombianas hoy es empezar con una agencia digital y complementar con medios tradicionales cuando el presupuesto lo permita.
 
-Si tu duda principal es el presupuesto, revisa nuestra guía de [cuánto cobra una agencia de publicidad en Colombia]({{ '/blog/cuanto-cobra-agencia-publicidad-colombia/' | relative_url }}), con rangos reales por tipo de agencia y ciudad.
+Para el desglose de precios enfocado solo en marketing digital (sin publicidad tradicional), consulta [cuánto cobra una agencia de marketing digital en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}).
+
+Si tu duda principal es el presupuesto, revisa nuestra guía de [cuánto cobra una agencia de publicidad en Colombia]({{ '/blog/cuanto-cobra-agencia-publicidad-colombia/' | relative_url }}), con rangos reales por tipo de agencia y ciudad. Y si ya decidiste que Google Ads es tu canal principal, la guía de [Google Ads para PYMES en Colombia]({{ '/blog/google-ads-pymes-colombia-guia/' | relative_url }}) profundiza en presupuestos y tipos de campaña.
 
 ## Preguntas que debes hacer antes de contratar
 
@@ -175,6 +177,8 @@ No somos la agencia más grande de Colombia ni la más antigua. Pero para PYMES 
 Trabajamos con empresas colombianas de todos los tamaños, desde startups hasta compañías con operación en varios países. Nuestro enfoque es modular: empiezas con los servicios que necesitas y escalas cuando ves resultados.
 
 No prometemos posiciones #1 en Google en una semana ni miles de seguidores falsos. Prometemos estrategia clara, ejecución profesional y transparencia total en cada peso invertido.
+
+Antes de decidir, compara precios reales con nuestras guías de [cuánto cobra una agencia de marketing digital en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}) y [cuánto cobra una agencia de publicidad en Colombia]({{ '/blog/cuanto-cobra-agencia-publicidad-colombia/' | relative_url }}).
 
 Si quieres evaluar si somos la mejor agencia para tu caso, te invitamos a conocer nuestros <a href="{{ '/servicios/' | relative_url }}">servicios de marketing digital</a> o pedir una consultoría sin compromiso.
 

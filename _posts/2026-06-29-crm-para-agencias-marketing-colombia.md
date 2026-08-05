@@ -184,6 +184,6 @@ HubSpot CRM gratuito. No tiene costo, incluye gestión de contactos, pipeline de
 
 La mayoría de los CRM modernos tienen API abierta y cientos de integraciones nativas. Verifica específicamente que el CRM que elijas se integre con Google Ads, Meta Ads y WhatsApp, que son las herramientas críticas para una agencia en Colombia.
 
-Si necesitas ayuda para implementar un CRM en tu agencia o quieres una estrategia de marketing que alimente tu pipeline de ventas, en Since Marketing te ayudamos a diseñar el proceso completo desde la atracción de leads hasta el cierre.
+Si necesitas ayuda para implementar un CRM en tu agencia o quieres una estrategia de marketing que alimente tu pipeline de ventas, en Since Marketing te ayudamos a diseñar el proceso completo desde la atracción de leads hasta el cierre. Si buscas automatizar la calificación y el primer contacto con leads, conoce nuestro [agente de inteligencia artificial para ventas]({{ '/servicios/agente-ia-ventas/' | relative_url }}).
 
 {% include button.html text="Solicitar asesoría en CRM y automatización" %}

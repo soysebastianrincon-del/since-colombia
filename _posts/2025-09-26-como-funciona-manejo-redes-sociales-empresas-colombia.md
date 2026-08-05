@@ -51,7 +51,7 @@ related_services:
   - campanas-ads-y-embudos-de-venta
 
 related_categories:
-  - optimizacion-resultados
+  - estrategias-marketing
 
 # === ANALYTICS Y TRACKING ===
 utm_source: blog
@@ -130,6 +130,8 @@ Para empresas que consideran crear un equipo interno vs contratar servicios espe
 - Experiencia probada en múltiples industrias
 - Herramientas profesionales incluidas
 - Resultados medibles y garantizados
+
+Si prefieres delegar este proceso completo, en Since ofrecemos [administración de redes sociales en Colombia](/servicios/administracion-redes-sociales/) con equipo de estrategia, diseño y community management incluido desde el primer mes.
 
 ## Planes de manejo de redes sociales: cómo elegir el adecuado
 
