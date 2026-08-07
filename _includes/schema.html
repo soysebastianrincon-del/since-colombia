@@ -39,12 +39,32 @@
         "{{ site.social.instagram }}",
         "{{ site.social.linkedin }}"
       ],
+      "areaServed": [
+        { "@type": "Country", "name": "Colombia" },
+        { "@type": "Country", "name": "Ecuador" },
+        { "@type": "Country", "name": "Venezuela" },
+        { "@type": "Country", "name": "Panamá" }
+      ],
       "contactPoint": [
         {
           "@type": "ContactPoint",
           "telephone": "+573160520942",
           "contactType": "customer service",
           "areaServed": "CO",
+          "availableLanguage": "Spanish"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "{{ site.telefono_ec }}",
+          "contactType": "customer service",
+          "areaServed": "EC",
+          "availableLanguage": "Spanish"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "{{ site.telefono_ve }}",
+          "contactType": "customer service",
+          "areaServed": "VE",
           "availableLanguage": "Spanish"
         }
       ]
@@ -75,10 +95,14 @@
       "url": "{{ page.url | absolute_url }}",
       "datePublished": "{{ page.date | date_to_xmlschema }}",
       "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
-      "author": {
+      {% assign author_slug = "" %}
+      {% if page.author == "Sebastián Rincón" %}{% assign author_slug = "sebastian-rincon" %}{% elsif page.author == "Julián Franco" %}{% assign author_slug = "julian-franco" %}{% endif %}
+      "author": {% if author_slug != "" %}{
+        "@id": "{{ site.url }}/autor/{{ author_slug }}/#person"
+      }{% else %}{
         "@type": "Person",
         "name": "{{ page.author | default: site.author }}"
-      },
+      }{% endif %},
       "publisher": {
         "@id": "{{ site.url }}/#organization"
       },
@@ -207,6 +231,24 @@
       "parentOrganization": {
         "@id": "{{ site.url }}/#organization"
       }
+    }{% elsif page.sector %},
+    {
+      "@type": "Service",
+      "@id": "{{ page.url | absolute_url }}#service",
+      "name": "{{ page.title }}",
+      "serviceType": "Marketing Digital para {{ page.sector }}",
+      "description": "{{ page.description }}",
+      "provider": {
+        "@id": "{{ site.url }}/#organization"
+      },
+      "areaServed": [
+        { "@type": "Country", "name": "Colombia" }
+      ],
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "{{ page.sector }}"
+      },
+      "url": "{{ page.url | absolute_url }}"
     }{% endif %}
     {% endif %}
     {% assign faq_items = page.faq | default: page.faqs %}

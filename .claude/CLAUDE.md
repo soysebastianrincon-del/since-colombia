@@ -1,5 +1,8 @@
 # CLAUDE.md - Archivo Maestro de Skills para Since Marketing
 
+> ⚠️ **LEER PRIMERO:** antes de planear o implementar cualquier contenido SEO nuevo (posts, páginas de sector, schema, etc.), consulta `plans/history/ESTADO_ACTUAL.md`. Ahí está el estado real de cada iniciativa (qué ya se implementó, qué está pendiente) para no repetir trabajo ni canibalizar keywords/URLs con algo que ya existe.
+> Al terminar una sesión de trabajo que implemente algo de `plans/`, actualiza `plans/history/ESTADO_ACTUAL.md` y agrega una entrada en `plans/history/log/YYYY-MM-DD-descripcion.md`.
+
 ## Descripción del Proyecto: Since Marketing
 
 Since Marketing es una agencia de marketing digital especializada en estrategias de crecimiento para empresas en Latinoamérica. El sitio web está desarrollado con Jekyll y alojado en `https://agenciasincemarketing.com`.
@@ -40,6 +43,10 @@ Since Marketing es una agencia de marketing digital especializada en estrategias
 - Grises: #797b84, #c1c4ce
 - Blanco: #fbfbfb
 - Border radius: 24px
+
+**IMPORTANTE — finales de línea (LF, no CRLF):** el repo tiene `.gitattributes` (`* text=auto eol=lf`) que fuerza LF en todos los archivos de texto, sin importar el sistema operativo o editor. Si alguna vez ves ruido de CRLF en `git diff` (archivos marcados como modificados sin cambios reales), corre `git add --renormalize .` una vez y listo. No uses la herramienta `Edit` nativa para modificar archivos de este repo — corrompe el archivo (agrega bytes NUL y convierte LF a CRLF). Usa `bash`/`python3` con `open(path, "w", encoding="utf-8", newline="\n")` para cualquier edición.
+
+**IMPORTANTE — `page.hero` requiere 5 variantes responsive:** `_includes/header.html` arma un `<picture>` automático para páginas con `layout: general/servicios/categoria` usando `{{ page.hero | replace: '.avif', '-440.avif' }}`, `-768`, `-1024`, `-1440` y `-1920`. Si solo existe el archivo base (`nombre.avif`) sin esas 5 variantes, el hero no se ve (404 silencioso en el navegador). Cada vez que se crea una página nueva con `hero:` en el front matter, hay que generar las 5 variantes además del archivo base (6 archivos en total por imagen de hero). Las imágenes de contenido dentro del cuerpo (referenciadas directo con `<img src>`, no via `page.hero`) NO necesitan estas variantes.
 
 **Categorías del blog:**
 - `estrategias-marketing` → Estrategias de Marketing Digital (color: #ddb308)
