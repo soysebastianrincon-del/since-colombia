@@ -24,14 +24,14 @@ sitemap:
   priority: 0.9
 ---
 
-<section class="scroll-animations">
+<section>
   <div class="wrapper two_columns">
     <article class="flow">
-      <header class="highlighted-title animate-element slide-from-left">
+      <header class="highlighted-title">
         <h2>Por qué somos la mejor opción para el marketing digital B2B de tu empresa</h2>
       </header>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>Tu equipo comercial no necesita más leads, necesita mejores leads</h3>
           <p>Un formulario lleno no es una venta. Si tu equipo comercial pasa el día llamando a contactos que nunca tuvieron intención real de compra, el problema no es de ventas, es de la calidad del lead que le entregas.</p>
@@ -40,7 +40,7 @@ sitemap:
         <div class="background-number" aria-hidden="true">1</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>En B2B decide un comité, no una persona</h3>
           <p>El gerente de compras, el usuario final y el director financiero no piensan igual. Un mensaje genérico no convence a los tres.</p>
@@ -49,22 +49,23 @@ sitemap:
         <div class="background-number" aria-hidden="true">2</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>LinkedIn es donde están tus tomadores de decisión</h3>
           <p>Combinamos LinkedIn Ads con SEO de intención comercial para llegar a quienes realmente firman el contrato, no a cualquier perfil que haga clic barato.</p>
         </div>
         <div class="background-number" aria-hidden="true">3</div>
       </section>
+      {% include button.html text="Quiero más reuniones calificadas" icon="whatsapp" %}
     </article>
 
     <div class="image-container">
-      <img src="{{ 'img/marketing-digital-para-empresas-b2b-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital B2B en Colombia" loading="lazy" class="animate-element slide-from-right">
+      <img src="{{ 'img/marketing-digital-para-empresas-b2b-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital B2B en Colombia" loading="eager">
     </div>
   </div>
 </section>
 
-<section class="highlight-card scroll-animations">
+<section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
       <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
@@ -72,6 +73,20 @@ sitemap:
     </div>
     <h3>Especialistas en ciclos de venta largos y comités de compra</h3>
     <p>Trabajamos con empresas B2B e industriales en Colombia, Ecuador, Venezuela y Panamá. Sabemos que aquí el objetivo no es una compra impulsiva, es alimentar a tu equipo comercial con conversaciones reales que avanzan hacia el cierre.</p>
+    {% include button.html text="Hablemos de tu empresa" icon="whatsapp" class="btn-secondary" %}
+  </div>
+<img src="{{ 'img/marketing-digital-para-empresas-b2b-equipo.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing especializado en generación de leads B2B" loading="lazy" class="team-img-card">
+</section>
+
+<section class="wrapper two_columns_left">
+  <div class="image-container">
+    <img src="{{ 'img/marketing-digital-para-empresas-b2b-equipo2.avif' | relative_url }}" width="600" height="400" alt="Equipo de Since Marketing trabajando la estrategia digital B2B de una empresa" loading="lazy">
+  </div>
+  <div class="flow">
+    <h2>Así trabajamos la generación de leads de tu empresa, paso a paso</h2>
+    <p>Primero auditamos tu presencia digital actual: LinkedIn, web corporativa y competencia directa en tu sector. Con eso diseñamos embudos específicos por cargo e industria, no una campaña genérica de "leads B2B".</p>
+    <p>Cada mes recibes un reporte claro de cuántos leads calificados y reuniones agendadas llegaron, por qué canal y a qué costo, para que sepas exactamente qué está funcionando.</p>
+    {% include button.html text="Quiero conocer mi estrategia" icon="whatsapp" %}
   </div>
 </section>
 
@@ -86,7 +101,6 @@ sitemap:
       <div class="hover">
         <h3>Embudos diseñados para el comité de compra</h3>
         <p>Con <a href="{{'/servicios/campanas-ads-y-embudos-de-venta/'|relative_url}}">campañas y embudos de venta</a> segmentados por cargo e industria, nutrimos a cada interlocutor hasta que el equipo esté listo para hablar con ventas.</p>
-        <img src="{{ 'img/marketing-digital-para-empresas-b2b-equipo.avif' | relative_url }}" width="480" height="320" alt="Equipo de Since gestionando campañas B2B para una empresa industrial" loading="lazy">
       </div>
 
       <div class="hover">
@@ -102,6 +116,11 @@ sitemap:
   </div>
 </main>
 
+<section class="text_center highlighted-title">
+  <h2>¿Listo para dejar de perseguir contactos sin potencial?</h2>
+  {% include button.html text="Cotiza tu estrategia gratis" icon="whatsapp" %}
+</section>
+
 <section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
@@ -111,7 +130,15 @@ sitemap:
     <h3>Resultados típicos en empresas B2B e industriales</h3>
     <p>Las empresas que trabajan con nosotros suelen aumentar sus reuniones calificadas con tomadores de decisión entre 25% y 45% en los primeros cuatro meses, con un costo por lead calificado que baja de forma sostenida a medida que optimizamos la segmentación.</p>
   </div>
+<img src="{{ 'img/marketing-digital-para-empresas-b2b-roi.avif' | relative_url }}" width="300" height="300" alt="Analista de Since Marketing revisando resultados de campañas B2B" loading="lazy" class="team-img-card">
 </section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-empresas-b2b-resultados.avif' | relative_url }}"
+       alt="Seguimiento de ROI en campañas de marketing digital para empresas b2b"
+       width="600" height="400" loading="lazy">
+  <figcaption>Medimos el retorno de cada campaña: cuánto cuesta cada lead calificado, no solo el alcance.</figcaption>
+</figure>
 
 <section class="wrapper scroll-animations">
   <div class="highlighted-title text_center animate-element">
@@ -121,7 +148,6 @@ sitemap:
     <div class="animate-element">
       <h3>Segmentación por cargo e industria</h3>
       <p>Llegamos a gerentes de compra, directores técnicos y tomadores de decisión reales, no a cualquier perfil que haga clic.</p>
-      <img src="{{ 'img/marketing-digital-para-empresas-b2b-resultados.avif' | relative_url }}" width="480" height="320" alt="Resultados de campañas de marketing digital B2B" loading="lazy">
     </div>
     <div class="animate-element">
       <h3>Contenido para cada etapa del comité de compra</h3>
@@ -134,6 +160,25 @@ sitemap:
   </div>
 </section>
 
+<section class="highlight-card">
+  <div class="card-content">
+    <div class="logo-rating">
+      <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
+      <div class="stars">★★★★★</div>
+    </div>
+    <h3>El equipo que va a atender tu cuenta</h3>
+    <p>No trabajas con un call center ni con juniors sueltos. Un equipo fijo de estrategia, pauta y contenido conoce tu empresa y tu sector desde el primer mes, y responde directamente cuando lo necesitas.</p>
+  </div>
+  <img src="{{ 'img/marketing-digital-para-empresas-b2b-equipo3.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing que atiende cuentas B2B e industriales" loading="lazy" class="team-img-card">
+</section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-empresas-b2b-proceso.avif' | relative_url }}"
+       alt="Reunión de estrategia de marketing digital para empresas b2b"
+       width="600" height="400" loading="lazy">
+  <figcaption>Cada estrategia se revisa contigo, no se entrega y se olvida.</figcaption>
+</figure>
+
 <section class="wrapper">
   <div class="two_columns">
     <div class="highlighted-title">
@@ -141,6 +186,7 @@ sitemap:
       <p>Cada mes sin una estrategia B2B clara es presupuesto comercial gastado persiguiendo contactos sin potencial real.</p>
       <p>Cuéntanos tu producto o servicio y tu ciclo de venta, y te decimos exactamente cómo llevaríamos más reuniones calificadas a tu equipo comercial.</p>
     </div>
+      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>

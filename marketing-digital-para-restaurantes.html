@@ -24,14 +24,14 @@ sitemap:
   priority: 0.9
 ---
 
-<section class="scroll-animations">
+<section>
   <div class="wrapper two_columns">
     <article class="flow">
-      <header class="highlighted-title animate-element slide-from-left">
+      <header class="highlighted-title">
         <h2>Por qué somos la mejor opción para el marketing digital de tu restaurante</h2>
       </header>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>La decisión de dónde comer se toma en el celular</h3>
           <p>Antes de entrar, la gente ya vio tus fotos, leyó tus reseñas y comparó tu menú con el del restaurante de al lado. Si esa primera impresión digital falla, nunca llegan a tu puerta.</p>
@@ -40,7 +40,7 @@ sitemap:
         <div class="background-number" aria-hidden="true">1</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>Google My Business es tu vitrina más visitada</h3>
           <p>Más personas ven tu ficha de Google que tu propia página web. Fotos desactualizadas, horarios mal puestos o reseñas sin responder espantan clientes antes de que prueben tu comida.</p>
@@ -49,22 +49,23 @@ sitemap:
         <div class="background-number" aria-hidden="true">2</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>Medimos mesas llenas y pedidos, no solo seguidores</h3>
           <p>No nos importa cuántos likes tenga una foto de tu plato estrella. Nos importa cuántas reservas y pedidos generó esa publicación.</p>
         </div>
         <div class="background-number" aria-hidden="true">3</div>
       </section>
+      {% include button.html text="Quiero llenar más mesas" icon="whatsapp" %}
     </article>
 
     <div class="image-container">
-      <img src="{{ 'img/marketing-digital-para-restaurantes-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para restaurantes en Colombia" loading="lazy" class="animate-element slide-from-right">
+      <img src="{{ 'img/marketing-digital-para-restaurantes-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para restaurantes en Colombia" loading="eager">
     </div>
   </div>
 </section>
 
-<section class="highlight-card scroll-animations">
+<section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
       <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
@@ -72,6 +73,20 @@ sitemap:
     </div>
     <h3>Especialistas en tráfico local y delivery</h3>
     <p>Trabajamos con restaurantes, cafés y negocios gastronómicos en Colombia, Ecuador, Venezuela y Panamá. Entendemos que en gastronomía la decisión de compra es rápida, visual e impulsiva, y diseñamos cada estrategia para capturar ese momento.</p>
+    {% include button.html text="Hablemos de tu restaurante" icon="whatsapp" class="btn-secondary" %}
+  </div>
+<img src="{{ 'img/marketing-digital-para-restaurantes-equipo.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing especializado en tráfico local para restaurantes" loading="lazy" class="team-img-card">
+</section>
+
+<section class="wrapper two_columns_left">
+  <div class="image-container">
+    <img src="{{ 'img/marketing-digital-para-restaurantes-equipo2.avif' | relative_url }}" width="600" height="400" alt="Equipo de Since Marketing trabajando la estrategia digital de un restaurante" loading="lazy">
+  </div>
+  <div class="flow">
+    <h2>Así trabajamos la estrategia de tu restaurante, paso a paso</h2>
+    <p>Primero auditamos tu presencia digital actual: Google My Business, redes sociales y competencia directa en tu zona. Con eso diseñamos una estrategia de contenido y campañas local, no una plantilla genérica de "marketing para restaurantes".</p>
+    <p>Cada mes recibes un reporte claro de cuántas reservas y pedidos nuevos llegaron, por qué canal y a qué costo, para que sepas exactamente qué está funcionando.</p>
+    {% include button.html text="Quiero conocer mi estrategia" icon="whatsapp" %}
   </div>
 </section>
 
@@ -86,7 +101,6 @@ sitemap:
       <div class="hover">
         <h3>Contenido que da hambre y genera reservas</h3>
         <p>Con <a href="{{'/servicios/creacion-audiovisual/'|relative_url}}">creación audiovisual</a> producimos fotos y videos de tus platos que detienen el scroll y llevan a la acción, no solo a admirar.</p>
-        <img src="{{ 'img/marketing-digital-para-restaurantes-equipo.avif' | relative_url }}" width="480" height="320" alt="Equipo de Since produciendo contenido para un restaurante" loading="lazy">
       </div>
 
       <div class="hover">
@@ -102,6 +116,11 @@ sitemap:
   </div>
 </main>
 
+<section class="text_center highlighted-title">
+  <h2>¿Listo para dejar de depender solo del boca a boca?</h2>
+  {% include button.html text="Cotiza tu estrategia gratis" icon="whatsapp" %}
+</section>
+
 <section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
@@ -111,7 +130,15 @@ sitemap:
     <h3>Resultados típicos en el sector gastronómico</h3>
     <p>Los restaurantes que trabajan con nosotros suelen ver un aumento de reservas y pedidos por delivery de entre 20% y 45% en los primeros tres meses, junto con un crecimiento constante de reseñas de 5 estrellas en Google.</p>
   </div>
+<img src="{{ 'img/marketing-digital-para-restaurantes-roi.avif' | relative_url }}" width="300" height="300" alt="Analista de Since Marketing revisando resultados de campañas para restaurantes" loading="lazy" class="team-img-card">
 </section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-restaurantes-resultados.avif' | relative_url }}"
+       alt="Seguimiento de ROI en campañas de marketing digital para restaurantes"
+       width="600" height="400" loading="lazy">
+  <figcaption>Medimos el retorno de cada campaña: cuántas reservas y pedidos genera, no solo el alcance.</figcaption>
+</figure>
 
 <section class="wrapper scroll-animations">
   <div class="highlighted-title text_center animate-element">
@@ -121,7 +148,6 @@ sitemap:
     <div class="animate-element">
       <h3>Fotografía que vende, no solo decora</h3>
       <p>Cada foto está pensada para provocar el pedido inmediato, con encuadres y luz que resaltan la textura y el color de tu comida.</p>
-      <img src="{{ 'img/marketing-digital-para-restaurantes-resultados.avif' | relative_url }}" width="480" height="320" alt="Resultados de campañas digitales para restaurantes" loading="lazy">
     </div>
     <div class="animate-element">
       <h3>Gestión activa de reseñas</h3>
@@ -134,6 +160,25 @@ sitemap:
   </div>
 </section>
 
+<section class="highlight-card">
+  <div class="card-content">
+    <div class="logo-rating">
+      <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
+      <div class="stars">★★★★★</div>
+    </div>
+    <h3>El equipo que va a atender tu cuenta</h3>
+    <p>No trabajas con un call center ni con juniors sueltos. Un equipo fijo de estrategia, contenido y pauta conoce tu restaurante y tu zona desde el primer mes, y responde directamente cuando lo necesitas.</p>
+  </div>
+  <img src="{{ 'img/marketing-digital-para-restaurantes-equipo3.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing que atiende cuentas de restaurantes" loading="lazy" class="team-img-card">
+</section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-restaurantes-proceso.avif' | relative_url }}"
+       alt="Reunión de estrategia de marketing digital para restaurantes"
+       width="600" height="400" loading="lazy">
+  <figcaption>Cada estrategia se revisa contigo, no se entrega y se olvida.</figcaption>
+</figure>
+
 <section class="wrapper">
   <div class="two_columns">
     <div class="highlighted-title">
@@ -141,6 +186,7 @@ sitemap:
       <p>Cada día sin una estrategia digital clara son mesas vacías que pudieron estar llenas.</p>
       <p>Cuéntanos tu tipo de restaurante y tu ciudad, y te decimos exactamente cómo llevaríamos más comensales a tu local.</p>
     </div>
+      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>

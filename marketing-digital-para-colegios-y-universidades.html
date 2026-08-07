@@ -24,14 +24,14 @@ sitemap:
   priority: 0.9
 ---
 
-<section class="scroll-animations">
+<section>
   <div class="wrapper two_columns">
     <article class="flow">
-      <header class="highlighted-title animate-element slide-from-left">
+      <header class="highlighted-title">
         <h2>Por qué somos la mejor opción para el marketing digital de tu colegio o universidad</h2>
       </header>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>La decisión de matricular se investiga con meses de anticipación</h3>
           <p>Un padre de familia no elige colegio en un día. Compara instituciones, lee opiniones, visita páginas web y pregunta en grupos de otros padres antes de decidir.</p>
@@ -40,7 +40,7 @@ sitemap:
         <div class="background-number" aria-hidden="true">1</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>La confianza institucional no se improvisa</h3>
           <p>Una familia no matricula a su hijo en un lugar que le genere dudas. Trabajamos tu presencia digital para que cada visita a tu página o red social refuerce seriedad y resultados, no solo estética.</p>
@@ -48,22 +48,23 @@ sitemap:
         <div class="background-number" aria-hidden="true">2</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>Cada temporada de admisión tiene su propio calendario</h3>
           <p>No es lo mismo captar interesados en enero que cerrar matrículas en noviembre. Planificamos la pauta según tu calendario académico real, no de forma genérica.</p>
         </div>
         <div class="background-number" aria-hidden="true">3</div>
       </section>
+      {% include button.html text="Quiero más matrículas para mi institución" icon="whatsapp" %}
     </article>
 
     <div class="image-container">
-      <img src="{{ 'img/marketing-digital-para-colegios-universidades-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para colegios y universidades en Colombia" loading="lazy" class="animate-element slide-from-right">
+      <img src="{{ 'img/marketing-digital-para-colegios-universidades-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para colegios y universidades en Colombia" loading="eager">
     </div>
   </div>
 </section>
 
-<section class="highlight-card scroll-animations">
+<section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
       <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
@@ -71,6 +72,20 @@ sitemap:
     </div>
     <h3>Especialistas en captación de admisiones</h3>
     <p>Trabajamos con colegios y universidades en Colombia, Ecuador, Venezuela y Panamá. Sabemos que una matrícula no se decide como una compra impulsiva: hay una familia completa evaluando confianza, resultados académicos y proyección a futuro.</p>
+    {% include button.html text="Hablemos de tu institución" icon="whatsapp" class="btn-secondary" %}
+  </div>
+<img src="{{ 'img/marketing-digital-para-colegios-universidades-equipo.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing especializado en captación de matrículas" loading="lazy" class="team-img-card">
+</section>
+
+<section class="wrapper two_columns_left">
+  <div class="image-container">
+    <img src="{{ 'img/marketing-digital-para-colegios-universidades-equipo2.avif' | relative_url }}" width="600" height="400" alt="Equipo de Since Marketing trabajando la estrategia digital de una institución educativa" loading="lazy">
+  </div>
+  <div class="flow">
+    <h2>Así trabajamos la estrategia de admisiones de tu institución, paso a paso</h2>
+    <p>Primero auditamos tu presencia digital actual: web institucional, redes sociales y competencia directa en tu zona. Con eso diseñamos una estrategia y calendario de campañas alineado a tu temporada de admisiones, no una plantilla genérica.</p>
+    <p>Cada mes recibes un reporte claro de cuántas solicitudes y matrículas llegaron, por qué canal y a qué costo, para que sepas exactamente qué está funcionando.</p>
+    {% include button.html text="Quiero conocer mi estrategia" icon="whatsapp" %}
   </div>
 </section>
 
@@ -85,7 +100,6 @@ sitemap:
       <div class="hover">
         <h3>Campañas de admisiones que respetan tu calendario académico</h3>
         <p>Diseñamos <a href="{{'/servicios/campanas-ads-y-embudos-de-venta/'|relative_url}}">campañas y embudos de venta</a> enfocados en captar interesados con tiempo suficiente para nutrirlos hasta la matrícula, no solo en la última semana de inscripciones.</p>
-        <img src="{{ 'img/marketing-digital-para-colegios-universidades-equipo.avif' | relative_url }}" width="480" height="320" alt="Equipo de Since gestionando campañas digitales para un colegio o universidad" loading="lazy">
       </div>
 
       <div class="hover">
@@ -101,6 +115,11 @@ sitemap:
   </div>
 </main>
 
+<section class="text_center highlighted-title">
+  <h2>¿Listo para llegar a más familias antes que la competencia?</h2>
+  {% include button.html text="Cotiza tu estrategia gratis" icon="whatsapp" %}
+</section>
+
 <section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
@@ -110,7 +129,15 @@ sitemap:
     <h3>Resultados típicos en instituciones educativas</h3>
     <p>Los colegios y universidades que trabajan con nosotros suelen reducir el costo por solicitud de información entre 25% y 40% en su temporada de admisiones, y aumentan el volumen de matrículas confirmadas gracias a los flujos de nutrición durante todo el proceso de decisión familiar.</p>
   </div>
+<img src="{{ 'img/marketing-digital-para-colegios-universidades-roi.avif' | relative_url }}" width="300" height="300" alt="Analista de Since Marketing revisando resultados de campañas de admisiones" loading="lazy" class="team-img-card">
 </section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-colegios-universidades-resultados.avif' | relative_url }}"
+       alt="Seguimiento de ROI en campañas de marketing digital para colegios universidades"
+       width="600" height="400" loading="lazy">
+  <figcaption>Medimos el retorno de cada campaña: cuánto cuesta cada solicitud calificada, no solo el alcance.</figcaption>
+</figure>
 
 <section class="wrapper scroll-animations">
   <div class="highlighted-title text_center animate-element">
@@ -120,7 +147,6 @@ sitemap:
     <div class="animate-element">
       <h3>Entendemos que la familia completa decide</h3>
       <p>No le hablamos solo al estudiante ni solo a los padres. Diseñamos mensajes que resuelven las dudas de ambos.</p>
-      <img src="{{ 'img/marketing-digital-para-colegios-universidades-resultados.avif' | relative_url }}" width="480" height="320" alt="Resultados de campañas digitales para colegios y universidades" loading="lazy">
     </div>
     <div class="animate-element">
       <h3>Planificación por temporada de matrícula</h3>
@@ -133,6 +159,25 @@ sitemap:
   </div>
 </section>
 
+<section class="highlight-card">
+  <div class="card-content">
+    <div class="logo-rating">
+      <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
+      <div class="stars">★★★★★</div>
+    </div>
+    <h3>El equipo que va a atender tu cuenta</h3>
+    <p>No trabajas con un call center ni con juniors sueltos. Un equipo fijo de estrategia, pauta y contenido conoce tu institución y tu calendario académico desde el primer mes, y responde directamente cuando lo necesitas.</p>
+  </div>
+  <img src="{{ 'img/marketing-digital-para-colegios-universidades-equipo3.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing que atiende cuentas de instituciones educativas" loading="lazy" class="team-img-card">
+</section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-colegios-universidades-proceso.avif' | relative_url }}"
+       alt="Reunión de estrategia de marketing digital para colegios universidades"
+       width="600" height="400" loading="lazy">
+  <figcaption>Cada estrategia se revisa contigo, no se entrega y se olvida.</figcaption>
+</figure>
+
 <section class="wrapper">
   <div class="two_columns">
     <div class="highlighted-title">
@@ -140,6 +185,7 @@ sitemap:
       <p>Cada temporada que empieza sin una estrategia digital clara es cupos que se llenan en la institución de al lado.</p>
       <p>Cuéntanos tu calendario de admisiones y tu meta de matrículas, y te decimos exactamente cómo llevaríamos más familias interesadas a tu institución.</p>
     </div>
+      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>

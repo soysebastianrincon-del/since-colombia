@@ -24,14 +24,14 @@ sitemap:
   priority: 0.9
 ---
 
-<section class="scroll-animations">
+<section>
   <div class="wrapper two_columns">
     <article class="flow">
-      <header class="highlighted-title animate-element slide-from-left">
+      <header class="highlighted-title">
         <h2>Por qué somos la mejor opción para el marketing digital de tu e-commerce</h2>
       </header>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>Vender más no siempre significa ganar más</h3>
           <p>Muchas marcas escalan su pauta y ven crecer la facturación, pero el margen se reduce porque nadie está mirando el costo por venta con lupa.</p>
@@ -40,7 +40,7 @@ sitemap:
         <div class="background-number" aria-hidden="true">1</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>El algoritmo necesita datos limpios para escalar bien</h3>
           <p>Escalar presupuesto sin una base de conversiones bien medida es apostar a ciegas. Configuramos el tracking correctamente desde el primer día para que cada peso invertido tenga información real detrás.</p>
@@ -48,22 +48,23 @@ sitemap:
         <div class="background-number" aria-hidden="true">2</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>El cliente que ya te compró vale más que uno nuevo</h3>
           <p>Conseguir una primera venta cuesta. Conseguir la segunda, si haces bien las cosas, cuesta mucho menos. Trabajamos la retención tanto como la captación.</p>
         </div>
         <div class="background-number" aria-hidden="true">3</div>
       </section>
+      {% include button.html text="Quiero escalar mis ventas con rentabilidad" icon="whatsapp" %}
     </article>
 
     <div class="image-container">
-      <img src="{{ 'img/marketing-digital-para-ecommerce-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para e-commerce y marcas de producto en Colombia" loading="lazy" class="animate-element slide-from-right">
+      <img src="{{ 'img/marketing-digital-para-ecommerce-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para e-commerce y marcas de producto en Colombia" loading="eager">
     </div>
   </div>
 </section>
 
-<section class="highlight-card scroll-animations">
+<section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
       <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
@@ -71,6 +72,20 @@ sitemap:
     </div>
     <h3>Especialistas en escalar pauta con rentabilidad</h3>
     <p>Trabajamos con tiendas online y marcas de producto en Colombia, Ecuador, Venezuela y Panamá. Sabemos que en e-commerce cada decisión se mide en números: ROAS, costo por venta, ticket promedio y tasa de recompra, no en intuición ni en publicaciones bonitas.</p>
+    {% include button.html text="Hablemos de tu tienda online" icon="whatsapp" class="btn-secondary" %}
+  </div>
+<img src="{{ 'img/marketing-digital-para-ecommerce-equipo.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing especializado en escalar pauta de e-commerce" loading="lazy" class="team-img-card">
+</section>
+
+<section class="wrapper two_columns_left">
+  <div class="image-container">
+    <img src="{{ 'img/marketing-digital-para-ecommerce-equipo2.avif' | relative_url }}" width="600" height="400" alt="Equipo de Since Marketing trabajando la estrategia digital de una tienda online" loading="lazy">
+  </div>
+  <div class="flow">
+    <h2>Así trabajamos la estrategia de tu tienda online, paso a paso</h2>
+    <p>Primero auditamos tu cuenta publicitaria, tu tracking y tu catálogo. Con eso diseñamos una estrategia de escalamiento enfocada en costo por venta y ROAS, no una plantilla genérica de "pauta para e-commerce".</p>
+    <p>Cada mes recibes un reporte claro de cuánto vendiste, cuánto invertiste y cuánto ganaste por cada canal, para que sepas exactamente qué está funcionando.</p>
+    {% include button.html text="Quiero conocer mi estrategia" icon="whatsapp" %}
   </div>
 </section>
 
@@ -85,7 +100,6 @@ sitemap:
       <div class="hover">
         <h3>Campañas que escalan sin destruir el ROAS</h3>
         <p>Diseñamos <a href="{{'/servicios/campanas-ads-y-embudos-de-venta/'|relative_url}}">campañas y embudos de venta</a> en Meta y Google enfocadas en costo por venta, no en volumen de clics, para que cada aumento de presupuesto siga siendo rentable.</p>
-        <img src="{{ 'img/marketing-digital-para-ecommerce-equipo.avif' | relative_url }}" width="480" height="320" alt="Equipo de Since gestionando campañas digitales para una tienda de e-commerce" loading="lazy">
       </div>
 
       <div class="hover">
@@ -101,6 +115,11 @@ sitemap:
   </div>
 </main>
 
+<section class="text_center highlighted-title">
+  <h2>¿Listo para escalar sin perder rentabilidad?</h2>
+  {% include button.html text="Cotiza tu estrategia gratis" icon="whatsapp" %}
+</section>
+
 <section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
@@ -110,7 +129,15 @@ sitemap:
     <h3>Resultados típicos en e-commerce</h3>
     <p>Las marcas que trabajan con nosotros suelen reducir el costo por venta entre 20% y 35% en los primeros tres meses de optimización, y aumentan la tasa de recompra gracias a los flujos de remarketing y retención que implementamos desde el inicio.</p>
   </div>
+<img src="{{ 'img/marketing-digital-para-ecommerce-roi.avif' | relative_url }}" width="300" height="300" alt="Analista de Since Marketing revisando resultados de campañas de e-commerce" loading="lazy" class="team-img-card">
 </section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-ecommerce-resultados.avif' | relative_url }}"
+       alt="Seguimiento de ROI en campañas de marketing digital para ecommerce"
+       width="600" height="400" loading="lazy">
+  <figcaption>Medimos el retorno de cada campaña: cuánto vendes por cada peso invertido, no solo el alcance.</figcaption>
+</figure>
 
 <section class="wrapper scroll-animations">
   <div class="highlighted-title text_center animate-element">
@@ -120,7 +147,6 @@ sitemap:
     <div class="animate-element">
       <h3>Obsesión con el ROAS, no con el alcance</h3>
       <p>Cada campaña se mide por cuánto vendes por cada peso invertido, no por cuánta gente vio tu anuncio.</p>
-      <img src="{{ 'img/marketing-digital-para-ecommerce-resultados.avif' | relative_url }}" width="480" height="320" alt="Resultados de campañas digitales para e-commerce" loading="lazy">
     </div>
     <div class="animate-element">
       <h3>Escalamiento gradual y controlado</h3>
@@ -133,6 +159,25 @@ sitemap:
   </div>
 </section>
 
+<section class="highlight-card">
+  <div class="card-content">
+    <div class="logo-rating">
+      <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
+      <div class="stars">★★★★★</div>
+    </div>
+    <h3>El equipo que va a atender tu cuenta</h3>
+    <p>No trabajas con un call center ni con juniors sueltos. Un equipo fijo de estrategia, pauta y contenido conoce tu catálogo y tu categoría desde el primer mes, y responde directamente cuando lo necesitas.</p>
+  </div>
+  <img src="{{ 'img/marketing-digital-para-ecommerce-equipo3.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing que atiende cuentas de e-commerce" loading="lazy" class="team-img-card">
+</section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-ecommerce-proceso.avif' | relative_url }}"
+       alt="Reunión de estrategia de marketing digital para ecommerce"
+       width="600" height="400" loading="lazy">
+  <figcaption>Cada estrategia se revisa contigo, no se entrega y se olvida.</figcaption>
+</figure>
+
 <section class="wrapper">
   <div class="two_columns">
     <div class="highlighted-title">
@@ -140,6 +185,7 @@ sitemap:
       <p>Cada mes sin optimizar tu costo por venta es margen que se queda en la mesa.</p>
       <p>Cuéntanos tu categoría de producto y tu meta de facturación, y te decimos exactamente cómo escalaríamos tu pauta con rentabilidad.</p>
     </div>
+      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>

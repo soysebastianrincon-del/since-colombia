@@ -24,14 +24,14 @@ sitemap:
   priority: 0.9
 ---
 
-<section class="scroll-animations">
+<section>
   <div class="wrapper two_columns">
     <article class="flow">
-      <header class="highlighted-title animate-element slide-from-left">
+      <header class="highlighted-title">
         <h2>Por qué somos la mejor opción para el marketing digital de tu constructora o firma de arquitectura</h2>
       </header>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>Los proyectos de alto valor no se cierran con un post</h3>
           <p>Nadie decide invertir en un proyecto de construcción o contratar una firma de arquitectura por ver un anuncio una sola vez. La decisión se construye con confianza, portafolio y seguimiento.</p>
@@ -40,7 +40,7 @@ sitemap:
         <div class="background-number" aria-hidden="true">1</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>El portafolio visual es tu mejor vendedor</h3>
           <p>En arquitectura y construcción, ver es creer. Un render, un recorrido en video o fotos bien tomadas de una obra terminada convencen más que cualquier texto publicitario.</p>
@@ -48,22 +48,23 @@ sitemap:
         <div class="background-number" aria-hidden="true">2</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>B2B y B2C requieren mensajes distintos</h3>
           <p>No es lo mismo captar a un comprador final que a otra empresa buscando un aliado constructor. Segmentamos cada campaña según a quién le estás hablando.</p>
         </div>
         <div class="background-number" aria-hidden="true">3</div>
       </section>
+      {% include button.html text="Quiero más leads para mi proyecto" icon="whatsapp" %}
     </article>
 
     <div class="image-container">
-      <img src="{{ 'img/marketing-digital-para-constructoras-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para constructoras y firmas de arquitectura en Colombia" loading="lazy" class="animate-element slide-from-right">
+      <img src="{{ 'img/marketing-digital-para-constructoras-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para constructoras y firmas de arquitectura en Colombia" loading="eager">
     </div>
   </div>
 </section>
 
-<section class="highlight-card scroll-animations">
+<section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
       <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
@@ -71,6 +72,20 @@ sitemap:
     </div>
     <h3>Especialistas en proyectos de alto valor</h3>
     <p>Trabajamos con constructoras y firmas de arquitectura en Colombia, Ecuador, Venezuela y Panamá. Sabemos que vender un proyecto de construcción o posicionar un estudio de arquitectura requiere más credibilidad y paciencia que vender cualquier producto de consumo masivo.</p>
+    {% include button.html text="Hablemos de tu proyecto" icon="whatsapp" class="btn-secondary" %}
+  </div>
+<img src="{{ 'img/marketing-digital-para-constructoras-equipo.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing especializado en leads para construcción y arquitectura" loading="lazy" class="team-img-card">
+</section>
+
+<section class="wrapper two_columns_left">
+  <div class="image-container">
+    <img src="{{ 'img/marketing-digital-para-constructoras-equipo2.avif' | relative_url }}" width="600" height="400" alt="Equipo de Since Marketing trabajando la estrategia digital de un proyecto de construcción" loading="lazy">
+  </div>
+  <div class="flow">
+    <h2>Así trabajamos la estrategia de tu proyecto, paso a paso</h2>
+    <p>Primero auditamos tu presencia digital actual: portafolio, página del proyecto y competencia directa en tu zona. Con eso diseñamos una estrategia y embudo específico por proyecto, no una plantilla genérica de "marketing para construcción".</p>
+    <p>Cada mes recibes un reporte claro de cuántos leads calificados llegaron, por qué canal y a qué costo, para que sepas exactamente qué está funcionando.</p>
+    {% include button.html text="Quiero conocer mi estrategia" icon="whatsapp" %}
   </div>
 </section>
 
@@ -85,7 +100,6 @@ sitemap:
       <div class="hover">
         <h3>Campañas que generan leads de verdad, no solo curiosos</h3>
         <p>Diseñamos <a href="{{'/servicios/campanas-ads-y-embudos-de-venta/'|relative_url}}">campañas y embudos de venta</a> segmentados por tipo de proyecto y perfil de cliente, para que tu equipo comercial hable con gente que sí puede contratar.</p>
-        <img src="{{ 'img/marketing-digital-para-constructoras-equipo.avif' | relative_url }}" width="480" height="320" alt="Equipo de Since gestionando campañas digitales para una constructora" loading="lazy">
       </div>
 
       <div class="hover">
@@ -101,6 +115,11 @@ sitemap:
   </div>
 </main>
 
+<section class="text_center highlighted-title">
+  <h2>¿Listo para que tu portafolio empiece a vender?</h2>
+  {% include button.html text="Cotiza tu estrategia gratis" icon="whatsapp" %}
+</section>
+
 <section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
@@ -110,7 +129,15 @@ sitemap:
     <h3>Resultados típicos en construcción y arquitectura</h3>
     <p>Las constructoras y firmas de arquitectura que trabajan con nosotros suelen reducir el costo por lead calificado entre 25% y 40% en los primeros meses, y ven un aumento notable en solicitudes de reunión gracias al portafolio audiovisual bien posicionado.</p>
   </div>
+<img src="{{ 'img/marketing-digital-para-constructoras-roi.avif' | relative_url }}" width="300" height="300" alt="Analista de Since Marketing revisando resultados de campañas para construcción y arquitectura" loading="lazy" class="team-img-card">
 </section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-constructoras-resultados.avif' | relative_url }}"
+       alt="Seguimiento de ROI en campañas de marketing digital para constructoras"
+       width="600" height="400" loading="lazy">
+  <figcaption>Medimos el retorno de cada campaña: cuánto cuesta cada lead calificado, no solo el alcance.</figcaption>
+</figure>
 
 <section class="wrapper scroll-animations">
   <div class="highlighted-title text_center animate-element">
@@ -120,7 +147,6 @@ sitemap:
     <div class="animate-element">
       <h3>Entendemos el ciclo de venta largo</h3>
       <p>No esperamos un cierre en la primera semana. Construimos flujos de nutrición pensados para decisiones que toman meses.</p>
-      <img src="{{ 'img/marketing-digital-para-constructoras-resultados.avif' | relative_url }}" width="480" height="320" alt="Resultados de campañas digitales para constructoras y arquitectura" loading="lazy">
     </div>
     <div class="animate-element">
       <h3>Segmentación B2B y B2C</h3>
@@ -133,6 +159,25 @@ sitemap:
   </div>
 </section>
 
+<section class="highlight-card">
+  <div class="card-content">
+    <div class="logo-rating">
+      <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
+      <div class="stars">★★★★★</div>
+    </div>
+    <h3>El equipo que va a atender tu cuenta</h3>
+    <p>No trabajas con un call center ni con juniors sueltos. Un equipo fijo de estrategia, pauta y contenido audiovisual conoce tu proyecto desde el primer mes, y responde directamente cuando lo necesitas.</p>
+  </div>
+  <img src="{{ 'img/marketing-digital-para-constructoras-equipo3.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing que atiende cuentas de construcción y arquitectura" loading="lazy" class="team-img-card">
+</section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-constructoras-proceso.avif' | relative_url }}"
+       alt="Reunión de estrategia de marketing digital para constructoras"
+       width="600" height="400" loading="lazy">
+  <figcaption>Cada estrategia se revisa contigo, no se entrega y se olvida.</figcaption>
+</figure>
+
 <section class="wrapper">
   <div class="two_columns">
     <div class="highlighted-title">
@@ -140,6 +185,7 @@ sitemap:
       <p>Cada mes sin una estrategia digital clara es un proyecto que tu competencia se lleva primero.</p>
       <p>Cuéntanos tus proyectos activos o tu portafolio, y te mostramos exactamente cómo llevaríamos más clientes calificados a tu equipo comercial.</p>
     </div>
+      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>

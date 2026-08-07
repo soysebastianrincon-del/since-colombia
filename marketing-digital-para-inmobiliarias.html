@@ -24,14 +24,14 @@ sitemap:
   priority: 0.9
 ---
 
-<section class="scroll-animations">
+<section>
   <div class="wrapper two_columns">
     <article class="flow">
-      <header class="highlighted-title animate-element slide-from-left">
+      <header class="highlighted-title">
         <h2>Por qué somos la mejor opción para el marketing digital de tu inmobiliaria</h2>
       </header>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>Un lead barato que no compra sale caro</h3>
           <p>Muchas agencias prometen "miles de leads" a precios ridículos. El problema es que la mitad nunca contesta y la otra mitad no tiene el presupuesto para tu proyecto.</p>
@@ -40,7 +40,7 @@ sitemap:
         <div class="background-number" aria-hidden="true">1</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>El ciclo de venta largo necesita nutrición, no solo captación</h3>
           <p>Nadie compra vivienda en el primer clic. Entre la primera búsqueda y la firma pueden pasar meses de comparar, dudar y volver a mirar.</p>
@@ -49,22 +49,23 @@ sitemap:
         <div class="background-number" aria-hidden="true">2</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>Cada proyecto necesita su propia estrategia</h3>
           <p>Vivienda de interés social, proyectos de lujo, vivienda usada o inversión: cada perfil de comprador busca cosas distintas y responde a mensajes distintos.</p>
         </div>
         <div class="background-number" aria-hidden="true">3</div>
       </section>
+      {% include button.html text="Quiero más leads calificados" icon="whatsapp" %}
     </article>
 
     <div class="image-container">
-      <img src="{{ 'img/marketing-digital-para-inmobiliarias-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para inmobiliarias en Colombia" loading="lazy" class="animate-element slide-from-right">
+      <img src="{{ 'img/marketing-digital-para-inmobiliarias-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para inmobiliarias en Colombia" loading="eager">
     </div>
   </div>
 </section>
 
-<section class="highlight-card scroll-animations">
+<section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
       <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
@@ -72,6 +73,20 @@ sitemap:
     </div>
     <h3>Especialistas en leads de alto ticket</h3>
     <p>Trabajamos con inmobiliarias y constructoras en Colombia, Ecuador, Venezuela y Panamá. Sabemos que vender vivienda no es como vender cualquier producto: hay más dinero en juego, más dudas y un ciclo de decisión que puede tomar meses.</p>
+    {% include button.html text="Hablemos de tu inmobiliaria" icon="whatsapp" class="btn-secondary" %}
+  </div>
+<img src="{{ 'img/marketing-digital-para-inmobiliarias-equipo.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing especializado en generación de leads inmobiliarios" loading="lazy" class="team-img-card">
+</section>
+
+<section class="wrapper two_columns_left">
+  <div class="image-container">
+    <img src="{{ 'img/marketing-digital-para-inmobiliarias-equipo2.avif' | relative_url }}" width="600" height="400" alt="Equipo de Since Marketing trabajando la estrategia digital de un proyecto inmobiliario" loading="lazy">
+  </div>
+  <div class="flow">
+    <h2>Así trabajamos la captación de leads de tu proyecto, paso a paso</h2>
+    <p>Primero auditamos tu presencia digital actual: página del proyecto, campañas activas y competencia directa en tu zona. Con eso diseñamos embudos específicos por proyecto y perfil de comprador, no una campaña genérica de "leads inmobiliarios".</p>
+    <p>Cada mes recibes un reporte claro de cuántos leads calificados llegaron, por qué canal y a qué costo, para que sepas exactamente qué está funcionando.</p>
+    {% include button.html text="Quiero conocer mi estrategia" icon="whatsapp" %}
   </div>
 </section>
 
@@ -86,7 +101,6 @@ sitemap:
       <div class="hover">
         <h3>Campañas que filtran antes de entregar el lead</h3>
         <p>Con <a href="{{'/servicios/campanas-ads-y-embudos-de-venta/'|relative_url}}">campañas y embudos de venta</a> segmentados por presupuesto y zona, evitamos que tu equipo comercial pierda tiempo con curiosos.</p>
-        <img src="{{ 'img/marketing-digital-para-inmobiliarias-equipo.avif' | relative_url }}" width="480" height="320" alt="Equipo de Since gestionando campañas digitales para una inmobiliaria" loading="lazy">
       </div>
 
       <div class="hover">
@@ -102,6 +116,11 @@ sitemap:
   </div>
 </main>
 
+<section class="text_center highlighted-title">
+  <h2>¿Listo para dejar de pagar por curiosos?</h2>
+  {% include button.html text="Cotiza tu estrategia gratis" icon="whatsapp" %}
+</section>
+
 <section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
@@ -111,7 +130,15 @@ sitemap:
     <h3>Resultados típicos en el sector inmobiliario</h3>
     <p>Los proyectos que trabajan con nosotros suelen reducir el costo por lead calificado entre 25% y 40% en los primeros meses, y acortan el tiempo entre el primer contacto y la cita presencial gracias a los flujos de nutrición automatizados.</p>
   </div>
+<img src="{{ 'img/marketing-digital-para-inmobiliarias-roi.avif' | relative_url }}" width="300" height="300" alt="Analista de Since Marketing revisando resultados de campañas inmobiliarias" loading="lazy" class="team-img-card">
 </section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-inmobiliarias-resultados.avif' | relative_url }}"
+       alt="Seguimiento de ROI en campañas de marketing digital para inmobiliarias"
+       width="600" height="400" loading="lazy">
+  <figcaption>Medimos el retorno de cada campaña: cuánto cuesta cada lead calificado, no solo el alcance.</figcaption>
+</figure>
 
 <section class="wrapper scroll-animations">
   <div class="highlighted-title text_center animate-element">
@@ -121,7 +148,6 @@ sitemap:
     <div class="animate-element">
       <h3>Segmentación por perfil de comprador</h3>
       <p>No tratamos igual al comprador de primera vivienda que al inversionista. Cada perfil recibe un mensaje distinto.</p>
-      <img src="{{ 'img/marketing-digital-para-inmobiliarias-resultados.avif' | relative_url }}" width="480" height="320" alt="Resultados de campañas digitales para inmobiliarias" loading="lazy">
     </div>
     <div class="animate-element">
       <h3>Nutrición durante todo el ciclo de venta</h3>
@@ -134,6 +160,25 @@ sitemap:
   </div>
 </section>
 
+<section class="highlight-card">
+  <div class="card-content">
+    <div class="logo-rating">
+      <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
+      <div class="stars">★★★★★</div>
+    </div>
+    <h3>El equipo que va a atender tu cuenta</h3>
+    <p>No trabajas con un call center ni con juniors sueltos. Un equipo fijo de estrategia, pauta y contenido conoce tu proyecto y tu zona desde el primer mes, y responde directamente cuando lo necesitas.</p>
+  </div>
+  <img src="{{ 'img/marketing-digital-para-inmobiliarias-equipo3.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing que atiende cuentas inmobiliarias" loading="lazy" class="team-img-card">
+</section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-inmobiliarias-proceso.avif' | relative_url }}"
+       alt="Reunión de estrategia de marketing digital para inmobiliarias"
+       width="600" height="400" loading="lazy">
+  <figcaption>Cada estrategia se revisa contigo, no se entrega y se olvida.</figcaption>
+</figure>
+
 <section class="wrapper">
   <div class="two_columns">
     <div class="highlighted-title">
@@ -141,6 +186,7 @@ sitemap:
       <p>Cada mes sin una estrategia digital clara es presupuesto de ventas gastado en curiosos.</p>
       <p>Cuéntanos tus proyectos activos y te mostramos exactamente cómo llevaríamos más compradores calificados a tu equipo comercial.</p>
     </div>
+      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>

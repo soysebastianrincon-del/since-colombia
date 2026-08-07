@@ -24,14 +24,14 @@ sitemap:
   priority: 0.9
 ---
 
-<section class="scroll-animations">
+<section>
   <div class="wrapper two_columns">
     <article class="flow">
-      <header class="highlighted-title animate-element slide-from-left">
+      <header class="highlighted-title">
         <h2>Por qué somos la mejor opción para el marketing digital de tu hotel o negocio turístico</h2>
       </header>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>Cada reserva por OTA es margen que se queda en el camino</h3>
           <p>Booking y Expedia cobran comisiones que se comen entre el 15% y el 25% de cada reserva. Ese dinero podría quedarse en tu bolsillo si el huésped te reservara directamente.</p>
@@ -40,7 +40,7 @@ sitemap:
         <div class="background-number" aria-hidden="true">1</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>La temporada baja no tiene que ser temporada muerta</h3>
           <p>Muchos hoteles y negocios turísticos aceptan la temporada baja como algo inevitable. Nosotros diseñamos campañas específicas para generar demanda incluso cuando el flujo natural de turistas baja.</p>
@@ -48,22 +48,23 @@ sitemap:
         <div class="background-number" aria-hidden="true">2</div>
       </section>
 
-      <section class="numbered-section animate-element">
+      <section class="numbered-section">
         <div class="content">
           <h3>El turista extranjero busca y decide distinto</h3>
           <p>Si recibes turismo internacional, tu estrategia digital necesita hablarle en su idioma, en sus canales y con las garantías que ese viajero espera antes de reservar a distancia.</p>
         </div>
         <div class="background-number" aria-hidden="true">3</div>
       </section>
+      {% include button.html text="Quiero más reservas directas" icon="whatsapp" %}
     </article>
 
     <div class="image-container">
-      <img src="{{ 'img/marketing-digital-para-hoteles-turismo-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para hoteles y turismo en Colombia" loading="lazy" class="animate-element slide-from-right">
+      <img src="{{ 'img/marketing-digital-para-hoteles-turismo-hero.avif' | relative_url }}" width="600" height="400" alt="Agencia de marketing digital para hoteles y turismo en Colombia" loading="eager">
     </div>
   </div>
 </section>
 
-<section class="highlight-card scroll-animations">
+<section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
       <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
@@ -71,6 +72,20 @@ sitemap:
     </div>
     <h3>Especialistas en reserva directa y estacionalidad</h3>
     <p>Trabajamos con hoteles, hostales, fincas turísticas y operadores de turismo en Colombia, Ecuador, Venezuela y Panamá. Sabemos que el negocio turístico vive de la ocupación, de la temporada y de cuánto margen te queda después de pagarle comisión a las plataformas de reserva.</p>
+    {% include button.html text="Hablemos de tu propiedad" icon="whatsapp" class="btn-secondary" %}
+  </div>
+<img src="{{ 'img/marketing-digital-para-hoteles-turismo-equipo.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing especializado en reserva directa para hoteles" loading="lazy" class="team-img-card">
+</section>
+
+<section class="wrapper two_columns_left">
+  <div class="image-container">
+    <img src="{{ 'img/marketing-digital-para-hoteles-turismo-equipo2.avif' | relative_url }}" width="600" height="400" alt="Equipo de Since Marketing trabajando la estrategia digital de un hotel" loading="lazy">
+  </div>
+  <div class="flow">
+    <h2>Así trabajamos la estrategia de tu propiedad, paso a paso</h2>
+    <p>Primero auditamos tu presencia digital actual: motor de reservas, redes sociales y dependencia de OTAs. Con eso diseñamos una estrategia de campañas y contenido enfocada en reserva directa, no una plantilla genérica de "marketing para hoteles".</p>
+    <p>Cada mes recibes un reporte claro de cuánto reservan directo, cuánto por OTA y a qué costo, para que sepas exactamente qué está funcionando.</p>
+    {% include button.html text="Quiero conocer mi estrategia" icon="whatsapp" %}
   </div>
 </section>
 
@@ -85,7 +100,6 @@ sitemap:
       <div class="hover">
         <h3>Campañas que priorizan la reserva directa</h3>
         <p>Diseñamos <a href="{{'/servicios/campanas-ads-y-embudos-de-venta/'|relative_url}}">campañas y embudos de venta</a> que llevan tráfico directo a tu motor de reservas, para que dependas cada vez menos de las comisiones de las OTAs.</p>
-        <img src="{{ 'img/marketing-digital-para-hoteles-turismo-equipo.avif' | relative_url }}" width="480" height="320" alt="Equipo de Since gestionando campañas digitales para un hotel" loading="lazy">
       </div>
 
       <div class="hover">
@@ -101,6 +115,11 @@ sitemap:
   </div>
 </main>
 
+<section class="text_center highlighted-title">
+  <h2>¿Listo para recuperar el margen que se va en comisiones?</h2>
+  {% include button.html text="Cotiza tu estrategia gratis" icon="whatsapp" %}
+</section>
+
 <section class="highlight-card">
   <div class="card-content">
     <div class="logo-rating">
@@ -110,7 +129,15 @@ sitemap:
     <h3>Resultados típicos en hotelería y turismo</h3>
     <p>Los hoteles y negocios turísticos que trabajan con nosotros suelen aumentar su porcentaje de reservas directas entre 20% y 35% en los primeros meses, recuperando margen que antes se iba en comisiones de plataformas externas.</p>
   </div>
+<img src="{{ 'img/marketing-digital-para-hoteles-turismo-roi.avif' | relative_url }}" width="300" height="300" alt="Analista de Since Marketing revisando resultados de campañas para hoteles y turismo" loading="lazy" class="team-img-card">
 </section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-hoteles-turismo-resultados.avif' | relative_url }}"
+       alt="Seguimiento de ROI en campañas de marketing digital para hoteles turismo"
+       width="600" height="400" loading="lazy">
+  <figcaption>Medimos el retorno de cada campaña: cuánto margen recuperas por reserva directa, no solo el alcance.</figcaption>
+</figure>
 
 <section class="wrapper scroll-animations">
   <div class="highlighted-title text_center animate-element">
@@ -120,7 +147,6 @@ sitemap:
     <div class="animate-element">
       <h3>Foco en margen, no solo en ocupación</h3>
       <p>Nos importa cuánto te queda después de comisiones, no solo cuántas habitaciones se llenan.</p>
-      <img src="{{ 'img/marketing-digital-para-hoteles-turismo-resultados.avif' | relative_url }}" width="480" height="320" alt="Resultados de campañas digitales para hoteles y turismo" loading="lazy">
     </div>
     <div class="animate-element">
       <h3>Estrategia adaptada a temporada</h3>
@@ -133,6 +159,25 @@ sitemap:
   </div>
 </section>
 
+<section class="highlight-card">
+  <div class="card-content">
+    <div class="logo-rating">
+      <img src="{{ 'img/since-icon.avif' | relative_url }}" width="48" height="48" alt="Logo de Since" loading="lazy">
+      <div class="stars">★★★★★</div>
+    </div>
+    <h3>El equipo que va a atender tu cuenta</h3>
+    <p>No trabajas con un call center ni con juniors sueltos. Un equipo fijo de estrategia, pauta y contenido conoce tu propiedad y tu temporada desde el primer mes, y responde directamente cuando lo necesitas.</p>
+  </div>
+  <img src="{{ 'img/marketing-digital-para-hoteles-turismo-equipo3.avif' | relative_url }}" width="300" height="300" alt="Equipo de Since Marketing que atiende cuentas de hoteles y turismo" loading="lazy" class="team-img-card">
+</section>
+
+<figure class="wrapper text_center">
+  <img src="{{ 'img/marketing-digital-para-hoteles-turismo-proceso.avif' | relative_url }}"
+       alt="Reunión de estrategia de marketing digital para hoteles turismo"
+       width="600" height="400" loading="lazy">
+  <figcaption>Cada estrategia se revisa contigo, no se entrega y se olvida.</figcaption>
+</figure>
+
 <section class="wrapper">
   <div class="two_columns">
     <div class="highlighted-title">
@@ -140,6 +185,7 @@ sitemap:
       <p>Cada reserva que llega por una OTA es dinero que pudiste quedarte.</p>
       <p>Cuéntanos tu propiedad y tu temporada actual, y te decimos exactamente cómo aumentaríamos tus reservas directas.</p>
     </div>
+      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>

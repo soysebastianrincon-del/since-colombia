@@ -43,19 +43,21 @@ Fuente del plan: `plans/plan-contenido-embudo-cliente.md`
 | Sector | Estado | URL | Fecha |
 |---|---|---|---|
 | Salud (clínicas, consultorios, estética) | ✅ Implementado y rediseñado 2026-08-07 (piloto de calidad de imágenes/CTAs) | `/marketing-digital-para-clinicas-y-consultorios/` | 2026-08-10 |
-| Inmobiliarias | ✅ Implementado 2026-08-07 | `/marketing-digital-para-inmobiliarias/` | 2026-08-17 |
-| Restaurantes/gastronomía | ✅ Implementado 2026-08-07 | `/marketing-digital-para-restaurantes/` | 2026-08-24 |
-| Abogados / contadores / servicios profesionales | ✅ Implementado 2026-08-07 | `/marketing-digital-para-abogados-y-contadores/` | 2026-08-31 |
-| B2B / industrial | ✅ Implementado 2026-08-07 | `/marketing-digital-para-empresas-b2b/` | 2026-09-07 |
-| E-commerce / marcas de producto | ✅ Implementado 2026-08-07 | `/marketing-digital-para-ecommerce/` | 2026-09-14 |
-| Constructoras / arquitectura | ✅ Implementado 2026-08-07 | `/marketing-digital-para-constructoras/` | 2026-09-21 |
-| Educación (colegios/universidades) | ✅ Implementado 2026-08-07 | `/marketing-digital-para-colegios-y-universidades/` | 2026-09-28 |
-| Hoteles / turismo | ✅ Implementado 2026-08-07 | `/marketing-digital-para-hoteles-y-turismo/` | 2026-10-05 |
-| Concesionarios / vehículos | ✅ Implementado 2026-08-07 | `/marketing-digital-para-concesionarios/` | 2026-10-12 |
+| Inmobiliarias | ✅ Rediseñado 2026-08-07 (igual que el piloto) | `/marketing-digital-para-inmobiliarias/` | 2026-08-17 |
+| Restaurantes/gastronomía | ✅ Rediseñado 2026-08-07 (igual que el piloto) | `/marketing-digital-para-restaurantes/` | 2026-08-24 |
+| Abogados / contadores / servicios profesionales | ✅ Rediseñado 2026-08-07 (igual que el piloto) | `/marketing-digital-para-abogados-y-contadores/` | 2026-08-31 |
+| B2B / industrial | ✅ Rediseñado 2026-08-07 (igual que el piloto) | `/marketing-digital-para-empresas-b2b/` | 2026-09-07 |
+| E-commerce / marcas de producto | ✅ Rediseñado 2026-08-07 (igual que el piloto) | `/marketing-digital-para-ecommerce/` | 2026-09-14 |
+| Constructoras / arquitectura | ✅ Rediseñado 2026-08-07 (igual que el piloto) | `/marketing-digital-para-constructoras/` | 2026-09-21 |
+| Educación (colegios/universidades) | ✅ Rediseñado 2026-08-07 (igual que el piloto) | `/marketing-digital-para-colegios-y-universidades/` | 2026-09-28 |
+| Hoteles / turismo | ✅ Rediseñado 2026-08-07 (igual que el piloto) | `/marketing-digital-para-hoteles-y-turismo/` | 2026-10-05 |
+| Concesionarios / vehículos | ✅ Rediseñado 2026-08-07 (igual que el piloto) | `/marketing-digital-para-concesionarios/` | 2026-10-12 |
 
 Detalle completo (auditoría de canibalización, imágenes usadas, criterios editoriales) en `log/2026-08-07-landing-pages-sector-bofu.md`.
 
-**Nota 2026-08-07 (sesión 3):** se encontró que varias imágenes reutilizadas en las 10 páginas de sector eran en realidad screenshots de anuncios de clientes reales (no genéricas) y que faltaban las 5 variantes responsive del hero (`-440/-768/-1024/-1440/-1920.avif`) que `_includes/header.html` requiere para mostrar la imagen — por eso el hero no se veía. El bug de variantes responsive ya se corrigió en las 10 páginas (60 archivos generados) y se reemplazó la peor imagen (hero de e-commerce era un screenshot de un cliente). El rediseño completo de contenido/imágenes/CTAs (como el que se hizo en clínicas) sigue pendiente para las otras 9 — ver `log/2026-08-07-rediseno-clinicas-y-bug-hero.md`.
+**Nota 2026-08-07 (sesión 3):** se encontró que varias imágenes reutilizadas en las 10 páginas de sector eran en realidad screenshots de anuncios de clientes reales (no genéricas) y que faltaban las 5 variantes responsive del hero (`-440/-768/-1024/-1440/-1920.avif`) que `_includes/header.html` requiere para mostrar la imagen — por eso el hero no se veía. El bug de variantes responsive ya se corrigió en las 10 páginas (60 archivos generados) y se reemplazó la peor imagen (hero de e-commerce era un screenshot de un cliente). Ver `log/2026-08-07-rediseno-clinicas-y-bug-hero.md`.
+
+**Nota 2026-08-07 (sesión 6):** se aplicó a las otras 9 páginas el mismo rediseño hecho en clínicas (imágenes correctas en `team-img-card`/`image-container`/`figure`, 5 CTAs de WhatsApp por página, sin imágenes rotas en `.hover`/`.three_columns`). Las 10 páginas de sector ahora tienen exactamente la misma maquetación. Ver `log/2026-08-07-rediseno-9-paginas-restantes.md`.
 
 Nota: `_posts/2026-07-27-marketing-digital-para-empresas-por-sector-colombia.md` sigue siendo el post agregador TOFU/informativo. Se le agregaron 6 enlaces internos hacia las landing pages nuevas (clínicas, inmobiliarias, restaurantes, abogados/contadores, constructoras, B2B) para diferenciar intención y dirigir tráfico BOFU hacia la landing correspondiente, sin canibalizar keyword.
 
