@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "¿Cuánto cobra una agencia de marketing digital en Colombia? Precios 2026"
+title: "¿Cuánto cobra una agencia de marketing digital en Colombia?"
 description: "Descubre los precios reales del marketing digital en Colombia por servicio: redes sociales, Google Ads, SEO, diseño web. Guía completa con rangos de inversión por tipo de agencia."
 h1: "¿Cuánto cobra una agencia de marketing digital en Colombia? Guía de precios 2026"
 category: estrategias-marketing

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Marketing Digital por Sector en Colombia: Guía para Restaurantes, Clínicas, Inmobiliarias y Más"
+title: "Marketing Digital por Sector en Colombia: Guía 2026"
 description: "Estrategias de marketing digital específicas para restaurantes, clínicas, inmobiliarias, abogados y constructoras en Colombia. Guía práctica por sector 2026."
 h1: "Marketing digital para empresas en Colombia: guía por sector [2026]"
 category: estrategias-marketing

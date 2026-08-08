@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Caso Haskell Venezuela: ROAS 5x en país con restricciones Meta [Estudio completo]"
+title: "Caso Haskell Venezuela: ROAS 5x pese a restricciones Meta"
 description: "Análisis detallado: cómo logramos ROAS 5x y 20+ leads diarios para Haskell Venezuela superando restricciones técnicas de Meta Ads. Proceso completo con métricas."
 h1: "Caso Haskell Venezuela: ROAS 5x Superando Restricciones Meta Ads [Estudio Completo]"
 category: casos-estudio

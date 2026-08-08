@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Caso de éxito Haskell Colombia: 300% de crecimiento en ventas con marketing digital"
+title: "Caso de éxito Haskell Colombia: 300% más ventas"
 description: "Análisis completo del caso Haskell Colombia: cómo pasamos de $15M a $45M mensuales en 12 meses. Estrategia, métricas reales y proceso detallado."
 h1: "Caso Haskell Colombia: 300% Crecimiento en Ventas con Marketing Digital [Análisis Completo]"
 category: casos-estudio

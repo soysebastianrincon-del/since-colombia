@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "5 Tipos de Influencers que Revolucionarán tu Marketing Digital en Colombia 2026"
+title: "5 Tipos de Influencers para tu Marketing Digital 2026"
 description: "Descubre los 5 tipos de influencers (nano, micro, macro, mega, celebrity) que transformarán tu estrategia de marketing digital en Colombia. Guía disruptiva con casos reales."
 h1: "5 Tipos de Influencers que Revolucionarán tu Marketing en Colombia"
 category: estrategias-marketing

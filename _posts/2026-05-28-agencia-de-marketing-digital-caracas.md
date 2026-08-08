@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Agencia de marketing digital en Caracas 2026 | Since Marketing"
+title: "Agencia de marketing digital en Caracas 2026"
 description: "Marketing digital para empresas en Caracas con estrategias que superan las restricciones de Meta. Soluciones técnicas, casos reales y precios desde USD $800/mes."
 h1: "Agencia de Marketing Digital en Caracas con Resultados Reales"
 category: estrategias-marketing

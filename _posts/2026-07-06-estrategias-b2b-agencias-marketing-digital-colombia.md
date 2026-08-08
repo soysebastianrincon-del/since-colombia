@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Estrategias B2B para agencias de marketing digital en Colombia 2026"
+title: "Estrategias B2B para agencias de marketing en Colombia"
 description: "Estrategias B2B para agencias de marketing digital en Colombia: cómo atraer clientes empresariales, generar leads calificados y cerrar contratos recurrentes."
 h1: "Estrategias B2B para agencias de marketing digital en Colombia: guía 2026"
 category: estrategias-marketing

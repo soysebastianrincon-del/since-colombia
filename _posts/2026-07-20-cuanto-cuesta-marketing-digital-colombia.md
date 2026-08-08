@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "¿Cuánto Cuesta el Marketing Digital en Colombia? Presupuesto 2026"
+title: "¿Cuánto cuesta el marketing digital en Colombia?"
 description: "Descubre cuánto presupuestar para marketing digital en Colombia en 2026: redes sociales, SEO, Google Ads y estrategias integrales. Rangos reales por tamaño de empresa."
 h1: "¿Cuánto cuesta el marketing digital en Colombia? [Presupuesto 2026]"
 category: estrategias-marketing

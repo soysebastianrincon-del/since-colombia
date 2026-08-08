@@ -9,6 +9,12 @@
 /servicios/publicidad-ia-chatgpt/      /servicios/campanas-ads-y-embudos-de-venta/           301
 /servicios/publicidad-ia-chatgpt       /servicios/campanas-ads-y-embudos-de-venta/           301
 
+# --- Páginas de ciudad rebrandeadas (Publicidad Digital -> Marketing Digital) ---
+/publicidad-digital-medellin/                    /marketing-digital-medellin/                                    301
+/publicidad-digital-bucaramanga/                 /marketing-digital-bucaramanga/                                 301
+/publicidad-digital-cali/                        /marketing-digital-cali/                                       301
+/publicidad-digital-manizales/                   /marketing-digital-manizales/                                  301
+
 # --- Páginas legacy / limpieza de contenido ---
 /casos-exito/                                    /casos-exito-latinoamerica/                                    301
 /categoria/                                      /blog/                                                          301

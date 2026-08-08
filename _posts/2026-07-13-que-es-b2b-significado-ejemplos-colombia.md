@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "¿Qué es B2B? Significado, ejemplos en Colombia y diferencias con B2C"
+title: "¿Qué es B2B? Significado y ejemplos en Colombia"
 description: "Descubre qué es B2B, cómo funciona el modelo business-to-business, ejemplos reales de empresas en Colombia y diferencias clave con B2C. Guía actualizada 2026."
 h1: "¿Qué es B2B? Significado, ejemplos en Colombia y diferencias con B2C"
 category: estrategias-marketing

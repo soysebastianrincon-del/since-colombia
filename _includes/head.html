@@ -10,9 +10,10 @@
     <meta name="geo.region" content="CO" />
     <meta name="geo.placename" content="{% if page.geo_placename %}{{ page.geo_placename }}{% else %}Bogotá{% endif %}" />
     {% assign seo_title = page.seo_title | default: page.title %}
+    {% assign seo_title_size = seo_title | size %}
     {% capture rendered_title %}
       {% if seo_title %}
-        {% if seo_title contains site.title or seo_title contains 'Since' %}{{ seo_title }}{% else %}{{ seo_title }} | {{ site.title }}{% endif %}
+        {% if seo_title contains site.title or seo_title contains 'Since' or seo_title_size > 41 %}{{ seo_title }}{% else %}{{ seo_title }} | {{ site.title }}{% endif %}
       {% else %}
         {{ site.title }} - {{ site.description }}
       {% endif %}

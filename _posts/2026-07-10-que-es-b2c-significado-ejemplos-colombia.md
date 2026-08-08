@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "¿Qué es B2C? Significado, ejemplos en Colombia y diferencias con B2B"
+title: "¿Qué es B2C? Significado y ejemplos en Colombia"
 description: "Descubre qué es B2C, cómo funciona el modelo business-to-consumer, ejemplos reales de empresas en Colombia y diferencias clave con B2B. Guía actualizada 2026."
 h1: "¿Qué es B2C? Significado, ejemplos en Colombia y diferencias con B2B"
 category: estrategias-marketing
@@ -92,11 +92,11 @@ Si tu empresa es B2C en Colombia, tus canales digitales principales deben ser aq
 
 ### Meta Ads (Facebook e Instagram) para B2C
 
-Las plataformas de Meta son el canal principal para B2C en Colombia. Su segmentación por intereses, comportamientos y datos demográficos permite llegar a consumidores específicos con ofertas personalizadas. El [manejo de redes sociales]({{ site.url }}/como-funciona-manejo-redes-sociales-empresas-colombia/) para empresas B2C debe priorizar contenido visual, historias y anuncios con llamado a la acción directo.
+Las plataformas de Meta son el canal principal para B2C en Colombia. Su segmentación por intereses, comportamientos y datos demográficos permite llegar a consumidores específicos con ofertas personalizadas. El [manejo de redes sociales]({{ site.url }}/blog/como-funciona-manejo-redes-sociales-empresas-colombia/) para empresas B2C debe priorizar contenido visual, historias y anuncios con llamado a la acción directo.
 
 ### Google Shopping y Search para B2C
 
-Para e-commerce B2C, Google Shopping es indispensable. Muestra tus productos con imagen y precio directamente en los resultados de búsqueda. Los [Google Ads para PYMES]({{ site.url }}/google-ads-pymes-colombia-guia/) en Colombia funcionan especialmente bien para B2C con presupuestos desde $500,000 COP mensuales.
+Para e-commerce B2C, Google Shopping es indispensable. Muestra tus productos con imagen y precio directamente en los resultados de búsqueda. Los [Google Ads para PYMES]({{ site.url }}/blog/google-ads-pymes-colombia-guia/) en Colombia funcionan especialmente bien para B2C con presupuestos desde $500,000 COP mensuales.
 
 ### Influencer marketing y prueba social
 

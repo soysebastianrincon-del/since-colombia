@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "¿Qué es el branding y por qué lo necesita tu empresa en Colombia?"
+title: "¿Qué es el branding y por qué lo necesita tu empresa?"
 description: "Descubre qué es el branding, sus tipos, elementos clave y por qué tu empresa en Colombia necesita una estrategia de marca profesional para diferenciarse."
 h1: "¿Qué es el branding y por qué lo necesita tu empresa en Colombia?"
 category: estrategias-marketing

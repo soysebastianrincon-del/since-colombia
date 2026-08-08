@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Marketing B2B: Estrategias que generan leads cualificados [Guía completa 2026]"
+title: "Marketing B2B: estrategias para leads cualificados"
 description: "Guía definitiva de marketing B2B: cómo generar leads cualificados, estrategias probadas, métricas clave y casos reales con ROAS 5x. Para empresas que venden a empresas."
 h1: "Marketing B2B: Estrategias Comprobadas para Generar Leads Cualificados [Guía 2026]"
 category: estrategias-marketing

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cómo hacer publicidad en Google Ads en Colombia: guía completa 2026"
+title: "Cómo hacer publicidad en Google Ads en Colombia"
 description: "Aprende a hacer publicidad en Google Ads en Colombia: configuración, presupuestos, tipos de campaña y optimización. Guía paso a paso con ejemplos reales."
 h1: "Cómo hacer publicidad en Google Ads en Colombia: Guía Completa 2026"
 category: estrategias-marketing

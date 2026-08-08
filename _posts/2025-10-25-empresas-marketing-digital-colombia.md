@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Empresas de marketing digital en Colombia: cómo elegir sin equivocarte [2026]"
+title: "Cómo elegir una empresa de marketing digital en Colombia"
 description: "Guía honesta para elegir agencias de marketing digital en Colombia. Red flags, preguntas clave y qué métricas exigir. Basado en 7 años de experiencia real."
 h1: "Empresas de Marketing Digital en Colombia: Guía Completa para Elegir la Mejor Agencia [2026]"
 category: estrategias-marketing
@@ -547,4 +547,4 @@ No hay pitch de venta. No hay presión. Solo información útil para que tomes m
 ---
 
 **También trabajamos en estas ciudades de Colombia:**
-[Bogotá](/publicidad-digital-bogota/) · [Medellín](/publicidad-digital-medellin/) · [Cali](/publicidad-digital-cali/) · [Bucaramanga](/publicidad-digital-bucaramanga/) · [Manizales](/publicidad-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)
+[Bogotá](/publicidad-digital-bogota/) · [Medellín](/marketing-digital-medellin/) · [Cali](/marketing-digital-cali/) · [Bucaramanga](/marketing-digital-bucaramanga/) · [Manizales](/marketing-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)

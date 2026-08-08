@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "SEO para Agencias de Marketing en Colombia: La Guía que te Entiende 2026"
+title: "SEO para Agencias de Marketing en Colombia: Guía 2026"
 description: "SEO para agencias de marketing digital en Colombia. Estrategias on-page, off-page y local SEO que generan leads constantes. Posicionamiento web Bogotá, Medellín, Cali."
 h1: "SEO para Agencias de Marketing: Estrategias que Generan Resultados en Colombia"
 category: estrategias-marketing
@@ -145,4 +145,4 @@ El SEO no es gasto – es inversión en visibilidad constante. En un mercado com
 ---
 
 **También hacemos SEO en estas ciudades de Colombia:**
-[Bogotá](/publicidad-digital-bogota/) · [Medellín](/publicidad-digital-medellin/) · [Cali](/publicidad-digital-cali/) · [Bucaramanga](/publicidad-digital-bucaramanga/) · [Manizales](/publicidad-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)
+[Bogotá](/publicidad-digital-bogota/) · [Medellín](/marketing-digital-medellin/) · [Cali](/marketing-digital-cali/) · [Bucaramanga](/marketing-digital-bucaramanga/) · [Manizales](/marketing-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)

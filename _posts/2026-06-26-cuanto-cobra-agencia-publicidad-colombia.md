@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "¿Cuánto cobra una agencia de publicidad en Colombia? Precios 2026"
+title: "¿Cuánto cobra una agencia de publicidad en Colombia?"
 description: "Descubre cuánto cobra una agencia de publicidad en Colombia según el tipo: digital, tradicional, 360. Precios reales por servicio con rangos actualizados a 2026."
 h1: "¿Cuánto cobra una agencia de publicidad en Colombia? Guía de precios 2026"
 category: estrategias-marketing

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "CRM para agencias de marketing en Colombia: cómo elegir el mejor 2026"
+title: "CRM para agencias de marketing en Colombia: cómo elegir"
 description: "Guía para elegir CRM para agencias de marketing en Colombia. Comparativa de herramientas, precios en COP, integraciones y estrategias para gestionar clientes."
 h1: "CRM para agencias de marketing en Colombia: guía para elegir el mejor 2026"
 category: estrategias-marketing

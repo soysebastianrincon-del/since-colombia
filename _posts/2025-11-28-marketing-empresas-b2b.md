@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Marketing digital para empresas B2B: estrategias, leads y casos reales"
+title: "Marketing digital para empresas B2B: estrategias y casos"
 description: "Guía completa de marketing digital para empresas B2B. Cómo generar leads cualificados, usar redes sociales B2B y casos reales con métricas verificables."
 h1: "Marketing Digital B2B: Estrategias para Generar Leads Cualificados [Guía 2025]"
 category: estrategias-marketing

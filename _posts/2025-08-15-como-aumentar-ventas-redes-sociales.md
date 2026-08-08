@@ -98,4 +98,4 @@ Los clientes que implementan estas 7 estrategias ven resultados en las primeras 
 ---
 
 **También trabajamos en estas ciudades de Colombia:**
-[Bogotá](/publicidad-digital-bogota/) · [Medellín](/publicidad-digital-medellin/) · [Cali](/publicidad-digital-cali/) · [Bucaramanga](/publicidad-digital-bucaramanga/) · [Manizales](/publicidad-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)
+[Bogotá](/publicidad-digital-bogota/) · [Medellín](/marketing-digital-medellin/) · [Cali](/marketing-digital-cali/) · [Bucaramanga](/marketing-digital-bucaramanga/) · [Manizales](/marketing-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)

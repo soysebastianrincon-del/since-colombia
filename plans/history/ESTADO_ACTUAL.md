@@ -5,7 +5,7 @@
 > Antes de terminar una sesión de trabajo: actualiza el estado de lo que tocaste y agrega una entrada en `log/`.
 > No dupliques este archivo en otro lugar — si hace falta más detalle de una sesión puntual, va en `log/`, no aquí.
 
-Última actualización: 2026-08-07 (sesión 5 — normalización CRLF→LF de 115 archivos con ruido preexistente, repo verificado listo para push: `git diff HEAD --shortstat` = 12 files changed (5 borrados + 7 con ediciones reales), ver log/2026-08-07-normalizacion-crlf-y-revision-final.md)
+Última actualización: 2026-08-08 (remediación de la auditoría técnica de Ahrefs — ver sección 4 y log/2026-08-08-remediacion-auditoria-ahrefs.md)
 
 ---
 
@@ -80,7 +80,29 @@ Nota: `_posts/2026-07-27-marketing-digital-para-empresas-por-sector-colombia.md`
 
 ---
 
-## 4. Cómo usar este archivo
+## 4. Auditoría técnica Ahrefs (2026-08-08)
+
+Fuente: 34 reportes de Ahrefs Site Audit en `plans/issues/` (crawl 07-ago-2026). Detalle completo en `log/2026-08-08-remediacion-auditoria-ahrefs.md`.
+
+| Ítem | Estado | Notas |
+|---|---|---|
+| Foto rota de Sebastián Rincón (`_data/authors.yml`, afectaba 28 posts) | ✅ Resuelto | Ruta corregida a un archivo que sí existe. |
+| 2 enlaces internos rotos en post B2C (faltaba `/blog/`) | ✅ Resuelto | |
+| Microdata `LocalBusiness` duplicada/inválida en `contacto.html` y `nosotros.html` | ✅ Resuelto | Ya estaba cubierto por JSON-LD en `_includes/schema.html`, se eliminó el bloque redundante. |
+| Canonical roto de `/contacto/` (`page.canonical: /contacto` sin slash/dominio) | ✅ Resuelto | Confirmado roto en producción vía curl antes del fix. Corregido a URL absoluta con slash, igual que el patrón de las páginas de ciudad. Pendiente confirmar en producción tras el próximo deploy. |
+| Title tag >60 chars por sufijo `\| Since Marketing` sin guard de longitud | ✅ Resuelto | `_includes/head.html`: guard agregado, no concatena el sufijo si el título ya supera 41 chars. |
+| Open Graph sin imagen en páginas de autor | ✅ Resuelto | Se agregó solo `jpg:` (no `hero:`, para no disparar el bug de variantes responsive en `_includes/header.html`). |
+| 4 páginas de ciudad con URL vieja (`/publicidad-digital-*/`) pese a contenido ya rebrandeado | ✅ Migrado | Medellín, Bucaramanga, Cali, Manizales → `/marketing-digital-*/` con redirect 301 y ~21 archivos de enlaces internos actualizados. Tunja/Zipaquirá/Villavicencio quedaron fuera (su contenido no fue rebrandeado). |
+| `marketing-digital-barranquilla.html` con hero roto (solo existía el archivo base, sin las 5 variantes responsive) | ✅ Resuelto | Mismo bug que ya se había corregido en las 10 páginas de sector (ver log 07-ago) — variantes generadas con Pillow. |
+| 2 imágenes hero >1MB (Bogotá, Manizales) | ✅ Resuelto | Recomprimidas con Pillow (quality=60), -80% de peso sin cambiar dimensiones. |
+| 24 títulos de blog >60 chars | ✅ Resuelto | Acortados a 45-59 chars preservando la keyword principal. Solo se tocó `title:`, no `h1:`. |
+| Caída de contenido/enlaces en ~20 posts (correlacionaba con caída de tráfico) | 🟢 Revisado, sin acción | Confirmado por el usuario como rediseño intencional. Los 2 posts con caída de tráfico medible ya tienen enlaces internos contextuales relevantes. |
+| `/autor/julian-franco/` con pocos inlinks | 🟢 Revisado, sin acción | Solo 1 de ~30 posts tiene `author: "Julián Franco"` — coherente con su rol, no es un bug. |
+| `/autor/julian-franco/` referenciada en 2 sitemaps | ⬜ Sin resolver | No se pudo confirmar la causa desde el código fuente solo. Requiere revisar logs de build de producción (posible plugin de GitHub Pages corriendo en paralelo a la plantilla `sitemap.xml` custom del repo). |
+
+---
+
+## 5. Cómo usar este archivo
 
 1. **Al empezar una sesión nueva de trabajo en SEO/contenido:** lee este archivo primero. No repitas algo que ya está en ✅.
 2. **Al planear algo nuevo:** revisa la sección relevante antes de generarlo, para no canibalizar keywords/URLs con algo que ya existe (posts, páginas de servicio, páginas de ciudad).

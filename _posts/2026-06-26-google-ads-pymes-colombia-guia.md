@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Google Ads para PYMES en Colombia: guía definitiva con presupuestos 2026"
+title: "Google Ads para PYMES en Colombia: guía y presupuestos"
 description: "Guía completa de Google Ads para PYMES en Colombia: presupuestos reales, tipos de campaña, ROI esperado y estrategias para pequeñas empresas. Datos actualizados 2026."
 h1: "Google Ads para PYMES en Colombia: guía definitiva con presupuestos reales 2026"
 category: estrategias-marketing

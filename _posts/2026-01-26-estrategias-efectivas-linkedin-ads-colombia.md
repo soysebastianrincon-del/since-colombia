@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "LinkedIn Ads: La Verdad Disruptiva que las Agencias Ocultan en Colombia 2026"
+title: "LinkedIn Ads en Colombia: lo que las agencias no dicen"
 description: "LinkedIn Ads estrategias disruptivas para B2B en Colombia. ROAS 5x garantizado con targeting preciso y campañas que convierten leads cualificados."
 h1: "LinkedIn Ads: Estrategias Disruptivas para Dominar B2B en Colombia"
 category: estrategias-marketing
@@ -129,4 +129,4 @@ LinkedIn Ads no es opcional para empresas colombianas que venden a empresas. Es 
 ---
 
 **También hacemos LinkedIn Ads en estas ciudades de Colombia:**
-[Bogotá](/publicidad-digital-bogota/) · [Medellín](/publicidad-digital-medellin/) · [Cali](/publicidad-digital-cali/) · [Bucaramanga](/publicidad-digital-bucaramanga/) · [Manizales](/publicidad-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)
+[Bogotá](/publicidad-digital-bogota/) · [Medellín](/marketing-digital-medellin/) · [Cali](/marketing-digital-cali/) · [Bucaramanga](/marketing-digital-bucaramanga/) · [Manizales](/marketing-digital-manizales/) · [Tunja](/publicidad-digital-tunja/) · [Zipaquirá](/publicidad-digital-zipaquira/)
