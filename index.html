@@ -257,14 +257,23 @@ logo_group: todos
     </p>
     {% include button.html text="Clic y empecemos" %}
   </div>
-  <img
-    src="{{ 'img/herramientas-marketing-digital-since.avif' | relative_url }}"
-    width="800"
-    height="720"
-    alt="Herramientas de marketing digital de Since"
-    loading="lazy"
-    class="partners_logos"
-    />
+  <div class="partners_logos">
+    <h3 class="partners_logo_label">Plataformas y partners oficiales</h3>
+    <ul class="partners_logo_grid">
+      {%- for partner in site.data.partners.partners -%}
+      <li data-glow="{{ partner.glow }}">
+        <img
+          src="{{ partner.src | relative_url }}"
+          alt="{{ partner.alt }}"
+          width="180"
+          height="76"
+          loading="lazy"
+          decoding="async"
+          />
+      </li>
+      {%- endfor -%}
+    </ul>
+  </div>
   </section>
 
   <section class="wrapper">
@@ -302,8 +311,8 @@ logo_group: todos
       <p>Empresas en Colombia y Latinoamérica han confiado en nuestras estrategias de marketing digital desde 2018</p>
     </div>
     <div class="hover text_center flow">
-      <p class="highlight" style="font-size: clamp(2rem, 4vw, 3.5rem); font-weight: bold;">ROAS 5x</p>
-      <p>Retorno promedio en campañas de Google Ads y Meta Ads para empresas en salud, industria y B2B en Colombia</p>
+      <p class="highlight" style="font-size: clamp(2rem, 4vw, 3.5rem); font-weight: bold;">ROAS 4x-30x</p>
+      <p>Retorno en campañas de Google Ads y Meta Ads para empresas en salud, industria y B2B en Colombia</p>
     </div>
     <div class="hover text_center flow">
       <p class="highlight" style="font-size: clamp(2rem, 4vw, 3.5rem); font-weight: bold;">CTR +7%</p>

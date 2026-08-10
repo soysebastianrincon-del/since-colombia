@@ -234,17 +234,10 @@
       transform: translateY(-50%) translateY(-10px) rotate(-3deg);
     }
   }
-}
 
-@media screen and (min-width: 1440px) {
   .partners {
-    display: block;
-
-    .partners_logos {
-      position: absolute;
-      top: 80px;
-      right: 0;
-    }
+    grid-template-columns: minmax(320px, 480px) 1fr;
+    gap: 4em;
   }
 }
 
