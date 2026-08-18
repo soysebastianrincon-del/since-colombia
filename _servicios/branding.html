@@ -8,12 +8,11 @@ hero: /img/servicio-branding-agencia-marketing-digital-since.avif
 jpg: /img/servicio-branding-agencia-marketing-digital-since-1440.jpg
 excerpt: Tu marca no es solo un logo bonito. Es la promesa que haces cada vez que alguien ve tu nombre.
 testimonios:
-  - title: Sección de testimonios
-    image: team-since-marketin-digital.avif
-    alt: Testimonio 1
-  - title: Sección de testimonios
-    image: team-since-marketin-digital.avif
-    alt: Testimonio 2
+  - quote: "Since, con su experiencia y profesionalismo, ha contribuido al crecimiento de nuestra marca y a su posicionamiento. Muy agradecido por su gestión."
+    author: "Abby"
+    role: "Abby Coffee"
+  - quote: "Todo el proceso ha sido excelente. Siempre han sido muy puntuales, me han tenido mucha paciencia y han estado pendientes de cada detalle. Se nota el compromiso y el acompañamiento que brindan en cada etapa del proceso."
+    author: "Dra. Flor Arias"
 schema:
   service_name: "Brandbook Profesional - Manual de Identidad de Marca"
   service_type: "Brandbook, Manual de Identidad Corporativa, Diseño de Marca"
@@ -180,6 +179,13 @@ title="Tu marca actual no inspira confianza. Y lo sabes. Cada vez que entregas u
     </div>
   </div>
 </section>
+
+{% include testimonios.html
+  testimonials=page.testimonios
+  heading="Lo que dicen las marcas que confiaron su identidad a Since"
+  copy="Marcas que dejaron de improvisar su imagen y hoy compiten con una identidad visual profesional."
+  cta_text="Quiero mi brandbook profesional"
+%}
 
 <section class="wrapper text_center">
   <img src="{{ 'img/since-logo.avif' | relative_url }}" alt="Agencia de branding Colombia" width="320" height="100">

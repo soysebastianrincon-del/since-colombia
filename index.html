@@ -14,6 +14,10 @@ tags: [marketing-digital, agencia, colombia, latinoamerica]
 wordcount: 2500
 reading_time: 12
 logo_group: todos
+testimonios:
+  - quote: "No sabía que un negocio podía crecer tanto con la estrategia adecuada. Since y su equipo de trabajo fueron toda una revelación para lo que estábamos acostumbrados."
+    author: "Henry Franco"
+    role: "Propietario, GurCoff"
 ---
 <section class="scroll-animations">
   <div class="wrapper two_columns">
@@ -324,31 +328,13 @@ logo_group: todos
   </div>
 </section>
 
-<section class="highlight-card">
-  <div class="card-content">
-    <div class="logo-rating">
-      <img
-        src="{{ 'img/since-icon.avif' | relative_url }}"
-        width="48"
-        height="48"
-        alt="Logo de Since"
-        loading="lazy"
-      />
-      <div class="stars">★★★★★</div>
-    </div>
-    <h3>Una heladería con estrategia real - Henry Franco, Propietario GurCoff</h3>
-    <p>No sabía que un negocio podía crecer tanto con la estrategia adecuada. Since y su equipo de trabajo fueron toda una revelación para lo que estábamos acostumbrados.</p>
-  </div>
-  <img
-    src="{{ 'img/cliente-gurcoff.avif' | relative_url }}"
-    width="320"
-    height="425"
-    alt="Cliente Gurcoff de Since Agencia de Marketing Digital"
-    class="team-img-card animate-element slide-from-right"
-    loading="lazy"
-  />
-
-</section>
+{% include testimonios.html
+  testimonials=page.testimonios
+  heading="Empresas que ya confían en Since"
+  copy="Como esta heladería que transformó su presencia digital con una estrategia real: más de 70 empresas en Colombia y Latinoamérica han crecido con Since."
+  cta_text="Más clientes felices"
+  cta_href="/testimonios-de-clientes/"
+%}
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h2>Empresas en Colombia confían en Since Marketing Digital</h2>
@@ -372,13 +358,6 @@ logo_group: todos
     </div>
   </div>
 </section>
-
-<aside class="wrapper_no_padding text_center">
-  <a href="{{'/testimonios-de-clientes/'|relative_url}}" class="btn btn-secondary" title="Clientes de la Agencia de Marketing Digital Since">
-    <span class="text">Más clientes felices</span><span class="text-decoration"> _</span
-      ><span class="decoration">⇒</span>
-    </a>
-  </aside>
 
 <section class="wrapper highlighted-title flow">
   <h2>Agencia de Marketing Digital Since: presente en Colombia y Latinoamérica</h2>

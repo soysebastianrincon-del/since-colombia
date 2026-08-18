@@ -1,169 +1,273 @@
+/* Componente único de testimonios: tarjeta con monograma + cita, reutilizada
+   en variante "split" (intro + pila desfasada) y variante "grid" (muro masonry). */
 .testimonios {
-  padding: 2rem 0;
-  background-color: #000;
+  padding: 5rem 0;
 }
 
-.tarjetas-wrapper {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
-  gap: 2rem;
+/* Variante: intro a la izquierda + pila de tarjetas desfasada a la derecha */
+.testimonios-split.two_columns {
+  align-items: center;
+}
+
+.testimonios-intro {
+  gap: 1.25rem;
+}
+
+.testimonios-flourish {
+  display: inline-flex;
+  width: 48px;
+  height: 48px;
+  color: var(--color-primary);
+}
+
+.testimonios-flourish svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.testimonios-cta {
+  margin-top: 0.5rem;
+}
+
+.pila-testimonios {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 460px;
+  margin-inline: auto;
+}
+
+.pila-testimonios .testimonio-card {
+  margin-bottom: 0;
+}
+
+.pila-testimonios .testimonio-card--destacado {
+  transform: translateX(-2.5rem);
+  z-index: 2;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+.pila-testimonios .testimonio-card--destacado:hover {
+  transform: translateX(-2.5rem) translateY(-6px);
+}
+
+@media (max-width: 860px) {
+  .pila-testimonios .testimonio-card--destacado,
+  .pila-testimonios .testimonio-card--destacado:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.testimonios-grid {
+  columns: 3 320px;
+  -webkit-column-gap: 1.5rem;
+  column-gap: 1.5rem;
   width: min(100%, 1200px);
   margin-inline: auto;
 }
 
-.tarjeta-testimonio {
+.testimonio-card {
+  display: inline-block;
+  width: 100%;
+  box-sizing: border-box;
+  -webkit-column-break-inside: avoid;
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+  padding: 2.25rem 1.75rem 1.5rem;
+  background: linear-gradient(160deg, var(--bg-main, #141820) 0%, #000 75%);
+  border: 1px solid rgba(221, 179, 8, 0.16);
+  border-radius: 20px;
   position: relative;
-  height: 200px;
-  background-color: #000;
-  border-radius: 1.5rem;
-  border: 1px solid var(--color-primary);
-  display: flex;
-  justify-content: space-between;
+  transition: var(--transition-standard, transform 0.35s ease, border-color 0.35s ease);
 }
 
-.contenido-testimonio {
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  z-index: 1;
+.testimonio-card:hover {
+  transform: var(--transform-lift, translateY(-6px));
+  border-color: var(--color-primary);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
 }
 
-.header-testimonio {
+.testimonio-card--destacado {
+  background: linear-gradient(160deg, rgba(221, 179, 8, 0.16) 0%, #000 75%);
+  border-color: var(--color-primary);
+}
+
+.testimonio-cabecera {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
 }
 
-.estrellas {
+.testimonio-monograma {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-primary);
+  background: rgba(221, 179, 8, 0.1);
   color: var(--color-primary);
-  font-size: 1rem;
-  letter-spacing: 2px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
 }
 
-.tarjeta-testimonio h3 {
-  color: #fff;
-  font-size: 1.25rem;
-  margin: 0;
+.testimonio-comillas {
+  display: inline-flex;
+  width: 30px;
+  height: 22px;
+  color: var(--color-primary);
+  opacity: 0.7;
 }
 
-.imagen-testimonio {
+.testimonio-comillas svg {
+  width: 100%;
   height: 100%;
-  width: auto;
-  -o-object-fit: cover;
-  object-fit: cover;
-  margin-left: auto;
+  display: block;
 }
 
-.tarjeta-testimonio--cita {
-  height: auto;
-  min-height: 200px;
-
-  .contenido-testimonio {
-    justify-content: space-between;
-    width: 100%;
-  }
-}
-
-.cita-testimonio {
+.testimonio-texto {
   color: #fff;
-  font-size: 1rem;
-  line-height: 1.5;
-  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  font-style: italic;
+  margin: 0 0 1.75rem;
 }
 
-.autor-testimonio {
+.testimonio-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.testimonio-datos {
   display: flex;
   flex-direction: column;
-  gap: 0.15rem;
+  gap: 0.1rem;
+  min-width: 0;
+}
 
-  strong {
-    color: #fff;
-    font-size: 0.95rem;
-  }
+.testimonio-datos strong {
+  color: #fff;
+  font-size: 0.92rem;
+  font-style: normal;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 
-  span {
-    color: var(--color-primary);
-    font-size: 0.85rem;
-    letter-spacing: 0.02em;
-  }
+.testimonio-datos span {
+  color: var(--color-primary);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
 
-  .metrica-testimonio {
-    color: var(--text-grey-dark, #e7e7e7);
-    opacity: 0.8;
+.testimonio-metric {
+  color: var(--text-grey-dark, #e7e7e7) !important;
+  text-transform: none !important;
+  opacity: 0.8;
+}
+
+.testimonio-estrellas {
+  color: var(--color-primary);
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  align-self: start;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .testimonios-grid {
+    columns: 1;
   }
 }
 
-.testimonio-with-image {
-  position: relative;
-
-  img {
-    opacity: 0.8;
-  }
+/* Variante: filas a todo el ancho con imagen (logo/foto) a un lado y cita al otro */
+.testimonios-filas {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  width: min(100%, 1080px);
+  margin-inline: auto;
 }
 
-.testimonio-float {
-  position: absolute;
-  width: 280px;
-  height: 350px;
-  -o-object-fit: cover;
-  object-fit: cover;
-  box-shadow: 0 20px 40px rgba(221, 179, 8, 0.2);
-  z-index: 10;
-  -webkit-animation: float 6s ease-in-out infinite;
-  animation: float 6s ease-in-out infinite;
+.testimonio-fila {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
 }
 
-.testimonio-float-left {
-  left: -240px;
-  top: 50%;
-  transform: translateY(-50%);
+.testimonio-fila--invertida {
+  flex-direction: row-reverse;
 }
 
-.testimonio-float-right {
-  right: -240px;
-  top: 50%;
-  transform: translateY(-50%);
-  -webkit-animation-delay: 3s;
-  animation-delay: 3s;
+.testimonio-fila-imagen {
+  flex: 0 0 260px;
 }
 
-@-webkit-keyframes float {
-  0%,
-  100% {
-    transform: translateY(-50%) rotate(-2deg);
-  }
-  50% {
-    transform: translateY(-60%) rotate(2deg);
-  }
+.testimonio-fila-imagen-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid rgba(221, 179, 8, 0.25);
+  border-radius: 20px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
 }
 
-@keyframes float {
-  0%,
-  100% {
-    transform: translateY(-50%) rotate(-2deg);
-  }
-  50% {
-    transform: translateY(-60%) rotate(2deg);
-  }
+.testimonio-fila-imagen-inner img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
-@-webkit-keyframes mobileFloat {
-  0%,
-  100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
+.testimonio-fila-contenido {
+  flex: 1;
+  min-width: 0;
 }
 
-@keyframes mobileFloat {
-  0%,
-  100% {
-    transform: translateY(0px);
+.testimonio-fila-contenido .testimonio-comillas {
+  margin-bottom: 1rem;
+}
+
+.testimonio-fila-contenido .testimonio-texto {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.testimonio-fila-contenido .testimonio-footer {
+  border-top: none;
+  padding-top: 0;
+}
+
+@media (max-width: 720px) {
+  .testimonio-fila,
+  .testimonio-fila--invertida {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
   }
-  50% {
-    transform: translateY(-10px);
+
+  .testimonio-fila-imagen {
+    flex: 0 0 auto;
+    width: 180px;
+  }
+
+  .testimonio-fila-contenido .testimonio-comillas {
+    margin-inline: auto;
+  }
+
+  .testimonio-fila-contenido .testimonio-footer {
+    flex-direction: column;
+    gap: 0.5rem;
   }
 }
