@@ -1,6 +1,9 @@
 <!-- _includes/testimonios.html -->
 <!-- Componente unico de testimonios. Variantes segun los parametros:
-     - Con `heading`: intro (titulo/copy/CTA) a la izquierda + pila de tarjetas desfasada a la derecha.
+     - Con `heading`: intro (titulo/copy/CTA) + pila de tarjetas desfasada al otro lado.
+       Por defecto la pila queda a la izquierda; usa `invertido=true` para pasarla a la
+       derecha (util para alternar el orden entre varias secciones de esta variante en
+       una misma pagina y evitar que se vean todas igual).
        Usalo en paginas de servicio que no tienen su propio encabezado para esta seccion.
      - Con `filas=true`: filas a todo el ancho con imagen (logo/foto) a un lado y cita al otro.
        Requiere que cada testimonial traiga `image`. Usa `invertido=true` para poner la imagen
@@ -9,7 +12,7 @@
        Usalo en paginas que ya traen su propio encabezado arriba (ej. testimonios-de-clientes, home). -->
 <section class="testimonios wrapper">
   {% if include.heading %}
-  <div class="testimonios-split two_columns two_columns_left">
+  <div class="testimonios-split two_columns{% unless include.invertido %} two_columns_left{% endunless %}">
     <div class="testimonios-intro flow">
       <span class="testimonios-flourish" aria-hidden="true">
         <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">

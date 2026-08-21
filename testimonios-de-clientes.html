@@ -51,8 +51,17 @@ testimonios_filas_2:
   heading="Lo que dicen nuestros clientes sobre Since"
   copy="Experiencias reales de empresarios que confiaron en nosotros"
 %}
-{% include testimonios.html testimonials=page.testimonios_filas_1 filas=true %}
-{% include testimonios.html testimonials=page.testimonios_filas_2 filas=true invertido=true %}
+{% include testimonios.html
+  testimonials=page.testimonios_filas_1
+  heading="Historias reales de crecimiento con Since"
+  copy="Emprendedores que transformaron su presencia digital con nuestro acompañamiento"
+  invertido=true
+%}
+{% include testimonios.html
+  testimonials=page.testimonios_filas_2
+  heading="Resultados que hablan por nuestros clientes"
+  copy="Marcas que confían en Since y ven crecer su comunidad día a día"
+%}
 
 <section class="wrapper text_center">
   <img src="{{ 'img/since-logo.avif' | relative_url }}" alt="Logo de Since Agencia de Marketing Digital" width="320" height="100">
