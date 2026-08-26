@@ -3,7 +3,7 @@
   {% if page.url == '/nosotros/' %}
   {% include css/slider.css %}
   {% endif %}
-  {% if page.url == '/testimonios-de-clientes/' or page.url == '/servicios/agente-ia-ventas/' %}
+  {% if page.testimonios.size > 0 or page.testimonios_grid.size > 0 or page.testimonios_filas_1.size > 0 or page.testimonios_filas_2.size > 0 %}
   {% include css/testimonios.css %}
   {% endif %}
   {% if page.url == '/recursos-gratuitos/' %}

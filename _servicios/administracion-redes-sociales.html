@@ -13,12 +13,12 @@ sitemap:
   priority: 0.9
 logo_group: redes
 testimonios:
-  - title: Sección de testimonios
-    image: team-since-marketin-digital.avif
-    alt: Testimonio 1
-  - title: Sección de testimonios
-    image: team-since-marketin-digital.avif
-    alt: Testimonio 2
+  - quote: "Gracias a Since hoy tengo mi agenda llena. Nunca pensé que mis redes sociales crecerían de la manera en que lo han hecho. Empecé desde cero y el avance ha sido grandísimo. Lo mejor es que mis pacientes llegan a la consulta mucho más convencidos y confiados en mi trabajo."
+    author: "Dra. Jazmín Landazábal"
+  - quote: "Nos ha ido muy bien en redes sociales. Todos los meses hemos tenido pacientes y los resultados han sido muy positivos. Los reels y las fotos están teniendo muy buena acogida."
+    author: "Dr. Daniel Cardona"
+  - quote: "Gracias a su trabajo, dedicación y estrategias en redes sociales, hemos logrado aumentar significativamente nuestra comunidad de seguidores, fortalecer nuestra presencia digital y llegar a más personas."
+    author: "Mía A.L"
 schema:
   service_name: "Manejo de Redes Sociales"
   service_type: "Social Media Management"
@@ -232,6 +232,12 @@ convirtiendo seguidores en clientes leales."
   </div>
 </section>
 
+{% include testimonios.html
+  testimonials=page.testimonios
+  heading="Lo que dicen nuestros clientes sobre la administración de sus redes sociales"
+  copy="Negocios y profesionales de la salud que le entregaron su comunidad digital a Since y hoy ven los resultados en su agenda y en sus redes."
+  cta_text="Quiero hacer crecer mis redes"
+%}
 
 <section class="wrapper text_center flow">
   <img src="{{ 'img/since-logo.avif' | relative_url }}" alt="Logo de la agencia Since que administra las redes sociales de las empresas de Colombia" width="320" height="100" loading="lazy" decoding="async" title="Agencia de administración de redes sociales Since">
