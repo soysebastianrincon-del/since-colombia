@@ -211,8 +211,48 @@
         ]
       }
     }{% if page.ciudad %},
+    {% assign city_region = "Cundinamarca" %}
+    {% assign city_lat = "4.7110" %}
+    {% assign city_lng = "-74.0721" %}
+    {% if page.ciudad == "Medellín" %}
+      {% assign city_region = "Antioquia" %}
+      {% assign city_lat = "6.2442" %}
+      {% assign city_lng = "-75.5812" %}
+    {% elsif page.ciudad == "Cali" %}
+      {% assign city_region = "Valle del Cauca" %}
+      {% assign city_lat = "3.4516" %}
+      {% assign city_lng = "-76.5320" %}
+    {% elsif page.ciudad == "Bucaramanga" %}
+      {% assign city_region = "Santander" %}
+      {% assign city_lat = "7.1193" %}
+      {% assign city_lng = "-73.1227" %}
+    {% elsif page.ciudad == "Manizales" %}
+      {% assign city_region = "Caldas" %}
+      {% assign city_lat = "5.0703" %}
+      {% assign city_lng = "-75.5138" %}
+    {% elsif page.ciudad == "Barranquilla" %}
+      {% assign city_region = "Atlántico" %}
+      {% assign city_lat = "10.9685" %}
+      {% assign city_lng = "-74.7813" %}
+    {% elsif page.ciudad == "Pereira" %}
+      {% assign city_region = "Risaralda" %}
+      {% assign city_lat = "4.8143" %}
+      {% assign city_lng = "-75.6946" %}
+    {% elsif page.ciudad == "Tunja" %}
+      {% assign city_region = "Boyacá" %}
+      {% assign city_lat = "5.5353" %}
+      {% assign city_lng = "-73.3678" %}
+    {% elsif page.ciudad == "Zipaquirá" %}
+      {% assign city_region = "Cundinamarca" %}
+      {% assign city_lat = "5.0221" %}
+      {% assign city_lng = "-74.0048" %}
+    {% elsif page.ciudad == "Villavicencio" %}
+      {% assign city_region = "Meta" %}
+      {% assign city_lat = "4.1420" %}
+      {% assign city_lng = "-73.6266" %}
+    {% endif %}
     {
-      "@type": "LocalBusiness",
+      "@type": "ProfessionalService",
       "@id": "{{ page.url | absolute_url }}#localbusiness",
       "name": "Since Marketing - {{ page.ciudad }}",
       "image": "{% if page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% endif %}",
@@ -222,15 +262,50 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "{{ page.ciudad }}",
+        "addressRegion": "{{ city_region }}",
         "addressCountry": "CO"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": {{ city_lat }},
+        "longitude": {{ city_lng }}
       },
       "areaServed": {
         "@type": "City",
-        "name": "{{ page.ciudad }}"
+        "name": "{{ page.ciudad }}",
+        "containedInPlace": {
+          "@type": "Country",
+          "name": "Colombia"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": {{ city_lat }},
+          "longitude": {{ city_lng }}
+        }
       },
       "parentOrganization": {
         "@id": "{{ site.url }}/#organization"
       }
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ page.url | absolute_url }}#service",
+      "name": "Marketing digital en {{ page.ciudad }}",
+      "serviceType": "Marketing Digital Local",
+      "description": "{{ page.description }}",
+      "provider": {
+        "@id": "{{ page.url | absolute_url }}#localbusiness"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "{{ page.ciudad }}",
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": {{ city_lat }},
+          "longitude": {{ city_lng }}
+        }
+      },
+      "url": "{{ page.url | absolute_url }}"
     }{% elsif page.sector %},
     {
       "@type": "Service",

@@ -1,8 +1,8 @@
 ---
 # === CONFIGURACIÓN BÁSICA ===
 layout: post
-title: "Manejo de Redes Sociales para Empresas en Colombia"
-description: "Aprende cómo trabaja un equipo de social media para empresas en Colombia: estrategia, contenido, campañas y métricas. Guía práctica con casos reales."
+title: "Cómo funciona un equipo de redes sociales empresarial"
+description: "Aprende cómo trabaja un equipo de social media por dentro: estrategia, contenido, campañas, roles y métricas. Guía informativa con casos reales."
 h1: Cómo funciona el manejo de redes sociales para empresas (por dentro)
 
 # === CATEGORIZACIÓN Y SEO ===
@@ -63,14 +63,14 @@ comments: true
 toc: true
 
 # === EXCLUSIONES ===
-noindex: false
+noindex: true
 nofollow: false
 ---
 
-**En resumen:** El manejo de redes sociales para empresas en Colombia ha dejado de ser opcional para convertirse en una necesidad estratégica que determina el éxito o fracaso comercial. Según nuestro análisis de más de 200 empresas colombianas, las que implementan un manejo profesional de redes sociales incrementan sus ventas promedio en 280% durante el primer año.
+**En resumen:** Esta guía explica cómo funciona por dentro un equipo profesional de redes sociales: estrategia, contenido, diseño, community management, pauta y medición. Si buscas contratar el servicio, la página comercial principal es [administración de redes sociales en Colombia](/servicios/administracion-redes-sociales/); este artículo queda como referencia educativa y no como landing de venta.
 {: .resumen}
 
-Esta guía te explicará exactamente cómo implementar una estrategia de manejo de redes sociales que genere resultados medibles para tu empresa, sin importar si estás en Bogotá, Medellín, Cali o cualquier ciudad de Colombia.
+Esta guía te explicará cómo se organiza una operación profesional de redes sociales, sin importar si estás en Bogotá, Medellín, Cali o cualquier ciudad de Colombia. Para planes, precios y contratación, ve directamente a nuestro [servicio de administración de redes sociales](/servicios/administracion-redes-sociales/).
 
 ## ¿Qué es realmente el manejo de redes sociales para empresas?
 

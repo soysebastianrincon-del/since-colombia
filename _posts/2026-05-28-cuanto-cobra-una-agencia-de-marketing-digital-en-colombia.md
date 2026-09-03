@@ -111,6 +111,8 @@ Conoce más sobre nuestro <a href="{{ '/servicios/branding/' | relative_url }}">
 
 Para entender qué incluye exactamente este servicio, revisa [cómo funciona el manejo de redes sociales para empresas]({{ '/blog/como-funciona-manejo-redes-sociales-empresas-colombia/' | relative_url }}).
 
+Si tu pregunta no es cuánto cobra el proveedor sino cuánto deberías reservar cada mes para crecer, revisa la guía de [cuánto cuesta el marketing digital en Colombia]({{ '/blog/cuanto-cuesta-marketing-digital-colombia/' | relative_url }}). Y si el presupuesto depende de una web nueva, la referencia correcta es [cuánto cuesta una página web en Colombia]({{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}).
+
 ## Factores que afectan el precio de una agencia de marketing digital
 
 No todas las agencias cobran igual por el mismo servicio. Estos son los factores que explican las diferencias de precio:

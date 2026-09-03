@@ -1,5 +1,7 @@
 # Plan de Contenido por Embudo de Venta — Centrado en el Cliente
 
+> **Estado 2026-09-03:** plan histórico/superado como lista de ejecución. Las páginas, posts MOFU y pilares principales se implementaron en la sesión del 2026-09-03. La fuente vigente de seguimiento es `../../pendientes-since-colombia-sep2026.md`.
+
 > **Principio rector:** no escribimos sobre lo que *vendemos* (servicios, herramientas, tecnicismos). Escribimos sobre lo que al cliente *le duele, le da miedo, le da curiosidad o lo desvela a las 2 a.m.* Cada pieza responde a una conversación real que un dueño de negocio tendría en una asesoría de marketing. El servicio aparece solo como consecuencia, nunca como protagonista.
 
 ---

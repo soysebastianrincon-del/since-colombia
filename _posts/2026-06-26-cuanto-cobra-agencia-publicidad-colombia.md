@@ -127,6 +127,8 @@ Si quieres el desglose específico por servicio (redes sociales, Google Ads, SEO
 
 Si prefieres empezar por tu cuenta antes de contratar, aquí está la guía completa de [cómo hacer publicidad en Google Ads en Colombia]({{ '/blog/como-hacer-publicidad-en-google-ads-en-colombia/' | relative_url }}).
 
+Para decidir cuánto presupuesto mensual asignar a pauta, contenido, SEO y redes, complementa esta comparación con la guía de [cuánto cuesta el marketing digital en Colombia]({{ '/blog/cuanto-cuesta-marketing-digital-colombia/' | relative_url }}). Si la campaña necesita una landing nueva, también conviene revisar [cuánto cuesta una página web en Colombia]({{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}).
+
 ## Factores que afectan el precio de una agencia de publicidad en Colombia
 
 **La ciudad donde operas:** Las agencias en Bogotá y Medellín suelen cobrar 20-30% más que en ciudades intermedias como Bucaramanga, Pereira o Manizales.

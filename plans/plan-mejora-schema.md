@@ -1,5 +1,7 @@
 # Plan de Mejora de Datos Estructurados (Schema.org)
 
+> **Estado 2026-09-03:** plan histórico/superado como lista de ejecución. Las correcciones críticas previas ya estaban resueltas y en esta sesión se añadió `ProfessionalService`, `Service`, `geo` y `areaServed` por página de ciudad. La fuente vigente de seguimiento es `../../pendientes-since-colombia-sep2026.md`.
+
 > Auditoría del estado actual y plan de acción priorizado. El objetivo no es "poner más schema", sino **un grafo de entidades limpio, sin duplicados ni conflictos, mantenible desde una sola fuente**, que apoye SEO local multi-país, E-E-A-T y la nueva estrategia de contenido por sectores.
 
 ---

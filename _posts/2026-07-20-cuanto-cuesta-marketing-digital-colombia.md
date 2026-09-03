@@ -93,6 +93,8 @@ Esta distribución cambia según el sector: negocios con ciclo de venta largo (B
 
 Si tu presupuesto actual está por debajo del mínimo viable, es mejor concentrarlo en un solo canal bien ejecutado que repartirlo entre varios de forma superficial. Nuestro <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}">servicio de administración de redes sociales</a> y nuestras <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}">campañas de ads y embudos de venta</a> están diseñados para empezar con foco, no con dispersión.
 
+Si estás comparando proveedores, separa dos preguntas: [cuánto cobra una agencia de marketing digital en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}) y cuánto necesitas invertir tú para que el sistema funcione. Si el cuello de botella es la conversión de la web, revisa además [cuánto cuesta una página web en Colombia]({{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}), porque una landing lenta o confusa encarece cualquier campaña.
+
 ## Preguntas frecuentes sobre presupuesto de marketing digital en Colombia
 
 **¿Cuál es el presupuesto mínimo para marketing digital en Colombia?**
