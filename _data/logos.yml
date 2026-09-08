@@ -42,6 +42,7 @@ todos:
   - { alt: "Tenda",                    src: "/img/logos-social-media/tenda.avif" }
 
 pauta:
+  - { alt: "Dra. Jazmín Landazábal",   src: "/img/logos-social-media/dra-jazmin-landazabal.avif" }
   - { alt: "Almo Clinic",              src: "/img/logos-pauta/almo-clinic.avif" }
   - { alt: "Camargo y Fonseca",        src: "/img/logos-pauta/camargo-y-fonseca.avif" }
   - { alt: "Cirugía Plástica Renacer", src: "/img/logos-pauta/cirujia-plastica-renacer.avif" }
@@ -62,7 +63,6 @@ redes:
   - { alt: "Dorian's Beauty Supplies", src: "/img/logos-social-media/dorians-beauty-supplies.avif" }
   - { alt: "Dr. Daniel Cardona",       src: "/img/logos-social-media/dr-daniel-cardona.avif" }
   - { alt: "Dra. Flor Arias",          src: "/img/logos-social-media/dra-flor-arias.avif" }
-  - { alt: "Dra. Jazmín Landazábal",   src: "/img/logos-social-media/dra-jazmin-landazabal.avif" }
   - { alt: "Dra. Lauren Castañeda",    src: "/img/logos-social-media/dra-lauren-castaneda.avif" }
   - { alt: "Dra. Paola",               src: "/img/logos-social-media/dra-paola.avif" }
   - { alt: "Dra. Tatiana Leal",        src: "/img/logos-social-media/dra-tatiana-leal.avif" }
