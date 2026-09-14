@@ -576,7 +576,7 @@ section[id]{scroll-margin-top:24px}
 
   </style>
 </head>
-<body id="top">
+<body id="top" data-wa-phone="57{{ site.telefono }}" data-wa-message="Hola Leadsy, quiero información del agente de IA de ventas" data-wa-context="Leadsy">
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M8WXMRJW"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -1150,5 +1150,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   });
 })();
 </script>
+{%- comment -%}
+  Esta landing trae su propio <body> y no pasa por _layouts/default.html, asi
+  que se quedaba fuera de la medicion. Lleva el mismo modulo que el resto.
+{%- endcomment -%}
+<script src="{{ '/js/lead-whatsapp.js' | relative_url }}" defer></script>
 </body>
 </html>
