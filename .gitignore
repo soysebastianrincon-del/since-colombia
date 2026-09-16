@@ -1,6 +1,7 @@
 _site/
 _site_test/
 _site_test2/
+_plans
 claude/
 .claude/
 .jekyll-metadata
