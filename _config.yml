@@ -84,7 +84,7 @@ exclude:
   - package.json
   - package-lock.json
   - gulpfile.js
-  - plans
+  - _plans
   - .agents
   - .claude
   - .playwright-mcp
