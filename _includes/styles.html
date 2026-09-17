@@ -1,5 +1,10 @@
 <style>
   {% include css/critical.css %}
+  {%- comment -%} Primer pantallazo (hero + botones): en linea para evitar CLS. No volver a incluirlos en css/styles-*.css {%- endcomment -%}
+  {% include css/header.css %}
+  {% include css/buttons.css %}
+  {%- comment -%} Banner de cookies: su CSS vivia en un <style> dentro de <body> (HTML invalido) {%- endcomment -%}
+  {% include css/cookie-banner.css %}
   {% if page.url == '/nosotros/' %}
   {% include css/slider.css %}
   {% endif %}

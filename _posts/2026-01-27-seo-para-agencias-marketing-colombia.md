@@ -23,6 +23,8 @@ related_services:
   - creacion-paginas-web
 related_categories:
   - estrategias-marketing
+redirect_from:
+  - /blog/posicionamiento-seo-para-negocios/
 ---
 
 **En resumen:** El SEO para agencias de marketing en Colombia exige tres frentes: SEO técnico (velocidad, indexación, arquitectura), contenido orientado a la intención de búsqueda local y autoridad construida con casos de éxito y enlaces de calidad. Posicionar toma de 4 a 8 meses, pero convierte tu web en un canal constante de leads sin depender de pauta.

@@ -23,6 +23,8 @@ related_services:
   - campanas-ads-y-embudos-de-venta
 related_categories:
   - estrategias-marketing
+redirect_from:
+  - /blog/tipos-influencers-para-tu-marca/
 ---
 
 **En resumen:** Los 5 tipos de influencers para tu marca son: nano influencers (1K-10K seguidores), micro influencers (10K-100K), macro influencers (100K-1M), mega influencers (+1M) y celebrity influencers. Para la mayoría de marcas en Colombia, los nano y micro ofrecen el mejor retorno: más engagement, más confianza y menor costo por colaboración.

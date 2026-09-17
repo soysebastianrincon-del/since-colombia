@@ -15,7 +15,7 @@
     <article class="post-card">
       {% if post.hero %}
       <div class="post-image">
-        <img src="{{ post.hero | relative_url }}" alt="{{ post.title }}" loading="lazy">
+        <img src="{{ post.hero | replace: '.avif', '-768.avif' | relative_url }}" srcset="{{ post.hero | replace: '.avif', '-440.avif' | relative_url }} 440w, {{ post.hero | replace: '.avif', '-768.avif' | relative_url }} 768w" sizes="(max-width: 767px) 100vw, 400px" alt="{{ post.title }}" width="768" height="432" loading="lazy" decoding="async">
       </div>
       {% endif %}
       <div class="post-content">

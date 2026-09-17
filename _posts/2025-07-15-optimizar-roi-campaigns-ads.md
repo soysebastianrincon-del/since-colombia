@@ -18,6 +18,8 @@ related_services:
   - campanas-ads-y-embudos-de-venta
 related_categories:
   - estrategias-marketing
+redirect_from:
+  - /blog/optimizacion-roi-campanas-ads/
 ---
 
 **En resumen:** Para optimizar el ROI de tus campañas de Google y Facebook Ads sigue 4 fases en orden: auditoría completa de cuenta (research), optimización de segmentación y creativos, mejora de la conversión post-clic y escalado de lo que funciona. Con este framework llevamos a un ecommerce de un ROI de 2.1x a 5.3x en 6 semanas.

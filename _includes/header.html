@@ -18,29 +18,25 @@
     <source 
       media="(max-width: 599px)"
       type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-440.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-440.avif' | relative_url }}">
     
     <!-- Tabletas (600px - 991px) -->
     <source 
       media="(min-width: 600px) and (max-width: 991px)"
       type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-768.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-768.avif' | relative_url }}">
     
     <!-- Laptops (992px - 1439px) -->
     <source 
       media="(min-width: 992px) and (max-width: 1439px)"
       type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1024.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1024.avif' | relative_url }}">
     
     <!-- Escritorio HD (1440px - 1919px) -->
     <source 
       media="(min-width: 1440px) and (max-width: 1919px)"
       type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1440.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1440.avif' | relative_url }}">
     
     <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
     <img 
@@ -62,29 +58,25 @@
     <source 
       media="(max-width: 599px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}">
     
     <!-- Tabletas (600px - 991px) -->
     <source 
       media="(min-width: 600px) and (max-width: 991px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}">
     
     <!-- Laptops (992px - 1439px) -->
     <source 
       media="(min-width: 992px) and (max-width: 1439px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}">
     
     <!-- Escritorio HD (1440px - 1919px) -->
     <source 
       media="(min-width: 1440px) and (max-width: 1919px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}">
     
     <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
     <img 
@@ -123,26 +115,22 @@
     <source 
       media="(max-width: 559px)" 
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}" 
-      sizes="100vw">
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}">
   
     <source 
       media="(max-width: 992px)" 
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}" 
-      sizes="768px">
+      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}">
   
     <source 
       media="(max-width: 1439px)" 
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}" 
-      sizes="1024px">
+      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}">
   
     <source 
       media="(min-width: 1440px)" 
       type="image/avif" 
-      srcset="{{ page.hero | relative_url }}" 
-      sizes="1920px">
+      srcset="{{ page.hero | relative_url }}">
   
     <img 
       src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
@@ -165,7 +153,7 @@
   
   <div class="wrapper header">
     <h1 class="text-primary text_center">{{ page.h1 }}</h1>
-    <p>{{ page.excerpt }}</p>
+    <p>{{ page.excerpt | strip_html | strip }}</p>
     <small class="post-date">
       {{ page.date | date: "%d/%m/%Y" }} - Categoría: {{ page.categories | first }}
     </small>
@@ -174,8 +162,19 @@
     {% endif %}
   </div>
 
+  {%- comment -%} Imagen LCP del post: variantes -440/-768/-1024/-1440/-1920 (obligatorias, como en las demas plantillas) {%- endcomment -%}
   <picture>
-    <img src="{{ page.hero | relative_url }}" alt="{{ page.alt | default: page.h1 }}" loading="eager" class="hero-background">
+    <img
+      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }} 440w, {{ page.hero | replace: '.avif', '-768.avif' | relative_url }} 768w, {{ page.hero | replace: '.avif', '-1024.avif' | relative_url }} 1024w, {{ page.hero | replace: '.avif', '-1440.avif' | relative_url }} 1440w, {{ page.hero | replace: '.avif', '-1920.avif' | relative_url }} 1920w"
+      sizes="100vw"
+      alt="{{ page.alt | default: page.h1 }}"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      class="hero-background">
   </picture>
 </header>
 
@@ -207,29 +206,25 @@
     <source
       media="(max-width: 599px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}">
 
     <!-- Tabletas (600px - 991px) -->
     <source
       media="(min-width: 600px) and (max-width: 991px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}">
 
     <!-- Laptops (992px - 1439px) -->
     <source
       media="(min-width: 992px) and (max-width: 1439px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}">
 
     <!-- Escritorio HD (1440px - 1919px) -->
     <source
       media="(min-width: 1440px) and (max-width: 1919px)"
       type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}"
-      sizes="100vw">
+      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}">
 
     <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
     <img

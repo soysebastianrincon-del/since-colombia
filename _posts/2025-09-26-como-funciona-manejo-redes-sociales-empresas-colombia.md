@@ -65,6 +65,9 @@ toc: true
 # === EXCLUSIONES ===
 noindex: true
 nofollow: false
+redirect_from:
+  - /blog/manejo-profesional-redes-sociales/
+  - /blog/manejo-redes-sociales-empresas-colombia-guia/
 ---
 
 **En resumen:** Esta guía explica cómo funciona por dentro un equipo profesional de redes sociales: estrategia, contenido, diseño, community management, pauta y medición. Si buscas contratar el servicio, la página comercial principal es [administración de redes sociales en Colombia](/servicios/administracion-redes-sociales/); este artículo queda como referencia educativa y no como landing de venta.

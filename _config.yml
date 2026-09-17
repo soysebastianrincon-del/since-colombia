@@ -71,6 +71,12 @@ category_order:
   - casos-estudio
 
 # Excluir archivos
+# Plugins (whitelist de GitHub Pages)
+# jekyll-redirect-from: redirecciones de URLs antiguas via `redirect_from:` en el
+# front matter de la pagina destino (GitHub Pages ignora el archivo _redirects).
+plugins:
+  - jekyll-redirect-from
+
 exclude:
   - Gemfile
   - Gemfile.lock
@@ -96,7 +102,6 @@ exclude:
 # Incluir archivos
 include:
   - .well-known
-  - _redirects
 
 # Mantener archivos
 keep_files:

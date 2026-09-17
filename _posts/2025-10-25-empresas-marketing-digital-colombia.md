@@ -24,6 +24,8 @@ related_services:
   - administracion-redes-sociales
 related_categories:
   - casos-estudio
+redirect_from:
+  - /blog/como-elegir-agencia-marketing/
 ---
 
 **En resumen:** Para elegir una empresa de marketing digital en Colombia sin equivocarte, exige métricas verificables (ROI, costo por lead, casos documentados), verifica su experiencia en tu sector y evalúa la transparencia de sus reportes. Las promesas de "primeros lugares garantizados en Google" o precios muy por debajo del mercado son señales de alerta.

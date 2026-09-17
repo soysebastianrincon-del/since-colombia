@@ -5,6 +5,20 @@ description: "Descubre estrategias avanzadas de marketing digital, casos de éxi
 hero: img/blog-since.avif
 h1: Estrategias de marketing digital que generan resultados
 excerpt: Contenido profesional para empresarios que toman en serio su crecimiento digital
+redirect_from:
+  - /categoria/
+  - /blog/guia-marketing-industrial/
+  - /blog/herramientas-analytics-marrketing-digital/
+  - /blog/welcome-to-jekyll-copy-2/
+  - /blog/welcome-to-jekyll-copy-3/
+  - /blog/welcome-to-jekyll-copy-4/
+  - /blog/welcome-to-jekyll-copy-5/
+  - /blog/welcome-to-jekyll-copy-7/
+  - /blog/welcome-to-jekyll-copy-8/
+  - /blog/welcome-to-jekyll-copy-9/
+  - /blog/welcome-to-jekyll-copy-10/
+  - /blog/welcome-to-jekyll-copy-11/
+  - /blog/welcome-to-jekyll-copy-12/
 ---
 
 <!-- Hero Section con CTA Principal -->
@@ -60,9 +74,12 @@ excerpt: Contenido profesional para empresarios que toman en serio su crecimient
       <div class="blog-card-image">
         <a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
           <img
-            src="{{ post.hero | relative_url }}"
+            src="{{ post.hero | replace: '.avif', '-440.avif' | relative_url }}"
+            srcset="{{ post.hero | replace: '.avif', '-440.avif' | relative_url }} 440w, {{ post.hero | replace: '.avif', '-768.avif' | relative_url }} 768w"
+            sizes="(max-width: 767px) 100vw, 400px"
             alt="{{ post.alt | default: post.title }}"
             loading="lazy"
+            decoding="async"
             width="400"
             height="240"
           />

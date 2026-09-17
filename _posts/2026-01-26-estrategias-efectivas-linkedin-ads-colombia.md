@@ -23,6 +23,8 @@ related_services:
   - administracion-redes-sociales
 related_categories:
   - estrategias-marketing
+redirect_from:
+  - /blog/publicidad-linkedin-ads-b2b/
 ---
 
 **En resumen:** LinkedIn Ads funciona en Colombia cuando se usa para llegar a tomadores de decisión B2B con segmentación por cargo e industria, ofertas de valor en lugar de venta directa y presupuestos realistas: el CPC es más alto que en Meta, pero la calidad del lead lo compensa. El 80% de las campañas fracasa por tratarlo como "Facebook para profesionales".

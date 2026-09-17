@@ -23,6 +23,8 @@ related_services:
   - administracion-redes-sociales
 related_categories:
   - casos-estudio
+redirect_from:
+  - /blog/marketing-b2b-empresas/
 ---
 
 **En resumen:** El marketing digital para empresas B2B consiste en atraer tomadores de decisión con contenido técnico, campañas segmentadas en LinkedIn y Google Ads, y un embudo que acompañe ciclos de venta de semanas o meses. Aplicar tácticas B2C a ventas empresariales fracasa: el comprador B2B decide en comité y justifica cada compra con ROI.

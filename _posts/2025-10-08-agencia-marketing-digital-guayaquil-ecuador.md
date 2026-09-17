@@ -22,6 +22,8 @@ related_services:
   - creacion-paginas-web
 related_categories:
   - casos-estudio
+redirect_from:
+  - /marketing-digital-guayaquil/
 ---
 
 **En resumen:** Para elegir una agencia de marketing digital en Guayaquil evalúa tres cosas: casos de éxito con métricas verificables, experiencia real en el mercado ecuatoriano y transparencia en los reportes. Desconfía de quien garantiza resultados sin conocer tu negocio: el marketing digital en Ecuador exige estrategia local, no fórmulas copiadas de otros países.
@@ -300,7 +302,7 @@ Checklist práctico para evaluar agencias de marketing digital en Guayaquil ante
 
 <div class="wrapper highlight-card">
   <div class="card-content flow">
-    <h4>✅ Señales de agencia profesional:</h4>
+    <h3 class="h4">✅ Señales de agencia profesional:</h3>
     <p><strong>Casos de éxito verificables:</strong> Con métricas específicas (no solo "aumentamos sus ventas") y contacto del cliente para confirmar.</p>
     <p><strong>Presencia digital propia impecable:</strong> Si su website carga lento, su Instagram está abandonado o su LinkedIn es genérico, red flag.</p>
     <p><strong>Proceso de onboarding estructurado:</strong> Cuestionario detallado sobre tu negocio, reunión de descubrimiento, propuesta personalizada (no template).</p>

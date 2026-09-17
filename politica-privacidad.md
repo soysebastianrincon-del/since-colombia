@@ -5,6 +5,8 @@ description: "Conoce nuestra política de privacidad y cómo protegemos tus dato
 h1: Política de Privacidad
 noindex: true
 excerpt: Protegemos tu información personal con los más altos estándares de seguridad
+redirect_from:
+  - /privacidad
 ---
 **Última actualización:** 15 de abril de 2025
 

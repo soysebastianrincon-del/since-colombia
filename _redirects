@@ -1,8 +1,10 @@
-# Redirecciones de Since Marketing
-# Gestionadas por Netlify (https://docs.netlify.com/manage/routing/redirects/overview/)
-# Este archivo se copia tal cual a _site/_redirects durante el build de Jekyll
-# (ver "include" en _config.yml). Netlify resuelve estas reglas a nivel de
-# servidor con 301 real (antes se usaba un layout de meta-refresh).
+# Redirecciones de Since Marketing — INVENTARIO DE REFERENCIA (no se publica)
+# El sitio esta en GitHub Pages, que IGNORA este archivo (confirmado 2026-09-17:
+# todas estas URLs devolvian 404 en produccion).
+# Las redirecciones reales se implementan con el plugin jekyll-redirect-from:
+# cada origen esta en `redirect_from:` del front matter de su pagina destino.
+# Si agregas una regla aqui, agregala tambien en el front matter del destino.
+# Excepcion: /QUICK_START/ no se redirige (un 404 es la respuesta correcta).
 
 # --- Servicios eliminados / renombrados ---
 /servicios/creacion-audiovisual/       /servicios/branding/                                  301
@@ -36,7 +38,7 @@
 /blog/como-elegir-agencia-marketing/              /blog/empresas-marketing-digital-colombia/                      301
 /blog/guia-marketing-industrial/                 /blog/                                                           301
 /blog/herramientas-analytics-marrketing-digital/ /blog/                                                           301
-/blog/manejo-profesional-redes-sociales/         /blog/manejo-redes-sociales-empresas-colombia-guia/              301
+/blog/manejo-profesional-redes-sociales/         /blog/como-funciona-manejo-redes-sociales-empresas-colombia/     301
 /blog/manejo-redes-sociales-empresas-colombia-guia/ /blog/como-funciona-manejo-redes-sociales-empresas-colombia/  301
 /blog/marketing-b2b-empresas/                    /blog/marketing-empresas-b2b/                                    301
 /blog/optimizacion-roi-campanas-ads/             /blog/optimizar-roi-campaigns-ads/                               301

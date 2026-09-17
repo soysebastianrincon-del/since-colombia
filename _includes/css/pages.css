@@ -312,7 +312,7 @@
     margin: 0;
   }
   
-  h3 { font-weight: 900; }
+  :is(h3, .h3) { font-weight: 900; }
 }
 
 /* Categorías de blog */
@@ -328,7 +328,7 @@
 .categories-container {
   padding: 8em 0;
   
-  h3 { width: 16ch; }
+  h3:not(.h4) { width: 16ch; }
 }
 
 /* Blog slider */
@@ -568,6 +568,14 @@
   }
 
   p, .service-results, .service-results li{color: var(--text-black);}
+
+  .paquete-kicker {
+    color: var(--color-primary-dark);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    margin-bottom: 0;
+  }
 }
 
 .lista-servicios {
@@ -622,7 +630,7 @@
     border-radius: 4px;
   }
   
-  h5 {
+  .valor__precio {
     margin: 0;
     font-size: 1.5rem;
     font-weight: var(--fw-black);
@@ -641,7 +649,7 @@
 .precio-antes {
   text-decoration: line-through;
   color: var(--text-black);
-  opacity: 0.5;
+  opacity: 0.7;
   font-size: 1.1rem;
 }
 
@@ -679,7 +687,7 @@
   text-align: center;
 
   .implementacion-banner__label {
-    color: var(--color-primary);
+    color: var(--color-primary-dark);
     font-weight: var(--fw-bold);
     text-transform: uppercase;
     font-size: 0.85rem;
@@ -1554,7 +1562,7 @@
 
   .contact-option__cta {
     background: #25D366;
-    color: white;
+    color: var(--color-dark);
     
     &:hover {
       background: #128C7E;
@@ -1690,7 +1698,7 @@
   text-align: center;
   
   h3 {
-    color: var(--color-secondary);
+    color: var(--text-primary);
     margin: 0 0 0.5rem 0;
     font-size: 1.25rem;
   }

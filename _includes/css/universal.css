@@ -1,35 +1,6 @@
 /* universal.css OPTIMIZADO - CSS moderno con funciones nativas */
 
-h3 {
-  font-size: clamp(1.8rem, 2.5vw, 2.5rem);
-  color: var(--text-grey-dark);
-}
-
-p,
-li {
-  font-size: clamp(1.125rem, 1.085rem + 0.2vw, 1.25rem);
-  max-width: 70ch;
-  margin-bottom: 1rem;
-  color: var(--text-grey-dark);
-  list-style: none;
-  letter-spacing: 0.05em;
-}
-
-a {
-  font-size: clamp(1.5rem, 1.1vw, 1.8rem);
-  color: var(--text-grey-dark);
-  text-decoration: underline;
-  text-decoration-thickness: 2.4px;
-  text-underline-offset: 0.4em;
-  font-weight: 700;
-  transition: all 0.3s ease;
-  overflow-wrap: anywhere;
-
-  &:hover {
-    color: var(--color-primary);
-    transform: translateY(-2px);
-  }
-}
+/* h3, p, li y a base: movidos a critical.css (primer pantallazo, evita CLS) */
 
 /* Enlaces en secciones con fondo claro */
 :is(.post_content, .paquete-content, .cta-option, .bg_white) a {
@@ -116,7 +87,8 @@ table {
     inline-size: 100%;
     
     &:nth-child(even) {
-      background-color: var(--text-grey);
+      /* se adapta al color del texto: legible en fondo oscuro y claro */
+      background-color: color-mix(in srgb, currentColor 8%, transparent);
     }
   }
   
@@ -180,26 +152,7 @@ table {
   min-block-size: 20vh;
 }
 
-/* Layout con Container Queries support */
-.two_columns {
-  position: relative;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 3rem;
-  align-items: center;
-  z-index: 0;
-  
-  & > * {
-    flex: 1 0 280px;
-    inline-size: min(100%, 680px);
-  }
-
-  iframe{width: min(100%, 600px);}
-}
-
-.two_columns_left {
-  flex-direction: row-reverse;
-}
+/* .two_columns y .two_columns_left: movidos a critical.css (hero de servicios, evita CLS) */
 
 .three_columns {
   display: flex;
@@ -240,111 +193,16 @@ table {
     }
   }
   
-  h4 {
+  :is(h4, .h4) {
     font-size: 24px;
     max-inline-size: 296px;
     margin: 0;
   }
 }
 
-/* Utilidades de texto */
-.text_center {
-  display: grid;
-  gap: 1em;
-  place-items: center;
-  inline-size: min(100%, 720px);
-  margin-inline: auto;
-  text-align: center;
-}
+/* Utilidades de texto (.text_center, .text-primary, .highlight...): movidas a critical.css (hero, evita CLS) */
 
-.center_content {
-  display: grid;
-  place-content: center;
-}
-
-.lista-desordenada li {
-  color: var(--text-primary);
-  list-style-type: disc;
-  -webkit-margin-start: 2em;
-          margin-inline-start: 2em;
-}
-
-.text-black {
-  color: var(--text-black);
-}
-
-.text-primary {
-  color: var(--color-primary);
-}
-
-.center {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.highlight {
-  color: var(--color-primary);
-  text-transform: uppercase;
-  font-weight: 900;
-}
-
-/* ===================================
-   WHATSAPP FLOTANTE OPTIMIZADO
-   ================================= */
-
-.whatsapp-floating-container {
-  position: fixed;
-  inset-block-end: 120px;
-  inset-inline-end: 20px;
-  z-index: 9998;
-}
-
-.whatsapp-float {
-  display: grid;
-  place-items: center;
-  inline-size: 60px;
-  block-size: 60px;
-  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
-  border-radius: 50%;
-  color: white;
-  text-decoration: none;
-  box-shadow: 0 8px 24px rgb(37 211 102 / 0.3);
-  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  -webkit-animation: whatsappFloat 3s ease-in-out infinite;
-          animation: whatsappFloat 3s ease-in-out infinite;
-  
-  &:hover {
-    transform: scale(1.1) translateY(-2px);
-    box-shadow: 0 12px 32px rgb(37 211 102 / 0.4);
-    background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
-    
-    svg {
-      transform: scale(1.1);
-    }
-  }
-  
-  &:active {
-    transform: scale(0.95);
-  }
-  
-  svg {
-    transition: transform 0.3s ease;
-  }
-  
-  /* Pulso con pseudo-element */
-  &::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 50%;
-    background: rgb(37 211 102 / 0.4);
-    -webkit-animation: whatsappPulse 2s infinite;
-            animation: whatsappPulse 2s infinite;
-    z-index: -1;
-  }
-}
-
+/* Keyframes de WhatsApp/tooltip (las reglas que los usan estan en critical.css) */
 /* Animaciones optimizadas */
 @-webkit-keyframes whatsappFloat {
   0%, 100% { 
@@ -383,85 +241,6 @@ table {
     transform: scale(1.4);
     opacity: 0;
   }
-}
-
-/* Tooltip de WhatsApp */
-.whatsapp-tooltip {
-  position: fixed;
-  inset-block-end: 180px;
-  inset-inline-end: 20px;
-  background: white;
-  border-radius: 12px;
-  box-shadow: 0 8px 24px rgb(0 0 0 / 0.15);
-  z-index: 9999;
-  -webkit-animation: tooltipSlideIn 0.4s ease-out;
-          animation: tooltipSlideIn 0.4s ease-out;
-  max-inline-size: 260px;
-  border: 2px solid #25D366;
-  
-  &.pulse {
-    -webkit-animation: tooltipPulse 2s infinite;
-            animation: tooltipPulse 2s infinite;
-  }
-}
-
-.whatsapp-tooltip-content {
-  padding: 16px;
-  position: relative;
-  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
-  color: white;
-  border-radius: 10px;
-  text-align: center;
-}
-
-.whatsapp-tooltip-text {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-
-  strong {
-    font-size: 14px;
-    line-height: 1.2;
-  }
-
-  span {
-    font-size: 12px;
-    opacity: 0.9;
-    line-height: 1.2;
-  }
-}
-
-.whatsapp-tooltip-close {
-  position: absolute;
-  inset-block-start: 4px;
-  inset-inline-end: 8px;
-  background: none;
-  border: none;
-  color: white;
-  font-size: 16px;
-  cursor: pointer;
-  padding: 2px;
-  border-radius: 50%;
-  inline-size: 20px;
-  block-size: 20px;
-  display: grid;
-  place-items: center;
-  line-height: 1;
-  
-  &:hover {
-    background: rgb(255 255 255 / 0.2);
-  }
-}
-
-.whatsapp-tooltip-arrow {
-  position: absolute;
-  inset-block-end: -8px;
-  inset-inline-end: 24px;
-  inline-size: 0;
-  block-size: 0;
-  border-inline: 8px solid transparent;
-  -webkit-border-before: 8px solid #25D366;
-          border-block-start: 8px solid #25D366;
 }
 
 /* Animaciones del tooltip */
@@ -504,106 +283,6 @@ table {
   }
 }
 
-/* ===================================
-   SCROLL TO TOP OPTIMIZADO
-   ================================= */
-
-.scroll-to-top {
-  position: fixed;
-  inset-block-end: 40px;
-  inset-inline-end: 20px;
-  color: var(--color-primary);
-  background-color: transparent;
-  inline-size: 60px;
-  block-size: 60px;
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  z-index: 99;
-  border: none;
-  
-  &.visible {
-    opacity: 1;
-    visibility: visible;
-  }
-  
-  &:hover {
-    transform: translateY(-4px) scale(1.1);
-    color: var(--blanco);
-    
-    svg {
-      transform: translateY(-2px);
-    }
-  }
-  
-  svg {
-    transition: transform 0.2s ease;
-    inline-size: 40px;
-    block-size: 40px;
-  }
-}
-
-/* ===================================
-   OPTIMIZACIONES DE PERFORMANCE
-   ================================= */
-
-.whatsapp-float,
-.scroll-to-top {
-  will-change: transform;
-  -webkit-backface-visibility: hidden;
-          backface-visibility: hidden;
-}
-
-/* ===================================
-   RESPONSIVE DESIGN
-   ================================= */
-
-@media (max-width: 768px) {
-  .whatsapp-floating-container {
-    inset-block-end: 80px;
-    inset-inline-end: 15px;
-  }
-  
-  .whatsapp-float {
-    inline-size: 56px;
-    block-size: 56px;
-    
-    svg {
-      inline-size: 28px;
-      block-size: 28px;
-    }
-  }
-  
-  .whatsapp-tooltip {
-    inset-block-end: 140px; /* Ajustado para móviles */
-    inset-inline-end: 15px;
-    max-inline-size: 200px;
-  }
-  
-  .whatsapp-tooltip-content {
-    padding: 12px;
-  }
-  
-  .whatsapp-tooltip-text {
-    strong {
-      font-size: 13px;
-    }
-    
-    span {
-      font-size: 11px;
-    }
-  }
-  
-  .scroll-to-top {
-    inline-size: 45px;
-    block-size: 45px;
-    inset-inline-end: 28px;
-    inset-block-end: 35px;
-  }
-}
 
 /* ===================================
    ACCESIBILIDAD

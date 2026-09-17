@@ -11,7 +11,7 @@ layout: default
     </div>
     <div class="two_columns">
       <div>
-        <h3 class="text-black">{{ page.h1 }}</h3>
+        <p class="h3 text-black">{{ page.h1 }}</p>
         <p>{{ page.excerpt }}</p>
       </div>
       <div>
@@ -29,14 +29,12 @@ layout: default
 </section>
 
 <section class="categories-container wrapper {{ include.css_class }}">
-  <a href="{{ '/blog/' | relative_url }}">
-  </a>
     <div class="three_columns">
       {% for post in site.posts %}
         {% if post.category == page.category %}
-        <div class="digital-item" style="background-image: url('{{ post.hero | relative_url }}');">
+        <div class="digital-item" style="background-image: url('{{ post.hero | replace: '.avif', '-768.avif' | relative_url }}');">
           <div class="excerpt-overlay">
-            <h4>{{ post.title }}</h4>
+            <h3 class="h4">{{ post.title }}</h3>
             <!-- <p>{{ post.excerpt | strip_html | truncate: 150 }}</p> -->
             <a href="{{ post.url | relative_url }}" class="btn-glitch-fill">Clic para leer más</a>
           </div>

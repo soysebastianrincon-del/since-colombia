@@ -40,7 +40,7 @@ faq:
 No es lo mismo preguntar "¿cuánto cobra una agencia?" que preguntar "¿cuánto debo presupuestar para marketing digital?". La primera pregunta busca el precio de un proveedor. Esta guía responde la segunda: cuánto dinero necesitas reservar cada mes para que tu marketing digital funcione, sin importar si lo ejecuta una agencia, un freelancer o tu propio equipo.
 
 <figure class="wrapper">
-  <img src="{{ '/img/cuanto-cuesta-marketing-digital-colombia-presupuesto.avif' | relative_url }}"
+  <img src="{{ '/img/cuanto-cuesta-marketing-digital-colombia-presupuesto-1024.avif' | relative_url }}"
        alt="Presupuesto de marketing digital en Colombia 2026 por tamaño de empresa"
        width="600"
        height="400"

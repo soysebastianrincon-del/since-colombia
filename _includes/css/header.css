@@ -1,4 +1,4 @@
-/* Header hero styles remain the same... */
+{% comment %} Header hero styles remain the same... {% endcomment %}
 .hero {
   position: relative;
   padding-block-start: 80px;

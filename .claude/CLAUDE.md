@@ -13,7 +13,6 @@ Since Marketing es una agencia de marketing digital especializada en estrategias
 - **Posicionamiento Web SEO** → `/servicios/posicionamiento-web-seo/`
 - **Creación de Páginas Web** (Landing, Corporativa, E-commerce) → `/servicios/creacion-paginas-web/`
 - **Branding** (Brandbook y Manual de Marca) → `/servicios/branding/`
-- **Creación Audiovisual** → `/servicios/creacion-audiovisual/`
 
 **Cobertura geográfica:**
 - Colombia (principal): Bogotá, Medellín, Cali, Bucaramanga, Manizales, Tunja, Zipaquirá
@@ -46,7 +45,7 @@ Since Marketing es una agencia de marketing digital especializada en estrategias
 
 **IMPORTANTE — finales de línea (LF, no CRLF):** el repo tiene `.gitattributes` (`* text=auto eol=lf`) que fuerza LF en todos los archivos de texto, sin importar el sistema operativo o editor. Si alguna vez ves ruido de CRLF en `git diff` (archivos marcados como modificados sin cambios reales), corre `git add --renormalize .` una vez y listo. No uses la herramienta `Edit` nativa para modificar archivos de este repo — corrompe el archivo (agrega bytes NUL y convierte LF a CRLF). Usa `bash`/`python3` con `open(path, "w", encoding="utf-8", newline="\n")` para cualquier edición.
 
-**IMPORTANTE — `page.hero` requiere 5 variantes responsive:** `_includes/header.html` arma un `<picture>` automático para páginas con `layout: general/servicios/categoria` usando `{{ page.hero | replace: '.avif', '-440.avif' }}`, `-768`, `-1024`, `-1440` y `-1920`. Si solo existe el archivo base (`nombre.avif`) sin esas 5 variantes, el hero no se ve (404 silencioso en el navegador). Cada vez que se crea una página nueva con `hero:` en el front matter, hay que generar las 5 variantes además del archivo base (6 archivos en total por imagen de hero). Las imágenes de contenido dentro del cuerpo (referenciadas directo con `<img src>`, no via `page.hero`) NO necesitan estas variantes.
+**IMPORTANTE — `page.hero` requiere 5 variantes responsive:** `_includes/header.html` arma un `<picture>`/`srcset` automático para páginas con `layout: general/servicios/categoria/post` (los posts desde 2026-09-17; también las tarjetas de `/blog/`, categorías y posts relacionados usan `-440`/`-768`) usando `{{ page.hero | replace: '.avif', '-440.avif' }}`, `-768`, `-1024`, `-1440` y `-1920`. Si solo existe el archivo base (`nombre.avif`) sin esas 5 variantes, el hero no se ve (404 silencioso en el navegador). Cada vez que se crea una página nueva con `hero:` en el front matter, hay que generar las 5 variantes además del archivo base (6 archivos en total por imagen de hero). Codificar AVIF con Pillow `quality=50, speed=6` (verificado sin pérdida visible; las imágenes a calidad alta pesaban 5–8× más y eran la causa del LCP lento del blog). Las imágenes de contenido dentro del cuerpo (referenciadas directo con `<img src>`, no via `page.hero`) NO necesitan estas variantes.
 
 **Categorías del blog:**
 - `estrategias-marketing` → Estrategias de Marketing Digital (color: #ddb308)

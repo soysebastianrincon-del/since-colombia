@@ -38,14 +38,16 @@ description: "Lo sentimos, la página que buscas no existe. Explora nuestros ser
 <section class="bgr_cta">
   <div class="wrapper">
     <div class="contact-circles">
-      {% assign contacts = "tel:+57{{site.telefono}}|phone-icon.svg|+57 {{site.telefono}}|Teléfono Colombia, https://wa.me/57{{site.telefono}}|whatsapp-icon.svg|+57 {{site.telefono}}|WhatsApp Colombia, mailto:{{site.email}}|email-icon.svg|{{site.email}}|Email" | split: "," %}
+      {%- comment -%} capture (no assign con comillas): Liquid no interpola {{ }} dentro de un literal y los href salian con llaves {%- endcomment -%}
+      {%- capture contacts_raw -%}tel:+57{{ site.telefono }}|phone-icon.svg|+57 {{ site.telefono }}|Teléfono Colombia,https://wa.me/57{{ site.telefono }}|whatsapp-icon.svg|+57 {{ site.telefono }}|WhatsApp Colombia,mailto:{{ site.email }}|email-icon.svg|{{ site.email }}|Email{%- endcapture -%}
+      {% assign contacts = contacts_raw | split: "," %}
 
       {% for contact in contacts %}
       {% assign info = contact | split: "|" %}
       <div class="contact-overlay">
         <img src="{{ info[1] | prepend: 'img/' | relative_url }}" width="128" height="128" alt="{{ info[3] }}"
           class="contact-circle">
-        <a href="{{ info[0] }}" class="contact-link">{{ info[2] }}</a>
+        <a href="{{ info[0] | strip }}" class="contact-link">{{ info[2] }}</a>
       </div>
       {% endfor %}
     </div>

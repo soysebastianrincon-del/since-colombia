@@ -36,11 +36,9 @@
     <link rel="dns-prefetch" href="//www.googletagmanager.com" />
     <link rel="preconnect" href="https://www.googletagmanager.com" />
     <link rel="dns-prefetch" href="//forms.kommo.com" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://forms.kommo.com" crossorigin />
-    <link rel="preconnect" href="https://piper.amocrm.com" crossorigin />
-    <link rel="preconnect" href="https://gso.amocrm.com" crossorigin />
+    {%- comment -%} Sin preconnect a Kommo/amoCRM: el formulario (_includes/formulario.html) se carga en diferido al acercarse al viewport; basta el dns-prefetch {%- endcomment -%}
 
     <!-- Feeds RSS -->
     <link

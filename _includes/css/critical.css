@@ -1,5 +1,17 @@
+{% comment %} Fallback con las metricas de Roboto (hhea 1900/-500, unitsPerEm 2048) sobre Arial/Liberation Sans:
+   el cambio a Roboto (display=swap) no mueve el texto. En Android se usa la Roboto del sistema. {% endcomment %}
+@font-face {
+  font-family: "Roboto Fallback";
+  src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Arimo");
+  size-adjust: 100.3%;
+  ascent-override: 92.49%;
+  descent-override: 24.34%;
+  line-gap-override: 0%;
+}
+
 :root {
   --color-primary: #ddb308;
+  --color-primary-dark: #7d6300; {% comment %} dorado con contraste AA (>=4.5:1) sobre fondos claros #f8f6f2/#edebe8 {% endcomment %}
   --color-secondary: #525151;
   --color-dark: #0d1117;
   --bg-main: #141820;
@@ -13,7 +25,7 @@
   --shadow-card: rgba(0, 0, 0, 0.15) 0px 6px 20px 2px;
   --radius-sm: 12px;
   --radius-lg: 6rem;
-  --font: "Roboto", sans-serif;
+  --font: "Roboto", "Roboto Fallback", sans-serif;
   --fw-bold: 700;
   --fw-black: 900;
 }
@@ -27,6 +39,8 @@
 }
 
 html {
+  {% comment %} clip (no hidden): evita scroll horizontal por animaciones slide-from-* y menus 100dvw sin crear contenedor de scroll {% endcomment %}
+  overflow-x: clip;
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   scroll-padding-top: 6em;
@@ -70,10 +84,54 @@ h2 {
 }
 
 h3 {
-  font-size: clamp(1.5rem, 1.26rem + 1.2vw, 2.25rem);
+  font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+  color: var(--text-grey-dark);
 }
 
-/* Navegación base */
+{% comment %} Utilidades de apariencia de encabezado: permiten usar el nivel semantico correcto (orden h1>h2>h3) sin cambiar el diseno {% endcomment %}
+.h3 {
+  display: block;
+  width: auto;
+  max-width: none;
+  font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: var(--text-grey-dark);
+}
+
+.h4 {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  color: inherit;
+}
+
+p,
+li {
+  font-size: clamp(1.125rem, 1.085rem + 0.2vw, 1.25rem);
+  max-width: 70ch;
+  margin-bottom: 1rem;
+  color: var(--text-grey-dark);
+  list-style: none;
+  letter-spacing: 0.05em;
+}
+
+a {
+  font-size: clamp(1.5rem, 1.1vw, 1.8rem);
+  color: var(--text-grey-dark);
+  text-decoration: underline;
+  text-decoration-thickness: 2.4px;
+  text-underline-offset: 0.4em;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  overflow-wrap: anywhere;
+
+  &:hover {
+    color: var(--color-primary);
+    transform: translateY(-2px);
+  }
+}
+
+{% comment %} Navegación base {% endcomment %}
 .nav {
   position: fixed;
   inset-block-start: 0;
@@ -101,7 +159,7 @@ h3 {
   object-fit: contain;
 }
 
-/* Navegación desktop */
+{% comment %} Navegación desktop {% endcomment %}
 .navegacion {
   display: flex;
   align-items: center;
@@ -128,7 +186,7 @@ h3 {
   }
 }
 
-/* Dropdown functionality */
+{% comment %} Dropdown functionality {% endcomment %}
 .dropdown {
   position: relative;
 
@@ -212,7 +270,7 @@ h3 {
   }
 }
 
-/* Toggle móvil */
+{% comment %} Toggle móvil {% endcomment %}
 .nav-toggle {
   display: none;
 }
@@ -234,7 +292,7 @@ h3 {
   }
 }
 
-/* Responsive */
+{% comment %} Responsive {% endcomment %}
 @media (width < 768px) {
   .menu-icon {
     display: flex;
@@ -310,7 +368,7 @@ h3 {
   }
 }
 
-/* Estados focus para accesibilidad */
+{% comment %} Estados focus para accesibilidad {% endcomment %}
 .dropdown-toggle:focus-visible,
 .navegacion a:focus-visible {
   outline: 2px solid var(--color-primary);
@@ -349,4 +407,304 @@ img {
 .section {
   display: grid;
   gap: 2em;
+}
+
+{% comment %} Layout con Container Queries support {% endcomment %}
+.two_columns {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  align-items: center;
+  z-index: 0;
+  
+  & > * {
+    flex: 1 0 280px;
+    inline-size: min(100%, 680px);
+  }
+
+  iframe{width: min(100%, 600px);}
+}
+
+.two_columns_left {
+  flex-direction: row-reverse;
+}
+
+{% comment %} Botones flotantes (WhatsApp, tooltip, volver arriba): fijos desde el primer pintado para evitar CLS {% endcomment %}
+{% comment %} ===================================
+   WHATSAPP FLOTANTE OPTIMIZADO
+   ================================= {% endcomment %}
+
+.whatsapp-floating-container {
+  position: fixed;
+  inset-block-end: 120px;
+  inset-inline-end: 20px;
+  z-index: 9998;
+}
+
+.whatsapp-float {
+  display: grid;
+  place-items: center;
+  inline-size: 60px;
+  block-size: 60px;
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgb(37 211 102 / 0.3);
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  -webkit-animation: whatsappFloat 3s ease-in-out infinite;
+          animation: whatsappFloat 3s ease-in-out infinite;
+  
+  &:hover {
+    transform: scale(1.1) translateY(-2px);
+    box-shadow: 0 12px 32px rgb(37 211 102 / 0.4);
+    background: linear-gradient(135deg, #128C7E 0%, #25D366 100%);
+    
+    svg {
+      transform: scale(1.1);
+    }
+  }
+  
+  &:active {
+    transform: scale(0.95);
+  }
+  
+  svg {
+    transition: transform 0.3s ease;
+  }
+  
+  {% comment %} Pulso con pseudo-element {% endcomment %}
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: rgb(37 211 102 / 0.4);
+    -webkit-animation: whatsappPulse 2s infinite;
+            animation: whatsappPulse 2s infinite;
+    z-index: -1;
+  }
+}
+
+{% comment %} Tooltip de WhatsApp {% endcomment %}
+.whatsapp-tooltip {
+  position: fixed;
+  inset-block-end: 180px;
+  inset-inline-end: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.15);
+  z-index: 9999;
+  -webkit-animation: tooltipSlideIn 0.4s ease-out;
+          animation: tooltipSlideIn 0.4s ease-out;
+  max-inline-size: 260px;
+  border: 2px solid #25D366;
+  
+  &.pulse {
+    -webkit-animation: tooltipPulse 2s infinite;
+            animation: tooltipPulse 2s infinite;
+  }
+}
+
+.whatsapp-tooltip-content {
+  padding: 16px;
+  position: relative;
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.whatsapp-tooltip-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+
+  strong {
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  span {
+    font-size: 12px;
+    opacity: 0.9;
+    line-height: 1.2;
+  }
+}
+
+.whatsapp-tooltip-close {
+  position: absolute;
+  inset-block-start: 4px;
+  inset-inline-end: 8px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 50%;
+  inline-size: 20px;
+  block-size: 20px;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+  
+  &:hover {
+    background: rgb(255 255 255 / 0.2);
+  }
+}
+
+.whatsapp-tooltip-arrow {
+  position: absolute;
+  inset-block-end: -8px;
+  inset-inline-end: 24px;
+  inline-size: 0;
+  block-size: 0;
+  border-inline: 8px solid transparent;
+  -webkit-border-before: 8px solid #25D366;
+          border-block-start: 8px solid #25D366;
+}
+
+{% comment %} ===================================
+   SCROLL TO TOP OPTIMIZADO
+   ================================= {% endcomment %}
+
+.scroll-to-top {
+  position: fixed;
+  inset-block-end: 40px;
+  inset-inline-end: 20px;
+  color: var(--color-primary);
+  background-color: transparent;
+  inline-size: 60px;
+  block-size: 60px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 99;
+  border: none;
+  
+  &.visible {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  &:hover {
+    transform: translateY(-4px) scale(1.1);
+    color: var(--blanco);
+    
+    svg {
+      transform: translateY(-2px);
+    }
+  }
+  
+  svg {
+    transition: transform 0.2s ease;
+    inline-size: 40px;
+    block-size: 40px;
+  }
+}
+
+{% comment %} ===================================
+   OPTIMIZACIONES DE PERFORMANCE
+   ================================= {% endcomment %}
+
+.whatsapp-float,
+.scroll-to-top {
+  will-change: transform;
+  -webkit-backface-visibility: hidden;
+          backface-visibility: hidden;
+}
+
+{% comment %} ===================================
+   RESPONSIVE DESIGN
+   ================================= {% endcomment %}
+
+@media (max-width: 768px) {
+  .whatsapp-floating-container {
+    inset-block-end: 80px;
+    inset-inline-end: 15px;
+  }
+  
+  .whatsapp-float {
+    inline-size: 56px;
+    block-size: 56px;
+    
+    svg {
+      inline-size: 28px;
+      block-size: 28px;
+    }
+  }
+  
+  .whatsapp-tooltip {
+    inset-block-end: 140px; {% comment %} Ajustado para móviles {% endcomment %}
+    inset-inline-end: 15px;
+    max-inline-size: 200px;
+  }
+  
+  .whatsapp-tooltip-content {
+    padding: 12px;
+  }
+  
+  .whatsapp-tooltip-text {
+    strong {
+      font-size: 13px;
+    }
+    
+    span {
+      font-size: 11px;
+    }
+  }
+  
+  .scroll-to-top {
+    inline-size: 45px;
+    block-size: 45px;
+    inset-inline-end: 28px;
+    inset-block-end: 35px;
+  }
+}
+
+{% comment %} Utilidades de texto {% endcomment %}
+.text_center {
+  display: grid;
+  gap: 1em;
+  place-items: center;
+  inline-size: min(100%, 720px);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.center_content {
+  display: grid;
+  place-content: center;
+}
+
+.lista-desordenada li {
+  color: var(--text-primary);
+  list-style-type: disc;
+  -webkit-margin-start: 2em;
+          margin-inline-start: 2em;
+}
+
+.text-black {
+  color: var(--text-black);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.highlight {
+  color: var(--color-primary);
+  text-transform: uppercase;
+  font-weight: 900;
 }

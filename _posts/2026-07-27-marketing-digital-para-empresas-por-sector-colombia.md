@@ -40,7 +40,7 @@ faq:
 Esta guía reúne las estrategias específicas que hemos implementado en Since Marketing para empresas colombianas de distintos sectores, con el canal, la inversión aproximada y el resultado esperado en cada caso.
 
 <figure class="wrapper">
-  <img src="{{ '/img/marketing-digital-empresas-por-sector-colombia.avif' | relative_url }}"
+  <img src="{{ '/img/marketing-digital-empresas-por-sector-colombia-1024.avif' | relative_url }}"
        alt="Marketing digital para empresas por sector en Colombia"
        width="600"
        height="400"
