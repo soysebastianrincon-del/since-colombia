@@ -42,6 +42,7 @@ Esta guía reúne las estrategias específicas que hemos implementado en Since M
 <figure class="wrapper">
   <img src="{{ '/img/marketing-digital-empresas-por-sector-colombia-1024.avif' | relative_url }}"
        alt="Marketing digital para empresas por sector en Colombia"
+       title="Marketing digital para empresas por sector en Colombia"
        width="600"
        height="400"
        loading="lazy">

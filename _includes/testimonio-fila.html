@@ -3,7 +3,7 @@
 <div class="testimonio-fila{% if include.invertido %} testimonio-fila--invertida{% endif %}">
   <div class="testimonio-fila-imagen">
     <div class="testimonio-fila-imagen-inner">
-      <img src="{{ t.image | relative_url }}" alt="{{ t.author }}" width="240" height="240" loading="lazy" decoding="async">
+      <img src="{{ t.image | relative_url }}" alt="{{ t.author }}" title="{{ t.author }}" width="240" height="240" loading="lazy" decoding="async">
     </div>
   </div>
   <div class="testimonio-fila-contenido">

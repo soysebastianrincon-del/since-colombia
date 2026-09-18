@@ -34,6 +34,7 @@ Trabajamos con clientes en Panamá desde 2023 y hemos identificado patrones clar
 <figure class="wrapper">
   <img src="{{ '/img/panorama-digital-panama-estadisticas.avif' | relative_url }}"
        alt="Panorama digital Panamá 2026 internet PIB per cápita WhatsApp Instagram"
+       title="Panorama digital Panamá 2026 internet PIB per cápita WhatsApp Instagram"
        width="600"
        height="400"
        loading="lazy">
@@ -99,6 +100,7 @@ Si necesitas una <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }
 <figure class="wrapper">
   <img src="{{ '/img/estrategias-marketing-panama-sectores.avif' | relative_url }}"
        alt="Estrategias marketing digital Panamá sectores logística turismo finanzas bienes raíces"
+       title="Estrategias marketing digital Panamá sectores logística turismo finanzas bienes raíces"
        width="600"
        height="400"
        loading="lazy">
@@ -150,6 +152,7 @@ Nosotros ya tenemos experiencia en Panamá trabajando con clientes de logística
 <figure class="wrapper">
   <img src="{{ '/img/oportunidad-marketing-digital-panama.avif' | relative_url }}"
        alt="Oportunidad marketing digital Panamá baja competencia inversión extranjera"
+       title="Oportunidad marketing digital Panamá baja competencia inversión extranjera"
        width="600"
        height="400"
        loading="lazy">

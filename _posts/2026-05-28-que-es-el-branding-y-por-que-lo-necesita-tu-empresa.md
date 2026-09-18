@@ -35,6 +35,7 @@ En Colombia, donde el 99.5% de las empresas son pymes compitiendo por la misma a
 <figure class="wrapper">
   <img src="{{ '/img/branding-definicion-identidad-marca.avif' | relative_url }}"
        alt="Branding definición identidad marca percepción valor empresas"
+       title="Branding definición identidad marca percepción valor empresas"
        width="600"
        height="400"
        loading="lazy">
@@ -76,6 +77,7 @@ La identidad de tu marca en el entorno digital: redes sociales, página web, ema
 <figure class="wrapper">
   <img src="{{ '/img/inversion-branding-empresas-colombia.avif' | relative_url }}"
        alt="Inversión branding Colombia empresa ROI diferenciación reconocimiento"
+       title="Inversión branding Colombia empresa ROI diferenciación reconocimiento"
        width="600"
        height="400"
        loading="lazy">
@@ -138,6 +140,7 @@ La mayoría de empresas colombianas operan con branding básico. Pueden sobreviv
 <figure class="wrapper">
   <img src="{{ '/img/elementos-brandbook-profesional.avif' | relative_url }}"
        alt="Elementos brandbook profesional logo colores tipografía aplicaciones"
+       title="Elementos brandbook profesional logo colores tipografía aplicaciones"
        width="600"
        height="400"
        loading="lazy">

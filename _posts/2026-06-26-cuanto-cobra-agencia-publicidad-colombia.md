@@ -45,6 +45,7 @@ Pero esa respuesta no te ayuda a decidir. Por eso aquí desglosamos los precios 
 <figure class="wrapper">
   <img src="{{ '/img/precios-agencia-publicidad-colombia-2026.avif' | relative_url }}"
        alt="Precios de agencias de publicidad en Colombia 2026 por servicio"
+       title="Precios de agencias de publicidad en Colombia 2026 por servicio"
        width="600"
        height="400"
        loading="lazy">
@@ -95,6 +96,7 @@ Una agencia 360 combina servicios digitales y tradicionales. Es la opción más 
 <figure class="wrapper">
   <img src="{{ '/img/comparativa-agencias-publicidad-colombia.avif' | relative_url }}"
        alt="Comparativa de precios entre agencias de publicidad digital, tradicional y 360 en Colombia"
+       title="Comparativa de precios entre agencias de publicidad digital, tradicional y 360 en Colombia"
        width="600"
        height="400"
        loading="lazy">

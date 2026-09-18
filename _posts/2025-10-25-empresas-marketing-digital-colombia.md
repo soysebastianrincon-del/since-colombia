@@ -40,6 +40,7 @@ Si estás evaluando agencias de marketing digital en Colombia para tu empresa, n
 <figure class="wrapper">
   <img src="{{ '/img/elegir-agencia-marketing-digital-colombia.avif' | relative_url }}"
        alt="Cómo elegir agencia de marketing digital en Colombia criterios esenciales"
+       title="Cómo elegir agencia de marketing digital en Colombia criterios esenciales"
        width="600"
        height="400"
        loading="lazy">
@@ -193,6 +194,7 @@ Si te piden permanencia de 6-12 meses desde el inicio, pregunta por qué. Las ra
 <figure class="wrapper">
   <img src="{{ '/img/red-flags-agencias-marketing-colombia.avif' | relative_url }}"
        alt="Red flags agencias marketing digital Colombia señales de alerta"
+       title="Red flags agencias marketing digital Colombia señales de alerta"
        width="600"
        height="400"
        loading="lazy">
@@ -382,6 +384,7 @@ Tienda online colombiana de productos para mascotas. Presupuesto inicial: COP $2
 <figure class="wrapper">
   <img src="{{ '/img/casos-exito-marketing-digital-colombia.avif' | relative_url }}"
        alt="Casos de éxito marketing digital empresas Colombia resultados reales"
+       title="Casos de éxito marketing digital empresas Colombia resultados reales"
        width="600"
        height="400"
        loading="lazy">
@@ -447,6 +450,7 @@ Una vez encontramos el sweet spot (audiencia + mensaje + oferta que convierte), 
 <figure class="wrapper">
   <img src="{{ '/img/checklist-agencias-marketing-colombia.avif' | relative_url }}"
        alt="Checklist elegir agencia marketing digital Colombia evaluación profesional"
+       title="Checklist elegir agencia marketing digital Colombia evaluación profesional"
        width="600"
        height="400"
        loading="lazy">

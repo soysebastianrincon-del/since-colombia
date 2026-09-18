@@ -78,6 +78,7 @@ redirect_from:
             srcset="{{ post.hero | replace: '.avif', '-440.avif' | relative_url }} 440w, {{ post.hero | replace: '.avif', '-768.avif' | relative_url }} 768w"
             sizes="(max-width: 767px) 100vw, 400px"
             alt="{{ post.alt | default: post.title }}"
+            title="{{ post.alt | default: post.title }}"
             loading="lazy"
             decoding="async"
             width="400"
@@ -107,6 +108,7 @@ redirect_from:
           <img
             src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}"
             alt="Sebastián Rincón"
+            title="Sebastián Rincón"
             width="32"
             height="32"
             class="blog-card-avatar"

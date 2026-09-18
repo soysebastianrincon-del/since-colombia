@@ -40,6 +40,7 @@ No es un caso de éxito maquillado para marketing. Es el proceso real, con núme
 <figure class="wrapper">
   <img src="{{ '/img/contexto-haskell-colombia-ventas.avif' | relative_url }}"
        alt="Situación inicial Haskell Colombia antes de marketing digital"
+       title="Situación inicial Haskell Colombia antes de marketing digital"
        width="600"
        height="400"
        loading="lazy">
@@ -191,6 +192,7 @@ Estos diferenciadores debían ser el núcleo del mensaje de marketing.
 <figure class="wrapper">
   <img src="{{ '/img/estrategia-haskell-colombia.avif' | relative_url }}"
        alt="Estrategia de marketing digital implementada para Haskell Colombia"
+       title="Estrategia de marketing digital implementada para Haskell Colombia"
        width="600"
        height="400"
        loading="lazy">
@@ -466,6 +468,7 @@ Google aportó leads de mayor intención de compra (buscaban activamente) con ta
 <figure class="wrapper">
   <img src="{{ '/img/resultados-haskell-colombia.avif' | relative_url }}"
        alt="Resultados caso Haskell Colombia 300% crecimiento marketing digital"
+       title="Resultados caso Haskell Colombia 300% crecimiento marketing digital"
        width="600"
        height="400"
        loading="lazy">

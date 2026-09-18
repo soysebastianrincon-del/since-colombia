@@ -44,6 +44,7 @@ Esta guía cubre las estrategias B2B específicas para que tu agencia de marketi
 <figure class="wrapper">
   <img src="{{ '/img/estrategias-b2b-agencias-marketing.avif' | relative_url }}"
        alt="Estrategias B2B para agencias de marketing digital Colombia leads calificados"
+       title="Estrategias B2B para agencias de marketing digital Colombia leads calificados"
        width="600"
        height="400"
        loading="lazy">

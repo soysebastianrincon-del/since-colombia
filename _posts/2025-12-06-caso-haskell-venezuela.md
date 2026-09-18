@@ -40,6 +40,7 @@ No es un caso de éxito "editado para marketing". Es el proceso real, con númer
 <figure class="wrapper">
   <img src="{{ '/img/contexto-haskell-venezuela.avif' | relative_url }}"
        alt="Caso Haskell Venezuela ROAS 5x marketing digital B2B"
+       title="Caso Haskell Venezuela ROAS 5x marketing digital B2B"
        width="600"
        height="400"
        loading="lazy">
@@ -179,6 +180,7 @@ Estas objeciones debían resolverse ANTES de que el cliente contactara, no duran
 <figure class="wrapper">
   <img src="{{ '/img/solucion-tecnica-haskell-venezuela.avif' | relative_url }}"
        alt="Solución técnica WhatsApp Business API Haskell Venezuela Meta Ads"
+       title="Solución técnica WhatsApp Business API Haskell Venezuela Meta Ads"
        width="600"
        height="400"
        loading="lazy">
@@ -435,6 +437,7 @@ Al escalar, es normal que eficiencia baje ligeramente. Alcanzamos audiencias men
 <figure class="wrapper">
   <img src="{{ '/img/resultados-haskell-venezuela.avif' | relative_url }}"
        alt="Resultados caso Haskell Venezuela ROAS 5x leads diarios Meta Ads"
+       title="Resultados caso Haskell Venezuela ROAS 5x leads diarios Meta Ads"
        width="600"
        height="400"
        loading="lazy">
@@ -582,6 +585,7 @@ Inicialmente probamos con la app gratuita. Limitaciones: no podías conectar con
 <figure class="wrapper">
   <img src="{{ '/img/lecciones-haskell-venezuela.avif' | relative_url }}"
        alt="Lecciones aprendidas caso Haskell Venezuela marketing digital B2B"
+       title="Lecciones aprendidas caso Haskell Venezuela marketing digital B2B"
        width="600"
        height="400"
        loading="lazy">

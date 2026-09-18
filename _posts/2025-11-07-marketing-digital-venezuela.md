@@ -36,6 +36,7 @@ Si tienes una empresa en Venezuela (o quieres vender allá desde otro país), es
 <figure class="wrapper">
   <img src="{{ '/img/restricciones-meta-ads-venezuela.avif' | relative_url }}"
        alt="Restricciones Meta Ads marketing digital Venezuela limitaciones Facebook WhatsApp"
+       title="Restricciones Meta Ads marketing digital Venezuela limitaciones Facebook WhatsApp"
        width="600"
        height="400"
        loading="lazy">
@@ -212,6 +213,7 @@ Limitación: Audiencia más pequeña que Meta, pero mucho más cualificada para 
 <figure class="wrapper">
   <img src="{{ '/img/solucion-whatsapp-business-venezuela.avif' | relative_url }}"
        alt="Solución WhatsApp Business API marketing digital Venezuela Meta Ads"
+       title="Solución WhatsApp Business API marketing digital Venezuela Meta Ads"
        width="600"
        height="400"
        loading="lazy">
@@ -311,6 +313,7 @@ La moraleja: No todo está roto en Venezuela. Solo Meta tiene restricciones espe
 <figure class="wrapper">
   <img src="{{ '/img/herramientas-marketing-digital-venezuela.avif' | relative_url }}"
        alt="Herramientas marketing digital Venezuela que funcionan sin restricciones Meta Ads"
+       title="Herramientas marketing digital Venezuela que funcionan sin restricciones Meta Ads"
        width="600"
        height="400"
        loading="lazy">
@@ -463,6 +466,7 @@ Puedes ver el perfil real: [@haskellvenezuela](https://instagram.com/haskellvene
 <figure class="wrapper">
   <img src="{{ '/img/caso-exito-haskell-venezuela.avif' | relative_url }}"
        alt="Caso de éxito Haskell Venezuela marketing digital ROAS 5x leads cualificados"
+       title="Caso de éxito Haskell Venezuela marketing digital ROAS 5x leads cualificados"
        width="600"
        height="400"
        loading="lazy">

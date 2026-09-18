@@ -84,6 +84,7 @@ Si tu empresa es B2C en Colombia, tus canales digitales principales deben ser aq
 <figure class="wrapper">
   <img src="{{ '/img/estrategias-marketing-digital-b2c-colombia.avif' | relative_url }}"
        alt="Estrategias de marketing digital B2C para empresas en Colombia redes sociales Google Ads"
+       title="Estrategias de marketing digital B2C para empresas en Colombia redes sociales Google Ads"
        width="600"
        height="400"
        loading="lazy">

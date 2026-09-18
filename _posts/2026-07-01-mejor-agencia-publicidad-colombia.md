@@ -48,6 +48,7 @@ Esta guía compara los diferentes tipos de agencias, sus perfiles ideales y rang
 <figure class="wrapper">
   <img src="{{ '/img/comparativa-agencias-publicidad-colombia-2026.avif' | relative_url }}"
        alt="Comparativa de agencias de publicidad en Colombia 2026 por tipo servicio y precio"
+       title="Comparativa de agencias de publicidad en Colombia 2026 por tipo servicio y precio"
        width="600"
        height="400"
        loading="lazy">
@@ -85,6 +86,7 @@ Ofrecen servicios digitales y tradicionales integrados. Una sola agencia maneja 
 <figure class="wrapper">
   <img src="{{ '/img/tipos-agencias-publicidad-colombia.avif' | relative_url }}"
        alt="Tipos de agencias de publicidad en Colombia digital tradicional 360 comparación"
+       title="Tipos de agencias de publicidad en Colombia digital tradicional 360 comparación"
        width="600"
        height="400"
        loading="lazy">

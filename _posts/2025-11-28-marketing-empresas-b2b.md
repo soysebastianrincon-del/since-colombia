@@ -39,6 +39,7 @@ Esta guía no es teoría académica. Es el proceso específico que usamos para g
 <figure class="wrapper">
   <img src="{{ '/img/estrategias-marketing-digital-b2b.avif' | relative_url }}"
        alt="Estrategias marketing digital empresas B2B leads cualificados"
+       title="Estrategias marketing digital empresas B2B leads cualificados"
        width="600"
        height="400"
        loading="lazy">
@@ -179,6 +180,7 @@ Para distribuidores industriales, firmas de consultoría, proveedores B2B clási
 <figure class="wrapper">
   <img src="{{ '/img/redes-sociales-b2b-empresas.avif' | relative_url }}"
        alt="Redes sociales marketing digital B2B empresas LinkedIn Meta Ads"
+       title="Redes sociales marketing digital B2B empresas LinkedIn Meta Ads"
        width="600"
        height="400"
        loading="lazy">
@@ -446,6 +448,7 @@ Presupuesto para B2B con operación más grande o ticket alto.
 <figure class="wrapper">
   <img src="{{ '/img/casos-exito-marketing-b2b.avif' | relative_url }}"
        alt="Casos de éxito marketing digital B2B empresas resultados reales"
+       title="Casos de éxito marketing digital B2B empresas resultados reales"
        width="600"
        height="400"
        loading="lazy">
@@ -508,6 +511,7 @@ Necesitas mínimo 4 meses para evaluar realmente si funciona.
 <figure class="wrapper">
   <img src="{{ '/img/leads-cualificados-b2b.avif' | relative_url }}"
        alt="Leads cualificados marketing digital B2B estrategias generación"
+       title="Leads cualificados marketing digital B2B estrategias generación"
        width="600"
        height="400"
        loading="lazy">

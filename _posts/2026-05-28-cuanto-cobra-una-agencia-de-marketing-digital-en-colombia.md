@@ -39,6 +39,7 @@ Los datos provienen de nuestra experiencia trabajando con más de 50 empresas en
 <figure class="wrapper">
   <img src="{{ '/img/precios-agencia-marketing-digital-colombia-2026.avif' | relative_url }}"
        alt="Precios agencia marketing digital Colombia 2026 rangos servicios"
+       title="Precios agencia marketing digital Colombia 2026 rangos servicios"
        width="600"
        height="400"
        loading="lazy">
@@ -130,6 +131,7 @@ No todas las agencias cobran igual por el mismo servicio. Estos son los factores
 <figure class="wrapper">
   <img src="{{ '/img/factores-precio-agencia-marketing-colombia.avif' | relative_url }}"
        alt="Factores precio agencia marketing Colombia experiencia especialización herramientas"
+       title="Factores precio agencia marketing Colombia experiencia especialización herramientas"
        width="600"
        height="400"
        loading="lazy">
@@ -155,6 +157,7 @@ Si no estás seguro por dónde empezar, podemos revisar tu caso y recomendarte l
 <figure class="wrapper">
   <img src="{{ '/img/eleccion-agencia-segun-presupuesto-colombia.avif' | relative_url }}"
        alt="Elección agencia marketing Colombia según presupuesto servicios recomendados"
+       title="Elección agencia marketing Colombia según presupuesto servicios recomendados"
        width="600"
        height="400"
        loading="lazy">
@@ -182,6 +185,7 @@ En Colombia, los servicios de marketing digital están gravados con IVA del 19%.
 <figure class="wrapper">
   <img src="{{ '/img/roi-inversion-marketing-digital-colombia.avif' | relative_url }}"
        alt="ROI inversión marketing Colombia tiempo recuperación costos beneficios"
+       title="ROI inversión marketing Colombia tiempo recuperación costos beneficios"
        width="600"
        height="400"
        loading="lazy">

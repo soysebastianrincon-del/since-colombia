@@ -34,6 +34,7 @@ Esta guía te muestra exactamente cómo hacer publicidad en Google Ads en Colomb
 <figure class="wrapper">
   <img src="{{ '/img/google-ads-colombia-campanas-efectivas.avif' | relative_url }}"
        alt="Google Ads Colombia campañas efectivas intención compra tráfico"
+       title="Google Ads Colombia campañas efectivas intención compra tráfico"
        width="600"
        height="400"
        loading="lazy">
@@ -83,6 +84,7 @@ Ideales para e-commerce. Muestran tus productos con imagen, precio y nombre dire
 <figure class="wrapper">
   <img src="{{ '/img/tipos-campanas-google-ads-colombia.avif' | relative_url }}"
        alt="Tipos campañas Google Ads Colombia Search Display Shopping YouTube"
+       title="Tipos campañas Google Ads Colombia Search Display Shopping YouTube"
        width="600"
        height="400"
        loading="lazy">
@@ -171,6 +173,7 @@ Si estás evaluando delegar la gestión de tus campañas, aquí puedes ver [cuá
 <figure class="wrapper">
   <img src="{{ '/img/errores-google-ads-colombia-guia.avif' | relative_url }}"
        alt="Errores comunes Google Ads Colombia evitar quemar presupuesto"
+       title="Errores comunes Google Ads Colombia evitar quemar presupuesto"
        width="600"
        height="400"
        loading="lazy">

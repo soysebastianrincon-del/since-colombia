@@ -60,6 +60,7 @@ Las características principales del modelo B2B son:
 <figure class="wrapper">
   <img src="{{ '/img/b2b-caracteristicas-modelo-negocio.avif' | relative_url }}"
        alt="Características del modelo de negocio B2B ticket alto ciclo largo múltiples decisores compra racional"
+       title="Características del modelo de negocio B2B ticket alto ciclo largo múltiples decisores compra racional"
        width="600"
        height="400"
        loading="lazy">
@@ -87,6 +88,7 @@ Empresas como **SAP, Microsoft y Oracle** venden licencias empresariales y consu
 <figure class="wrapper">
   <img src="{{ '/img/b2b-ejemplos-empresas-colombia.avif' | relative_url }}"
        alt="Ejemplos de empresas B2B en Colombia Haskell Tecnoglass Alpopular SAP Microsoft Oracle"
+       title="Ejemplos de empresas B2B en Colombia Haskell Tecnoglass Alpopular SAP Microsoft Oracle"
        width="600"
        height="400"
        loading="lazy">
@@ -100,6 +102,7 @@ El marketing digital B2B requiere tácticas diferentes al B2C porque el comprado
 <figure class="wrapper">
   <img src="{{ '/img/estrategias-marketing-digital-b2b-colombia.avif' | relative_url }}"
        alt="Estrategias de marketing digital B2B para empresas en Colombia LinkedIn Ads Google Ads"
+       title="Estrategias de marketing digital B2B para empresas en Colombia LinkedIn Ads Google Ads"
        width="600"
        height="400"
        loading="lazy">
@@ -138,6 +141,7 @@ También te puede interesar: [qué es B2C, con significado y ejemplos en Colombi
 <figure class="wrapper">
   <img src="{{ '/img/b2b-vs-b2c-diferencias-clave.avif' | relative_url }}"
        alt="Diferencias clave entre B2B y B2C ciclo de venta decisores motivo de compra canales marketing"
+       title="Diferencias clave entre B2B y B2C ciclo de venta decisores motivo de compra canales marketing"
        width="600"
        height="400"
        loading="lazy">

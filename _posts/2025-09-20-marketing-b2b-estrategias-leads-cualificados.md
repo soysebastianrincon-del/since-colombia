@@ -39,6 +39,7 @@ Esta guía no es teoría de MBA. Es el proceso exacto que usamos para generar 20
 <figure class="wrapper">
   <img src="{{ '/img/fundamentos-marketing-b2b-leads.avif' | relative_url }}"
        alt="Fundamentos marketing B2B generación leads cualificados empresas"
+       title="Fundamentos marketing B2B generación leads cualificados empresas"
        width="600"
        height="400"
        loading="lazy">
@@ -126,6 +127,7 @@ El gerente de compras que elige tu solución sobre la competencia no es un robot
 <figure class="wrapper">
   <img src="{{ '/img/diferencias-b2b-b2c-marketing.avif' | relative_url }}"
        alt="Diferencias clave entre marketing B2B y B2C ciclo de venta decisores"
+       title="Diferencias clave entre marketing B2B y B2C ciclo de venta decisores"
        width="600"
        height="400"
        loading="lazy">
@@ -387,6 +389,7 @@ Si vendes soluciones de alto ticket (>USD $10,000) o complejas que requieren edu
 <figure class="wrapper">
   <img src="{{ '/img/estrategias-generacion-leads-b2b.avif' | relative_url }}"
        alt="Mejores estrategias generación leads B2B LinkedIn Meta Google SEO"
+       title="Mejores estrategias generación leads B2B LinkedIn Meta Google SEO"
        width="600"
        height="400"
        loading="lazy">
@@ -600,6 +603,7 @@ Esto genera 3 problemas graves:
 <figure class="wrapper">
   <img src="{{ '/img/errores-comunes-marketing-b2b.avif' | relative_url }}"
        alt="Errores comunes marketing B2B que debes evitar métricas calificación"
+       title="Errores comunes marketing B2B que debes evitar métricas calificación"
        width="600"
        height="400"
        loading="lazy">

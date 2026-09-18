@@ -44,6 +44,7 @@ Esta guía te muestra las mejores opciones de CRM para agencias de marketing en 
 <figure class="wrapper">
   <img src="{{ '/img/crm-agencias-marketing-digital-colombia.avif' | relative_url }}"
        alt="CRM para agencias de marketing digital en Colombia herramientas y comparativa"
+       title="CRM para agencias de marketing digital en Colombia herramientas y comparativa"
        width="600"
        height="400"
        loading="lazy">
@@ -117,6 +118,7 @@ Salesforce es el CRM empresarial por excelencia. Si tu agencia maneja 50+ cuenta
 <figure class="wrapper">
   <img src="{{ '/img/comparativa-crm-agencias-colombia.avif' | relative_url }}"
        alt="Comparativa de precios y funciones de CRM para agencias de marketing en Colombia"
+       title="Comparativa de precios y funciones de CRM para agencias de marketing en Colombia"
        width="600"
        height="400"
        loading="lazy">

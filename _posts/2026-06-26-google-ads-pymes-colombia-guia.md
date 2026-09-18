@@ -42,6 +42,7 @@ faq:
 <figure class="wrapper">
   <img src="{{ '/img/google-ads-pymes-colombia-presupuestos.avif' | relative_url }}"
        alt="Google Ads para PYMES Colombia presupuestos mensuales y ROI esperado"
+       title="Google Ads para PYMES Colombia presupuestos mensuales y ROI esperado"
        width="600"
        height="400"
        loading="lazy">
@@ -75,6 +76,7 @@ No todos los tipos de campaña sirven para presupuestos pequeños. Esta es la pr
 <figure class="wrapper">
   <img src="{{ '/img/tipos-campana-google-ads-pymes.avif' | relative_url }}"
        alt="Tipos de campaña Google Ads recomendados para PYMES colombianas según presupuesto"
+       title="Tipos de campaña Google Ads recomendados para PYMES colombianas según presupuesto"
        width="600"
        height="400"
        loading="lazy">

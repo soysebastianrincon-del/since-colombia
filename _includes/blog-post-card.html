@@ -6,7 +6,8 @@
   {% if include.post.jpg %}
   <div class="post-thumbnail">
     <img src="{{ include.post.jpg | relative_url }}" 
-         alt="{{ include.post.title }}" 
+         alt="{{ include.post.title }}"
+         title="{{ include.post.title }}" 
          itemprop="image"
          loading="lazy" 
          width="300" 
@@ -41,7 +42,8 @@
     <div class="post-footer">
       <div class="author-info">
         <img src="{{ '/img/sebastian-rincon-since.avif' | relative_url }}" 
-             alt="{{ include.post.author | default: 'Sebastián Rincón' }}" 
+             alt="{{ include.post.author | default: 'Sebastián Rincón' }}"
+             title="{{ include.post.author | default: 'Sebastián Rincón' }}" 
              width="32" 
              height="32">
         <span itemprop="author">{{ include.post.author | default: "Sebastián Rincón" }}</span>
@@ -227,7 +229,7 @@
     {% for post in related_posts %}
     <div>
       {% if post.jpg %}
-      <img src="{{ post.jpg | relative_url }}" alt="{{ post.title }}" loading="lazy">
+      <img src="{{ post.jpg | relative_url }}" alt="{{ post.title }}" title="{{ post.title }}" loading="lazy">
       {% endif %}
       
       <h4><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h4>

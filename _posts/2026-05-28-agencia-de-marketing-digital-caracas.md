@@ -39,6 +39,7 @@ Te muestro a continuación las claves para que tu estrategia de marketing digita
 <figure class="wrapper">
   <img src="{{ '/img/exelentes-estrategias-caracas.avif' | relative_url }}"
        alt="Estrategias marketing digital Caracas Venezuela WhatsApp leads"
+       title="Estrategias marketing digital Caracas Venezuela WhatsApp leads"
        width="600"
        height="400"
        loading="lazy">
@@ -76,6 +77,7 @@ Esto permite que cualquier campaña publicitaria que genere tráfico a WhatsApp 
 <figure class="wrapper">
   <img src="{{ '/img/caracas-whatsapp-business.avif' | relative_url }}"
        alt="WhatsApp Business API Caracas Venezuela integración CRM leads"
+       title="WhatsApp Business API Caracas Venezuela integración CRM leads"
        width="600"
        height="400"
        loading="lazy">
@@ -97,6 +99,7 @@ Segmenta por ubicación (Caracas, Miranda), industria (petróleo, finanzas, come
 <figure class="wrapper">
   <img src="{{ '/img/google-ads-caracas.avif' | relative_url }}"
        alt="Google Ads WhatsApp Caracas resultados CPC bajo conversión alta"
+       title="Google Ads WhatsApp Caracas resultados CPC bajo conversión alta"
        width="600"
        height="400"
        loading="lazy">

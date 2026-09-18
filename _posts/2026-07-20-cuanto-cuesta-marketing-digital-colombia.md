@@ -42,6 +42,7 @@ No es lo mismo preguntar "¿cuánto cobra una agencia?" que preguntar "¿cuánto
 <figure class="wrapper">
   <img src="{{ '/img/cuanto-cuesta-marketing-digital-colombia-presupuesto-1024.avif' | relative_url }}"
        alt="Presupuesto de marketing digital en Colombia 2026 por tamaño de empresa"
+       title="Presupuesto de marketing digital en Colombia 2026 por tamaño de empresa"
        width="600"
        height="400"
        loading="lazy">
@@ -79,6 +80,7 @@ Esta distribución cambia según el sector: negocios con ciclo de venta largo (B
 <figure class="wrapper">
   <img src="{{ '/img/presupuesto-marketing-digital-colombia-tabla.avif' | relative_url }}"
        alt="Distribución de presupuesto de marketing digital por canal en Colombia"
+       title="Distribución de presupuesto de marketing digital por canal en Colombia"
        width="600"
        height="400"
        loading="lazy">

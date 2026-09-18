@@ -44,6 +44,7 @@ Entender y aplicar esta regla puede marcar la diferencia entre una campaña que 
 <figure class="wrapper">
   <img src="{{ '/img/regla-3-3-3-marketing-estrategia.avif' | relative_url }}"
        alt="Regla 3-3-3 en marketing aplicación estrategia digital empresas Colombia"
+       title="Regla 3-3-3 en marketing aplicación estrategia digital empresas Colombia"
        width="600"
        height="400"
        loading="lazy">
@@ -103,6 +104,7 @@ Los primeros 3 segundos muestran el resultado ("Pasamos de 10 a 50 leads mensual
 <figure class="wrapper">
   <img src="{{ '/img/regla-3-3-3-canales-digitales.avif' | relative_url }}"
        alt="Cómo aplicar la regla 3-3-3 en marketing digital Google Ads redes sociales email web"
+       title="Cómo aplicar la regla 3-3-3 en marketing digital Google Ads redes sociales email web"
        width="600"
        height="400"
        loading="lazy">

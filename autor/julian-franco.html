@@ -49,6 +49,7 @@ sitemap:
   <div>
     <img src="{{ '/img/julian-franco-desarrollador-web-seo-colombia.avif' | relative_url }}"
          alt="Julián Franco, desarrollador web y consultor SEO en Colombia"
+         title="Julián Franco, desarrollador web y consultor SEO en Colombia"
          width="480" height="560" loading="eager">
   </div>
   <div class="text-left flow" itemscope itemtype="https://schema.org/Person">
@@ -118,7 +119,7 @@ sitemap:
     {% for post in author_posts limit: 9 %}
     <div>
       {% if post.jpg %}
-      <img src="{{ post.jpg | relative_url }}" alt="{{ post.title }}" loading="lazy" width="300" height="200">
+      <img src="{{ post.jpg | relative_url }}" alt="{{ post.title }}" title="{{ post.title }}" loading="lazy" width="300" height="200">
       {% endif %}
       <h3 class="h4"><a href="{{ post.url | relative_url }}" title="{{ post.title }}">{{ post.title }}</a></h3>
       <p>{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</p>
