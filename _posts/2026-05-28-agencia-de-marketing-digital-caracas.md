@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Agencia de marketing digital en Caracas 2026"
-description: "Marketing digital para empresas en Caracas con estrategias que superan las restricciones de Meta. Soluciones técnicas, casos reales y precios desde USD $800/mes."
+title: "Agencia de Marketing Digital en Caracas | Desde USD $800/mes"
+description: "Agencia de marketing y publicidad digital en Caracas: Google Ads y Meta Ads pese a las restricciones. Casos reales en Venezuela y planes desde USD $800."
 h1: "Agencia de Marketing Digital en Caracas con Resultados Reales"
 category: estrategias-marketing
 author: "Sebastián Rincón"
