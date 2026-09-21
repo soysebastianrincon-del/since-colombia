@@ -57,3 +57,7 @@
 /blog/welcome-to-jekyll-copy-10/   /blog/    301
 /blog/welcome-to-jekyll-copy-11/   /blog/    301
 /blog/welcome-to-jekyll-copy-12/   /blog/    301
+
+# --- Landing Leadsy desactivada (2026-09-21) ---
+/landing-leadsy/          /          301
+/landing-leadsy.html      /          301

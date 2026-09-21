@@ -1,5 +1,13 @@
 ---
+published: false
+sitemap: false
 ---
+{% comment %}
+  PÁGINA DESACTIVADA (2026-09-21): landing de Leadsy comentada a petición del cliente.
+  `published: false` evita que Jekyll la genere y /landing-leadsy/ redirige a la home
+  (redirect_from en index.html). Para reactivarla: quitar published/sitemap del front matter,
+  este bloque de comentario y la redirección.
+
 <!doctype html>
 <html lang="es">
 <head>
@@ -1151,10 +1159,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   });
 })();
 </script>
-{%- comment -%}
+<!--
   Esta landing trae su propio <body> y no pasa por _layouts/default.html, asi
   que se quedaba fuera de la medicion. Lleva el mismo modulo que el resto.
-{%- endcomment -%}
+-->
 <script src="{{ '/js/lead-whatsapp.js' | relative_url }}" defer></script>
 </body>
 </html>
+{% endcomment %}
