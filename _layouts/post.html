@@ -76,3 +76,24 @@ layout: default
 
 {% include blog-related-posts.html %}
 
+{% if page.related_services and page.related_services.size > 0 %}
+<section class="related-services wrapper">
+  <div class="highlighted-title text_center">
+    <h2>Servicios relacionados con este artículo</h2>
+  </div>
+  <div class="three_columns">
+    {% for slug in page.related_services %}
+      {% assign svc_url = "/servicios/" | append: slug | append: "/" %}
+      {% assign svc = site.servicios | where: "url", svc_url | first %}
+      {% if svc %}
+      <div class="hover">
+        <h3>{{ svc.h1 }}</h3>
+        <p>{{ svc.excerpt }}</p>
+        <a href="{{ svc.url | relative_url }}" class="service-link" title="Conocer más sobre {{ svc.h1 }}">Conocer {{ svc.h1 }}</a>
+      </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+

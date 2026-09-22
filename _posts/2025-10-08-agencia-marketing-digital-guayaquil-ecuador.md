@@ -24,6 +24,13 @@ related_categories:
   - casos-estudio
 redirect_from:
   - /marketing-digital-guayaquil/
+faq:
+  - pregunta: "¿Cuánto cobra una agencia de marketing digital en Guayaquil?"
+    respuesta: "Varía por servicio: administración de redes sociales $800-1,500/mes, publicidad digital desde $500/mes en pauta más $600-900/mes de gestión, SEO local $600-1,200/mes, y diseño web desde $1,500-4,000 como inversión única."
+  - pregunta: "¿Qué servicios debe ofrecer una buena agencia en Guayaquil?"
+    respuesta: "Como mínimo 4 de estos 6: administración de redes sociales, publicidad digital (Meta + Google Ads), diseño web orientado a conversión, SEO local, email marketing automatizado y branding/diseño gráfico."
+  - pregunta: "¿Qué resultados reales ha logrado una agencia de marketing digital en Guayaquil?"
+    respuesta: "Con Holographic Ecuador, una empresa de equipos industriales, logramos CTR del 7%, más de 15 leads diarios cualificados y ROI de 30x en 6 meses con estrategia específica para el mercado ecuatoriano."
 ---
 
 **En resumen:** Para elegir una agencia de marketing digital en Guayaquil evalúa tres cosas: casos de éxito con métricas verificables, experiencia real en el mercado ecuatoriano y transparencia en los reportes. Desconfía de quien garantiza resultados sin conocer tu negocio: el marketing digital en Ecuador exige estrategia local, no fórmulas copiadas de otros países.
@@ -299,7 +306,7 @@ Agencias profesionales ajustan estrategia basándose en data mensual. Si despué
   <figcaption>Checklist para elegir agencia de marketing digital profesional en Guayaquil con casos verificables.</figcaption>
 </figure>
 
-Si tu empresa también opera en Centroamérica, revisa la guía de [marketing digital en Panamá]({{ '/blog/marketing-digital-panama/' | relative_url }}).
+Si tu empresa también opera en Centroamérica, revisa la guía de [marketing digital en Panamá]({{ '/blog/marketing-digital-panama/' | relative_url }}). Si en cambio tu expansión es hacia Suramérica, tenemos la guía de [marketing digital en Argentina]({{ '/blog/marketing-digital-argentina/' | relative_url }}).
 
 ## Cómo evaluar si una agencia es confiable
 

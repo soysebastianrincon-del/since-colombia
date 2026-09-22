@@ -5,7 +5,7 @@ description: "Descubre las estrategias de marketing digital que realmente funcio
 h1: "Estrategias de Marketing Digital que Generarán Resultados en 2026"
 category: estrategias-marketing
 author: "Sebastián Rincón"
-date: 2023-10-15 09:00:00 -0500
+date: 2025-08-03 09:00:00 -0500
 last_modified_at: 2026-07-10
 hero: /img/marketing-digital-con-since.avif
 jpg: /img/marketing-digital-con-since.jpg

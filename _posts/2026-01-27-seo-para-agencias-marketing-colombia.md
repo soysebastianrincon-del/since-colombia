@@ -25,6 +25,13 @@ related_categories:
   - estrategias-marketing
 redirect_from:
   - /blog/posicionamiento-seo-para-negocios/
+faq:
+  - pregunta: "¿Cuánto tarda en dar resultados el SEO en Colombia?"
+    respuesta: "Entre 4 y 8 meses para posicionar, pero después se convierte en un canal constante de leads sin depender de pauta paga."
+  - pregunta: "¿Qué incluye una estrategia de SEO para agencias en Colombia?"
+    respuesta: "Tres frentes: SEO técnico (velocidad, indexación, arquitectura), contenido orientado a la intención de búsqueda local, y autoridad construida con casos de éxito y enlaces de calidad."
+  - pregunta: "¿Vale la pena invertir en SEO frente a la competencia en Colombia?"
+    respuesta: "Sí: el 70% de las búsquedas locales terminan en una acción, pero solo el 3% de las agencias colombianas invierten en serio en SEO — es una oportunidad grande y poco aprovechada."
 ---
 
 **En resumen:** El SEO para agencias de marketing en Colombia exige tres frentes: SEO técnico (velocidad, indexación, arquitectura), contenido orientado a la intención de búsqueda local y autoridad construida con casos de éxito y enlaces de calidad. Posicionar toma de 4 a 8 meses, pero convierte tu web en un canal constante de leads sin depender de pauta.

@@ -89,6 +89,8 @@ Tu propuesta de valor debe ser la misma en Instagram, LinkedIn y Facebook. Cambi
 
 La mayoría de estas tácticas aplican a negocios que venden al consumidor final; si es tu caso, revisa [qué es B2C y cómo funciona en Colombia]({{ '/blog/que-es-b2c-significado-ejemplos-colombia/' | relative_url }}).
 
+Si tu estrategia de contenido ya está sólida, el siguiente paso para amplificar alcance es sumar aliados: la guía de [5 tipos de influencers para tu marca]({{ '/blog/5-tipos-de-influencers-para-tu-marca/' | relative_url }}) te ayuda a elegir el perfil correcto según tu objetivo.
+
 ## Resultado garantizado
 
 Los clientes que implementan estas 7 estrategias ven resultados en las primeras 4 semanas. No es magia, es método.

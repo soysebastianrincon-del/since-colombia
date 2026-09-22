@@ -47,6 +47,11 @@ Since Marketing es una agencia de marketing digital especializada en estrategias
 
 **IMPORTANTE — `page.hero` requiere 5 variantes responsive:** `_includes/header.html` arma un `<picture>`/`srcset` automático para páginas con `layout: general/servicios/categoria/post` (los posts desde 2026-09-17; también las tarjetas de `/blog/`, categorías y posts relacionados usan `-440`/`-768`) usando `{{ page.hero | replace: '.avif', '-440.avif' }}`, `-768`, `-1024`, `-1440` y `-1920`. Si solo existe el archivo base (`nombre.avif`) sin esas 5 variantes, el hero no se ve (404 silencioso en el navegador). Cada vez que se crea una página nueva con `hero:` en el front matter, hay que generar las 5 variantes además del archivo base (6 archivos en total por imagen de hero). Codificar AVIF con Pillow `quality=50, speed=6` (verificado sin pérdida visible; las imágenes a calidad alta pesaban 5–8× más y eran la causa del LCP lento del blog). Las imágenes de contenido dentro del cuerpo (referenciadas directo con `<img src>`, no via `page.hero`) NO necesitan estas variantes.
 
+**IMPORTANTE — regla para `last_modified_at`:** este campo alimenta `dateModified` en el schema `BlogPosting` (`_includes/schema.html`) y le dice a Google cuándo se actualizó el contenido de verdad. Auditoría de freshness 2026-09-22 encontró 27 posts con exactamente el mismo `last_modified_at: 2026-07-10` puesto en bloque (probablemente un set masivo, no ediciones reales) — no repetir ese patrón:
+1. `last_modified_at` **solo se actualiza cuando cambia contenido real** del post o la página (texto, datos, precios, FAQ) — nunca en pases técnicos que tocan todos los archivos por igual (CSS, accesibilidad, performance, front matter masivo).
+2. Se pone a la fecha exacta en que se hizo esa edición de contenido, no la fecha del deploy ni una fecha redondeada.
+3. Si en el futuro se automatiza, debe leer la fecha real del último commit que tocó el body del archivo (excluyendo commits que solo tocaron front matter técnico) en vez de mantenerse a mano.
+
 **Categorías del blog:**
 - `estrategias-marketing` → Estrategias de Marketing Digital (color: #ddb308)
 - `casos-estudio` → Casos de Éxito (color: #2563eb)

@@ -22,6 +22,13 @@ related_services:
   - campanas-ads-y-embudos-de-venta
 related_categories:
   - estrategias-marketing
+faq:
+  - pregunta: "¿Por qué invertir en marketing digital en Panamá?"
+    respuesta: "Panamá tiene el PIB per cápita más alto de Centroamérica (más de $18,000 USD), economía dolarizada sin restricciones de pago, y 78% de penetración de internet, pero pocas agencias especializadas compiten por ese mercado."
+  - pregunta: "¿Cuánto cuesta la publicidad en Google Ads en Panamá?"
+    respuesta: "El costo por clic en Google Ads en Panamá va de $0.30 a $1.50 USD según la keyword, y Meta Ads tiene costos incluso menores que en Estados Unidos."
+  - pregunta: "¿Qué sectores tienen más oportunidad digital en Panamá?"
+    respuesta: "Logística y comercio internacional (por el Canal de Panamá y la Zona Libre de Colón), turismo (más de 2 millones de turistas anuales) y servicios financieros (más de 90 bancos internacionales)."
 ---
 
 **En resumen:** El marketing digital en Panamá tiene una particularidad que lo diferencia del resto de Latinoamérica: el país tiene el PIB per cápita más alto de la región, una economía dolarizada estable y una penetración digital del 78%, pero la oferta de agencias especializadas sigue siendo baja comparada con Colombia o México.

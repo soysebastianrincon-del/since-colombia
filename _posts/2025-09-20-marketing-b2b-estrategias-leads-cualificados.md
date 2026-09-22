@@ -25,6 +25,13 @@ related_services:
 related_categories:
   - casos-estudio
   - optimizacion-resultados
+faq:
+  - pregunta: "¿Qué son los leads cualificados B2B y cómo se captan?"
+    respuesta: "Son oportunidades con necesidad real, presupuesto (o capacidad de conseguirlo), timeline definido (idealmente menos de 6 meses) y autoridad para decidir o influir. Se captan con contenido técnico orientado a ROI, LinkedIn y Google Ads segmentados, y nutrición de leads por email."
+  - pregunta: "¿Cuánto tarda el ciclo de venta B2B comparado con B2C?"
+    respuesta: "Una venta B2C toma minutos o días con una sola persona decidiendo; una venta B2B toma de 3 a 18 meses, con entre 3 y 9 personas involucradas en la decisión en promedio."
+  - pregunta: "¿Qué ROI se puede esperar del marketing B2B?"
+    respuesta: "Con estrategia correcta hemos logrado ROAS de 5x y 20+ leads diarios para Haskell Venezuela, y CTR del 7% con 15+ leads diarios para Holographic Ecuador."
 ---
 
 **En resumen:** El marketing B2B genera leads cualificados cuando combina LinkedIn y Google Ads con contenido técnico orientado a ROI, nutrición de leads por email y alineación entre marketing y ventas. A diferencia del B2C, vendes a comités con ciclos de decisión de semanas o meses, así que el contenido debe demostrar autoridad y resultados verificables.
@@ -750,6 +757,8 @@ Si quieres profundizar en marketing B2B y casos reales, revisa estos contenidos:
 - <a href="{{ '/blog/caso-haskell-venezuela/' | relative_url }}">Caso Haskell Venezuela: ROAS 5x en país con restricciones Meta</a> - Proceso completo mes a mes
 - <a href="{{ '/blog/marketing-digital-venezuela/' | relative_url }}">Marketing digital en Venezuela 2026</a> - Cómo superar restricciones técnicas de Meta Ads
 - <a href="{{ '/blog/empresas-marketing-digital-colombia/' | relative_url }}">Cómo elegir agencia de marketing digital en Colombia</a> - Guía completa de selección
+- <a href="{{ '/blog/guia-conseguir-clientes-predecible/' | relative_url }}">Cómo conseguir clientes de forma predecible</a> - Sistema completo de captación más allá de B2B, para dejar de depender de referidos
+- <a href="{{ '/blog/marketing-digital-para-empresas-por-sector-colombia/' | relative_url }}">Marketing digital por sector en Colombia</a> - Estrategias específicas si tu negocio no es B2B puro sino de un sector particular
 
 **Servicios que implementan estas estrategias:**
 - <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}">Campañas publicitarias y embudos de venta</a>
