@@ -11,6 +11,9 @@
   {% if page.testimonios.size > 0 or page.testimonios_grid.size > 0 or page.testimonios_filas_1.size > 0 or page.testimonios_filas_2.size > 0 %}
   {% include css/testimonios.css %}
   {% endif %}
+  {% if page.testimonios_video %}
+  {% include css/testimonios-video.css %}
+  {% endif %}
   {% if page.url == '/recursos-gratuitos/' %}
   {% include css/recursos.css %}
   {% endif %}

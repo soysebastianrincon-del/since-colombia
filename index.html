@@ -14,6 +14,7 @@ tags: [marketing-digital, agencia, colombia, latinoamerica]
 wordcount: 2500
 reading_time: 12
 logo_group: todos
+testimonios_video: true
 testimonios:
   - quote: "No sabía que un negocio podía crecer tanto con la estrategia adecuada. Since y su equipo de trabajo fueron toda una revelación para lo que estábamos acostumbrados."
     author: "Henry Franco"
@@ -339,6 +340,12 @@ redirect_from:
     {% include button.html text="Quiero estos resultados" %}
   </div>
 </section>
+
+{% include testimonios-video.html
+  heading="Nuestros clientes lo cuentan en primera persona"
+  copy="Sin guiones ni actores: una dermatóloga y una academia de ballet cuentan qué cambió en sus redes y en su negocio desde que trabajan con Since."
+  cta_text="Quiero resultados así"
+%}
 
 {% include testimonios.html
   testimonials=page.testimonios
