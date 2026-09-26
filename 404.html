@@ -38,9 +38,8 @@ description: "Lo sentimos, la página que buscas no existe. Explora nuestros ser
 <section class="bgr_cta">
   <div class="wrapper">
     <div class="contact-circles">
-      {%- comment -%} capture (no assign con comillas): Liquid no interpola {{ }} dentro de un literal y los href salian con llaves {%- endcomment -%}
-      {%- capture contacts_raw -%}tel:+57{{ site.telefono }}|phone-icon.svg|+57 {{ site.telefono }}|Teléfono Colombia,https://wa.me/57{{ site.telefono }}|whatsapp-icon.svg|+57 {{ site.telefono }}|WhatsApp Colombia,mailto:{{ site.email }}|email-icon.svg|{{ site.email }}|Email{%- endcapture -%}
-      {% assign contacts = contacts_raw | split: "," %}
+      {%- comment -%} capture (no assign con comillas): Liquid no interpola llaves dentro de un literal y los href salian con llaves {%- endcomment -%}{%- capture contacts_raw -%}tel:+57{{ site.telefono }}|phone-icon.svg|+57 {{ site.telefono }}|Teléfono Colombia,https://wa.me/57{{ site.telefono }}|whatsapp-icon.svg|+57 {{ site.telefono }}|WhatsApp Colombia,mailto:{{ site.email }}|email-icon.svg|{{ site.email }}|Email{%- endcapture -%}{% assign contacts = contacts_raw | split: "," %}
+
 
       {% for contact in contacts %}
       {% assign info = contact | split: "|" %}

@@ -1,11 +1,12 @@
 ---
 layout: post
 title: "Marketing Digital por Sector en Colombia: Guía 2026"
-description: "Estrategias de marketing digital específicas para restaurantes, clínicas, inmobiliarias, abogados y constructoras en Colombia. Guía práctica por sector 2026."
+description: "Estrategias de marketing digital por sector en Colombia: restaurantes, salud, inmobiliario, legal, construcción, B2B, e-commerce, educación, turismo y autos."
 h1: "Marketing digital para empresas en Colombia: guía por sector [2026]"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-07-27 09:00:00 -0500
+last_modified_at: 2026-09-22
 hero: /img/marketing-digital-empresas-por-sector-colombia.avif
 jpg: /img/marketing-digital-empresas-por-sector-colombia.jpg
 alt: "Marketing digital para empresas por sector en Colombia guía 2026"
@@ -124,6 +125,54 @@ Cuando el cliente es otra empresa, el ciclo de decisión cambia por completo: so
 **Inversión típica:** $1.500.000 - $5.000.000 COP mensuales.
 
 ¿Tu empresa vende a otras empresas? Conoce en detalle nuestra [agencia de marketing digital para empresas B2B]({{ '/marketing-digital-para-empresas-b2b/' | relative_url }}).
+
+## Marketing digital para e-commerce en Colombia
+
+Facturar más no sirve de nada si el costo por venta se come el margen. La prioridad no es solo vender, es vender con rentabilidad.
+
+**Canal principal:** pauta que escala con rentabilidad (Meta Ads y Google Ads) + SEO para no depender solo de pauta + redes sociales orientadas a recompra, no solo a alcance.
+
+**Qué funciona:** datos limpios de píxel y catálogo para que el algoritmo aprenda a escalar bien, campañas que priorizan ROAS y costo por venta por encima de clics o alcance, y estrategias específicas para que el cliente que ya compró vuelva a comprar.
+
+**Inversión:** se cotiza según tu catálogo, tu histórico de ventas y tu meta de facturación — el margen por producto cambia el cálculo completo, así que no manejamos un plan único.
+
+¿Tienes una tienda online o marca de producto? Conoce en detalle nuestra [agencia de marketing digital para e-commerce]({{ '/marketing-digital-para-ecommerce/' | relative_url }}).
+
+## Marketing digital para colegios y universidades en Colombia
+
+La decisión de matricular se investiga con meses de anticipación. Si no apareces en esa investigación, ya perdiste la matrícula.
+
+**Canal principal:** campañas de admisiones alineadas al calendario académico + SEO para aparecer cuando buscan tu institución + redes sociales que muestran vida institucional real.
+
+**Qué funciona:** concentrar la inversión en pauta en los meses previos a cada periodo de admisión, mantener presencia digital constante todo el año para construir confianza institucional, y diferenciar el mensaje según quién decide (los padres en colegio, el estudiante y la familia en universidad).
+
+**Inversión:** se cotiza según tu meta de matrículas por temporada y la competencia en tu zona o programa académico.
+
+¿Diriges un colegio o universidad? Conoce en detalle nuestra [agencia de marketing digital para colegios y universidades]({{ '/marketing-digital-para-colegios-y-universidades/' | relative_url }}).
+
+## Marketing digital para hoteles y turismo en Colombia
+
+Cada reserva que llega por Booking o Expedia es margen que se queda en el camino. La meta es que te reserven directo a ti.
+
+**Canal principal:** campañas que priorizan la reserva directa hacia tu propio motor de reservas + contenido audiovisual que vende la experiencia + SEO para captar búsquedas de reserva directa.
+
+**Qué funciona:** ajustar inversión y mensaje según la temporada (capturar demanda ya existente en temporada alta, generarla en temporada baja), y tener en cuenta que el turista extranjero busca y decide distinto al nacional.
+
+**Inversión:** se cotiza según tu capacidad instalada y si buscas llenar temporada alta, baja o ambas.
+
+¿Tienes un hotel o negocio turístico? Conoce en detalle nuestra [agencia de marketing digital para hoteles y turismo]({{ '/marketing-digital-para-hoteles-y-turismo/' | relative_url }}).
+
+## Marketing digital para concesionarios en Colombia
+
+Un lead que cotiza y desaparece no es un lead perdido, es un lead mal trabajado.
+
+**Canal principal:** campañas que agendan pruebas de manejo (no solo cotizaciones) + remarketing a quien cotizó y no cerró + páginas que muestran tu portafolio completo de vehículos.
+
+**Qué funciona:** filtrar curiosos de compradores con intención real, y dar seguimiento a quien cotizó, vio un modelo o agendó una cita y no cerró, en lugar de dejarlo ir después del primer contacto.
+
+**Inversión:** se cotiza según tu portafolio de marcas y modelos, y tu meta de pruebas de manejo o cierres mensuales.
+
+¿Diriges un concesionario? Conoce en detalle nuestra [agencia de marketing digital para concesionarios]({{ '/marketing-digital-para-concesionarios/' | relative_url }}).
 
 ## Preguntas frecuentes sobre marketing digital por sector
 

@@ -163,6 +163,8 @@ Una PYME puede contratar una agencia digital desde $1,200,000 COP mensuales. En 
 
 Un freelancer cobra entre $500,000 y $1,500,000 COP mensuales, pero depende de una sola persona. Una agencia ofrece un equipo multidisciplinario. Si tu inversión mensual en publicidad es menor a $2,000,000 COP, un freelancer puede ser suficiente. Por encima de eso, una agencia recupera su costo en eficiencia.
 
+Antes de comparar perfiles, vale la pena ver el panorama completo de costo y retorno: la guía de [cuánto cuesta y cuánto rinde el marketing digital]({{ '/blog/cuanto-cuesta-y-rinde-marketing-digital/' | relative_url }}) conecta presupuesto con resultados esperados.
+
 Con los precios claros, el siguiente paso es comparar perfiles: nuestra guía de la [mejor agencia de publicidad en Colombia]({{ '/blog/mejor-agencia-publicidad-colombia/' | relative_url }}) desglosa qué tipo de agencia conviene según tu negocio.
 
 ## ¿Cómo elegir la agencia de publicidad correcta para tu negocio?

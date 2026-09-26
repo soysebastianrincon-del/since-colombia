@@ -163,6 +163,6 @@ Técnicamente sí, pero no necesitas un sitio costoso. Una landing page bien dis
 
 ## Tu siguiente paso
 
-Si además de Google Ads quieres saber cuánto cobra una agencia por gestionar tu cuenta completa, revisa nuestra guía de [cuánto cobra una agencia de marketing digital en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}) o compara opciones en [mejor agencia de publicidad en Colombia]({{ '/blog/mejor-agencia-publicidad-colombia/' | relative_url }}).
+Si además de Google Ads quieres saber cuánto cobra una agencia por gestionar tu cuenta completa, revisa nuestra guía de [cuánto cobra una agencia de marketing digital en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}) o compara opciones en [mejor agencia de publicidad en Colombia]({{ '/blog/mejor-agencia-publicidad-colombia/' | relative_url }}). Si tu cuenta ya está activa y quieres exprimir el presupuesto al máximo, revisa [cómo optimizar el ROI de tus campañas de Google Ads]({{ '/blog/optimizar-roi-campaigns-ads/' | relative_url }}).
 
 {% include button.html text="Solicitar auditoría gratuita de Google Ads" %}

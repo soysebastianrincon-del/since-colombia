@@ -22,6 +22,15 @@ related_services:
   - posicionamiento-web-seo
 related_categories:
   - estrategias-marketing
+faq:
+  - pregunta: "¿Cuánto cuesta el clic promedio en Google Ads en Colombia?"
+    respuesta: "En campañas de búsqueda, el CPC promedio va de $800 a $3,500 COP según la competencia de la keyword; en Display, de $300 a $800 COP."
+  - pregunta: "¿Con cuánto presupuesto puedo empezar en Google Ads en Colombia?"
+    respuesta: "Puedes iniciar con $50,000 COP diarios y escalar según resultados: tú controlas cuánto gastar por día, por clic y por campaña."
+  - pregunta: "¿Qué pasa si configuro mal mi primera campaña de Google Ads?"
+    respuesta: "Puedes gastar hasta $500,000 COP en una semana sin generar una sola venta — es el error más común en empresas colombianas que arrancan sin estrategia clara."
+  - pregunta: "¿Google Ads funciona igual en cualquier ciudad de Colombia?"
+    respuesta: "Sí, no tiene restricciones geográficas: puedes segmentar todo el país o una ciudad específica (Bogotá, Medellín, Cali) sin limitaciones técnicas, a diferencia de Meta Ads."
 ---
 
 **En resumen:** Hacer publicidad en Google Ads en Colombia es una de las estrategias más efectivas para conseguir clientes nuevos. Mientras el SEO toma meses en posicionar, Google Ads puede generar leads desde el primer día.
@@ -216,5 +225,7 @@ Los clics y las impresiones comienzan desde el primer día. Las conversiones (ve
 **¿Google Ads penaliza las páginas web lentas?**
 
 Sí, desde 2021 Google penaliza los sitios lentos también en anuncios pagados. Si tu web carga en más de 3 segundos, tu Quality Score baja y pagas más por cada clic. Una <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}">página web optimizada</a> es inversión complementaria a Google Ads.
+
+Una vez que tu campaña esté corriendo, el siguiente paso es exprimir cada peso invertido: la guía de [cómo optimizar el ROI de tus campañas de Google Ads]({{ '/blog/optimizar-roi-campaigns-ads/' | relative_url }}) tiene el proceso paso a paso.
 
 {% include button.html text="Solicitar asesoría en Google Ads" %}

@@ -335,6 +335,8 @@ Funciones de compra directa dentro de las redes sociales se vuelven estándar.
 | Certificaciones y case studies como social proof | Influencer marketing micro-localizado |
 {:class="table_blog"}
 
+Si "influencer marketing micro-localizado" te llamó la atención, profundiza en la guía de [5 tipos de influencers para tu marca]({{ '/blog/5-tipos-de-influencers-para-tu-marca/' | relative_url }}) para elegir el perfil correcto según tu objetivo.
+
 ## Conclusión: inversión inteligente en manejo de redes sociales
 
 El manejo de redes sociales para empresas en Colombia requiere una inversión estratégica, no un gasto operativo. Las empresas que entienden esta diferencia y asignan recursos adecuados obtienen ventajas competitivas sostenibles.

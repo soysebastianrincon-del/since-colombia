@@ -26,6 +26,11 @@ related_categories:
   - casos-estudio
 redirect_from:
   - /blog/como-elegir-agencia-marketing/
+faq:
+  - pregunta: "¿Cómo elegir la mejor empresa de marketing digital en Colombia?"
+    respuesta: "Exige 5 cosas: casos reales con métricas verificables (ROAS, CTR, leads/día), transparencia en los reportes, experiencia comprobable en clientes reales, equipo identificable con nombre y LinkedIn, y una metodología clara con timelines realistas."
+  - pregunta: "¿Cuáles son las señales de alerta de una agencia de marketing digital?"
+    respuesta: "Promesas de primeros lugares garantizados en Google, precios muy por debajo del mercado, resultados sin números concretos, informes confidenciales o incomprensibles, y equipos expertos sin nombres ni rostros verificables."
 ---
 
 **En resumen:** Para elegir una empresa de marketing digital en Colombia sin equivocarte, exige métricas verificables (ROI, costo por lead, casos documentados), verifica su experiencia en tu sector y evalúa la transparencia de sus reportes. Las promesas de "primeros lugares garantizados en Google" o precios muy por debajo del mercado son señales de alerta.
@@ -532,6 +537,8 @@ Usa este checklist. Cotiza con 3-5 agencias. Haz las preguntas correctas. Evalú
 
 Tiempo estimado: 2-3 semanas de research intensivo.
 
+Si en el camino te das cuenta de que ni cotizar agencias ni hacerlo tú mismo es la respuesta correcta, compara también armar un equipo interno: la guía de [agencia vs equipo interno de marketing]({{ '/blog/agencia-vs-equipo-interno-marketing/' | relative_url }}) desglosa costos y riesgos de cada camino.
+
 **Opción 2: Trabajar con nosotros**
 
 No te venderemos algo que no necesitas. Pero si tu empresa cumple estos criterios, probablemente podemos ayudar:
@@ -549,6 +556,8 @@ No te venderemos algo que no necesitas. Pero si tu empresa cumple estos criterio
 No hay pitch de venta. No hay presión. Solo información útil para que tomes mejor decisión.
 
 {% include button.html text="Agenda llamada estratégica" %}
+
+Ya sea que contrates con nosotros o con otra agencia, no te quedes solo con la promesa inicial: aprende [cómo saber si tu agencia de marketing está funcionando]({{ '/blog/como-saber-si-agencia-marketing-funciona/' | relative_url }}) para exigir los reportes y resultados correctos desde el primer mes.
 
 ---
 
