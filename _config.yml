@@ -86,6 +86,7 @@ exclude:
   - .jekyll-metadata
   - .git
   - README.md
+  - netlify.toml
   - LICENSE
   - package.json
   - package-lock.json

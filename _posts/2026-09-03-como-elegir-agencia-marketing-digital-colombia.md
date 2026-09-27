@@ -68,6 +68,6 @@ Una agencia conviene cuando necesitas varias habilidades coordinadas sin armar e
 
 Si estás empezando, busca foco: un canal, una oferta, una métrica. Si ya tienes ventas y quieres escalar, busca integración entre redes, pauta, SEO y web. Si vendes B2B o servicios de alto ticket, prioriza estrategia, contenido y seguimiento comercial por encima del volumen de publicaciones.
 
-En Since trabajamos con empresas que quieren claridad antes que promesas. Puedes revisar nuestros [servicios de marketing digital]({{ '/servicios/' | relative_url }}) o ver [casos de éxito en Latinoamérica]({{ '/casos-exito-latinoamerica/' | relative_url }}) antes de decidir.
+En Since, [agencia de marketing]({{ '/' | relative_url }}) para pymes en Colombia, trabajamos con empresas que quieren claridad antes que promesas. Puedes revisar nuestros [servicios de marketing digital]({{ '/servicios/' | relative_url }}) o ver [casos de éxito en Latinoamérica]({{ '/casos-exito-latinoamerica/' | relative_url }}) antes de decidir.
 
 {% include button.html text="Evaluar mi estrategia con Since" %}

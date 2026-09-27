@@ -350,7 +350,7 @@ Te piden dinero por adelantado por "resultados futuros". Budget de ads sí va po
 
 ## Por qué empresas guayaquileñas eligen agencias internacionales
 
-Nosotros trabajamos desde Colombia con clientes en Guayaquil y otras ciudades ecuatorianas. Por transparencia, queremos explicar por qué algunas empresas eligen este modelo.
+Somos una [agencia de marketing digital]({{ '/' | relative_url }}) que trabaja desde Colombia con clientes en Guayaquil y otras ciudades ecuatorianas. Por transparencia, queremos explicar por qué algunas empresas eligen este modelo.
 
 **Razón #1: Expertise específico en estrategias que funcionan regional** 
 

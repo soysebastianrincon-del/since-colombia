@@ -146,6 +146,6 @@ Primeros leads: 2-4 semanas si el setup técnico es correcto. Resultados consist
 
 Si tienes una empresa en Caracas (o quieres vender allá desde otro país), el momento de invertir en marketing digital es ahora. La competencia digital en Venezuela es baja, pero cada mes que pasa, más empresas están descubriendo cómo sortear las restricciones técnicas.
 
-Nosotros ya tenemos la solución funcionando para 3 empresas en Venezuela. Podemos tener tu setup técnico listo en 2-3 semanas, no meses.
+Como [agencia de marketing digital en Colombia]({{ '/' | relative_url }}) con operación en Venezuela, ya tenemos la solución funcionando para 3 empresas allá. Podemos tener tu setup técnico listo en 2-3 semanas, no meses.
 
 {% include button.html text="Solicitar información para Venezuela" %}

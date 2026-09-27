@@ -541,7 +541,7 @@ Si en el camino te das cuenta de que ni cotizar agencias ni hacerlo tú mismo es
 
 **Opción 2: Trabajar con nosotros**
 
-No te venderemos algo que no necesitas. Pero si tu empresa cumple estos criterios, probablemente podemos ayudar:
+Somos una [agencia de marketing digital en Colombia]({{ '/' | relative_url }}) y no te venderemos algo que no necesitas. Pero si tu empresa cumple estos criterios, probablemente podemos ayudar:
 
 - Presupuesto mínimo: COP $2M/mes (gestión + publicidad)
 - Empresa establecida (no startup pre-revenue)

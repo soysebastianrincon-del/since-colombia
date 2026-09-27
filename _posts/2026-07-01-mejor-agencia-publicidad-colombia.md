@@ -176,7 +176,7 @@ Si tu duda principal es el presupuesto, revisa nuestra guía de [cuánto cobra u
 
 No somos la agencia más grande de Colombia ni la más antigua. Pero para PYMES y empresas en crecimiento que buscan resultados medibles sin pagar sobrecostos de grandes estructuras, somos una opción sólida.
 
-Trabajamos con empresas colombianas de todos los tamaños, desde startups hasta compañías con operación en varios países. Nuestro enfoque es modular: empiezas con los servicios que necesitas y escalas cuando ves resultados.
+Como [agencia de marketing digital]({{ '/' | relative_url }}), trabajamos con empresas colombianas de todos los tamaños, desde startups hasta compañías con operación en varios países. Nuestro enfoque es modular: empiezas con los servicios que necesitas y escalas cuando ves resultados.
 
 No prometemos posiciones #1 en Google en una semana ni miles de seguidores falsos. Prometemos estrategia clara, ejecución profesional y transparencia total en cada peso invertido.
 

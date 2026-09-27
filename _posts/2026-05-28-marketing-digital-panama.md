@@ -154,7 +154,7 @@ No exactamente. Aunque hay similitudes culturales, Panamá tiene particularidade
 
 El mercado panameño ofrece una ventana de oportunidad que no durará para siempre. Con baja competencia digital, alto poder adquisitivo y una economía estable, las empresas que inviertan ahora en marketing digital estarán posicionadas para dominar sus nichos cuando la competencia llegue.
 
-Nosotros ya tenemos experiencia en Panamá trabajando con clientes de logística y servicios. Sabemos qué funciona y qué no.
+Desde [Since Marketing]({{ '/' | relative_url }}) ya tenemos experiencia en Panamá trabajando con clientes de logística y servicios. Sabemos qué funciona y qué no.
 
 <figure class="wrapper">
   <img src="{{ '/img/oportunidad-marketing-digital-panama.avif' | relative_url }}"
