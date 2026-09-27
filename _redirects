@@ -36,7 +36,7 @@
 
 # --- Posts de blog renombrados / consolidados ---
 /blog/caso-exito-distribucion-industrial/        /casos-exito-latinoamerica/                                      301!
-/blog/como-elegir-agencia-marketing/              /blog/empresas-marketing-digital-colombia/                      301!
+/blog/como-elegir-agencia-marketing/              /blog/como-elegir-agencia-marketing-digital-colombia/                      301!
 /blog/guia-marketing-industrial/                 /blog/                                                           301!
 /blog/herramientas-analytics-marrketing-digital/ /blog/                                                           301!
 /blog/manejo-profesional-redes-sociales/         /blog/como-funciona-manejo-redes-sociales-empresas-colombia/     301!
@@ -62,3 +62,8 @@
 # --- Landing Leadsy desactivada (2026-09-21) ---
 /landing-leadsy/          /          301!
 /landing-leadsy.html      /          301!
+
+# --- Posts fusionados (2026-09-26) ---
+/blog/empresas-marketing-digital-colombia/      /blog/como-elegir-agencia-marketing-digital-colombia/          301!
+/blog/cuanto-cobra-agencia-publicidad-colombia/  /blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/  301!
+/blog/cuanto-cuesta-y-rinde-marketing-digital/  /blog/cuanto-cuesta-marketing-digital-colombia/                  301!

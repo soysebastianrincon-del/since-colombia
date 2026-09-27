@@ -167,7 +167,7 @@ Para generar leads consistentes. Recomendado para: la mayoría de pymes colombia
 
 Para dominar keywords competitivas y escalar rápido. Recomendado para: empresas con equipo de ventas preparado para recibir muchos leads.
 
-Si estás evaluando delegar la gestión de tus campañas, aquí puedes ver [cuánto cobra una agencia de publicidad en Colombia]({{ '/blog/cuanto-cobra-agencia-publicidad-colombia/' | relative_url }}) antes de decidir.
+Si estás evaluando delegar la gestión de tus campañas, aquí puedes ver [cuánto cobra una agencia de publicidad en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}) antes de decidir.
 
 ## Errores comunes al hacer Google Ads en Colombia
 

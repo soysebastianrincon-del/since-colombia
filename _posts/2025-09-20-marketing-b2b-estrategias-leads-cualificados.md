@@ -756,7 +756,7 @@ Si quieres profundizar en marketing B2B y casos reales, revisa estos contenidos:
 - <a href="{{ '/blog/estrategias-b2b-agencias-marketing-digital-colombia/' | relative_url }}">Estrategias B2B para agencias de marketing digital</a> - Si tu negocio es una agencia, tácticas específicas para tu caso
 - <a href="{{ '/blog/caso-haskell-venezuela/' | relative_url }}">Caso Haskell Venezuela: ROAS 5x en país con restricciones Meta</a> - Proceso completo mes a mes
 - <a href="{{ '/blog/marketing-digital-venezuela/' | relative_url }}">Marketing digital en Venezuela 2026</a> - Cómo superar restricciones técnicas de Meta Ads
-- <a href="{{ '/blog/empresas-marketing-digital-colombia/' | relative_url }}">Cómo elegir agencia de marketing digital en Colombia</a> - Guía completa de selección
+- <a href="{{ '/blog/como-elegir-agencia-marketing-digital-colombia/' | relative_url }}">Cómo elegir agencia de marketing digital en Colombia</a> - Guía completa de selección
 - <a href="{{ '/blog/guia-conseguir-clientes-predecible/' | relative_url }}">Cómo conseguir clientes de forma predecible</a> - Sistema completo de captación más allá de B2B, para dejar de depender de referidos
 - <a href="{{ '/blog/marketing-digital-para-empresas-por-sector-colombia/' | relative_url }}">Marketing digital por sector en Colombia</a> - Estrategias específicas si tu negocio no es B2B puro sino de un sector particular
 

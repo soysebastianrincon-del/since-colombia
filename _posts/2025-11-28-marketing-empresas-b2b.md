@@ -552,7 +552,7 @@ Enfocas energía en cerrar ventas y dirigir empresa. Nosotros manejamos generaci
 Si quieres profundizar en marketing B2B, revisa estos contenidos:
 
 - <a href="{{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}">Marketing B2B: estrategias que generan leads cualificados</a> - Guía completa y detallada sobre marketing B2B
-- <a href="{{ '/blog/empresas-marketing-digital-colombia/' | relative_url }}">Empresas de marketing digital en Colombia: cómo elegir</a> - Criterios para evaluar agencias profesionales
+- <a href="{{ '/blog/como-elegir-agencia-marketing-digital-colombia/' | relative_url }}">Empresas de marketing digital en Colombia: cómo elegir</a> - Criterios para evaluar agencias profesionales
 - <a href="{{ '/blog/caso-exito-haskell-colombia/' | relative_url }}">Caso Haskell Colombia: 300% crecimiento en ventas</a> - Proceso completo de transformación digital B2B
 - <a href="{{ '/blog/marketing-digital-venezuela/' | relative_url }}">Marketing digital en Venezuela 2025</a> - Superar restricciones técnicas de Meta Ads
 
