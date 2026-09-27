@@ -25,7 +25,7 @@ related_categories:
 **En resumen:** Para aumentar ventas a través de redes sociales necesitas un embudo de conversión definido: contenido que atraiga a tu cliente ideal, ofertas claras con llamados a la acción, respuesta rápida en mensajes directos y remarketing a quienes ya interactuaron. Las redes venden cuando dejan de usarse como vitrina y se gestionan como canal comercial.
 {: .resumen}
 
-La mayoría de empresas tienen redes sociales, pero pocas las utilizan para vender de verdad. Después de trabajar con más de 57 clientes, estas son las estrategias que realmente funcionan.
+La mayoría de empresas tienen redes sociales, pero pocas las utilizan para vender de verdad. Después de trabajar con más de 70 clientes, estas son las estrategias que realmente funcionan.
 
 ## 1. Define tu embudo de conversión social
 

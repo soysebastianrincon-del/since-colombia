@@ -198,6 +198,6 @@ Ahora que sabes los rangos de precios reales del mercado, el siguiente paso es d
 
 Si además de marketing digital evalúas publicidad tradicional o campañas 360, revisa nuestra guía de [cuánto cobra una agencia de publicidad en Colombia]({{ '/blog/cuanto-cobra-agencia-publicidad-colombia/' | relative_url }}) y la comparativa de [mejor agencia de publicidad en Colombia]({{ '/blog/mejor-agencia-publicidad-colombia/' | relative_url }}) para elegir con criterio. Si tu enfoque es específicamente Google Ads, la guía de [Google Ads para PYMES en Colombia]({{ '/blog/google-ads-pymes-colombia-guia/' | relative_url }}) tiene presupuestos y estrategias por industria. Y si quieres proyectar cuánto presupuestar según el tamaño de tu empresa, revisa nuestra guía de [presupuesto de marketing digital en Colombia]({{ '/blog/cuanto-cuesta-marketing-digital-colombia/' | relative_url }}).
 
-En Since Marketing, [agencia de marketing digital en Colombia]({{ '/' | relative_url }}), trabajamos con empresas de todos los tamaños. Te ayudamos a identificar la estrategia correcta para tu presupuesto, sin venderte servicios que no necesitas.
+En [Since Marketing]({{ '/' | relative_url }}) trabajamos con empresas de todos los tamaños. Te ayudamos a identificar la estrategia correcta para tu presupuesto, sin venderte servicios que no necesitas.
 
 {% include button.html text="Solicitar cotización personalizada" %}

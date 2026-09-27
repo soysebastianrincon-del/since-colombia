@@ -40,6 +40,6 @@ No conviene publicar una sola página genérica de "Latinoamérica" y esperar qu
 
 Si estás evaluando expansión, revisa también [cuánto cuesta el marketing digital en Colombia]({{ '/blog/cuanto-cuesta-marketing-digital-colombia/' | relative_url }}) para comparar presupuestos de referencia y nuestros [servicios de campañas Ads y embudos]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}) si necesitas validar demanda rápido.
 
-Si tu operación principal está en Colombia, conoce cómo trabajamos como [agencia de marketing digital en Colombia]({{ '/' | relative_url }}).
+Si tu operación principal está en Colombia, conoce [cómo trabajamos en Since]({{ '/' | relative_url }}).
 
 {% include button.html text="Planear expansión digital a Perú" %}

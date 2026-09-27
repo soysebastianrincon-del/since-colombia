@@ -1,63 +1,64 @@
-# Redirecciones de Since Marketing — INVENTARIO DE REFERENCIA (no se publica)
-# El sitio esta en GitHub Pages, que IGNORA este archivo (confirmado 2026-09-17:
-# todas estas URLs devolvian 404 en produccion).
-# Las redirecciones reales se implementan con el plugin jekyll-redirect-from:
-# cada origen esta en `redirect_from:` del front matter de su pagina destino.
-# Si agregas una regla aqui, agregala tambien en el front matter del destino.
+# Redirecciones de Since Marketing
+# Netlify: este archivo se copia a _site (include en _config.yml) y da 301 reales.
+#   "301!" fuerza la regla aunque exista un archivo en esa ruta: jekyll-redirect-from
+#   genera paginas HTML en las URLs viejas y, sin "!", Netlify serviria esa pagina.
+# GitHub Pages ignora este archivo; alli funcionan los `redirect_from:` del front
+# matter de cada destino (meta refresh). Mientras el DNS apunte a GitHub Pages hay
+# que mantener ambos: toda regla nueva va aqui Y en el redirect_from del destino.
 # Excepcion: /QUICK_START/ no se redirige (un 404 es la respuesta correcta).
 
 # --- Servicios eliminados / renombrados ---
-/servicios/creacion-audiovisual/       /servicios/branding/                                  301
-/servicios/publicidad-ia-chatgpt/      /servicios/campanas-ads-y-embudos-de-venta/           301
-/servicios/publicidad-ia-chatgpt       /servicios/campanas-ads-y-embudos-de-venta/           301
+/servicios/creacion-audiovisual/       /servicios/branding/                                  301!
+/servicios/publicidad-ia-chatgpt/      /servicios/campanas-ads-y-embudos-de-venta/           301!
+/servicios/publicidad-ia-chatgpt       /servicios/campanas-ads-y-embudos-de-venta/           301!
 
 # --- Páginas de ciudad rebrandeadas (Publicidad Digital -> Marketing Digital) ---
-/publicidad-digital-medellin/                    /marketing-digital-medellin/                                    301
-/publicidad-digital-bucaramanga/                 /marketing-digital-bucaramanga/                                 301
-/publicidad-digital-cali/                        /marketing-digital-cali/                                       301
-/publicidad-digital-manizales/                   /marketing-digital-manizales/                                  301
+/publicidad-digital-medellin/                    /marketing-digital-medellin/                                    301!
+/publicidad-digital-bucaramanga/                 /marketing-digital-bucaramanga/                                 301!
+/publicidad-digital-cali/                        /marketing-digital-cali/                                       301!
+/publicidad-digital-manizales/                   /marketing-digital-manizales/                                  301!
 
 # --- Páginas legacy / limpieza de contenido ---
-/casos-exito/                                    /casos-exito-latinoamerica/                                    301
-/categoria/                                      /blog/                                                          301
-/marketing-digital-guayaquil/                    /blog/agencia-marketing-digital-guayaquil-ecuador/              301
-/privacidad                                      /politica-privacidad/                                          301
+/casos-exito/                                    /casos-exito-latinoamerica/                                    301!
+/categoria/                                      /blog/                                                          301!
+/marketing-digital-guayaquil/                    /blog/agencia-marketing-digital-guayaquil-ecuador/              301!
+/privacidad                                      /politica-privacidad/                                          301!
 
 # --- Documentos internos que quedaron públicos por error ---
-/GTM_ANALYTICS_SETUP_GUIDE/                      /                                                                301
-/REFACTORING_SUMMARY/                            /                                                                301
-/QUICK_START/                                    /404.html                                                        301
+/GTM_ANALYTICS_SETUP_GUIDE/                      /                                                                301!
+/REFACTORING_SUMMARY/                            /                                                                301!
+/QUICK_START/                                    /404.html                                                        301!
 
 # --- Categorías de blog renombradas ---
-/blog/categoria/casos-estudio/                   /blog/casos-estudio/                                             301
-/blog/categoria/estrategias-marketing/           /blog/estrategias-marketing/                                     301
-/blog/categoria/optimizacion-resultados/         /blog/optimizacion-resultados/                                   301
+/blog/categoria/casos-estudio/                   /blog/casos-estudio/                                             301!
+/blog/categoria/estrategias-marketing/           /blog/estrategias-marketing/                                     301!
+/blog/categoria/optimizacion-resultados/         /blog/optimizacion-resultados/                                   301!
 
 # --- Posts de blog renombrados / consolidados ---
-/blog/caso-exito-distribucion-industrial/        /casos-exito-latinoamerica/                                      301
-/blog/como-elegir-agencia-marketing/              /blog/empresas-marketing-digital-colombia/                      301
-/blog/guia-marketing-industrial/                 /blog/                                                           301
-/blog/herramientas-analytics-marrketing-digital/ /blog/                                                           301
-/blog/manejo-profesional-redes-sociales/         /blog/como-funciona-manejo-redes-sociales-empresas-colombia/     301
-/blog/manejo-redes-sociales-empresas-colombia-guia/ /blog/como-funciona-manejo-redes-sociales-empresas-colombia/  301
-/blog/marketing-b2b-empresas/                    /blog/marketing-empresas-b2b/                                    301
-/blog/optimizacion-roi-campanas-ads/             /blog/optimizar-roi-campaigns-ads/                               301
-/blog/posicionamiento-seo-para-negocios/         /blog/seo-para-agencias-marketing-colombia/                      301
-/blog/publicidad-linkedin-ads-b2b/               /blog/estrategias-efectivas-linkedin-ads-colombia/               301
-/blog/tipos-influencers-para-tu-marca/           /blog/5-tipos-de-influencers-para-tu-marca/                      301
+/blog/caso-exito-distribucion-industrial/        /casos-exito-latinoamerica/                                      301!
+/blog/como-elegir-agencia-marketing/              /blog/empresas-marketing-digital-colombia/                      301!
+/blog/guia-marketing-industrial/                 /blog/                                                           301!
+/blog/herramientas-analytics-marrketing-digital/ /blog/                                                           301!
+/blog/manejo-profesional-redes-sociales/         /blog/como-funciona-manejo-redes-sociales-empresas-colombia/     301!
+/blog/manejo-redes-sociales-empresas-colombia-guia/ /blog/como-funciona-manejo-redes-sociales-empresas-colombia/  301!
+/blog/marketing-b2b-empresas/                    /blog/marketing-empresas-b2b/                                    301!
+/blog/optimizacion-roi-campanas-ads/             /blog/optimizar-roi-campaigns-ads/                               301!
+/blog/posicionamiento-seo-para-negocios/         /blog/seo-para-agencias-marketing-colombia/                      301!
+/blog/publicidad-linkedin-ads-b2b/               /blog/estrategias-efectivas-linkedin-ads-colombia/               301!
+/blog/tipos-influencers-para-tu-marca/           /blog/5-tipos-de-influencers-para-tu-marca/                      301!
 
 # --- Restos de posts de ejemplo de Jekyll ---
-/blog/welcome-to-jekyll-copy-2/    /blog/    301
-/blog/welcome-to-jekyll-copy-3/    /blog/    301
-/blog/welcome-to-jekyll-copy-4/    /blog/    301
-/blog/welcome-to-jekyll-copy-5/    /blog/    301
-/blog/welcome-to-jekyll-copy-7/    /blog/    301
-/blog/welcome-to-jekyll-copy-8/    /blog/    301
-/blog/welcome-to-jekyll-copy-9/    /blog/    301
-/blog/welcome-to-jekyll-copy-10/   /blog/    301
-/blog/welcome-to-jekyll-copy-11/   /blog/    301
-/blog/welcome-to-jekyll-copy-12/   /blog/    301
+/blog/welcome-to-jekyll-copy-2/    /blog/    301!
+/blog/welcome-to-jekyll-copy-3/    /blog/    301!
+/blog/welcome-to-jekyll-copy-4/    /blog/    301!
+/blog/welcome-to-jekyll-copy-5/    /blog/    301!
+/blog/welcome-to-jekyll-copy-7/    /blog/    301!
+/blog/welcome-to-jekyll-copy-8/    /blog/    301!
+/blog/welcome-to-jekyll-copy-9/    /blog/    301!
+/blog/welcome-to-jekyll-copy-10/   /blog/    301!
+/blog/welcome-to-jekyll-copy-11/   /blog/    301!
+/blog/welcome-to-jekyll-copy-12/   /blog/    301!
 
 # --- Landing Leadsy desactivada (2026-09-21) ---
-/landing-leadsy/          /          301
-/landing-leadsy.html      /          301
+/landing-leadsy/          /          301!
+/landing-leadsy.html      /          301!

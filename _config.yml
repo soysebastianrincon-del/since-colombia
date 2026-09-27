@@ -103,6 +103,7 @@ exclude:
 # Incluir archivos
 include:
   - .well-known
+  - _redirects
 
 # Mantener archivos
 keep_files:

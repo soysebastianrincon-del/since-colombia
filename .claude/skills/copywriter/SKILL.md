@@ -511,4 +511,4 @@ canonical: /publicidad-digital-cali
 ✅ **Correcto:** "Agenda tu consultoría. Disponibilidad limitada este mes."
 
 ❌ **Contenido genérico que aplica a cualquier agencia**
-✅ **Correcto:** "Since Marketing ha posicionado más de 50 empresas en Colombia con estrategias de SEO y campañas Ads con ROAS medible" (específico de Since)
+✅ **Correcto:** "Since Marketing ha posicionado más de 70 empresas en Colombia con estrategias de SEO y campañas Ads con ROAS medible" (específico de Since)

@@ -1,0 +1,35 @@
+---
+layout: general
+title: "Marketing Digital por Ciudad en Colombia | Since"
+description: "Páginas de marketing digital para cada ciudad donde trabaja Since: Bogotá, Medellín, Cali, Barranquilla, Bucaramanga, Pereira, Manizales y más."
+hero: /img/nosotros-since-marketing-digital.avif
+jpg: /img/nosotros-since-marketing-digital-1440.jpg
+h1: Marketing digital por ciudad en Colombia
+excerpt: Cada mercado tiene su competencia, sus costos y sus temporadas. Elige tu ciudad.
+permalink: /ciudades/
+canonical: https://agenciasincemarketing.com/ciudades/
+last_modified_at: 2026-09-26
+sitemap: {changefreq: monthly, priority: 0.7}
+---
+
+<section class="wrapper">
+  <div class="highlighted-title text_center">
+    <h2>Ciudades donde trabajamos</h2>
+    <p>Una campaña en Bogotá compite con cientos de agencias; en Tunja o Pereira, con muy pocas. Por eso cada ciudad tiene su propia página con precios, sectores con más oportunidad y preguntas frecuentes del mercado local.</p>
+  </div>
+  {%- assign ciudades = site.pages | where_exp: "p", "p.ciudad" | sort: "ciudad" -%}
+  <div class="three_columns">
+    {%- for c in ciudades %}
+    <div class="hover flow">
+      <h3><a href="{{ c.url | relative_url }}" title="{{ c.title | escape }}">Marketing digital en {{ c.ciudad }}</a></h3>
+      <p>{{ c.excerpt | default: c.description | strip_html }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="wrapper highlighted-title flow text_center">
+  <h2>¿Tu ciudad no está en la lista?</h2>
+  <p>Trabajamos con empresas en todo Colombia, además de Ecuador, Venezuela y Panamá. Conoce <a href="{{'/'|relative_url}}">Since Marketing</a> o revisa las <a href="{{'/sectores/'|relative_url}}" title="Marketing digital por sector">estrategias por sector</a>.</p>
+  {% include button.html text="Cuéntanos dónde está tu negocio" %}
+</section>

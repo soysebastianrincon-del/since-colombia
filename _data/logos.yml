@@ -1,6 +1,6 @@
 # Fuente única de logos de clientes
 # Para agregar/quitar un logo, edita solo este archivo.
-# Grupos: todos (home, nosotros) | pauta (campanas, audiovisual, ia) | redes (administracion-redes)
+# Grupos: todos (home, nosotros) | pauta (campanas, ia) | redes (administracion-redes)
 
 todos:
   - { alt: "Almo Clinic",              src: "/img/logos-pauta/almo-clinic.avif" }

@@ -154,7 +154,7 @@ La decisión de matricular se investiga con meses de anticipación. Si no aparec
 
 Cada reserva que llega por Booking o Expedia es margen que se queda en el camino. La meta es que te reserven directo a ti.
 
-**Canal principal:** campañas que priorizan la reserva directa hacia tu propio motor de reservas + contenido audiovisual que vende la experiencia + SEO para captar búsquedas de reserva directa.
+**Canal principal:** campañas que priorizan la reserva directa hacia tu propio motor de reservas + contenido en redes que vende la experiencia + SEO para captar búsquedas de reserva directa.
 
 **Qué funciona:** ajustar inversión y mensaje según la temporada (capturar demanda ya existente en temporada alta, generarla en temporada baja), y tener en cuenta que el turista extranjero busca y decide distinto al nacional.
 
