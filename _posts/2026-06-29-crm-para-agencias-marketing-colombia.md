@@ -24,16 +24,16 @@ related_services:
 related_categories:
   - estrategias-marketing
 faq:
-  - pregunta: "¿Qué es un CRM y para qué sirve en una agencia de marketing?"
-    respuesta: "Un CRM (Customer Relationship Management) es un software que centraliza toda la información de tus clientes y prospectos: contactos, historial de comunicación, oportunidades de venta y campañas de marketing. Para una agencia, sirve para rastrear leads desde que llegan hasta que se convierten en clientes, automatizar seguimientos y medir el ROI de cada campaña."
-  - pregunta: "¿Cuál es el mejor CRM para una agencia de marketing pequeña en Colombia?"
-    respuesta: "Para agencias pequeñas en Colombia, HubSpot CRM (gratuito) o Clientify (desde $30 USD/mes) son las mejores opciones. HubSpot es ideal si usas inbound marketing; Clientify está diseñado específicamente para el mercado latinoamericano con precios en COP y soporte en español."
-  - pregunta: "¿Cuánto cuesta un CRM para agencias de marketing en Colombia?"
-    respuesta: "Los precios van desde gratis (HubSpot Starter, Zoho CRM) hasta $150 USD/mes por usuario (Salesforce, HubSpot Enterprise). En Colombia, Clientify ofrece planes desde $30 USD/mes y varias herramientas locales con precios en COP desde $50,000 mensuales por usuario."
-  - pregunta: "¿Qué integraciones debe tener un CRM para una agencia de marketing?"
-    respuesta: "Un CRM para agencias debe integrarse con Google Ads, Meta Ads, email marketing (Mailchimp, ActiveCampaign), WhatsApp Business, calendario de citas y herramientas de facturación. La integración con WhatsApp es especialmente importante para el mercado colombiano."
-  - pregunta: "¿CRM o Excel para gestionar clientes de una agencia?"
-    respuesta: "Excel funciona cuando tienes menos de 10 clientes. A partir de 15 clientes activos, un CRM te ahorra 10+ horas semanales en tareas administrativas, elimina errores de datos duplicados y automatiza seguimientos que en Excel simplemente se pierden."
+  - pregunta: "¿Cuál es el CRM más usado por agencias en Colombia?"
+    respuesta: "HubSpot CRM es el más usado a nivel global y también en Colombia, especialmente por su versión gratuita. Clientify está ganando terreno por su enfoque en el mercado latinoamericano y su integración nativa con WhatsApp."
+  - pregunta: "¿Puedo migrar mis datos de Excel a un CRM?"
+    respuesta: "Sí, todos los CRM mencionados permiten importar archivos CSV o Excel. La migración toma entre 1 y 4 horas dependiendo del volumen de datos."
+  - pregunta: "¿Un CRM reemplaza a mi equipo de ventas?"
+    respuesta: "No. Un CRM es una herramienta que potencia a tu equipo de ventas, no lo reemplaza. Automatiza tareas administrativas, pero la relación con el cliente y el cierre de ventas sigue siendo un trabajo humano."
+  - pregunta: "¿Qué CRM recomiendas para una agencia que recién empieza en Colombia?"
+    respuesta: "HubSpot CRM gratuito. No tiene costo, incluye gestión de contactos, pipeline de ventas y reportes básicos. Cuando la agencia crezca, migras a un plan pago sin perder los datos."
+  - pregunta: "¿El CRM se integra con las herramientas que ya uso?"
+    respuesta: "La mayoría de los CRM modernos tienen API abierta y cientos de integraciones nativas. Verifica específicamente que el CRM que elijas se integre con Google Ads, Meta Ads y WhatsApp, que son las herramientas críticas para una agencia en Colombia. Si necesitas ayuda para implementar un CRM en tu agencia o quieres una estrategia de marketing que alimente tu pipeline de ventas, en Since Marketing te ayudamos a diseñar el proceso completo desde la atracción de leads hasta el cierre. Si buscas automatizar la calificación y el primer contacto con leads, conoce nuestro agente de inteligencia artificial para ventas."
 ---
 
 **En resumen:** Un CRM para agencias de marketing en Colombia ya no es un lujo: es una necesidad operativa. Cuando tu agencia pasa de 5 a 15 clientes, el número de tareas administrativas se multiplica y el Excel deja de funcionar.
@@ -69,7 +69,7 @@ El resultado: tu equipo dedica menos tiempo a tareas administrativas y más a lo
 
 ## Los mejores CRM para agencias de marketing en Colombia
 
-### HubSpot CRM — Mejor para inbound marketing
+### HubSpot CRM para agencias de inbound marketing
 
 HubSpot es el CRM más popular del mundo y su versión gratuita es sorprendentemente completa. Ideal para agencias que trabajan con inbound marketing y content marketing.
 
@@ -81,7 +81,7 @@ HubSpot es el CRM más popular del mundo y su versión gratuita es sorprendentem
 | Ideal para | Agencias que hacen inbound marketing y content marketing |
 | Limitación | La versión gratuita no tiene automatización avanzada ni reportes personalizados |
 
-### Clientify — Hecho para Latinoamérica
+### Clientify, un CRM hecho para Latinoamérica
 
 Clientify es un CRM diseñado específicamente para el mercado latinoamericano, con precios en USD pero adaptado a las necesidades de agencias en Colombia.
 
@@ -92,7 +92,7 @@ Clientify es un CRM diseñado específicamente para el mercado latinoamericano, 
 | Ideal para | Agencias pequeñas y medianas en Colombia |
 | Ventaja diferencial | Integración nativa con WhatsApp y soporte en español |
 
-### Zoho CRM — Mejor relación calidad-precio
+### Zoho CRM para agencias con presupuesto ajustado
 
 Zoho CRM ofrece una de las mejores relaciones calidad-precio del mercado, con una versión gratuita generosa y planes pagos muy accesibles.
 
@@ -104,7 +104,7 @@ Zoho CRM ofrece una de las mejores relaciones calidad-precio del mercado, con un
 | Ideal para | Agencias con presupuesto ajustado que necesitan funcionalidades avanzadas |
 | Desventaja | Curva de aprendizaje más pronunciada |
 
-### Salesforce — Mejor para agencias grandes
+### Salesforce para agencias con más de 50 cuentas
 
 Salesforce es el CRM empresarial por excelencia. Si tu agencia maneja 50+ cuentas activas, tiene equipo de ventas dedicado y necesita reportes avanzados, esta es la opción.
 
@@ -125,7 +125,7 @@ Salesforce es el CRM empresarial por excelencia. Si tu agencia maneja 50+ cuenta
   <figcaption>Comparativa de los 4 mejores CRM para agencias de marketing en Colombia: precios, integraciones y perfil recomendado.</figcaption>
 </figure>
 
-## ¿Cómo elegir el CRM correcto para tu agencia en Colombia?
+## ¿Cómo elegir el CRM para tu agencia de marketing?
 
 Tres preguntas te ayudarán a decidir:
 
@@ -140,7 +140,7 @@ Tres preguntas te ayudarán a decidir:
 **¿Necesitas automatización de marketing integrada?**
 - Si haces email marketing, scoring de leads y nurturing automatizado, HubSpot o Clientify tienen estas funciones integradas. Zoho requiere configuraciones adicionales con Zapier.
 
-## Integraciones imprescindibles para un CRM de agencia en Colombia
+## Integraciones que debe tener un CRM para agencias
 
 No importa qué CRM elijas, debe integrarse con estas herramientas para ser realmente útil:
 
@@ -152,7 +152,7 @@ No importa qué CRM elijas, debe integrarse con estas herramientas para ser real
 
 **Calendario de citas:** Calendly o Google Calendar. Cuando un lead agenda una llamada, el CRM debe registrar la actividad automáticamente.
 
-## CRM vs Excel: ¿cuándo hacer el cambio?
+## CRM vs Excel: ¿cuándo dejar la hoja de cálculo?
 
 | Señal | Significa que necesitas un CRM |
 |---|---|---|

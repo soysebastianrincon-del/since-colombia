@@ -2,7 +2,7 @@
 layout: post
 title: "Marketing digital para empresas B2B: estrategias y casos"
 description: "Guía completa de marketing digital para empresas B2B. Cómo generar leads cualificados, usar redes sociales B2B y casos reales con métricas verificables."
-h1: "Marketing Digital B2B: Estrategias para Generar Leads Cualificados [Guía 2025]"
+h1: "Marketing digital B2B: estrategias para generar leads cualificados [guía 2025]"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date:  2025-11-28 09:00:00 -0500
@@ -46,7 +46,7 @@ Esta guía no es teoría académica. Es el proceso específico que usamos para g
   <figcaption>Estrategias efectivas de marketing digital para empresas B2B que generan leads cualificados y conversiones reales.</figcaption>
 </figure>
 
-## Por qué el marketing para empresas B2B es fundamentalmente diferente
+## Qué cambia en el marketing para empresas B2B frente al B2C
 
 La diferencia no está en "cuál plataforma usar". Está en cómo las personas toman decisiones de compra cuando gastan dinero de la empresa vs dinero propio.
 
@@ -97,7 +97,7 @@ Tu marketing debe hablar a ambos: emoción (confianza, seguridad, estatus) + raz
 
 Si necesitas primero la base conceptual, empieza por [qué es B2B: significado y ejemplos en Colombia]({{ '/blog/que-es-b2b-significado-ejemplos-colombia/' | relative_url }}).
 
-## Redes sociales para empresas B2B: cuáles usar y cómo
+## ¿Qué redes sociales usar en marketing digital B2B?
 
 La pregunta no es "¿debo estar en redes sociales?". Es "¿cuáles priorizas y con qué estrategia?". Porque no tienes recursos infinitos.
 
@@ -147,7 +147,7 @@ Costos: Alto. CPC promedio USD $5-12 (vs Meta USD $0.80-2.00). Pero calidad de l
 - Presupuesto total de marketing <USD $1,500/mes
 - Tu producto es mass market B2B (mejor Meta Ads más barato)
 
-### Facebook/Instagram B2B: sí, funcionan (con matices)
+### Facebook e Instagram para B2B: funcionan con matices
 
 Existe el mito de que "Facebook es solo para B2C". Falso. Los gerentes de compras también tienen Facebook, y lo revisan 10x más que LinkedIn.
 
@@ -167,7 +167,7 @@ Existe el mito de que "Facebook es solo para B2C". Falso. Los gerentes de compra
 
 Moraleja: No descartes Meta para B2B por prejuicio.
 
-### TikTok B2B: casi siempre NO
+### TikTok para B2B: casi nunca es prioridad
 
 A menos que vendas a Gen Z (founders de startups sub-30 años), TikTok no es prioridad para B2B tradicional. La excepción:
 
@@ -187,7 +187,7 @@ Para distribuidores industriales, firmas de consultoría, proveedores B2B clási
   <figcaption>Estrategias efectivas en redes sociales para marketing B2B: LinkedIn, Meta Ads y plataformas ideales para empresas.</figcaption>
 </figure>
 
-## Cómo generar leads B2B cualificados (no cualquier lead)
+## ¿Cómo generar leads B2B cualificados?
 
 Lead cualificado ≠ "alguien que llenó formulario". Es alguien que:
 1. Tiene la necesidad que tú resuelves
@@ -372,7 +372,7 @@ Presupuesto para B2B con operación más grande o ticket alto.
 - Media buyer
 - Account manager
 
-## Casos reales B2B de diferentes tamaños
+## Casos reales de marketing digital B2B por tamaño de empresa
 
 ### Caso 1: Holographic Ecuador (B2B mediano)
 
@@ -423,7 +423,7 @@ Presupuesto para B2B con operación más grande o ticket alto.
 
 **Ver caso completo:** Lee el <a href="{{ '/blog/caso-haskell-venezuela/' | relative_url }}">análisis detallado del caso Haskell Venezuela</a> con proceso completo mes a mes y métricas verificables.
 
-### Caso 3: Pequeña empresa servicios B2B (USD $800/mes presupuesto)
+### Caso 3: pequeña empresa de servicios B2B con USD $800/mes
 
 **Industria:** Consultoría contable para PYMEs  
 **Ticket:** USD $400/mes (retainer)  
@@ -518,7 +518,7 @@ Necesitas mínimo 4 meses para evaluar realmente si funciona.
   <figcaption>Estrategias probadas para generar leads cualificados en marketing digital B2B y mejorar la tasa de conversión.</figcaption>
 </figure>
 
-## Tu siguiente paso: de información a resultados
+## Tu siguiente paso en marketing para empresas B2B
 
 Tienes dos caminos:
 

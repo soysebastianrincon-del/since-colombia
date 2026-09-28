@@ -23,6 +23,8 @@ related_services:
   - posicionamiento-web-seo
 related_categories:
   - estrategias-marketing
+faq_visible: true
+faq_titulo: "Preguntas frecuentes sobre qué es B2B"
 faq:
   - pregunta: "¿Qué significa B2B?"
     respuesta: "B2B significa Business-to-Business, un modelo de negocio donde una empresa vende productos o servicios a otras empresas. El comprador no es un consumidor final sino una organización que adquiere para su operación: insumos, maquinaria, software, consultoría o servicios profesionales."
@@ -45,7 +47,7 @@ Lectura de 5 minutos
 
 En Colombia, el marketing B2B está menos saturado que el B2C, lo que representa una oportunidad para las empresas que saben cómo llegar a tomadores de decisión con [estrategias digitales especializadas]({{ '/servicios/' | relative_url }}).
 
-## ¿Qué significa B2B?
+## ¿Qué es B2B y qué significa?
 
 B2B son las siglas de **Business-to-Business** (empresa a empresa). Describe cualquier transacción comercial donde tanto el vendedor como el comprador son organizaciones.
 
@@ -95,7 +97,7 @@ Empresas como **SAP, Microsoft y Oracle** venden licencias empresariales y consu
   <figcaption>Empresas B2B colombianas como Haskell, Tecnoglass y Alpopular demuestran la diversidad del modelo business-to-business en el país.</figcaption>
 </figure>
 
-## Cómo aplicar el marketing digital en una estrategia B2B
+## Marketing digital B2B: cómo aplicarlo en tu empresa
 
 El marketing digital B2B requiere tácticas diferentes al B2C porque el comprador no toma decisiones emocionales, sino que busca información técnica que justifique su inversión ante un comité.
 
@@ -113,11 +115,11 @@ El marketing digital B2B requiere tácticas diferentes al B2C porque el comprado
 
 LinkedIn es la plataforma principal para B2B en Colombia. Su segmentación por cargo, industria, tamaño de empresa y cargo permite llegar directo a gerentes y directores que toman decisiones de compra. Para profundizar en tácticas específicas, revisa nuestras <a href="{{ '/blog/estrategias-b2b-agencias-marketing-digital-colombia/' | relative_url }}">estrategias B2B para agencias de marketing digital</a>.
 
-### Google Ads con intención comercial
+### Google Ads para empresas B2B
 
 En B2B no buscas "zapatos baratos", buscas "proveedor de empaques industriales en Bogotá". Las palabras clave B2B tienen menor volumen pero mucha más intención de compra. Por eso el SEM B2B suele tener mejor ROI que el B2C. Conoce más en nuestra <a href="{{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}">guía completa de marketing B2B para generar leads cualificados</a>.
 
-### Content marketing con casos de estudio
+### Marketing de contenidos con casos de estudio
 
 El comprador B2B no se convierte con un anuncio bonito. Necesita leer casos de uso, ver resultados medibles y comparar opciones. El contenido de autoridad —como el <a href="{{ '/blog/caso-exito-haskell-colombia/' | relative_url }}">caso Haskell Colombia 300% de crecimiento</a>— es lo que mueve la decisión de compra en B2B.
 
@@ -125,7 +127,7 @@ Para una visión más completa de cómo estructurar tu estrategia B2B, incluyend
 
 También te puede interesar: [qué es B2C, con significado y ejemplos en Colombia]({{ '/blog/que-es-b2c-significado-ejemplos-colombia/' | relative_url }}).
 
-## B2B vs B2C: diferencias clave
+## ¿Qué diferencia hay entre B2B y B2C?
 
 | Aspecto | B2B | B2C |
 |---|---|---|

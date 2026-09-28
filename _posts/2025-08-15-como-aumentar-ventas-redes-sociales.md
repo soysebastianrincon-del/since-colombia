@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Cómo Aumentar Ventas a través de Redes Sociales"
+title: "Cómo aumentar ventas a través de redes sociales"
 description: "Descubre las 7 estrategias probadas que utilizamos en Since para convertir seguidores en clientes reales. Casos reales incluidos."
 h1: Con estas estrategias de marketing subimos las ventas de nuestros clientes
 category: estrategias-marketing
@@ -27,7 +27,7 @@ related_categories:
 
 La mayoría de empresas tienen redes sociales, pero pocas las utilizan para vender de verdad. Después de trabajar con más de 70 clientes, estas son las estrategias que realmente funcionan.
 
-## 1. Define tu embudo de conversión social
+## 1. Define tu embudo de ventas en redes sociales
 
 Las redes sociales no son para vender directamente. Son para guiar a tus prospectos hacia una conversión. En Since implementamos este proceso:
 
@@ -44,7 +44,7 @@ El contenido debe servir un propósito comercial. Por ejemplo:
 
 Nuestros clientes que aplican esta secuencia ven incrementos del 40% en leads cualificados.
 
-## 3. Implementa social proof estratégico
+## 3. Implementa prueba social con testimonios específicos
 
 Los testimonios aleatorios no funcionan. Los testimonios específicos sí:
 
@@ -55,7 +55,7 @@ Los testimonios aleatorios no funcionan. Los testimonios específicos sí:
 
 Si no tienes tiempo de ejecutar todo esto internamente, mira [cómo funciona el manejo de redes sociales para empresas en Colombia]({{ '/blog/como-funciona-manejo-redes-sociales-empresas-colombia/' | relative_url }}).
 
-## 4. Optimiza tus perfiles para conversión
+## 4. Optimiza tus perfiles para convertir visitas en ventas
 
 Tu perfil debe funcionar como una landing page:
 
@@ -64,7 +64,7 @@ Tu perfil debe funcionar como una landing page:
 - Highlights que muestren casos de éxito
 - Información de contacto visible
 
-## 5. Usa DMs de forma estratégica
+## 5. Usa los mensajes directos para cerrar ventas
 
 Los mensajes directos son tu arma secreta. Nosotros utilizamos:
 
@@ -72,7 +72,7 @@ Los mensajes directos son tu arma secreta. Nosotros utilizamos:
 2. **Seguimiento personalizado** a quienes interactúan con contenido comercial
 3. **Propuestas directas** solo después de establecer rapport
 
-## 6. Mide las métricas que importan
+## 6. Mide las métricas de ventas que importan
 
 Olvídate de likes y seguidores. Mide:
 
@@ -91,7 +91,7 @@ La mayoría de estas tácticas aplican a negocios que venden al consumidor final
 
 Si tu estrategia de contenido ya está sólida, el siguiente paso para amplificar alcance es sumar aliados: la guía de [5 tipos de influencers para tu marca]({{ '/blog/5-tipos-de-influencers-para-tu-marca/' | relative_url }}) te ayuda a elegir el perfil correcto según tu objetivo.
 
-## Resultado garantizado
+## ¿Cuánto tardan en funcionar estas estrategias de ventas en redes sociales?
 
 Los clientes que implementan estas 7 estrategias ven resultados en las primeras 4 semanas. No es magia, es método.
 

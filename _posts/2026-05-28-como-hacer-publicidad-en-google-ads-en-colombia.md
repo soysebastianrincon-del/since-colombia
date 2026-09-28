@@ -2,7 +2,7 @@
 layout: post
 title: "Cómo hacer publicidad en Google Ads en Colombia"
 description: "Aprende a hacer publicidad en Google Ads en Colombia: configuración, presupuestos, tipos de campaña y optimización. Guía paso a paso con ejemplos reales."
-h1: "Cómo hacer publicidad en Google Ads en Colombia: Guía Completa 2026"
+h1: "Cómo hacer publicidad en Google Ads en Colombia: guía completa 2026"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-05-22 09:00:00 -0500
@@ -23,14 +23,16 @@ related_services:
 related_categories:
   - estrategias-marketing
 faq:
-  - pregunta: "¿Cuánto cuesta el clic promedio en Google Ads en Colombia?"
-    respuesta: "En campañas de búsqueda, el CPC promedio va de $800 a $3,500 COP según la competencia de la keyword; en Display, de $300 a $800 COP."
-  - pregunta: "¿Con cuánto presupuesto puedo empezar en Google Ads en Colombia?"
-    respuesta: "Puedes iniciar con $50,000 COP diarios y escalar según resultados: tú controlas cuánto gastar por día, por clic y por campaña."
-  - pregunta: "¿Qué pasa si configuro mal mi primera campaña de Google Ads?"
-    respuesta: "Puedes gastar hasta $500,000 COP en una semana sin generar una sola venta — es el error más común en empresas colombianas que arrancan sin estrategia clara."
-  - pregunta: "¿Google Ads funciona igual en cualquier ciudad de Colombia?"
-    respuesta: "Sí, no tiene restricciones geográficas: puedes segmentar todo el país o una ciudad específica (Bogotá, Medellín, Cali) sin limitaciones técnicas, a diferencia de Meta Ads."
+  - pregunta: "¿Cuánto es el presupuesto mínimo para Google Ads en Colombia?"
+    respuesta: "No hay mínimo obligatorio, pero recomendamos empezar con al menos $200,000 COP/mes para obtener datos significativos. Con menos de eso, es difícil que el algoritmo de Google optimice tus campañas correctamente."
+  - pregunta: "¿Puedo hacer Google Ads yo mismo o necesito una agencia?"
+    respuesta: "Puedes hacerlo tú mismo si tu presupuesto es menor a $500,000 COP/mes y tienes tiempo para aprender. Para presupuestos mayores, una agencia especializada recupera su costo en eficiencia y mejores resultados."
+  - pregunta: "¿Google Ads funciona para negocios locales pequeños?"
+    respuesta: "Sí, especialmente con segmentación por ciudad y radio. Un restaurante en Bucaramanga, una clínica en Cali o una tienda en Manizales pueden generar clientes nuevos con inversiones desde $200,000 COP/mes."
+  - pregunta: "¿Cuánto tiempo toma ver resultados con Google Ads?"
+    respuesta: "Los clics y las impresiones comienzan desde el primer día. Las conversiones (ventas o leads) pueden tardar 1-4 semanas dependiendo de la optimización de tu página web y tu proceso de ventas."
+  - pregunta: "¿Google Ads penaliza las páginas web lentas?"
+    respuesta: "Sí, desde 2021 Google penaliza los sitios lentos también en anuncios pagados. Si tu web carga en más de 3 segundos, tu Quality Score baja y pagas más por cada clic. Una página web optimizada es inversión complementaria a Google Ads. Una vez que tu campaña esté corriendo, el siguiente paso es exprimir cada peso invertido: la guía de cómo optimizar el ROI de tus campañas de Google Ads tiene el proceso paso a paso."
 ---
 
 **En resumen:** Hacer publicidad en Google Ads en Colombia es una de las estrategias más efectivas para conseguir clientes nuevos. Mientras el SEO toma meses en posicionar, Google Ads puede generar leads desde el primer día.
@@ -62,9 +64,9 @@ Google Ads tiene ventajas específicas para el mercado colombiano que otras plat
 
 **Segmentación precisa:** Puedes mostrar tus anuncios solo a personas en Bogotá que busquen exactamente lo que vendes, en el horario que elijas y desde el dispositivo que prefieras.
 
-## Tipos de campaña de Google Ads para Colombia
+## Tipos de campañas de Google Ads
 
-### Campañas de Búsqueda (Search Ads)
+### Campañas de búsqueda (Search Ads)
 
 Son los anuncios de texto que aparecen cuando alguien busca en Google. Son el tipo de campaña más efectivo para empresas colombianas porque capturan demanda existente.
 
@@ -100,15 +102,15 @@ Ideales para e-commerce. Muestran tus productos con imagen, precio y nombre dire
   <figcaption>Los 4 tipos de campañas de Google Ads más efectivos para empresas colombianas según tu objetivo de negocio.</figcaption>
 </figure>
 
-## Paso a paso: cómo configurar Google Ads en Colombia
+## Cómo hacer publicidad en Google Ads paso a paso
 
-### Paso 1: Configura tu cuenta de Google Ads
+### Paso 1: configura tu cuenta de Google Ads
 
 Ve a ads.google.com y crea una cuenta. Usa un correo electrónico que revises a diario. Configura tu método de pago con tarjeta de crédito, débito o PSE (si tu banco lo permite).
 
 **Importante:** Verifica que tu moneda esté en COP para evitar costos de conversión cambiaria.
 
-### Paso 2: Define tu estrategia de keywords
+### Paso 2: define tu estrategia de keywords
 
 Antes de crear campañas, investiga qué palabras usa tu cliente ideal para buscar tus servicios. Usa el Planificador de Palabras Clave de Google Ads para identificar:
 
@@ -121,7 +123,7 @@ Antes de crear campañas, investiga qué palabras usa tu cliente ideal para busc
 - "publicidad digital bogotá" - 500 búsquedas/mes, CPC $3,000
 - "manejo de redes sociales bogotá" - 800 búsquedas/mes, CPC $1,800
 
-### Paso 3: Estructura tu cuenta
+### Paso 3: estructura tu cuenta
 
 Una cuenta de Google Ads bien estructurada tiene:
 
@@ -131,7 +133,7 @@ Una cuenta de Google Ads bien estructurada tiene:
 
 **Anuncios:** al menos 3 anuncios por grupo de anuncios para hacer pruebas A/B.
 
-### Paso 4: Escribe anuncios que conviertan en Colombia
+### Paso 4: escribe anuncios que conviertan
 
 El anuncio de Google Ads tiene 3 partes: título, descripción y extensiones.
 
@@ -144,7 +146,7 @@ El anuncio de Google Ads tiene 3 partes: título, descripción y extensiones.
 
 **Extensiones:** Añade tu número de teléfono, enlaces a páginas específicas, reseñas y precios.
 
-### Paso 5: Configura la segmentación geográfica
+### Paso 5: configura la segmentación geográfica (Bogotá, Medellín, Cali)
 
 En Google Ads puedes segmentar por:
 - País (Colombia)
@@ -169,7 +171,7 @@ Para dominar keywords competitivas y escalar rápido. Recomendado para: empresas
 
 Si estás evaluando delegar la gestión de tus campañas, aquí puedes ver [cuánto cobra una agencia de publicidad en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}) antes de decidir.
 
-## Errores comunes al hacer Google Ads en Colombia
+## Errores comunes al hacer publicidad en Google Ads
 
 **Error #1: Campañas sin segmentación geográfica:** Muchas empresas colombianas ponen "todo Colombia" como segmentación y terminan gastando presupuesto en personas que no pueden comprarles. Segmenta por ciudad desde el inicio.
 

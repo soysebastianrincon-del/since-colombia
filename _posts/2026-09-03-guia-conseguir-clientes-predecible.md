@@ -14,6 +14,8 @@ tags: [conseguir-clientes, captacion-clientes, sistema-comercial]
 sitemap: {changefreq: monthly, priority: 0.8}
 related_services: [campanas-ads-y-embudos-de-venta, administracion-redes-sociales, posicionamiento-web-seo]
 related_categories: [estrategias-marketing]
+faq_visible: true
+faq_titulo: "Preguntas frecuentes sobre cómo conseguir clientes de forma predecible"
 faq:
   - pregunta: "¿Cómo conseguir clientes de forma predecible?"
     respuesta: "Necesitas un sistema con oferta clara, canales de visibilidad, landing o página que convierta, seguimiento comercial rápido y medición de costo por lead y tasa de cierre."
@@ -30,7 +32,7 @@ El boca a boca es el mejor canal cuando funciona. El problema es que no se puede
 
 Un mes llegan tres clientes recomendados. Al siguiente, ninguno. Esa incertidumbre obliga a muchas empresas a vivir reaccionando en vez de planear crecimiento.
 
-## El sistema mínimo de captación
+## El sistema mínimo para conseguir clientes de forma predecible
 
 Un sistema predecible tiene estas capas:
 
@@ -42,13 +44,13 @@ Un sistema predecible tiene estas capas:
 
 Si falta una capa, el sistema se rompe. Puedes tener muchas visitas y pocas ventas. O buena pauta y mal seguimiento. O excelente servicio y cero visibilidad.
 
-## Qué canal elegir primero
+## ¿Qué canal elegir primero para captar clientes?
 
 Si necesitas demanda rápida, empieza con campañas. Si quieres construir autoridad, empieza con SEO y contenido. Si tu negocio depende de confianza, trabaja redes sociales y casos. La mejor respuesta suele combinar canales, pero no todos desde el primer mes.
 
 Para elegir con criterio, lee [SEO vs Google Ads en Colombia]({{ '/blog/seo-vs-google-ads-cual-elegir-colombia/' | relative_url }}) y [cuánto tarda el marketing digital en dar resultados]({{ '/blog/cuanto-tarda-marketing-digital-resultados/' | relative_url }}).
 
-## La parte que muchas empresas olvidan
+## Seguimiento comercial: la parte que muchas empresas olvidan
 
 Marketing no cierra ventas solo. Si nadie responde WhatsApp, si el formulario no llega, si la propuesta tarda tres días o si el equipo comercial no registra oportunidades, cualquier campaña parecerá peor de lo que es.
 

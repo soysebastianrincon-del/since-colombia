@@ -22,15 +22,15 @@ La pregunta "¿contrato una agencia o alguien interno?" no tiene una respuesta u
 
 Si tu empresa necesita diseño, pauta, copy, SEO, analítica y estrategia, contratar una sola persona interna no resuelve el problema. Pero si ya tienes un volumen alto de contenido y campañas, una agencia externa sin coordinación interna puede quedarse corta.
 
-## Cuándo conviene una agencia
+## ¿Cuándo conviene contratar una agencia de marketing?
 
 Conviene cuando necesitas velocidad, experiencia cruzada y un equipo completo desde el primer mes. Para una pyme, pagar una agencia suele ser más eficiente que contratar diseñador, copywriter, trafficker, estratega y analista por separado.
 
-## Cuándo conviene equipo interno
+## ¿Cuándo conviene un equipo interno de marketing?
 
 Conviene cuando el marketing ya es una función central del negocio, hay suficiente volumen para justificar salarios y existe alguien capaz de dirigir al equipo. Un equipo interno sin liderazgo termina produciendo piezas sin estrategia.
 
-## Cuándo conviene freelancer
+## ¿Cuándo conviene un freelancer de marketing?
 
 Conviene para tareas específicas: diseño, edición, pauta, automatización o consultoría. El riesgo aparece cuando una sola persona maneja todo y no hay respaldo si se atrasa, se enferma o cambia de prioridad.
 

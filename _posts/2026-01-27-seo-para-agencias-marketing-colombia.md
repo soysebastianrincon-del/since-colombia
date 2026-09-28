@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "SEO para Agencias de Marketing en Colombia: Guía 2026"
+title: "SEO para agencias de marketing en Colombia: guía 2026"
 description: "SEO para agencias de marketing digital en Colombia. Estrategias on-page, off-page y local SEO que generan leads constantes. Posicionamiento web Bogotá, Medellín, Cali."
-h1: "SEO para Agencias de Marketing: Estrategias que Generan Resultados en Colombia"
+h1: "SEO para agencias de marketing: estrategias que generan resultados en Colombia"
 category: estrategias-marketing
 author: "Julián Franco"
 date: 2026-01-27 09:00:00 -0500
@@ -25,6 +25,8 @@ related_categories:
   - estrategias-marketing
 redirect_from:
   - /blog/posicionamiento-seo-para-negocios/
+faq_visible: true
+faq_titulo: "Preguntas frecuentes sobre SEO para agencias de marketing en Colombia"
 faq:
   - pregunta: "¿Cuánto tarda en dar resultados el SEO en Colombia?"
     respuesta: "Entre 4 y 8 meses para posicionar, pero después se convierte en un canal constante de leads sin depender de pauta paga."
@@ -41,17 +43,17 @@ Entiendo tu frustración. Has invertido tiempo y dinero en tu sitio web de agenc
 
 Como alguien que ha posicionado decenas de sitios en Bogotá, Medellín y Cali, te digo: el SEO no es magia negra. Es **ingeniería paciente y estratégica**. Esta guía no te promete rankings instantáneos – te da el roadmap para construir presencia orgánica que dure años.
 
-## Por qué el SEO es el mejor amigo de tu agencia de marketing
+## Por qué tu agencia de marketing necesita posicionamiento SEO en Colombia
 
 Imagina tener leads constantes llegando a tu inbox, no porque pagaste por ellos, sino porque eres el referente natural en marketing digital para empresas colombianas. Eso es el poder del SEO para agencias.
 
 **La realidad colombiana:** El 70% de las búsquedas locales terminan en acción. Pero solo el 3% de las agencias invierten seriamente en SEO. *Esa es tu oportunidad*.
 
-## Investigación de keywords: el fundamento de todo SEO en Colombia
+## Investigación de keywords para SEO en Colombia
 
 Antes de escribir una línea, entiende cómo buscan tus clientes.
 
-### Herramientas que usamos
+### Herramientas de investigación de keywords
 - **Google Keyword Planner:** Volúmenes y competencia
 - **Ahrefs/SEMrush:** Análisis de competencia
 - **Google Trends:** Tendencias estacionales colombianas
@@ -63,11 +65,11 @@ Antes de escribir una línea, entiende cómo buscan tus clientes.
 
 **Lección aprendida:** No persigas keywords genéricos. Busca términos con *intención comercial* – clientes que quieren contratar, no aprender.
 
-## On-page SEO: optimiza tu sitio para convertir
+## SEO on-page: optimiza tu sitio para convertir
 
 Tu [sitio web]({{ '/servicios/creacion-paginas-web/' | relative_url }}) es tu carta de presentación. Debe ser perfecto.
 
-### Títulos y meta descriptions que clican
+### Títulos y meta descriptions que generan clics
 **Antes:** "Agencia de Marketing Digital"
 **Después:** "Agencia Marketing Digital Bogotá | Leads Cualificados | Since"
 
@@ -81,7 +83,7 @@ Tu [sitio web]({{ '/servicios/creacion-paginas-web/' | relative_url }}) es tu ca
 ### Velocidad y experiencia móvil
 En Colombia, el 80% del tráfico es mobile. Tu sitio debe cargar en <3 segundos.
 
-## Off-page SEO: construye autoridad que Google respete
+## SEO off-page: autoridad con backlinks y contenido que se comparte
 
 ### Backlinks estratégicos
 - **Guest posts** en blogs de marketing colombiano
@@ -93,28 +95,28 @@ En Colombia, el 80% del tráfico es mobile. Tu sitio debe cargar en <3 segundos.
 - **Videos explicativos** de estrategias
 - **Podcasts** sobre casos colombianos
 
-## SEO local: domina tu ciudad
+## SEO local: cómo posicionar tu agencia en tu ciudad
 
 El 46% de las búsquedas tienen intención local.
 
-### Google My Business optimizado
+### Google Business Profile optimizado
 - Perfil completo con fotos profesionales
 - Reseñas gestionadas activamente
 - Posts regulares sobre servicios
 
-### Keywords locales específicos
+### Keywords locales específicas
 - "Agencia SEO Bogotá"
 - "Marketing digital Cali"
 - "Posicionamiento web Medellín"
 
-### Citations consistentes
+### Citaciones locales consistentes
 - Yellow Pages Colombia
 - Directorios de agencias
 - Redes profesionales
 
 Cuando los leads empiecen a llegar, gestiona el seguimiento con un [CRM para agencias de marketing en Colombia]({{ '/blog/crm-para-agencias-marketing-colombia/' | relative_url }}) para no perder oportunidades.
 
-## Medición y optimización continua
+## Cómo medir el posicionamiento web de tu agencia
 
 ### KPIs que importan
 - **Posición promedio** en keywords principales
@@ -122,19 +124,19 @@ Cuando los leads empiecen a llegar, gestiona el seguimiento con un [CRM para age
 - **Conversión de leads** a clientes
 - **ROI del SEO** (leads generados vs. inversión)
 
-### Herramientas esenciales
+### Herramientas de medición SEO
 - **Google Analytics 4** para comportamiento
 - **Google Search Console** para rendimiento
 - **Ahrefs** para tracking de backlinks
 
-## Errores comunes que hemos visto (y corregido)
+## Errores comunes de SEO en agencias de marketing
 
 1. **Keyword stuffing** – Google penaliza, no premia
 2. **Contenido duplicado** – Crea valor único
 3. **Falta de paciencia** – SEO toma 3-6 meses para resultados
 4. **Ignorar mobile** – Pierdes el 80% del mercado colombiano
 
-## Caso real: de invisible a referente en 6 meses
+## Caso real: SEO para una agencia en Medellín en 6 meses
 
 Una agencia en Medellín llegó a nosotros frustrada – 0 leads orgánicos. Implementamos:
 - Optimización on-page completa
@@ -143,13 +145,13 @@ Una agencia en Medellín llegó a nosotros frustrada – 0 leads orgánicos. Imp
 
 **Resultado:** De posición 50+ a top 5 en "agencia marketing digital Medellín". 25 leads mensuales constantes.
 
-## Conclusión: SEO como inversión en tu futuro
+## ¿Vale la pena invertir en posicionamiento SEO en Colombia?
 
 El SEO no es gasto – es inversión en visibilidad constante. En un mercado competitivo como Colombia, ser encontrado orgánicamente significa sobrevivir.
 
 ¿Listo para que tu agencia brille en Google? En Since, entendemos las frustraciones del SEO porque las hemos vivido.
 
-[Descubre nuestros servicios de posicionamiento SEO]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}) que han posicionado decenas de agencias. O [contáctanos para una auditoría SEO gratuita]({{ '/contacto/' | relative_url }}) – el primer paso hacia leads constantes.
+[Descubre nuestros servicios de posicionamiento SEO]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}) que han posicionado decenas de agencias. O [contáctanos para una auditoría SEO]({{ '/contacto/' | relative_url }}) – el primer paso hacia leads constantes.
 
 ---
 

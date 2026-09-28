@@ -24,16 +24,16 @@ related_services:
 related_categories:
   - estrategias-marketing
 faq:
-  - pregunta: "¿Qué son las estrategias B2B para agencias de marketing?"
-    respuesta: "Son estrategias diseñadas para que una agencia de marketing digital atraiga y convierta clientes empresariales (B2B), en lugar de consumidores finales. Incluyen linkedIn ads, email marketing segmentado, content marketing para tomadores de decisión y estrategias de venta consultiva. El ciclo de venta B2B es más largo pero los contratos son más estables y de mayor valor."
-  - pregunta: "¿Cómo conseguir clientes B2B para una agencia de marketing en Colombia?"
-    respuesta: "Las 3 estrategias más efectivas son: LinkedIn Ads con contenido de autoridad dirigido a dueños de empresa, Google Ads con keywords de alta intención comercial como 'agencia de marketing para mi empresa', y email outreach con estudios de caso personalizados por industria. El inbound marketing B2B genera los leads más calificados pero toma 3-6 meses en dar resultados."
-  - pregunta: "¿Cuánto cuesta adquirir un cliente B2B para una agencia de marketing?"
-    respuesta: "El CAC (costo de adquisición de clientes) B2B para una agencia de marketing en Colombia oscila entre $500,000 y $3,000,000 COP por cliente, dependiendo del canal y la industria. LinkedIn Ads suele tener el CAC más alto ($1,500,000 - $3,000,000) pero los clientes tienen mayor ticket promedio. Google Ads tiene un CAC más bajo ($500,000 - $1,500,000)."
-  - pregunta: "¿LinkedIn Ads o Google Ads para conseguir clientes B2B?"
-    respuesta: "LinkedIn Ads es mejor para llegar a tomadores de decisión específicos (gerentes de marketing, CEOs) con contenido de autoridad. Google Ads es mejor para capturar demanda existente cuando alguien busca activamente 'agencia de marketing digital'. La combinación de ambos es la estrategia más efectiva: Google Ads para captura y LinkedIn Ads para nutrir."
-  - pregunta: "¿Cuánto tiempo toma ver resultados con marketing B2B para agencias?"
-    respuesta: "Con Google Ads los leads pueden llegar desde la primera semana. Con LinkedIn Ads toma de 2 a 4 semanas optimizar la segmentación. Con inbound marketing y content marketing, los resultados consistentes llegan entre el mes 3 y el mes 6. El marketing B2B es una inversión a mediano plazo que se paga sola cuando los contratos se renuevan."
+  - pregunta: "¿Cuánto debería invertir mi agencia en marketing B2B?"
+    respuesta: "Una regla general: destina el 10-20% de tus ingresos mensuales a adquirir nuevos clientes. Si facturas $20,000,000 COP/mes, invierte $2,000,000 - $4,000,000 COP en canales B2B."
+  - pregunta: "¿Qué canal B2B da mejor ROI para una agencia pequeña?"
+    respuesta: "Google Ads con keywords long-tail de alta intención. Con $1,000,000 COP/mes puedes generar 5-15 leads calificados si eliges bien las keywords y optimizas tu landing page."
+  - pregunta: "¿Vale la pena LinkedIn Ads para una agencia en Colombia?"
+    respuesta: "Sí, pero solo si tu ticket promedio es mayor a $3,000,000 COP/mes. LinkedIn Ads tiene un CPC más alto pero los leads son de mayor calidad. Para agencias que venden paquetes de menos de $2,000,000 COP, Google Ads es más rentable."
+  - pregunta: "¿Cómo calculo el ROI de mis campañas B2B para mi agencia?"
+    respuesta: "Resta tu inversión total en marketing (ads + herramientas + personal) del ingreso generado por nuevos clientes adquiridos a través de esos canales, dividido por la inversión total. Un ROI saludable en B2B para agencias es 3x o superior."
+  - pregunta: "¿Debo tercerizar mi marketing B2B o hacerlo internamente?"
+    respuesta: "Si tu agencia tiene más de 5 personas, vale la pena tener una persona dedicada a marketing B2B interno. Si eres una agencia pequeña, intercambia servicios con otra agencia o contrata a un freelancer especializado en B2B. Si la duda es más amplia (no solo tercerizar B2B, sino decidir entre agencia, freelancer o armar equipo interno para todo tu marketing), nuestra guía de agencia vs equipo interno de marketing compara costos y riesgos de cada opción. Si tu negocio no es una agencia sino una empresa que vende a otras empresas, nuestra guía de marketing B2B: estrategias que generan leads cualificados tiene tácticas aplicables a cualquier sector B2B, no solo a agencias. Si además de pauta quieres compensar con tráfico orgánico sostenible, la guía de SEO para agencias de marketing en Colombia tiene la estrategia on-page, off-page y local que complementa esta adquisición pagada. En Since Marketing ayudamos a agencias y empresas B2B a diseñar estrategias de adquisición de clientes. Si quieres llevar tu agencia al siguiente nivel, contáctanos. Conoce también nuestro servicio de campañas ads y embudos de venta, la base de la adquisición B2B que describimos en esta guía."
 ---
 
 **En resumen:** Las estrategias B2B para agencias de marketing digital en Colombia requieren un enfoque diferente al B2C. Tu cliente no es un consumidor individual que compra por impulso: es un empresario que evalúa una inversión mensual de $1,000,000 a $10,000,000 COP con un ciclo de decisión que puede tomar semanas.
@@ -51,7 +51,7 @@ Esta guía cubre las estrategias B2B específicas para que tu agencia de marketi
   <figcaption>Estrategias B2B efectivas para agencias de marketing digital en Colombia: canales, tácticas y métricas por etapa del embudo.</figcaption>
 </figure>
 
-## ¿Por qué el B2B es diferente para una agencia de marketing?
+## ¿Por qué una agencia de marketing B2B necesita otra estrategia de ventas?
 
 Vender servicios de marketing a otras empresas tiene características únicas:
 
@@ -65,7 +65,7 @@ Vender servicios de marketing a otras empresas tiene características únicas:
 
 Si quieres repasar los fundamentos del modelo, aquí explicamos [qué es B2B y cómo funciona en Colombia]({{ '/blog/que-es-b2b-significado-ejemplos-colombia/' | relative_url }}).
 
-## Canal #1: LinkedIn Ads para agencias de marketing
+## Canal 1: LinkedIn Ads para agencias de marketing B2B
 
 LinkedIn es la red social con mejor rendimiento B2B en Colombia. Su segmentación por cargo, industria, tamaño de empresa y habilidades permite llegar exactamente a quien toma las decisiones.
 
@@ -83,7 +83,7 @@ LinkedIn es la red social con mejor rendimiento B2B en Colombia. Su segmentació
 - Comparte contenido educativo sobre marketing digital para dueños de negocio. No vendas desde el primer mensaje: construye autoridad.
 - Usa InMail para contacto directo con tomadores de decisión. Un mensaje personalizado citando un desafío específico de su industria tiene 3x más respuesta que uno genérico.
 
-## Canal #2: Google Ads para captura de demanda B2B
+## Canal 2: Google Ads para captar demanda B2B
 
 Cuando un empresario busca "agencia de marketing digital en Bogotá" o "cómo aumentar ventas de mi empresa", tiene intención de compra activa. Google Ads captura esa demanda en el momento exacto.
 
@@ -99,7 +99,7 @@ Cuando un empresario busca "agencia de marketing digital en Bogotá" o "cómo au
 
 **Estrategia de puja para B2B:** Enfócate en keywords con intención de contratación, no solo de investigación. Puja más alto por "agencia de marketing [ciudad]" que por "qué es marketing digital".
 
-## Canal #3: Email outreach con estudios de caso
+## Canal 3: email outreach B2B con casos de estudio
 
 El email outreach B2B sigue siendo uno de los canales con mayor ROI para agencias de marketing, siempre que se haga correctamente.
 
@@ -117,7 +117,7 @@ El email outreach B2B sigue siendo uno de los canales con mayor ROI para agencia
 >
 > ¿Te interesaría ver el caso completo con las métricas?
 
-## Canal #4: Content marketing para atraer clientes B2B
+## Canal 4: marketing de contenidos para atraer clientes B2B
 
 El contenido educativo posiciona a tu agencia como autoridad y atrae leads B2B de forma orgánica. Cada artículo de blog es un imán de leads si está bien optimizado.
 
@@ -134,7 +134,7 @@ Cada pieza de contenido debe tener un CTA claro al final: "Solicita un diagnóst
 
 En ciclos de venta largos, un [CRM para agencias de marketing]({{ '/blog/crm-para-agencias-marketing-colombia/' | relative_url }}) es lo que evita que los leads se enfríen entre contacto y contacto.
 
-## Métricas B2B que realmente importan para tu agencia
+## Métricas de marketing B2B que debe medir tu agencia
 
 | Métrica | Por qué importa | Benchmark saludable |
 |---|---|---|
@@ -144,7 +144,7 @@ En ciclos de venta largos, un [CRM para agencias de marketing]({{ '/blog/crm-par
 | Tasa de retención mensual | Estabilidad del negocio | 90%+ |
 | ROI por canal | Dónde invertir más presupuesto | 3x+ en todos los canales |
 
-## Errores B2B que matan el crecimiento de una agencia
+## Errores de marketing B2B que frenan el crecimiento de una agencia
 
 **Error #1: Tratar a todos los leads igual.** Un lead de $500,000/mes no se atiende igual que uno de $5,000,000/mes. Segmenta tu proceso de ventas por tamaño de cliente potencial.
 
@@ -154,7 +154,7 @@ En ciclos de venta largos, un [CRM para agencias de marketing]({{ '/blog/crm-par
 
 **Error #4: No hacer seguimiento.** El 80% de las ventas B2B requieren al menos 5 seguimientos después del primer contacto. La mayoría de las agencias se rinden después del segundo.
 
-## Preguntas frecuentes sobre B2B para agencias de marketing en Colombia
+## Preguntas frecuentes sobre estrategias B2B para agencias de marketing
 
 **¿Cuánto debería invertir mi agencia en marketing B2B?**
 

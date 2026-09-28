@@ -23,6 +23,8 @@ related_services:
   - campanas-ads-y-embudos-de-venta
 related_categories:
   - estrategias-marketing
+faq_visible: true
+faq_titulo: "Preguntas frecuentes sobre qué es B2C"
 faq:
   - pregunta: "¿Qué significa B2C?"
     respuesta: "B2C significa Business-to-Consumer, un modelo de negocio donde las empresas venden productos o servicios directamente al consumidor final. Es el tipo de comercio más común: tiendas, supermercados, restaurantes, e-commerce y cualquier negocio que venda a personas naturales."
@@ -45,7 +47,7 @@ Lectura de 5 minutos
 
 En Colombia, el modelo B2C representa más del 90% del comercio y la mayoría de las estrategias de [marketing digital]({{ '/servicios/' | relative_url }}) están diseñadas para este tipo de negocio.
 
-## ¿Qué significa B2C?
+## ¿Qué es B2C y qué significa?
 
 B2C son las siglas de **Business-to-Consumer** (empresa a consumidor). Describe cualquier transacción comercial donde el comprador es una persona natural que adquiere un producto o servicio para su uso personal o familiar.
 
@@ -77,7 +79,7 @@ Colombia tiene ejemplos exitosos de empresas B2C en todos los sectores:
 
 **Crepes & Waffles y Juan Valdez** son ejemplos de B2C en el sector de restaurantes y café. Su estrategia se centra en la experiencia del consumidor y la fidelización a través de programas de lealtad.
 
-## Cómo aplicar el marketing digital en una estrategia B2C
+## Marketing digital B2C: cómo aplicarlo en tu empresa
 
 Si tu empresa es B2C en Colombia, tus canales digitales principales deben ser aquellos donde los consumidores pasan su tiempo y toman decisiones de compra emocionales:
 
@@ -103,7 +105,7 @@ Para e-commerce B2C, Google Shopping es indispensable. Muestra tus productos con
 
 El consumidor B2C confía más en otros consumidores que en la publicidad tradicional. Las reseñas, testimonios y colaboraciones con creadores de contenido generan credibilidad y conversión.
 
-## B2C vs B2B: diferencias clave
+## ¿Qué diferencia hay entre B2C y B2B?
 
 | Aspecto | B2C | B2B |
 |---|---|---|

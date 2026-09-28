@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Marketing Digital por Sector en Colombia: Guía 2026"
+title: "Marketing digital por sector en Colombia: guía 2026"
 description: "Estrategias de marketing digital por sector en Colombia: restaurantes, salud, inmobiliario, legal, construcción, B2B, e-commerce, educación, turismo y autos."
 h1: "Marketing digital para empresas en Colombia: guía por sector [2026]"
 category: estrategias-marketing
@@ -26,11 +26,11 @@ related_categories:
   - estrategias-marketing
 faq:
   - pregunta: "¿Qué sector necesita más presupuesto en marketing digital?"
-    respuesta: "Los sectores con ciclo de venta largo y alto valor por cliente (inmobiliarias, constructoras, abogados corporativos) suelen requerir más presupuesto porque compiten por keywords de mayor costo por clic. Restaurantes y comercio local pueden obtener resultados con presupuestos más bajos gracias a Google My Business y SEO local."
+    respuesta: "Los sectores con ciclo de venta largo y alto valor por cliente (inmobiliarias, constructoras, abogados corporativos) suelen requerir más presupuesto porque compiten por keywords de mayor costo por clic. Restaurantes y comercio local pueden obtener resultados con presupuestos más bajos."
   - pregunta: "¿Cuál es el canal más efectivo por sector?"
-    respuesta: "Restaurantes: Google My Business + Instagram. Clínicas: SEO local + Google Ads. Inmobiliarias: Facebook/Instagram Ads + portales inmobiliarios integrados con SEO. Abogados: SEO de contenido + LinkedIn. Constructoras: SEO + Google Ads B2B."
+    respuesta: "Restaurantes: Google My Business + Instagram. Clínicas: SEO local + Google Ads. Inmobiliarias: Facebook/Instagram Ads con foto y video. Abogados: SEO de contenido + LinkedIn. Constructoras: SEO + Google Ads B2B."
   - pregunta: "¿Cuánto cuesta el marketing digital para una clínica en Colombia?"
-    respuesta: "Una clínica u consultorio en Colombia invierte generalmente entre $1.500.000 y $4.000.000 COP mensuales, combinando SEO local, Google Ads y gestión de reputación online (reseñas de Google)."
+    respuesta: "Entre $1.500.000 y $4.000.000 COP mensuales, combinando SEO local, Google Ads y gestión de reputación online."
 ---
 
 **En resumen:** El marketing digital no funciona igual para todos los sectores. Un restaurante necesita Google My Business y contenido visual; una clínica necesita SEO local y reputación online; una inmobiliaria necesita anuncios con foto y video; un despacho de abogados necesita contenido de autoridad. Esta guía desglosa la estrategia correcta para cada sector en Colombia.
@@ -174,7 +174,7 @@ Un lead que cotiza y desaparece no es un lead perdido, es un lead mal trabajado.
 
 ¿Diriges un concesionario? Conoce en detalle nuestra [agencia de marketing digital para concesionarios]({{ '/marketing-digital-para-concesionarios/' | relative_url }}).
 
-## Preguntas frecuentes sobre marketing digital por sector
+## Preguntas frecuentes sobre marketing digital para empresas por sector
 
 **¿Qué sector necesita más presupuesto en marketing digital?**
 
@@ -194,4 +194,4 @@ Si tu sector no aparece exactamente aquí, los principios se adaptan: identifica
 
 En Since Marketing trabajamos con empresas de todos estos sectores en Colombia. Revisa nuestro [catálogo completo de servicios de marketing digital]({{ '/servicios/' | relative_url }}) para definir la estrategia correcta para tu sector.
 
-{% include button.html text="Solicitar diagnóstico gratuito por sector" %}
+{% include button.html text="Solicitar diagnóstico por sector" %}

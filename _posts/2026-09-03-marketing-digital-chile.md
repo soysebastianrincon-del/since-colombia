@@ -22,13 +22,13 @@ Chile no suele premiar campañas vagas. El usuario compara, investiga y espera c
 
 Eso obliga a diseñar una estrategia digital menos ruidosa y más demostrable: una oferta concreta, casos, información suficiente y medición de cada paso del embudo.
 
-## Qué canales priorizar
+## Marketing digital en Chile: qué canales priorizar
 
 Google Ads funciona para validar demanda en servicios con intención activa. SEO conviene cuando la empresa puede sostener contenido y optimización por varios meses. LinkedIn suele ser clave para B2B, consultoría, software y servicios profesionales.
 
 Meta Ads puede funcionar muy bien en consumo, educación, estética, turismo y ecommerce, pero necesita creatividad local y una landing que cierre la brecha de confianza.
 
-## Cómo evitar errores de entrada
+## Cómo evitar errores al entrar al mercado digital en Chile
 
 No basta con cambiar moneda y ciudad. Una página para Chile debe ajustar objeciones, lenguaje, pruebas, ejemplos y seguimiento. También debe dejar claro si la atención es local, remota o regional.
 

@@ -27,15 +27,15 @@ redirect_from:
 
 El mes pasado optimizamos las campañas de un cliente de ecommerce y aumentamos su ROI de 2.1x a 5.3x en 6 semanas. Este es el proceso exacto que seguimos.
 
-## El framework ROCO para optimización
+## Framework ROCO para optimizar el ROI de tus campañas de Google Ads
 
 **R**esearch - **O**ptimize - **C**onvert - **O**utscale
 
 Cada fase tiene métricas específicas y tiempo definido. No puedes saltar fases.
 
-## Fase 1: Research (Semana 1-2)
+## Fase 1, research: audita la cuenta antes de optimizar el ROI (semanas 1-2)
 
-### Auditoría de cuenta completa
+### Auditoría completa de la cuenta publicitaria
 
 **Google Ads:**
 - Estructura de campañas y grupos de anuncios
@@ -76,9 +76,9 @@ Cada fase tiene métricas específicas y tiempo definido. No puedes saltar fases
 
 Sin benchmark claro, no puedes medir progreso real.
 
-## Fase 2: Optimize (Semana 3-4)
+## Fase 2, optimize: estructura, pujas y creativos de tus campañas (semanas 3-4)
 
-### Optimización estructural
+### Optimización de la estructura de campañas
 
 **Google Ads - Reorganización:**
 - Separamos campañas por intención (brand, competitor, generic)
@@ -115,9 +115,9 @@ Sin benchmark claro, no puedes medir progreso real.
 - 2 formatos diferentes (single image vs video)
 - Rotation automática cada 7 días
 
-## Fase 3: Convert (Semana 5-6)
+## Fase 3, convert: landing page y píxel para subir la conversión (semanas 5-6)
 
-### Landing page optimization
+### Optimización de la landing page
 
 **Elementos optimizados:**
 - Headline match con ad copy
@@ -130,7 +130,7 @@ Sin benchmark claro, no puedes medir progreso real.
 - Versión B: Formulario largo (7 campos)
 - Resultado: Versión A ganó con +34% conversions
 
-### Pixel optimization
+### Optimización del píxel y el seguimiento de conversiones
 
 **Facebook Pixel:**
 - Implementación de eventos custom para micro-conversiones
@@ -142,7 +142,7 @@ Sin benchmark claro, no puedes medir progreso real.
 - Offline conversion import desde CRM
 - Store visits tracking (para cliente con tienda física)
 
-## Fase 4: Outscale (Semana 7+)
+## Fase 4, outscale: cómo escalar campañas sin perder ROI (semana 7 en adelante)
 
 ### Escalado horizontal
 
@@ -168,9 +168,9 @@ Sin benchmark claro, no puedes medir progreso real.
 - Análisis de shipping costs vs AOV
 - Custom ad copy para cada geo
 
-## Resultados del cliente real
+## ROI de un cliente real tras 6 semanas de optimización
 
-### Métricas finales (después de 6 semanas):
+### Métricas finales después de 6 semanas
 
 | Métrica | Inicial | Final | Mejora |
 |---------|---------|-------|--------|
@@ -179,7 +179,7 @@ Sin benchmark claro, no puedes medir progreso real.
 | CTR Promedio | 2.0% | 3.7% | +85% |
 | Conversion Rate | 3.1% | 5.8% | +87% |
 
-### Desglose por plataforma:
+### Desglose por plataforma
 
 **Google Ads:**
 - ROAS: 2.3x → 6.1x
@@ -193,7 +193,7 @@ Sin benchmark claro, no puedes medir progreso real.
 
 Si manejas presupuestos pequeños, complementa este framework con la guía de [Google Ads para PYMES en Colombia]({{ '/blog/google-ads-pymes-colombia-guia/' | relative_url }}).
 
-## Los errores que evitamos
+## Errores que bajan el ROI de tus campañas de Ads
 
 **Error #1:** Cambiar múltiples variables simultáneamente
 **Solución:** Una variable por semana máximo
@@ -207,7 +207,7 @@ Si manejas presupuestos pequeños, complementa este framework con la guía de [G
 **Error #4:** No considerar Customer Lifetime Value
 **Solución:** CPA target basado en LTV, no solo primera compra
 
-## Herramientas que utilizamos
+## Herramientas para medir y optimizar el ROI
 
 **Reporting:** Google Data Studio + Facebook Analytics
 **Keyword research:** SEMrush + Google Keyword Planner  
@@ -215,7 +215,7 @@ Si manejas presupuestos pequeños, complementa este framework con la guía de [G
 **Landing page testing:** Google Optimize
 **Attribution:** HubSpot + UTM tracking customizado
 
-## Timeline realista para ver resultados
+## ¿Cuánto tarda en mejorar el ROI de una campaña?
 
 - **Semana 1-2:** Recolección de data, sin cambios de performance
 - **Semana 3-4:** Primeros indicios de mejora (+10-20%)
@@ -224,7 +224,7 @@ Si manejas presupuestos pequeños, complementa este framework con la guía de [G
 
 **Importante:** Los resultados dramáticos toman tiempo. Desconfía de quien promete mejoras inmediatas.
 
-## ¿Quieres aplicar este framework?
+## ¿Quieres aplicar el framework ROCO a tus campañas de Google Ads?
 
 Este proceso requiere dedicación diaria y conocimiento técnico específico. La mayoría de empresas no tienen el tiempo ni la experiencia para ejecutarlo correctamente.
 

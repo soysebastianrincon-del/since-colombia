@@ -17,6 +17,8 @@ related_categories: [estrategias-marketing]
 redirect_from:
   - /blog/empresas-marketing-digital-colombia/
   - /blog/como-elegir-agencia-marketing/
+faq_visible: true
+faq_titulo: "Preguntas frecuentes sobre cómo elegir una agencia de marketing digital"
 faq:
   - pregunta: "¿Cómo elegir una agencia de marketing digital en Colombia?"
     respuesta: "Revisa casos reales, metodología, transparencia en métricas, propiedad de cuentas, equipo asignado y claridad de precios. Desconfía de promesas garantizadas de ventas o posicionamiento inmediato."
@@ -35,7 +37,7 @@ La peor forma de elegir agencia es contratar a quien promete más rápido. La se
 
 Una buena agencia vende un sistema: diagnóstico, estrategia, ejecución, medición y aprendizaje. Si una propuesta no explica ese sistema, probablemente te están vendiendo actividad. Esta guía reúne lo que hemos visto en 7 años trabajando con empresas de Colombia, Ecuador y Venezuela: qué exigir, qué preguntar y cómo puntuar cada propuesta.
 
-## Qué revisar en una agencia de marketing digital
+## Cómo elegir una agencia de marketing digital: qué revisar
 
 Una agencia confiable puede mostrar casos, explicar procesos y hablar de números sin esconderse detrás de palabras bonitas. No necesita prometer milagros porque entiende que el marketing digital depende de oferta, precio, mercado, atención comercial y consistencia.
 
@@ -82,7 +84,7 @@ Una agencia confiable puede mostrar casos, explicar procesos y hablar de número
 
 [Holographic Ecuador]({{ '/casos-exito-latinoamerica/' | relative_url }}#holographic-ecuador) buscaba entrar al mercado ecuatoriano. Resultado: más de 15 leads diarios cualificados, CTR superior al 7% y entrada al mercado en menos de 6 meses. Puedes revisar su perfil de Instagram y confirmar que la marca existe y publica. Exige ese nivel de detalle a cualquier agencia: cliente, métrica, plazo y una forma de verificarlo.
 
-## Señales de alerta
+## Señales de alerta al contratar una agencia de marketing digital
 
 <figure class="wrapper">
   <img src="{{ '/img/red-flags-agencias-marketing-colombia.avif' | relative_url }}"
@@ -117,7 +119,7 @@ Una propuesta que no separa la inversión publicitaria del fee de gestión impid
 
 Una agencia segura de su trabajo no necesita amarrarte un año. Un esquema razonable: mes 1 de configuración, meses 2 y 3 de pruebas, y desde el mes 4 continuidad mensual con 30 días de preaviso para cancelar. Si piden permanencia larga desde el inicio, pregunta por qué.
 
-## Preguntas clave antes de firmar
+## ¿Qué preguntarle a una agencia antes de firmar?
 
 1. ¿Qué métrica principal vamos a mejorar?
 2. ¿Qué pasa si el primer mes no genera resultados?
@@ -140,7 +142,7 @@ Estas otras preguntas revelan rápido si la agencia es profesional o improvisada
 
 **"¿Cómo manejan cambios de alcance?"** Lo sano: ajustes menores incluidos y trabajo adicional cotizado aparte, avisado antes de hacerlo. Pide también la lista escrita de entregables mensuales (publicaciones, campañas, reuniones, horas de diseño y estrategia); sin ella te cobrarán extras constantemente.
 
-## Agencia, freelancer o equipo interno
+## ¿Agencia, freelancer o equipo interno de marketing?
 
 <div class="table_blog">
   <table>
@@ -201,7 +203,7 @@ Si estás empezando, busca foco: un canal, una oferta, una métrica. Si ya tiene
 
 La diferencia entre ambos está en las preguntas que hicieron antes de firmar.
 
-## Cómo debería verse el proceso de trabajo
+## Cómo debería verse el proceso de trabajo con una agencia
 
 Usa este proceso como referencia para exigirle estructura a cualquier agencia.
 
@@ -213,7 +215,7 @@ Usa este proceso como referencia para exigirle estructura a cualquier agencia.
 
 Una vez contratada, aprende [cómo saber si tu agencia de marketing está funcionando]({{ '/blog/como-saber-si-agencia-marketing-funciona/' | relative_url }}) para exigir los reportes correctos desde el primer mes.
 
-## Checklist para comparar agencias (100 puntos)
+## Checklist de 100 puntos para comparar agencias de marketing
 
 <figure class="wrapper">
   <img src="{{ '/img/checklist-agencias-marketing-colombia.avif' | relative_url }}"

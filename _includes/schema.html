@@ -7,6 +7,9 @@
       "@id": "{{ site.url }}/#organization",
       "name": "{{ site.title }}",
       "url": "{{ site.url }}",
+      "description": {{ site.description | jsonify }},
+      "foundingDate": "2018",
+      "knowsAbout": ["Marketing digital", "Publicidad digital", "Google Ads", "Meta Ads", "LinkedIn Ads", "Posicionamiento SEO", "Manejo de redes sociales", "Diseño de páginas web", "Branding", "Marketing B2B", "Agentes de IA para ventas"],
       "logo": {
         "@type": "ImageObject",
         "url": "{{ '/img/since-logo.avif' | absolute_url }}",
@@ -82,24 +85,16 @@
       "@id": "{{ site.url }}/#website",
       "url": "{{ site.url }}",
       "name": "{{ site.title }}",
-      "description": "{{ site.description }}",
+      "description": {{ site.description | jsonify }},
       "publisher": {
         "@id": "{{ site.url }}/#organization"
-      },
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": {
-          "@type": "EntryPoint",
-          "urlTemplate": "{{ site.url }}/search?q={search_term_string}"
-        },
-        "query-input": "required name=search_term_string"
       }
     }{% if page.layout == 'post' %},
     {
       "@type": "BlogPosting",
-      "headline": "{{ page.title }}",
-      "description": "{{ page.description | default: site.description }}",
-      "keywords": "{{ page.tags | join: ', ' }}",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.description | default: site.description | jsonify }},
+      "keywords": {{ page.tags | join: ', ' | jsonify }},
       "url": "{{ page.url | absolute_url }}",
       "datePublished": "{{ page.date | date_to_xmlschema }}",
       "dateModified": "{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% else %}{{ page.date | date_to_xmlschema }}{% endif %}",
@@ -124,17 +119,25 @@
         "@type": "WebPage",
         "@id": "{{ page.url | absolute_url }}"
       },
-      "articleSection": "{{ page.category | default: 'Marketing Digital' }}",
+      "articleSection": {{ page.category | default: 'Marketing digital' | jsonify }},
       "wordCount": {{ page.content | number_of_words }},
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [".resumen", ".post_content .flow > p:first-of-type"]
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "{{ site.url }}" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "{{ site.url }}/blog/" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+      ]
     }{% elsif page.layout == 'servicios' %},
     {
       "@type": "Service",
-      "name": "{{ page.title | remove: 'Since Marketing Digital' | remove: '-' | strip }}",
-      "description": "{{ page.description }}",
+      "name": {{ page.h1 | default: page.title | strip_html | jsonify }},
+      "description": {{ page.description | jsonify }},
       "provider": {
         "@id": "{{ site.url }}/#organization"
       },
@@ -144,21 +147,21 @@
           "name": "Colombia"
         }
       ],
-      "serviceType": "Marketing Digital",
+      "serviceType": "Marketing digital",
       "url": "{{ page.url | absolute_url }}"
     },
     {
       "@type": "WebPage",
       "@id": "{{ page.url | absolute_url }}",
       "url": "{{ page.url | absolute_url }}",
-      "name": "{{ page.title }}",
-      "description": "{{ page.description }}",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
       "isPartOf": {
         "@id": "{{ site.url }}/#website"
       },
       "about": {
         "@type": "Service",
-        "name": "{{ page.title | remove: 'Since Marketing Digital' | remove: '-' | strip }}"
+        "name": {{ page.h1 | default: page.title | strip_html | jsonify }}
       },
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -182,7 +185,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "{{ page.title }}",
+            "name": {{ page.title | jsonify }},
             "item": "{{ page.url | absolute_url }}"
           }
         ]
@@ -192,8 +195,8 @@
       "@type": "WebPage",
       "@id": "{{ page.url | absolute_url }}",
       "url": "{{ page.url | absolute_url }}",
-      "name": "{{ page.title }}",
-      "description": "{{ page.description }}",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
       "isPartOf": {
         "@id": "{{ site.url }}/#website"
       }{% if page.resumen %},
@@ -213,7 +216,7 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "{{ page.title }}",
+            "name": {{ page.title | jsonify }},
             "item": "{{ page.url | absolute_url }}"
           }
         ]
@@ -260,53 +263,18 @@
       {% assign city_lng = "-73.6266" %}
     {% endif %}
     {
-      "@type": "ProfessionalService",
-      "@id": "{{ page.url | absolute_url }}#localbusiness",
-      "name": "Since Marketing - {{ page.ciudad }}",
-      "image": "{% if page.jpg %}{{ page.jpg | absolute_url }}{% elsif page.hero %}{{ page.hero | absolute_url }}{% endif %}",
-      "url": "{{ page.url | absolute_url }}",
-      "telephone": "+573160520942",
-      "priceRange": "$$",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "{{ page.ciudad }}",
-        "addressRegion": "{{ city_region }}",
-        "addressCountry": "CO"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": {{ city_lat }},
-        "longitude": {{ city_lng }}
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": "{{ page.ciudad }}",
-        "containedInPlace": {
-          "@type": "Country",
-          "name": "Colombia"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": {{ city_lat }},
-          "longitude": {{ city_lng }}
-        }
-      },
-      "parentOrganization": {
-        "@id": "{{ site.url }}/#organization"
-      }
-    },
-    {
       "@type": "Service",
       "@id": "{{ page.url | absolute_url }}#service",
       "name": "Marketing digital en {{ page.ciudad }}",
-      "serviceType": "Marketing Digital Local",
-      "description": "{{ page.description }}",
+      "serviceType": "Marketing digital",
+      "description": {{ page.description | jsonify }},
       "provider": {
-        "@id": "{{ page.url | absolute_url }}#localbusiness"
+        "@id": "{{ site.url }}/#organization"
       },
       "areaServed": {
         "@type": "City",
         "name": "{{ page.ciudad }}",
+        "containedInPlace": { "@type": "Country", "name": "Colombia" },
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": {{ city_lat }},
@@ -318,9 +286,9 @@
     {
       "@type": "Service",
       "@id": "{{ page.url | absolute_url }}#service",
-      "name": "{{ page.title }}",
-      "serviceType": "Marketing Digital para {{ page.sector }}",
-      "description": "{{ page.description }}",
+      "name": {{ page.title | jsonify }},
+      "serviceType": {{ "Marketing digital para " | append: page.sector | jsonify }},
+      "description": {{ page.description | jsonify }},
       "provider": {
         "@id": "{{ site.url }}/#organization"
       },
@@ -329,7 +297,7 @@
       ],
       "audience": {
         "@type": "Audience",
-        "audienceType": "{{ page.sector }}"
+        "audienceType": {{ page.sector | jsonify }}
       },
       "url": "{{ page.url | absolute_url }}"
     }{% endif %}

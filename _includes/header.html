@@ -3,7 +3,7 @@
 {% when "default" %}
 <header class="hero"> 
     <div class="hero-content wrapper">
-      <h1>Agencia de Marketing Digital en Colombia<br>Since Marketing</h1>
+      <h1>Agencia de marketing digital en Colombia<br>Since Marketing</h1>
         <p>¡Te damos la bienvenida a <span class="highlight">Since</span>!</p>
         <p>Seguramente ya sabes a qué se dedica una agencia de marketing.</p>
         <p><i>«Nosotros lo hacemos muy bien»</i></p>
@@ -156,9 +156,14 @@
   
   <div class="wrapper header">
     <h1 class="text-primary text_center">{{ page.h1 }}</h1>
-    <p>{{ page.excerpt | strip_html | strip }}</p>
+    {%- comment -%}
+      2026-09-28: el hero ya no muestra page.excerpt. El excerpt de Jekyll es
+      el primer bloque del cuerpo del post, así que salía dos veces: en el
+      hero y al inicio del artículo.
+    {%- endcomment -%}
+    {%- assign post_cat = page.categories | first -%}
     <small class="post-date">
-      {{ page.date | date: "%d/%m/%Y" }} - Categoría: {{ page.categories | first }}
+      {{ page.date | date: "%d/%m/%Y" }} · {{ site.blog_categories[post_cat].name | default: post_cat }}
     </small>
     {% if page.button %}
     {% include button.html text="Clic y empecemos" %}

@@ -89,20 +89,17 @@
   margin-bottom: 2em;
   
   h2 {
-    position: relative;
-    z-index: 2;
-    
-    &::after {
-      content: "";
-      position: absolute;
-      bottom: 0.15em;
-      left: -4%;
-      width: min(100%, 420px);
-      height: clamp(40px, 5.5vw, 55px);
-      background-color: rgba(221, 179, 8, 0.18);
-      z-index: -1;
-      transform: rotate(-2deg);
-    }
+    margin-bottom: 0.45em;
+  }
+
+  h2 + p {
+    font-size: clamp(1.05rem, 1rem + 0.25vw, 1.2rem);
+    color: #c8c8cc;
+  }
+
+  &.text_center h2 + p {
+    max-width: 52ch;
+    margin-inline: auto;
   }
 }
 
@@ -307,7 +304,7 @@
 .experience-item {
   text-align: center;
   
-  :is(h3, p) {
+  :is(h3, .h3, p) {
     color: var(--text-grey);
     margin: 0;
   }
@@ -322,13 +319,13 @@
   -webkit-clip-path: inset(0 -100vmax);
           clip-path: inset(0 -100vmax);
   
-  h3 { color: var(--color-dark); }
+  h3, .h3 { color: var(--color-dark); }
 }
 
 .categories-container {
   padding: 8em 0;
   
-  h3:not(.h4) { width: 16ch; }
+  :is(h3, p.h3):not(.h4) { width: 16ch; }
 }
 
 /* Blog slider */
@@ -398,7 +395,7 @@
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
   }
   
-  :is(h1, h2, h3, p) {
+  :is(h1, h2, h3, .h3, p) {
     max-width: 600px;
   }
 }
@@ -415,7 +412,7 @@
   border-radius: var(--radius-sm);
   box-shadow: 0 2px 24px rgba(0,0,0,0.18);
 
-  h2, h3{color: var(--text-black);}
+  h2, h3, .h3{color: var(--text-black);}
 
   p, li{color: var(--text-black);}
 }
@@ -431,7 +428,7 @@
   padding-top: 1.5rem;
   padding-left: 1.5rem;
 
-  p{font-size: 0.98rem;}
+  p:not(.h3, .h4){font-size: 0.98rem;}
 
   .btn{margin-top: 2em;}
 }
@@ -562,7 +559,7 @@
   background-position: center;
   opacity: 0.95;
 
-  h4 {
+  h4, .h4 {
     color: var(--text-black);
     margin-bottom: 1rem;
   }
@@ -733,7 +730,7 @@
     border-radius: var(--radius-sm);
     padding: 2rem;
 
-    h3 { color: var(--text-primary); }
+    h3, .h3 { color: var(--text-primary); }
 
     &:hover {
       border-color: var(--color-primary);
@@ -784,8 +781,10 @@
   place-items: center;
   place-content: center;
   padding: 2rem;
-  
-  h2 { text-align: center; }
+  text-align: center;
+
+  p { max-width: 60ch; }
+}
 }
 
 .service-individual-section {
@@ -825,7 +824,7 @@
 .stat-item {
   text-align: center;
   
-  h3 {
+  h3, .h3 {
     font-size: clamp(2rem, 4vw, 3rem);
     font-weight: var(--fw-black);
     margin: 0;
@@ -889,7 +888,7 @@
 .post-content {
   padding: 1.5rem;
   
-  h3 {
+  h3, .h3 {
     margin: 0 0 1rem;
     font-size: 1.15rem;
     line-height: 1.3;
@@ -1091,7 +1090,7 @@
   text-align: center;
   margin-bottom: 2rem;
   
-  h3 {
+  h3, .h3 {
     color: var(--text-primary);
     margin-bottom: 0.5rem;
   }
@@ -1174,7 +1173,7 @@
 .slide-content {
   padding: 1.25rem;
   
-  h4 {
+  h4, .h4 {
     margin: 0 0 0.75rem;
     font-size: 1.1rem;
     line-height: 1.3;
@@ -1393,7 +1392,7 @@
     transform: translateY(-4px);
   }
 
-  h3 {
+  h3, .h3 {
     color: var(--text-black);
     margin-bottom: 1rem;
   }
@@ -1491,7 +1490,7 @@
     background: rgba(255, 255, 255, 0.03);
   }
 
-  h3 {
+  h3, .h3 {
     margin: 0;
     font-size: 1.5rem;
     color: var(--text-primary);
@@ -1697,7 +1696,7 @@
   padding: 1.5rem;
   text-align: center;
   
-  h3 {
+  h3, .h3 {
     color: var(--text-primary);
     margin: 0 0 0.5rem 0;
     font-size: 1.25rem;
@@ -1923,5 +1922,88 @@
     color: var(--text-grey-dark);
     margin: 0;
   }
+}
+
+/* ===================================
+   CIFRAS - Home
+   .text_center fija inline-size: min(100%, 720px); en las fichas las apilaba
+   en una sola columna. Se centra el texto sin esa clase.
+   =================================== */
+.stats .three_columns > div {
+  text-align: center;
+}
+
+/* ===================================
+   PRECIOS POR SERVICIO - Home
+   =================================== */
+.precios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.precio-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 2rem 1.75rem;
+  background: #111313;
+  border-radius: var(--radius-sm, 24px);
+
+  h3, .h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.3;
+    color: var(--color-white, #fbfbfb);
+  }
+
+  .precio-valor {
+    margin: 0;
+    font-size: clamp(2rem, 1.75rem + 1vw, 2.5rem);
+    font-weight: 900;
+    line-height: 1;
+    color: var(--color-primary, #ddb308);
+
+    span {
+      display: block;
+      margin-bottom: 0.35rem;
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: var(--text-grey, #c1c4ce);
+    }
+
+    small {
+      display: inline;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: normal;
+    }
+  }
+
+  .precio-nota {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--text-grey, #c1c4ce);
+  }
+
+  a {
+    align-self: flex-start;
+    margin-top: auto;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-primary, #ddb308);
+  }
+}
+
+/* Párrafo centrado con enlaces. .text_center usa display: grid y convierte
+   cada enlace en una celda (una palabra por línea); aquí solo se centra. */
+.parrafo-centrado {
+  max-width: 70ch;
+  margin-inline: auto;
+  margin-block-start: 2.5rem;
+  text-align: center;
 }
 

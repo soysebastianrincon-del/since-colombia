@@ -20,7 +20,7 @@ related_categories: [estrategias-marketing]
 
 Una agencia buena no necesita esconderse detrás de dashboards complicados. Puede explicar qué hizo, qué aprendió, qué funcionó, qué no y qué hará después.
 
-## Preguntas que deberías poder hacer
+## ¿Qué preguntas hacerle a tu agencia de marketing?
 
 1. ¿Cuántos leads llegaron este mes y de qué canal?
 2. ¿Cuál fue el costo por lead o por venta?
@@ -29,11 +29,11 @@ Una agencia buena no necesita esconderse detrás de dashboards complicados. Pued
 5. ¿Las cuentas de pauta y analítica son nuestras?
 6. ¿Qué necesita mejorar el equipo comercial?
 
-## Señales de alerta
+## Señales de que tu agencia de marketing no funciona
 
 Hay problema si la agencia solo reporta seguidores, no instala conversiones, no documenta cambios, evita hablar de costos, no deja acceso a las cuentas o culpa siempre al algoritmo.
 
-## Qué debe incluir un buen reporte
+## ¿Qué debe incluir el reporte de una agencia de marketing?
 
 Un buen reporte tiene datos y criterio. Debe mostrar resultados, interpretación y decisiones. Sin decisiones, el reporte es decoración.
 

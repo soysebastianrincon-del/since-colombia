@@ -22,7 +22,7 @@ El marketing digital no falla siempre por mala ejecución. A veces falla porque 
 
 Pedirle a SEO resultados en 15 días es tan injusto como pedirle a una campaña de Google Ads que construya autoridad orgánica. Cada canal tiene un reloj distinto.
 
-## Tiempos por canal
+## Cuánto tarda el SEO, Google Ads o Meta Ads en dar resultados
 
 | Canal | Primeras señales | Resultado más estable |
 |---|---|---|
@@ -33,11 +33,11 @@ Pedirle a SEO resultados en 15 días es tan injusto como pedirle a una campaña 
 | Página web | Inmediato en conversión | Mejora continua |
 | Branding | 1-3 meses | 6-12 meses |
 
-## Qué sí deberías ver rápido
+## Qué resultados de marketing digital deberías ver en el primer mes
 
 En el primer mes deberías ver configuración correcta, hipótesis claras, campañas ordenadas, medición instalada y aprendizaje. Si no hay datos, no hay optimización.
 
-## Qué no deberías exigir rápido
+## Qué no deberías exigir rápido: posicionamiento web y marca
 
 No deberías exigir liderazgo orgánico en Google, comunidad fiel o marca recordada en pocas semanas. Esas señales requieren consistencia.
 

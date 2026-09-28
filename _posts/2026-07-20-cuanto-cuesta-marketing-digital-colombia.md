@@ -29,15 +29,15 @@ related_categories:
   - estrategias-marketing
 faq:
   - pregunta: "¿Cuál es el presupuesto mínimo para marketing digital en Colombia?"
-    respuesta: "El presupuesto mínimo viable para ver resultados reales es de $1.200.000 COP mensuales, enfocado en un solo canal (redes sociales o Google Ads). Con menos de eso, es difícil sostener la frecuencia y la consistencia necesarias para generar resultados medibles."
+    respuesta: "El presupuesto mínimo viable para ver resultados reales es de $1.200.000 COP mensuales, enfocado en un solo canal. Con menos de eso, es difícil sostener la frecuencia y la consistencia necesarias para generar resultados medibles."
   - pregunta: "¿Qué porcentaje de ingresos debe destinar una pyme a marketing digital?"
-    respuesta: "La referencia general para pymes en crecimiento es entre el 5% y el 10% de los ingresos mensuales. Empresas que buscan crecimiento agresivo o entrar a un mercado nuevo pueden destinar hasta el 15-20% temporalmente."
+    respuesta: "La referencia general es entre el 5% y el 10% de los ingresos mensuales, con picos temporales de hasta 15-20% cuando se busca crecimiento agresivo o entrada a un mercado nuevo."
   - pregunta: "¿Es diferente el presupuesto en Bogotá que en otras ciudades?"
-    respuesta: "Sí. La competencia por keywords y el CPC de anuncios son más altos en Bogotá y Medellín, lo que exige presupuestos de pauta 20-30% mayores para obtener los mismos resultados que en ciudades intermedias como Bucaramanga o Manizales."
+    respuesta: "Sí. La competencia y el CPC son más altos en Bogotá y Medellín, lo que exige presupuestos de pauta 20-30% mayores que en ciudades intermedias como Bucaramanga o Manizales para lograr resultados equivalentes."
   - pregunta: "¿Cómo se mide el retorno del marketing digital?"
     respuesta: "Con costo por lead, tasa de cierre, ticket promedio, margen, ROAS y ROI. La métrica correcta depende del canal y del tipo de negocio."
   - pregunta: "¿En cuánto tiempo se recupera la inversión?"
-    respuesta: "Con pauta (Google Ads, Meta Ads), los primeros resultados aparecen en 2-4 semanas y la inversión puede recuperarse en 30 a 90 días si la oferta ya está validada. Con SEO, las mejoras en rankings llegan en 2-3 meses y los resultados significativos entre 4 y 6 meses; en términos competitivos, entre 6 y 12 meses."
+    respuesta: "Con pauta, los primeros resultados aparecen en 2-4 semanas y la inversión puede recuperarse en 30 a 90 días si la oferta ya está validada. Con SEO, las mejoras en rankings llegan en 2-3 meses y los resultados significativos entre 4 y 6 meses; en términos competitivos, entre 6 y 12 meses."
 ---
 
 **En resumen:** El presupuesto de marketing digital en Colombia va desde $1.200.000 COP mensuales para una pyme con un solo canal, hasta $5.000.000+ COP mensuales para una estrategia integral con redes sociales, SEO, Google Ads y contenido. El retorno depende de tu margen, ticket promedio, tasa de cierre y velocidad de respuesta comercial: la pauta puede recuperar la inversión en 30 a 90 días si la oferta ya está validada, y el SEO muestra resultados significativos entre el cuarto y el sexto mes.
@@ -55,11 +55,11 @@ Esta guía responde cuánto dinero necesitas reservar cada mes para que tu marke
   <figcaption>Cuánto presupuestar para marketing digital en Colombia según el tamaño de tu empresa.</figcaption>
 </figure>
 
-## ¿Qué determina el presupuesto de marketing digital?
+## ¿Qué determina el precio del marketing digital?
 
 Tres variables definen cuánto deberías invertir: el tamaño de tu empresa (y por tanto tu capacidad de inversión), la competencia de tu sector en Google y redes sociales, y qué tan rápido necesitas resultados. Una empresa que puede esperar 6 meses de crecimiento orgánico necesita menos presupuesto de pauta que una que necesita ventas la próxima semana.
 
-## Presupuesto mensual recomendado por tamaño de empresa
+## Precios del marketing digital en Colombia por tamaño de empresa
 
 | Tipo de empresa | Presupuesto mensual | Qué incluye |
 |---|---|---|
@@ -93,7 +93,7 @@ Esta distribución cambia según el sector: negocios con ciclo de venta largo (B
   <figcaption>Ejemplo de distribución de presupuesto de marketing digital para una pyme colombiana.</figcaption>
 </figure>
 
-## Presupuesto mínimo viable vs. presupuesto competitivo
+## Presupuesto mínimo vs. presupuesto competitivo en marketing digital
 
 **Presupuesto mínimo viable** ($1.200.000 - $1.500.000 COP): sostiene un canal con consistencia. Sirve para validar si el marketing digital funciona para tu negocio antes de escalar. Por debajo de este umbral, la frecuencia de publicación o de pauta es tan baja que los resultados tardan más en aparecer.
 
@@ -101,7 +101,7 @@ Esta distribución cambia según el sector: negocios con ciclo de venta largo (B
 
 Si tu presupuesto actual está por debajo del mínimo viable, concéntralo en un solo canal bien ejecutado en lugar de repartirlo entre varios de forma superficial. Nuestro <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}">servicio de administración de redes sociales</a> y nuestras <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}">campañas de ads y embudos de venta</a> están diseñados para empezar con foco. Si el cuello de botella es la conversión de la web, revisa además [cuánto cuesta una página web en Colombia]({{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}): una landing lenta o confusa encarece cualquier campaña.
 
-## ¿Cuánto rinde el marketing digital?
+## ¿Cuánto retorno deja la inversión en marketing digital?
 
 El presupuesto solo tiene sentido frente a lo que vuelve: cuánto puede volver, en cuánto tiempo y qué debe pasar para que la inversión se convierta en ventas.
 
@@ -147,7 +147,7 @@ El branding es una inversión a largo plazo. SEO y marca tardan más que la paut
 
 Vale la pena cuando tienes una oferta clara, margen suficiente, capacidad de atender nuevos leads y paciencia para medir. No vale la pena si esperas que el marketing arregle una oferta que el mercado no entiende o un equipo comercial que no responde.
 
-## Preguntas frecuentes sobre presupuesto y retorno del marketing digital en Colombia
+## Preguntas frecuentes sobre cuánto cuesta el marketing digital en Colombia
 
 **¿Cuál es el presupuesto mínimo para marketing digital en Colombia?**
 

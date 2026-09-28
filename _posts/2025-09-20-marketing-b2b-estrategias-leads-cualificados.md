@@ -2,7 +2,7 @@
 layout: post
 title: "Marketing B2B: estrategias para leads cualificados"
 description: "Guía definitiva de marketing B2B: cómo generar leads cualificados, estrategias probadas, métricas clave y casos reales con ROAS 5x. Para empresas que venden a empresas."
-h1: "Marketing B2B: Estrategias Comprobadas para Generar Leads Cualificados [Guía 2026]"
+h1: "Marketing B2B: estrategias comprobadas para generar leads cualificados [guía 2026]"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2025-09-20 09:00:00 -0500
@@ -25,6 +25,8 @@ related_services:
 related_categories:
   - casos-estudio
   - optimizacion-resultados
+faq_visible: true
+faq_titulo: "Preguntas frecuentes sobre generación de leads B2B"
 faq:
   - pregunta: "¿Qué son los leads cualificados B2B y cómo se captan?"
     respuesta: "Son oportunidades con necesidad real, presupuesto (o capacidad de conseguirlo), timeline definido (idealmente menos de 6 meses) y autoridad para decidir o influir. Se captan con contenido técnico orientado a ROI, LinkedIn y Google Ads segmentados, y nutrición de leads por email."
@@ -53,7 +55,7 @@ Esta guía no es teoría de MBA. Es el proceso exacto que usamos para generar 20
   <figcaption>Fundamentos del marketing B2B efectivo: estrategias para generar leads cualificados que se convierten en clientes reales.</figcaption>
 </figure>
 
-## Por qué el marketing B2B es fundamentalmente diferente (y qué cambia todo)
+## ¿Por qué el marketing B2B funciona distinto al B2C?
 
 La diferencia no está en "cuál red social usar". Está en cómo las personas deciden gastar dinero de la empresa versus dinero propio. Esto cambia absolutamente todo tu enfoque de marketing.
 
@@ -143,11 +145,11 @@ El gerente de compras que elige tu solución sobre la competencia no es un robot
 
 Si algún término te queda grande, revisa primero [qué es B2B, con ejemplos de empresas en Colombia]({{ '/blog/que-es-b2b-significado-ejemplos-colombia/' | relative_url }}).
 
-## Estrategias de generación de leads B2B que realmente funcionan
+## 5 estrategias de generación de leads B2B validadas
 
 Estas son las 5 estrategias que hemos validado generando cientos de leads mensuales para empresas B2B reales. No teoría. Procesos con métricas verificables.
 
-### 1. LinkedIn Ads + contenido orgánico del CEO (el combo más efectivo)
+### 1. LinkedIn Ads + contenido orgánico del CEO
 
 LinkedIn no es opcional en B2B. Es donde están los tomadores de decisión en modo profesional, no viendo memes de gatos.
 
@@ -403,7 +405,7 @@ Si vendes soluciones de alto ticket (>USD $10,000) o complejas que requieren edu
   <figcaption>Las 5 estrategias más efectivas para generar leads B2B cualificados: LinkedIn, Meta Ads, Google Search, contenido y webinars.</figcaption>
 </figure>
 
-## Cómo calificar leads B2B (MQL vs SQL vs Oportunidad)
+## ¿Cómo identificar leads cualificados B2B? MQL, SQL y oportunidad
 
 No todos los leads son iguales. Un formulario llenado no es lo mismo que una oportunidad de venta. Aquí está el sistema de calificación que evita saturar a tu equipo comercial con leads basura.
 
@@ -516,7 +518,7 @@ Asigna puntos automáticamente según respuestas:
 - 40-59: MQL a nurturing avanzado, revisar en 2 semanas
 - <40: Descalificado o nurturing pasivo
 
-## Errores mortales en marketing B2B (y cómo evitarlos)
+## Errores que bajan el ROI en generación de leads B2B
 
 Estos errores hemos visto que cuestan decenas de miles de dólares en presupuesto desperdiciado. Evítalos religiosamente.
 
@@ -703,7 +705,7 @@ Presupuesto para operaciones B2B establecidas con equipo de ventas estructurado.
 
 **Mejor para:** Empresas B2B grandes (50+ empleados) o alto ticket (>USD $15,000)
 
-## Tu siguiente paso: de teoría a leads reales
+## Tu siguiente paso: de la teoría a leads cualificados
 
 Has llegado hasta aquí. Eso te pone en el top 5% de empresarios B2B que realmente estudian antes de ejecutar. El conocimiento no es el problema. El problema es la ejecución.
 
@@ -748,7 +750,7 @@ No hay pitch de venta presionado. Solo información útil para que tomes la mejo
 
 ---
 
-## Recursos relacionados
+## Recursos sobre marketing B2B y casos reales
 
 Si quieres profundizar en marketing B2B y casos reales, revisa estos contenidos:
 

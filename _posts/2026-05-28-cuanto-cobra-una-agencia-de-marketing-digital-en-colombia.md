@@ -29,10 +29,8 @@ related_services:
 related_categories:
   - estrategias-marketing
 faq:
-  - pregunta: "¿Cuánto cobra una agencia de marketing digital en Colombia?"
-    respuesta: "En Since Marketing, la administración de redes sociales cuesta entre $750.000 y $2.600.000 COP mensuales, la gestión de campañas de ads desde $800.000 COP mensuales más la pauta, el SEO desde $1.500.000 COP mensuales y una web corporativa desde $3.000.000 COP en pago único."
   - pregunta: "¿Por qué hay agencias que cobran $200.000 y otras $2.000.000 por el mismo servicio?"
-    respuesta: "Por la calidad, la experiencia y los resultados. Una agencia que cobra $200.000 por gestión de redes sociales probablemente usa plantillas genéricas y dedica pocas horas a tu cuenta. La que cobra $2.000.000 invierte en estrategia, diseño original, copywriting profesional y optimización constante."
+    respuesta: "Por la calidad, la experiencia y los resultados. Una agencia que cobra $200.000 por gestión de redes sociales probablemente usa plantillas genéricas, no hace estrategia real y dedica pocas horas a tu cuenta. La que cobra $2.000.000 invierte en estrategia, diseño original, copywriting profesional y optimización constante."
   - pregunta: "¿Es mejor contratar agencia o freelancer?"
     respuesta: "Un freelancer cobra entre $500.000 y $1.500.000 COP mensuales y depende de una sola persona. Funciona para presupuestos muy ajustados (menos de $1.000.000 COP al mes) o servicios muy específicos. Una agencia conviene cuando necesitas varias habilidades coordinadas y consistencia a largo plazo."
   - pregunta: "¿Los precios incluyen IVA?"
@@ -60,7 +58,7 @@ En esta guía encuentras las tarifas por servicio que publicamos en Since Market
   <figcaption>Precios del marketing digital en Colombia por servicio en 2026.</figcaption>
 </figure>
 
-## ¿Cuánto cobra una agencia de marketing digital en Colombia por servicio?
+## Agencia de marketing digital: precios por servicio en Colombia
 
 Una agencia digital cobra de dos formas: honorarios mensuales (redes sociales, campañas, SEO) o pago único (páginas web, branding). En campañas de ads, la pauta que pagas a Google o Meta va aparte de los honorarios.
 
@@ -175,7 +173,7 @@ Una agencia 360 combina servicios digitales y tradicionales: una sola agencia ma
 
 Para la mayoría de PYMES colombianas, una agencia digital da mejor retorno: mides en tiempo real y escalas lo que funciona. Si estás eligiendo entre perfiles, la comparativa de [mejor agencia de publicidad en Colombia]({{ '/blog/mejor-agencia-publicidad-colombia/' | relative_url }}) desglosa qué tipo de agencia conviene según tu negocio.
 
-## Factores que afectan el precio de una agencia de marketing digital
+## Factores que cambian las tarifas de marketing digital en Colombia
 
 Estos factores explican por qué dos agencias cobran distinto por el mismo servicio:
 
@@ -201,13 +199,13 @@ Estos factores explican por qué dos agencias cobran distinto por el mismo servi
   <figcaption>Los principales factores que determinan el precio de una agencia de marketing digital en Colombia.</figcaption>
 </figure>
 
-## ¿Cómo comparar cotizaciones de agencias?
+## ¿Cómo comparar cotizaciones y costos de marketing digital?
 
 Pide casos de éxito en tu industria. Exige métricas de negocio (CPA, ROAS, ROI) además de alcance y seguidores. Pregunta quién ejecutará tu cuenta: un equipo dedicado o una sola persona. Verifica certificaciones como Google Partner si trabajan con anuncios. Confirma si el precio incluye IVA y si la pauta va aparte. Y desconfía de agencias que prometen resultados en una semana.
 
 Antes de pedir cotizaciones, define cuánto puedes invertir cada mes y qué retorno esperar: la guía de [presupuesto y retorno del marketing digital en Colombia]({{ '/blog/cuanto-cuesta-marketing-digital-colombia/' | relative_url }}) da rangos por tamaño de empresa, distribución por canal y cómo medir el ROI.
 
-## Preguntas frecuentes sobre precios de agencias de marketing digital en Colombia
+## Preguntas frecuentes sobre precios de marketing digital en Colombia
 
 **¿Por qué hay agencias que cobran $200.000 y otras $2.000.000 por el mismo servicio?**
 
@@ -229,7 +227,7 @@ Una campaña completa (estrategia, creatividad, producción y pauta) cuesta entr
 
 Diseñar una pieza gráfica cuesta entre $200.000 y $800.000 COP en el mercado colombiano.
 
-## Tu siguiente paso
+## Tu siguiente paso: cotiza según tu etapa de crecimiento
 
 Con las tarifas claras, define qué servicios necesita tu negocio según tu etapa de crecimiento. Si prefieres probar por tu cuenta antes de contratar, revisa [cómo hacer publicidad en Google Ads en Colombia]({{ '/blog/como-hacer-publicidad-en-google-ads-en-colombia/' | relative_url }}).
 

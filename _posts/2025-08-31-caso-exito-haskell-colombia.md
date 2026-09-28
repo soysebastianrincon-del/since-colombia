@@ -2,7 +2,7 @@
 layout: post
 title: "Caso de éxito Haskell Colombia: 300% más ventas"
 description: "Análisis completo del caso Haskell Colombia: cómo pasamos de $15M a $45M mensuales en 12 meses. Estrategia, métricas reales y proceso detallado."
-h1: "Caso Haskell Colombia: 300% Crecimiento en Ventas con Marketing Digital [Análisis Completo]"
+h1: "Caso Haskell Colombia: 300% crecimiento en ventas con marketing digital [análisis completo]"
 category: casos-estudio
 author: "Sebastián Rincón"
 date: 2025-08-31 10:00:00 -0500
@@ -94,7 +94,7 @@ En enero de 2021, Emilia nos contactó con un desafío claro:
   </div>
 </div>
 
-## Fase 1: Investigación y diagnóstico estratégico (Meses 1-2)
+## Fase 1: investigación de mercado y diagnóstico de marketing B2B (meses 1-2)
 
 Antes de gastar un peso en publicidad, invertimos 6 semanas en entender profundamente el negocio y el mercado. Este trabajo previo fue crítico para el éxito posterior.
 
@@ -114,7 +114,7 @@ Antes de gastar un peso en publicidad, invertimos 6 semanas en entender profunda
 - Investigación de volúmenes de búsqueda en Google para keywords de industria
 - Revisión de grupos de Facebook y foros especializados donde se discuten proveedores
 
-### Hallazgos estratégicos que definieron todo
+### Hallazgos que definieron la estrategia
 
 **1. Perfil del cliente ideal (ICP refinado)**
 
@@ -199,7 +199,7 @@ Estos diferenciadores debían ser el núcleo del mensaje de marketing.
   <figcaption>Estrategia integral de marketing digital B2B implementada para Haskell Colombia: diagnóstico, construcción de presencia y generación de leads.</figcaption>
 </figure>
 
-## Fase 2: Construcción de presencia digital (Meses 3-4)
+## Fase 2: construcción de presencia digital en redes sociales (meses 3-4)
 
 Con la investigación completa, empezamos la construcción de assets digitales profesionales.
 
@@ -268,11 +268,11 @@ Antes de invertir en publicidad, creamos base de contenido sólido en perfiles. 
 
 Esto validó que la estrategia de contenido resonaba con la audiencia antes de gastar en ads.
 
-## Fase 3: Lanzamiento de campañas publicitarias (Meses 5-8)
+## Fase 3: campañas de Meta Ads y Google Ads para generar leads B2B (meses 5-8)
 
 Con presencia digital sólida, lanzamos campañas de Meta Ads para escalar generación de leads.
 
-### Diseño de campaña inicial (Mes 5)
+### Diseño de la campaña inicial (mes 5)
 
 **Presupuesto:** $2M COP ($500 USD) - Conservador para testing
 
@@ -307,7 +307,7 @@ Habilitamos WhatsApp Business API (no la app gratuita) para poder:
 
 Simple, directo, humano.
 
-### Resultados Mes 5 (primer mes de ads)
+### Resultados del mes 5, primer mes de campañas
 
 **Métricas de campaña:**
 - Impresiones: 187,400
@@ -335,7 +335,7 @@ Simple, directo, humano.
 - Videos >30 seg tenían completion rate bajísima (<15%)
 - Creativos muy "corporativos" tenían CTR 40% menor que creativos simples
 
-### Mes 6-7: Optimización y ajustes
+### Meses 6-7: optimización y ajustes
 
 **Cambios implementados basados en data del Mes 5:**
 
@@ -376,7 +376,7 @@ Simple, directo, humano.
   </div>
 </div>
 
-### Mes 8: Incorporación de Google Ads
+### Mes 8: incorporación de Google Ads
 
 Con Meta Ads funcionando, agregamos Google Search Ads para capturar demanda activa (personas buscando proveedores específicos).
 
@@ -395,7 +395,7 @@ Con Meta Ads funcionando, agregamos Google Search Ads para capturar demanda acti
 
 Google aportó leads de mayor intención de compra (buscaban activamente) con tasa de conversión 35% mayor que Meta.
 
-## Resultados finales consolidados (12 meses completos)
+## Resultados del caso de éxito en 12 meses
 
 <div class="table_blog">
   <table>
@@ -454,7 +454,7 @@ Google aportó leads de mayor intención de compra (buscaban activamente) con ta
   </table>
 </div>
 
-### Desglose de fuentes de leads (Mes 12)
+### Desglose de fuentes de leads (mes 12)
 
 **Meta Ads:** 32 leads/mes (64% del total digital)
 **Google Ads:** 14 leads/mes (28%)
@@ -475,7 +475,7 @@ Google aportó leads de mayor intención de compra (buscaban activamente) con ta
   <figcaption>Resultados finales del caso Haskell Colombia: 300% de crecimiento en ventas y sistema predecible de generación de leads.</figcaption>
 </figure>
 
-## Impacto operacional del crecimiento
+## Cómo el crecimiento en ventas cambió la operación
 
 El crecimiento en ventas forzó cambios operativos que Haskell tuvo que gestionar:
 
@@ -500,9 +500,9 @@ El crecimiento en ventas forzó cambios operativos que Haskell tuvo que gestiona
 
 **Lección:** Marketing digital no solo genera leads. Genera crecimiento que requiere infraestructura para soportarlo. Planea la capacidad operativa antes de escalar marketing agresivamente.
 
-## Lecciones clave: qué funcionó y qué no
+## Lecciones de marketing digital B2B: qué funcionó y qué no
 
-### Lo que SÍ funcionó (replicable)
+### Lo que sí funcionó y se puede replicar
 
 **1. Investigación exhaustiva antes de ejecutar**
 
@@ -524,7 +524,7 @@ No "set and forget". Cada semana ajustábamos algo: audiencias, presupuestos, cr
 
 Emilia entendió desde el inicio que los primeros 3-4 meses serían de construcción, no de retornos inmediatos. Esa paciencia permitió construir sistema sólido en vez de buscar hacks rápidos.
 
-### Lo que NO funcionó (evita estos errores)
+### Lo que no funcionó: errores a evitar
 
 **1. Intentar vender desde el primer contacto**
 
@@ -560,7 +560,7 @@ Primeras semanas medimos "alcance", "impresiones", "engagement". Después cambia
 
 **— Emilia Lizcano, CEO Haskell Colombia**
 
-## Qué sigue para Haskell (Roadmap 2025-2026)
+## Qué sigue para Haskell: hoja de ruta 2025-2026
 
 El caso no termina en mes 12. Haskell continúa creciendo y optimizando:
 
@@ -614,7 +614,7 @@ Este caso es replicable si tienes:
 
 ---
 
-## Recursos relacionados
+## Más casos de éxito y guías de marketing B2B
 
 Si quieres profundizar en <a href="{{ '/blog/marketing-empresas-b2b/' | relative_url }}">estrategias de marketing B2B</a> y casos similares, revisa estos contenidos:
 

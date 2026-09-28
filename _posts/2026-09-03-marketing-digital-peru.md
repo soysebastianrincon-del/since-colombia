@@ -22,19 +22,19 @@ Entrar a Perú con una estrategia digital copiada de Colombia suele fallar por u
 
 La promesa, el precio, el canal de cierre y la prueba social deben ajustarse al mercado. Lima concentra gran parte de la competencia, pero también hay oportunidades en ciudades como Arequipa, Trujillo, Chiclayo y Piura para servicios, educación, salud y B2B.
 
-## Canales que conviene priorizar
+## Publicidad digital en Perú: canales que conviene priorizar
 
 Google Ads funciona cuando ya existe búsqueda activa: servicios profesionales, salud, educación, software, inmobiliarias y B2B. Meta Ads ayuda cuando necesitas crear demanda o mostrar una oferta visual. SEO toma más tiempo, pero construye autoridad y reduce dependencia de pauta.
 
 El error común es lanzar campañas sin adaptar landing, WhatsApp y objeciones. En Perú, la confianza pesa mucho: casos reales, precios claros y explicación del proceso aumentan la tasa de conversión.
 
-## Presupuesto inicial recomendado
+## Presupuesto inicial para marketing digital en Perú
 
 Para validar mercado, una empresa debería empezar con un presupuesto concentrado en una oferta y una ciudad. Repartir poco dinero entre Lima, provincias, varias redes y varios servicios diluye el aprendizaje.
 
 Un punto de partida razonable combina una landing clara, campañas de búsqueda o Meta, medición de conversiones y seguimiento comercial rápido por WhatsApp. Si el ticket es alto o el ciclo de venta es largo, suma contenido educativo y SEO desde el inicio.
 
-## Cómo evitar canibalización regional
+## Cómo evitar la canibalización regional en tu estrategia digital para Perú
 
 No conviene publicar una sola página genérica de "Latinoamérica" y esperar que posicione en Perú, Ecuador y Colombia al mismo tiempo. Cada mercado necesita su propia pieza con ejemplos, moneda, ciudades, objeciones y enlaces internos propios.
 
