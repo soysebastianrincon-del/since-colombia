@@ -8,7 +8,7 @@ h1: Marketing digital por ciudad en Colombia
 excerpt: Cada mercado tiene su competencia, sus costos y sus temporadas. Elige tu ciudad.
 permalink: /ciudades/
 canonical: https://agenciasincemarketing.com/ciudades/
-last_modified_at: 2026-09-26
+last_modified_at: 2026-10-07
 sitemap: {changefreq: monthly, priority: 0.7}
 ---
 
@@ -17,7 +17,7 @@ sitemap: {changefreq: monthly, priority: 0.7}
     <h2>Agencia de marketing digital en las principales ciudades de Colombia</h2>
     <p>Una campaña en Bogotá compite con cientos de agencias; en Tunja o Pereira, con muy pocas. Por eso cada ciudad tiene su propia página con precios, sectores con más oportunidad y preguntas frecuentes del mercado local.</p>
   </div>
-  {%- assign ciudades = site.pages | where_exp: "p", "p.ciudad" | sort: "ciudad" -%}
+  {%- assign ciudades = site.pages | where_exp: "p", "p.ciudad" | where_exp: "p", "p.geo_region == nil" | sort: "ciudad" -%}
   <div class="three_columns">
     {%- for c in ciudades %}
     <div class="hover flow">
@@ -27,6 +27,24 @@ sitemap: {changefreq: monthly, priority: 0.7}
     {%- endfor %}
   </div>
 </section>
+
+{%- assign internacionales = site.pages | where_exp: "p", "p.ciudad" | where_exp: "p", "p.geo_region" | sort: "ciudad" -%}
+{%- if internacionales.size > 0 %}
+<section class="wrapper">
+  <div class="highlighted-title text_center">
+    <h2>Marketing digital en español fuera de Colombia</h2>
+    <p>También trabajamos en remoto con negocios hispanos en otros países, con precios en dólares.</p>
+  </div>
+  <div class="three_columns">
+    {%- for c in internacionales %}
+    <div class="hover flow">
+      <h3><a href="{{ c.url | relative_url }}" title="{{ c.title | escape }}">Marketing digital en {{ c.ciudad }}</a></h3>
+      <p>{{ c.excerpt | default: c.description | strip_html }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
 
 <section class="wrapper highlighted-title flow text_center">
   <h2>¿Tu ciudad no está en la lista?</h2>
