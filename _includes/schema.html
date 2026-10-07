@@ -54,7 +54,8 @@
         { "@type": "Country", "name": "Colombia" },
         { "@type": "Country", "name": "Ecuador" },
         { "@type": "Country", "name": "Venezuela" },
-        { "@type": "Country", "name": "Panamá" }
+        { "@type": "Country", "name": "Panamá" },
+        { "@type": "Country", "name": "Estados Unidos" }
       ],
       "contactPoint": [
         {
@@ -225,6 +226,7 @@
     {% assign city_region = "Cundinamarca" %}
     {% assign city_lat = "4.7110" %}
     {% assign city_lng = "-74.0721" %}
+    {% assign city_country = "Colombia" %}
     {% if page.ciudad == "Medellín" %}
       {% assign city_region = "Antioquia" %}
       {% assign city_lat = "6.2442" %}
@@ -261,6 +263,11 @@
       {% assign city_region = "Meta" %}
       {% assign city_lat = "4.1420" %}
       {% assign city_lng = "-73.6266" %}
+    {% elsif page.ciudad == "Houston" %}
+      {% assign city_region = "Texas" %}
+      {% assign city_lat = "29.7604" %}
+      {% assign city_lng = "-95.3698" %}
+      {% assign city_country = "Estados Unidos" %}
     {% endif %}
     {
       "@type": "Service",
@@ -274,7 +281,7 @@
       "areaServed": {
         "@type": "City",
         "name": "{{ page.ciudad }}",
-        "containedInPlace": { "@type": "Country", "name": "Colombia" },
+        "containedInPlace": { "@type": "Country", "name": "{{ city_country }}" },
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": {{ city_lat }},

@@ -71,9 +71,9 @@ category_order:
   - casos-estudio
 
 # Excluir archivos
-# Plugins (whitelist de GitHub Pages)
-# jekyll-redirect-from: redirecciones de URLs antiguas via `redirect_from:` en el
-# front matter de la pagina destino (GitHub Pages ignora el archivo _redirects).
+# Plugins
+# jekyll-redirect-from: genera paginas de respaldo (meta refresh) en las URLs antiguas
+# a partir de `redirect_from:`. Los 301 reales los da Cloudflare (Bulk Redirects y _redirects).
 plugins:
   - jekyll-redirect-from
 
@@ -86,7 +86,6 @@ exclude:
   - .jekyll-metadata
   - .git
   - README.md
-  - netlify.toml
   - LICENSE
   - package.json
   - package-lock.json

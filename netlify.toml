@@ -1,8 +1,0 @@
-# Build de Jekyll en Netlify. Sobrescribe lo que haya en el panel de Netlify.
-# Las redirecciones 301 viven en _redirects (se copia a _site via include en _config.yml).
-[build]
-  command = "bundle exec jekyll build"
-  publish = "_site"
-
-[build.environment]
-  JEKYLL_ENV = "production"

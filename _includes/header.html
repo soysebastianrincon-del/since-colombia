@@ -102,6 +102,8 @@
         class=page.hero_cta_class
         icon=page.hero_cta_icon
         title=page.hero_cta_title
+        wa_text=page.hero_cta_wa_text
+        location=page.hero_cta_location
       %}
     </div>
     <div class="img-bottom">
@@ -204,7 +206,16 @@
     <p>{{ page.excerpt }}</p>
     {% endif %}
     {% if page.button %}
-    {% include button.html text="Clic y empecemos" %}
+    {% assign hero_cta_text = page.hero_cta_text | default: "Clic y empecemos" %}
+    {% include button.html
+      text=hero_cta_text
+      href=page.hero_cta_href
+      class=page.hero_cta_class
+      icon=page.hero_cta_icon
+      title=page.hero_cta_title
+      wa_text=page.hero_cta_wa_text
+      location=page.hero_cta_location
+    %}
     {% endif %}
   </div>
   {% endif %}
