@@ -73,7 +73,7 @@ hr {
 /* Tablas con CSS Grid donde sea posible */
 table {
   inline-size: 100%;
-  margin-block: 2em 4em;
+  margin-block: var(--space-m);
   border-collapse: collapse;
   
   tr {
@@ -105,7 +105,7 @@ table {
 .bg_cta {
   position: relative;
   overflow: hidden;
-  padding-block: var(--space-lg, 4rem);
+  padding-block: var(--space-xl);
   min-height: 500px;
   display: grid;
   place-items: center;
@@ -157,17 +157,15 @@ table {
 .three_columns {
   display: flex;
   flex-wrap: wrap;
-  gap: 3em;
+  gap: var(--space-m);
   justify-content: center;
   align-items: flex-start;
-  -webkit-margin-after: 4em;
-          margin-block-end: 4em;
   
   > div {
     position: relative;
     width: min(100%, 376px);
     display: grid;
-    border-radius: var(--radius-cards, 12px);
+    border-radius: var(--radius-card);
     overflow: hidden;
     
     &:last-child {

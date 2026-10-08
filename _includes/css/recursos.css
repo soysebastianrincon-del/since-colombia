@@ -1,5 +1,5 @@
 .recursos-section {
-  padding-block: clamp(3rem, 6vw, 5rem);
+  padding-block: var(--space-xl);
 }
 
 .recursos-intro {
@@ -8,7 +8,7 @@
   color: var(--text-grey-dark);
   max-width: 55ch;
   margin-inline: auto;
-  margin-bottom: clamp(2rem, 4vw, 3rem);
+  margin-bottom: var(--space-l);
 }
 
 .recursos-grid {
@@ -118,7 +118,7 @@
 }
 
 .recursos-por-que {
-  padding-block: clamp(3rem, 6vw, 5rem);
+  padding-block: var(--space-xl);
   background: #111313;
 }
 
@@ -151,12 +151,12 @@
 }
 
 .recursos-para-quien {
-  padding-block: clamp(3rem, 6vw, 5rem);
+  padding-block: var(--space-xl);
 }
 
 .section-header {
   text-align: center;
-  margin-bottom: clamp(2rem, 4vw, 3rem);
+  margin-bottom: var(--space-l);
 }
 
 .section-header h2 {
@@ -201,7 +201,7 @@
 }
 
 .recursos-contenido {
-  padding-block: clamp(3rem, 6vw, 5rem);
+  padding-block: var(--space-xl);
   background: #111313;
 }
 
@@ -237,7 +237,7 @@
 }
 
 .recursos-faq {
-  padding-block: clamp(3rem, 6vw, 5rem);
+  padding-block: var(--space-xl);
 }
 
 .recursos-faq-inner {
@@ -300,7 +300,7 @@
 }
 
 .recursos-cta {
-  padding-block: clamp(3rem, 6vw, 5rem);
+  padding-block: var(--space-xl);
   background: #111313;
 }
 

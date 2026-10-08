@@ -2,13 +2,13 @@
    testimonios.css para poder usarse en paginas que no cargan ese modulo (ej. home Ecuador).
    Mismo lenguaje visual que .testimonio-card: degradado oscuro, borde dorado sutil, monograma y comillas. */
 .testimonios-video {
-  padding-block: 5rem;
+  padding-block: var(--space-xl);
 }
 
 .testimonios-video-intro {
   max-width: 760px;
   margin-inline: auto;
-  margin-bottom: 3rem;
+  margin-bottom: var(--space-l);
 }
 
 .testimonios-video-eyebrow {
@@ -274,15 +274,11 @@
 }
 
 .testimonios-video-cta {
-  margin-top: 3rem;
+  margin-top: var(--space-l);
 }
 
 /* Responsive */
 @media (max-width: 640px) {
-  .testimonios-video {
-    padding-block: 3.5rem;
-  }
-
   .video-testimonio {
     grid-template-columns: 1fr;
     padding: 1rem;

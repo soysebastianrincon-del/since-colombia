@@ -51,12 +51,20 @@
   flex-wrap: wrap;
   gap: 2rem;
   max-width: min(100% - 2rem, 1000px);
-  margin: 8em auto;
+  margin: var(--space-xl) auto;
   border-width: 0.25rem;
   align-items: center;
+
+  /* Dentro de una seccion: separa como un bloque más; los bordes de la seccion los pone el .wrapper */
+  .wrapper & {
+    margin-block: var(--space-l);
+    &:first-child { margin-block-start: 0; }
+  }
   
   .card-content {
-    flex: 1 0 300px;
+    flex: 1 0 min(100%, 300px);
+    min-width: 0;
+    overflow-wrap: anywhere;
     padding: 2em;
     
     img { border-radius: var(--radius-sm); }
@@ -86,7 +94,7 @@
 .highlighted-title {
   position: relative;
   max-width: 720px;
-  margin-bottom: 2em;
+  margin-bottom: var(--space-l);
   
   h2 {
     margin-bottom: 0.45em;
@@ -106,7 +114,9 @@
 /* Secciones numeradas */
 .numbered-section {
   position: relative;
-  padding: 4rem 0;
+  padding-block: var(--space-l);
+
+  &:last-child { padding-block-end: 0; }
 
   h3 { color: var(--text-grey-dark); }
   
@@ -534,8 +544,8 @@
 .paquetes-container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
-  gap: 2rem;
-  margin: 4rem 0;
+  gap: var(--space-m);
+  margin-block: 0;
 }
 
 .paquete-card {
@@ -730,12 +740,12 @@
 /* Space services - páginas de ciudades */
 .space-services {
   background: var(--bg-main);
-  padding-block: 5rem;
+  padding-block: var(--space-xl);
 
   .services {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 1.5rem;
+    gap: var(--space-m);
     align-items: start;
   }
 
@@ -1002,7 +1012,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-bottom: 2rem;
+  margin-bottom: var(--space-l);
 }
 
 .blog-filter-btn {
@@ -1054,7 +1064,7 @@
   background: var(--bg-grey);
   padding: 2rem;
   border-radius: var(--radius-sm);
-  margin: 4rem 0;
+  margin-block: var(--space-l);
   
   h2 {
     text-align: center;
@@ -1388,10 +1398,10 @@
 /* Newsletter CTA */
 .blog-newsletter-cta {
   background: var(--bg-grey);
-  padding: 3rem 2rem;
+  padding: var(--space-l) var(--space-m);
   border-radius: var(--radius-sm);
   text-align: center;
-  margin: 4rem 0;
+  margin-block: var(--space-l);
 }
 
 .newsletter-content h2 {
@@ -1483,14 +1493,14 @@
    CONTACT OPTIONS GRID - Página de contacto
    =================================== */
 .contact-options-section {
-  padding: 3rem 0;
+  padding-block: var(--space-xl);
   background: var(--bg-main);
 }
 
 .contact-options-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 2rem;
+  gap: var(--space-m);
   max-width: 1000px;
   margin: 0 auto;
 }
@@ -1680,8 +1690,7 @@
 .equipo-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: 2rem;
-  padding: 2rem 0;
+  gap: var(--space-m);
 }
 
 .equipo-card {
@@ -1748,8 +1757,7 @@
 .blog-posts-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-  gap: 2.5rem;
-  margin-bottom: 4rem;
+  gap: var(--space-m);
 }
 
 .blog-post-card {
@@ -1911,7 +1919,7 @@
 
 /* Author bio - E-E-A-T */
 .author-bio {
-  margin-block: 2rem;
+  margin-block: 0;
 
   .author-bio__header {
     display: flex;
@@ -1969,7 +1977,7 @@
 .precios-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.5rem;
+  gap: var(--space-m);
   padding: 0;
   list-style: none;
 }
@@ -2039,7 +2047,7 @@ p > strong.highlight {
 .parrafo-centrado {
   max-width: 70ch;
   margin-inline: auto;
-  margin-block-start: 2.5rem;
+  margin-block-start: var(--space-l);
   text-align: center;
 }
 

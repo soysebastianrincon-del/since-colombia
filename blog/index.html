@@ -48,7 +48,7 @@ redirect_from:
   </div>
 </section>
 
-<!-- Filtros dinámicos por categoría -->
+<!-- Filtros dinámicos por categoría y grid de artículos: una sola sección -->
 {% assign all_categories = site.posts | map: "category" | uniq | compact %}
 <section class="wrapper">
   <div class="blog-filters">
@@ -64,10 +64,8 @@ redirect_from:
     </button>
     {% endfor %}
   </div>
-</section>
 
-<!-- Grid de artículos -->
-<section class="wrapper">
+  <!-- Grid de artículos -->
   <div class="blog-posts-grid" id="blog-posts-grid">
     {% for post in site.posts %}
     <article class="blog-post-card" data-category="{{ post.category }}">

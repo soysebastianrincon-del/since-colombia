@@ -1,7 +1,7 @@
 /* Componente único de testimonios: tarjeta con monograma + cita, reutilizada
    en variante "split" (intro + pila desfasada) y variante "grid" (muro masonry). */
 .testimonios {
-  padding: 5rem 0;
+  padding-block: var(--space-xl);
 }
 
 /* Variante: intro a la izquierda + pila de tarjetas desfasada a la derecha */
@@ -189,7 +189,7 @@
 :is(.tarjetas-2col, .tarjetas-3col) {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.5rem;
+  gap: var(--space-m);
   margin-inline: auto;
 
   .testimonio-card {

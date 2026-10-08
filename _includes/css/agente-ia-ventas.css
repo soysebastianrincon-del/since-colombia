@@ -281,7 +281,7 @@
   background-color: var(--color-primary);
   box-shadow: 0 0 0 100vmax var(--color-primary);
   clip-path: inset(0 -100vmax);
-  padding-block: 3rem;
+  padding-block: var(--space-l);
   text-align: center;
 
   h2, p, strong {

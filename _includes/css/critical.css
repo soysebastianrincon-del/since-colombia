@@ -26,6 +26,13 @@
   --radius-sm: 12px;
   --radius-card: 20px;
   --radius-lg: 6rem;
+  {% comment %} Escala de espacio negativo: unico origen del aire vertical y de los gap.
+     xl = padding de seccion (.wrapper), l = cabecera de seccion -> contenido y pila .section,
+     m = gap de rejillas y tarjetas, s = ritmo de texto (.flow). {% endcomment %}
+  --space-s: 1rem;
+  --space-m: clamp(1.5rem, 1.2rem + 1vw, 2rem);
+  --space-l: clamp(2rem, 1.5rem + 2vw, 3rem);
+  --space-xl: clamp(3.5rem, 2rem + 5vw, 6rem);
   --font: "Roboto", "Roboto Fallback", sans-serif;
   --fw-bold: 700;
   --fw-black: 900;
@@ -408,8 +415,9 @@ img {
   object-fit: cover;
 }
 
+{% comment %} Seccion: el mismo aire arriba y abajo en todo el sitio {% endcomment %}
 .wrapper {
-  padding: 8em 0 4em;
+  padding-block: var(--space-xl);
   width: min(calc(100% - 2rem), 1320px);
   margin-inline: auto;
   position: relative;
@@ -417,22 +425,37 @@ img {
   &:not:has(.post_content){
     overflow: hidden;
   }
+
 }
 
 .wrapper_no_padding {
-  padding: 0 0 4em;
+  padding-block: 0 var(--space-xl);
   width: min(calc(100% - 2rem), 1320px);
   margin-inline: auto;
   position: relative;
 }
 
-.flow > * + * {
-  margin-top: 1em;
+{% comment %} Ningun ultimo hijo (a cualquier profundidad) suma margen al cierre de una seccion o tarjeta de seccion {% endcomment %}
+:is(.wrapper, .wrapper_no_padding, .highlight-card) :last-child {
+  margin-block-end: 0;
 }
 
+{% comment %} Bandas con fondo propio: el aire lo pone la banda, el .wrapper interior solo centra {% endcomment %}
+:is(.bg_cta, .space-services, .contact-options-section, .recursos-section, .recursos-por-que, .recursos-para-quien, .recursos-contenido, .recursos-faq, .recursos-cta) > .wrapper {
+  padding-block: 0;
+}
+
+{% comment %} Ritmo de texto dentro de un bloque {% endcomment %}
+.flow > * + * {
+  margin-top: var(--space-s);
+}
+
+{% comment %} Pila de bloques dentro de una seccion (cabecera, contenido, CTA): el gap manda, no los margenes {% endcomment %}
 .section {
   display: grid;
-  gap: 2em;
+  gap: var(--space-l);
+
+  > * { margin-block: 0; }
 }
 
 {% comment %} Layout con Container Queries support {% endcomment %}
@@ -440,13 +463,14 @@ img {
   position: relative;
   display: flex;
   flex-wrap: wrap;
-  gap: 3rem;
+  gap: var(--space-l);
   align-items: center;
   z-index: 0;
   
   & > * {
     flex: 1 0 280px;
     inline-size: min(100%, 680px);
+    margin-block: 0;
   }
 
   iframe{width: min(100%, 600px); border: 0;}
