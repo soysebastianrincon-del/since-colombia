@@ -785,15 +785,15 @@
 
   p { max-width: 60ch; }
 }
-}
 
+/* La tarjeta va al lado contrario del astronauta (queries.css: 1 y 3 a la derecha, 2 y 4 a la izquierda) */
 .service-individual-section {
   min-height: 100vh;
   display: flex;
   align-items: center;
-  
-  &:nth-child(even) { justify-content: flex-start; }
-  &:nth-child(odd) { justify-content: flex-end; }
+  justify-content: flex-start;
+
+  &:is([data-service="2"], [data-service="4"]) { justify-content: flex-end; }
 }
 
 .service-individual-content {
