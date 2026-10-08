@@ -144,19 +144,19 @@ sitemap:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia como agencia de marketing digital para constructoras</h2>
   </div>
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Entendemos el ciclo de venta largo</h3>
       <p>No esperamos un cierre en la primera semana. Construimos flujos de nutrición pensados para decisiones que toman meses.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Segmentación B2B y B2C</h3>
       <p>Diferenciamos entre comprador final y cliente institucional o corporativo, con mensajes y canales distintos para cada uno.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Reportes separados por proyecto y línea de servicio</h3>
       <p>Sabrás qué proyecto o línea de servicio genera mejores leads y dónde vale la pena invertir más presupuesto.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -186,46 +186,30 @@ sitemap:
       <h2>Llenemos tu embudo de proyectos de alto valor</h2>
       <p>Cada mes sin una estrategia digital clara es un proyecto que tu competencia se lleva primero.</p>
       <p>Cuéntanos tus proyectos activos o tu portafolio, y te mostramos exactamente cómo llevaríamos más clientes calificados a tu equipo comercial.</p>
+      <p>{% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}</p>
     </div>
-      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre marketing digital para constructoras y arquitectura</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuánto cuesta el marketing digital para una constructora o firma de arquitectura?</h3>
-      <p>Depende del valor promedio de tus proyectos y de si buscas leads de vivienda, contratos institucionales o clientes de diseño arquitectónico. Trabajamos planes mensuales de gestión de campañas y contenido, y te damos una cotización exacta después de conocer tu portafolio y tus metas comerciales.</p>
-      <h3>¿En cuánto tiempo empiezo a recibir leads calificados?</h3>
-      <p>Las primeras solicitudes de información suelen llegar en las primeras semanas de campaña activa. Pero en proyectos de construcción y arquitectura el ciclo de decisión es largo, así que trabajamos flujos de nutrición que mantienen el interés del prospecto durante los meses que tarda en decidirse.</p>
-      <h3>¿Trabajan tanto proyectos de construcción como firmas de arquitectura pura?</h3>
-      <p>Sí. Con constructoras nos enfocamos en generar leads para proyectos de vivienda o comerciales. Con firmas de arquitectura, el foco cambia: el portafolio visual de proyectos es el argumento de venta más fuerte, así que priorizamos el portafolio en redes sociales y en la web, con una presencia digital que transmita criterio de diseño y credibilidad profesional.</p>
-      <h3>¿Qué los diferencia de otra agencia que trabaje con el sector construcción?</h3>
-      <p>No tratamos un proyecto de construcción como un producto de e-commerce. Entendemos que el ciclo de venta es largo, que hay decisiones B2B (constructoras contratando proveedores) y B2C (compradores finales) mezcladas, y diseñamos cada estrategia según con cuál de los dos estás hablando.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital para constructoras y arquitectura" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>También ayudamos a otros sectores en Colombia</h3>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-inmobiliarias/'|relative_url}}" title="Agencia de marketing digital para inmobiliarias">Inmobiliarias</a></h4>
       <p>Generamos leads calificados para proyectos de vivienda nueva y usada.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-empresas-b2b/'|relative_url}}" title="Agencia de marketing digital para empresas B2B">Empresas B2B</a></h4>
       <p>Estrategias digitales para negocios que le venden a otras empresas.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital por sector en Colombia">Guía completa por sector</a></h4>
       <p>Conoce la estrategia recomendada para cada industria en Colombia.</p>
-    </div>
+    </article>
   </div>
 </section>

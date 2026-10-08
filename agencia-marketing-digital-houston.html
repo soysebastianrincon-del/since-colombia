@@ -118,21 +118,21 @@ faqs:
     <p>Tres cifras para decidir antes de escribirnos.</p>
   </div>
 
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Gestión desde USD 800 al mes</h3>
       <p>Honorarios de Since por la estrategia, la creación de anuncios y contenido, la gestión y el seguimiento.</p>
-    </div>
+    </article>
 
-    <div class="animate-element">
+    <article class="testimonio-card animate-element">
       <h3>Publicidad entre USD 500 y USD 1.500 al mes</h3>
       <p>Inversión recomendada según tu sector y la competencia. La pagas directamente a Google, Meta u otra plataforma.</p>
-    </div>
+    </article>
 
-    <div class="animate-element">
+    <article class="testimonio-card animate-element">
       <h3>Contrato mes a mes</h3>
       <p>Sin permanencia: puedes terminar el servicio cuando quieras.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -147,37 +147,25 @@ faqs:
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre marketing digital en Houston</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      {% for item in page.faqs %}
-      <h3>{{ item.q }}</h3>
-      <p>{{ item.a }}</p>
-      {% endfor %}
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital en Houston" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>Otros mercados donde trabajamos</h3>
     <p>Más sobre cómo trabajamos en la <a href="{{ '/' | relative_url }}">página principal de Since</a>.</p>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{ '/blog/agencia-de-marketing-digital-caracas/' | relative_url }}">Agencia de marketing digital en Caracas</a></h4>
       <p>Campañas para empresas que venden en Venezuela, con precios en dólares.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{ '/publicidad-digital-bogota/' | relative_url }}">Agencia de publicidad en Bogotá</a></h4>
       <p>Nuestra sede y el mercado donde más trabajamos.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{ '/blog/marketing-digital-panama/' | relative_url }}">Marketing digital en Panamá</a></h4>
       <p>Estrategia digital para empresas panameñas.</p>
-    </div>
+    </article>
   </div>
 </section>

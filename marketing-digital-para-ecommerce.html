@@ -144,19 +144,19 @@ sitemap:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia de otra agencia de e-commerce</h2>
   </div>
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Cada campaña se mide por ROAS</h3>
       <p>Cada campaña se mide por cuánto vendes por cada peso invertido, no por cuánta gente vio tu anuncio.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Escalamiento gradual y controlado</h3>
       <p>Subimos presupuesto por etapas, midiendo el impacto en el costo por venta antes de dar el siguiente salto.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Reportes de ventas, inversión y ganancia por canal</h3>
       <p>Sabrás exactamente cuánto vendiste, cuánto invertiste y cuánto ganaste por cada canal.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -186,46 +186,30 @@ sitemap:
       <h2>Escalemos tu e-commerce con números que cuadran</h2>
       <p>Cada mes sin optimizar tu costo por venta es margen que se queda en la mesa.</p>
       <p>Cuéntanos tu categoría de producto y tu meta de facturación, y te decimos exactamente cómo escalaríamos tu pauta con rentabilidad.</p>
+      <p>{% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}</p>
     </div>
-      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre marketing digital para e-commerce</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuánto cuesta el marketing digital para una tienda online?</h3>
-      <p>Depende de tu ticket promedio, tu margen por producto y cuánto quieras escalar la inversión en pauta. Trabajamos planes mensuales de gestión de campañas y te damos una cotización exacta después de revisar tu catálogo, tu histórico de ventas y tu meta de facturación.</p>
-      <h3>¿En cuánto tiempo veo resultados en ventas?</h3>
-      <p>Con campañas de conversión bien configuradas, las primeras ventas nuevas suelen llegar en la primera o segunda semana. Optimizar el costo por venta y estabilizar el ROAS toma entre 60 y 90 días, que es el tiempo que necesita el algoritmo de las plataformas para aprender de tus datos.</p>
-      <h3>¿Qué los diferencia de otra agencia que también maneja e-commerce?</h3>
-      <p>No medimos éxito en clics ni en alcance. Medimos ROAS, costo por venta y tasa de recompra, porque un e-commerce rentable no es el que más vende, es el que más gana después de pagar la pauta. Diseñamos cada campaña con ese filtro.</p>
-      <h3>¿Trabajan también la recompra de clientes?</h3>
-      <p>Sí, y es donde más margen se recupera. Implementamos remarketing y flujos de email o WhatsApp para que un cliente que ya te compró vuelva a comprar sin que tengas que pagar de nuevo el costo de adquisición completo.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital para e-commerce" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>También ayudamos a otros sectores en Colombia</h3>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-restaurantes/'|relative_url}}" title="Agencia de marketing digital para restaurantes">Restaurantes</a></h4>
       <p>Estrategias digitales para llenar mesas y aumentar pedidos a domicilio.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-concesionarios/'|relative_url}}" title="Agencia de marketing digital para concesionarios">Concesionarios y vehículos</a></h4>
       <p>Generamos leads de alto ticket y agendamos pruebas de manejo.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital por sector en Colombia">Guía completa por sector</a></h4>
       <p>Conoce la estrategia recomendada para cada industria en Colombia.</p>
-    </div>
+    </article>
   </div>
 </section>

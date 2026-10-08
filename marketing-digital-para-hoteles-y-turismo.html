@@ -144,19 +144,19 @@ sitemap:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia de otra agencia de marketing hotelero</h2>
   </div>
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Medimos el margen después de comisiones</h3>
       <p>Nos importa cuánto te queda después de comisiones, no solo cuántas habitaciones se llenan.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Estrategia adaptada a temporada</h3>
       <p>Ajustamos mensaje e inversión según temporada alta o baja, en vez de aplicar la misma campaña todo el año.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Reportes claros por canal de reserva</h3>
       <p>Sabrás exactamente cuánto reservan directo, cuánto por OTA y qué canal te conviene potenciar.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -186,46 +186,30 @@ sitemap:
       <h2>Llenemos tus habitaciones con reservas directas</h2>
       <p>Cada reserva que llega por una OTA es dinero que pudiste quedarte.</p>
       <p>Cuéntanos tu propiedad y tu temporada actual, y te decimos exactamente cómo aumentaríamos tus reservas directas.</p>
+      <p>{% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}</p>
     </div>
-      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre marketing digital para hoteles y turismo</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuánto cuesta el marketing digital para un hotel o negocio turístico?</h3>
-      <p>Depende de tu capacidad instalada y de si buscas llenar temporada alta, baja, o ambas. Trabajamos planes mensuales de gestión de campañas y contenido, y te damos una cotización exacta después de conocer tu propiedad, tu ocupación actual y tus metas de reserva directa.</p>
-      <h3>¿En cuánto tiempo veo aumento en reservas directas?</h3>
-      <p>Con campañas bien configuradas hacia tu motor de reservas propio, las primeras reservas directas suelen llegar en las primeras semanas. Construir un flujo constante que le quite peso a las OTAs y consolide tu marca toma entre 3 y 6 meses de trabajo sostenido.</p>
-      <h3>¿Cómo manejan la estacionalidad del turismo?</h3>
-      <p>Ajustamos la inversión y el mensaje según tu calendario: en temporada alta enfocamos la pauta en capturar demanda ya existente, y en temporada baja trabajamos promociones, contenido y campañas específicas para generar demanda donde normalmente no la hay.</p>
-      <h3>¿Qué los diferencia de otra agencia que también trabaje turismo?</h3>
-      <p>No nos conformamos con llenar tu ocupación a cualquier costo. Nuestro foco es reducir tu dependencia de las OTAs y aumentar la reserva directa, porque ahí es donde realmente se queda tu margen. Si además manejas turismo internacional, adaptamos la estrategia para hablarle a ese público en su idioma y con sus canales.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital para hoteles y turismo" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>También ayudamos a otros sectores en Colombia</h3>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-restaurantes/'|relative_url}}" title="Agencia de marketing digital para restaurantes">Restaurantes</a></h4>
       <p>Estrategias digitales para llenar mesas y aumentar pedidos a domicilio.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-ecommerce/'|relative_url}}" title="Agencia de marketing digital para e-commerce">E-commerce y marcas de producto</a></h4>
       <p>Escalamos ventas online con campañas rentables y foco en recompra.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital por sector en Colombia">Guía completa por sector</a></h4>
       <p>Conoce la estrategia recomendada para cada industria en Colombia.</p>
-    </div>
+    </article>
   </div>
 </section>

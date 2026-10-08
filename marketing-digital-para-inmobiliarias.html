@@ -145,19 +145,19 @@ sitemap:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia como agencia de marketing digital inmobiliario</h2>
   </div>
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Segmentación por perfil de comprador</h3>
       <p>No tratamos igual al comprador de primera vivienda que al inversionista. Cada perfil recibe un mensaje distinto.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Nutrición durante todo el ciclo de venta</h3>
       <p>Correos, remarketing y contenido que mantienen tu proyecto en la mente del prospecto durante los meses que tarda en decidir.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Reportes separados por proyecto</h3>
       <p>Sabrás qué proyecto genera mejores leads y dónde vale la pena invertir más presupuesto.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -187,46 +187,30 @@ sitemap:
       <h2>Llenemos tu embudo de leads que sí compran</h2>
       <p>Cada mes sin una estrategia digital clara es presupuesto de ventas gastado en curiosos.</p>
       <p>Cuéntanos tus proyectos activos y te mostramos exactamente cómo llevaríamos más compradores calificados a tu equipo comercial.</p>
+      <p>{% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}</p>
     </div>
-      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre marketing digital para inmobiliarias</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuánto cuesta el marketing digital para una inmobiliaria?</h3>
-      <p>El presupuesto depende del ticket promedio de tus proyectos y de la meta de leads mensuales que necesites. Trabajamos planes mensuales de gestión de campañas y te damos una cotización exacta después de conocer tu portafolio de proyectos y zonas de interés.</p>
-      <h3>¿Cómo garantizan que los leads sean calificados?</h3>
-      <p>No garantizamos leads, garantizamos un proceso de calificación: usamos formularios con filtros de presupuesto y ubicación, remarketing segmentado por interés y seguimiento del embudo hasta la cita con el asesor. Así filtramos curiosos antes de que lleguen a tu equipo comercial.</p>
-      <h3>¿Cuánto tarda un lead inmobiliario en convertirse en cierre?</h3>
-      <p>El ciclo de venta inmobiliario es largo, entre 2 y 8 meses según el proyecto. Por eso no medimos éxito solo en el primer contacto: construimos flujos de nutrición por correo y remarketing que mantienen al prospecto interesado hasta que esté listo para firmar.</p>
-      <h3>¿En qué se diferencian de otra agencia que trabaje con constructoras?</h3>
-      <p>No vendemos leads genéricos de formularios masivos. Diseñamos embudos específicos por proyecto y por perfil de comprador, porque no es lo mismo captar a alguien que busca su primera vivienda que a un inversionista buscando rentabilidad.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital para inmobiliarias" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>También ayudamos a otros sectores en Colombia</h3>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-constructoras/'|relative_url}}" title="Agencia de marketing digital para constructoras">Constructoras</a></h4>
       <p>Estrategias digitales para el lanzamiento y venta de proyectos de vivienda.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-clinicas-y-consultorios/'|relative_url}}" title="Agencia de marketing digital para clínicas y consultorios">Clínicas y consultorios</a></h4>
       <p>Captación de pacientes particulares con SEO local y reputación online.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital por sector en Colombia">Guía completa por sector</a></h4>
       <p>Conoce la estrategia recomendada para cada industria en Colombia.</p>
-    </div>
+    </article>
   </div>
 </section>

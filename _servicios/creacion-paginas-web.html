@@ -49,10 +49,10 @@ schema:
   </div>
 
   <div class="paquetes-container">
-    <div class="paquete-card" style="display:flex;flex-direction:column;overflow:hidden;">
+    <div class="paquete-card">
       <div class="paquete-content flow">
         <p class="paquete-kicker">Presencia corporativa</p>
-        <p class="h3" style="color:var(--text-black);margin-bottom:0.5rem;">Web corporativa</p>
+        <p class="h3">Web corporativa</p>
         <ul class="lista-servicios">
           <li><span class="dot primary"></span> Diseño único alineado a tu marca</li>
           <li><span class="dot primary"></span> SEO técnico y de contenidos en cada página</li>
@@ -72,10 +72,10 @@ schema:
       </div>
     </div>
 
-    <div class="paquete-card" style="display:flex;flex-direction:column;overflow:hidden;">
+    <div class="paquete-card">
       <div class="paquete-content flow">
         <p class="paquete-kicker">Catálogo digital</p>
-        <p class="h3" style="color:var(--text-black);margin-bottom:0.5rem;">Página catálogo</p>
+        <p class="h3">Página catálogo</p>
         <ul class="lista-servicios">
           <li><span class="dot primary"></span> Todo lo de la web corporativa</li>
           <li><span class="dot primary"></span> Catálogo de productos o servicios</li>
@@ -95,10 +95,10 @@ schema:
       </div>
     </div>
 
-    <div class="paquete-card" style="display:flex;flex-direction:column;overflow:hidden;">
+    <div class="paquete-card">
       <div class="paquete-content flow">
         <p class="paquete-kicker">E-commerce</p>
-        <p class="h3" style="color:var(--text-black);margin-bottom:0.5rem;">Tienda en línea con Shopify</p>
+        <p class="h3">Tienda en línea con Shopify</p>
         <ul class="lista-servicios">
           <li><span class="dot primary"></span> Tienda configurada y lista para vender</li>
           <li><span class="dot primary"></span> Pasarela de pago integrada (PayU, Stripe…)</li>
@@ -281,49 +281,7 @@ sin preocuparte por plugins rotos, hackeos o facturas mensuales inesperadas."
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre el precio de una página web en Colombia</h2>
-  </div>
-
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuál es la diferencia real entre las tres opciones?</h3>
-      <p>La Web Corporativa (desde $3M) es ideal para empresas de servicios que necesitan presencia digital
-        profesional; el tamaño de la web se define contigo en la estrategia inicial. La Página Catálogo (desde $4M)
-        presenta tus productos o servicios sin pasarela de pago, ideal para generar contactos y cotizaciones. La
-        Tienda en Línea con Shopify (desde $5M) está lista para vender de inmediato, con pasarela de pago y fichas de
-        producto optimizadas, hasta 200 productos.</p>
-
-      <h3>¿Qué significa que el pago sea único?</h3>
-      <p>Que no hay mensualidades ni renovaciones ocultas: pagas una sola vez por tu web y es tuya. El hosting está
-        incluido de por vida en la Web Corporativa, y las demás opciones heredan esa misma filosofía sin sorpresas en tu
-        factura.</p>
-
-      <h3>¿Puedo empezar con un paquete y escalar después?</h3>
-      <p>Absolutamente. Muchos clientes inician con la Web Corporativa para validar su presencia digital y luego
-        escalan a la Página Catálogo cuando necesitan mostrar más productos o servicios. Si tu meta es vender en línea,
-        migramos tu proyecto a Shopify sin perder lo ya construido.</p>
-    </div>
-
-    <div>
-      <h3>¿Cuánto toma desarrollar cada paquete?</h3>
-      <p>El tiempo de desarrollo depende de la complejidad de cada opción: una Web Corporativa se entrega más rápido que
-        una Página Catálogo o una tienda Shopify, que requieren más fases de configuración (fichas de producto, pasarela
-        de pago, catálogo). Te compartimos un cronograma exacto apenas confirmamos el alcance de tu proyecto.</p>
-
-      <h3>¿Todas las opciones están optimizadas para SEO?</h3>
-      <p>Sí. Las tres incluyen SEO técnico desde el código base: estructura semántica, meta etiquetas optimizadas,
-        URLs amigables y carga en menos de 2 segundos. La Página Catálogo suma fichas de producto o servicio
-        optimizadas, y la Tienda Shopify añade SEO específico para e-commerce en cada ficha.</p>
-
-      <h3>¿Qué pasa si necesito actualizaciones después del lanzamiento?</h3>
-      <p>Todos los paquetes incluyen soporte técnico durante el primer mes tras el lanzamiento. Si necesitas
-        actualizaciones de contenido de forma recurrente, cuentas con nuestro plan de mantenimiento mensual, que
-        cotizamos según el alcance de tu web.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre el precio de una página web en Colombia" %}
 
 <section class="wrapper text_center">
   <img src="{{ 'img/since-logo.avif' | relative_url }}" alt="Logo de Since Marketing Digital" title="Logo de Since Marketing Digital" width="320" height="100"
@@ -356,22 +314,22 @@ sin preocuparte por plugins rotos, hackeos o facturas mensuales inesperadas."
   <div class="highlighted-title text_center">
     <h2>Guías sobre diseño web y posicionamiento</h2>
   </div>
-  <div class="three_columns">
-    <div>
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h3>SEO para agencias de marketing en Colombia</h3>
       <p>Cómo posicionar tu sitio web en Google y generar leads orgánicos constantes desde Colombia.</p>
       <a href="{{ '/blog/seo-para-agencias-marketing-colombia/' | relative_url }}" class="btn btn-secondary">Leer artículo</a>
-    </div>
-    <div>
+    </article>
+    <article class="testimonio-card">
       <h3>Estrategias de marketing digital 2026</h3>
       <p>Tendencias y tácticas digitales que complementan una página web de alto rendimiento.</p>
       <a href="{{ '/blog/estrategias-marketing-digital/' | relative_url }}" class="btn btn-secondary">Leer artículo</a>
-    </div>
-    <div>
+    </article>
+    <article class="testimonio-card">
       <h3>Guía gratuita sobre páginas web</h3>
       <p>Descarga nuestra guía y entiende qué necesita tu web para atraer clientes y convertir visitas en ventas.</p>
       <a href="{{ '/recursos-gratuitos/' | relative_url }}" class="btn btn-secondary" title="Recursos gratuitos de marketing digital">Descargar gratis</a>
-    </div>
+    </article>
   </div>
 </section>
 

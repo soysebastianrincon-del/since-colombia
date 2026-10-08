@@ -144,19 +144,19 @@ sitemap:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia de otra agencia de marketing educativo</h2>
   </div>
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Entendemos que la familia completa decide</h3>
       <p>No le hablamos solo al estudiante ni solo a los padres. Diseñamos mensajes que resuelven las dudas de ambos.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Planificación por temporada de matrícula</h3>
       <p>Ajustamos la inversión en pauta a tu calendario académico real, no a un cronograma genérico de marketing.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Reportes que entiendes sin ser experto en marketing</h3>
       <p>Sabrás exactamente cuántas solicitudes y matrículas llegaron por cada canal y cuánto costó cada una.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -186,46 +186,30 @@ sitemap:
       <h2>Llenemos tu próxima temporada de matrículas</h2>
       <p>Cada temporada que empieza sin una estrategia digital clara es cupos que se llenan en la institución de al lado.</p>
       <p>Cuéntanos tu calendario de admisiones y tu meta de matrículas, y te decimos exactamente cómo llevaríamos más familias interesadas a tu institución.</p>
+      <p>{% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}</p>
     </div>
-      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre marketing digital para colegios y universidades</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuánto cuesta el marketing digital para un colegio o universidad?</h3>
-      <p>Depende de tu meta de matrículas por temporada y de la competencia en tu zona o programa académico. Trabajamos planes mensuales de gestión de campañas y contenido, y te damos una cotización exacta después de conocer tu institución y tus periodos de admisión.</p>
-      <h3>¿Funciona el marketing digital fuera de temporada de matrículas?</h3>
-      <p>Sí, y es clave hacerlo. Trabajamos presencia digital constante durante todo el año para construir confianza institucional, y concentramos la inversión en pauta en los meses previos a cada periodo de admisión, cuando la decisión familiar realmente se toma.</p>
-      <h3>¿Cómo le hablan a los padres si el que decide finalmente es el estudiante?</h3>
-      <p>Depende del nivel educativo. En colegio, la decisión suele ser de los padres, así que el mensaje habla de seguridad, formación y resultados académicos. En universidad, diseñamos campañas que le hablan tanto al estudiante que elige carrera como a la familia que valida esa decisión.</p>
-      <h3>¿Qué los diferencia de otra agencia que trabaje con instituciones educativas?</h3>
-      <p>No tratamos una matrícula como una venta cualquiera. Entendemos que se trata de la educación de un hijo o del futuro profesional de alguien, y por eso construimos campañas basadas en confianza y prueba social, no en promesas vacías ni presión de venta.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital para colegios y universidades" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>También ayudamos a otros sectores en Colombia</h3>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-abogados-y-contadores/'|relative_url}}" title="Agencia de marketing digital para abogados y contadores">Abogados y contadores</a></h4>
       <p>Construimos autoridad y confianza digital para servicios profesionales.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-clinicas-y-consultorios/'|relative_url}}" title="Agencia de marketing digital para clínicas y consultorios">Clínicas y consultorios</a></h4>
       <p>Captación de pacientes particulares con SEO local y reputación online.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital por sector en Colombia">Guía completa por sector</a></h4>
       <p>Conoce la estrategia recomendada para cada industria en Colombia.</p>
-    </div>
+    </article>
   </div>
 </section>

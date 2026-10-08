@@ -145,19 +145,19 @@ sitemap:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia de otra agencia de marketing para restaurantes</h2>
   </div>
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Fotografía de platos pensada para vender</h3>
       <p>Cada foto está pensada para provocar el pedido inmediato, con encuadres y luz que resaltan la textura y el color de tu comida.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Gestión activa de reseñas</h3>
       <p>Respondemos cada reseña, buena o mala, para proteger tu reputación y mostrar que hay alguien detrás del negocio.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Reportes de reservas y pedidos por campaña</h3>
       <p>Sabrás exactamente cuántas reservas y pedidos generó cada campaña y cada publicación.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -187,46 +187,30 @@ sitemap:
       <h2>Llenemos tus mesas todos los días de la semana</h2>
       <p>Cada día sin una estrategia digital clara son mesas vacías que pudieron estar llenas.</p>
       <p>Cuéntanos tu tipo de restaurante y tu ciudad, y te decimos exactamente cómo llevaríamos más comensales a tu local.</p>
+      <p>{% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}</p>
     </div>
-      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre marketing digital para restaurantes</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuánto cuesta el marketing digital para un restaurante?</h3>
-      <p>El presupuesto depende de cuántas sedes tengas y si buscas más tráfico local, más pedidos por delivery o ambos. Trabajamos planes mensuales de gestión y te damos una cotización exacta después de conocer tu operación y objetivos.</p>
-      <h3>¿En cuánto tiempo veo más gente entrando o pidiendo por delivery?</h3>
-      <p>El tráfico por Google My Business optimizado y campañas locales suele generar resultados visibles en las primeras 2 a 4 semanas. El posicionamiento SEO orgánico para búsquedas como "restaurante cerca de mí" toma entre 2 y 4 meses en consolidarse.</p>
-      <h3>¿Trabajan con un solo restaurante o con cadenas de varias sedes?</h3>
-      <p>Ambos. Para un restaurante único nos enfocamos en dominar tu zona; para cadenas, coordinamos campañas locales por sede sin perder una identidad de marca consistente en todas las ubicaciones.</p>
-      <h3>¿Qué los diferencia de una agencia genérica de redes sociales?</h3>
-      <p>No publicamos fotos bonitas sin estrategia. Combinamos fotografía de producto que realmente vende, gestión activa de reseñas de Google (el factor que más decide dónde comer alguien que no te conoce) y campañas pagadas enfocadas en horarios y zonas donde de verdad hay hambre y presupuesto.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital para restaurantes" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>También ayudamos a otros sectores en Colombia</h3>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-hoteles-y-turismo/'|relative_url}}" title="Agencia de marketing digital para hoteles y turismo">Hoteles y turismo</a></h4>
       <p>Estrategias digitales para llenar reservas en temporada alta y baja.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-ecommerce/'|relative_url}}" title="Agencia de marketing digital para e-commerce">E-commerce</a></h4>
       <p>Campañas y SEO para tiendas en línea que quieren vender más.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital por sector en Colombia">Guía completa por sector</a></h4>
       <p>Conoce la estrategia recomendada para cada industria en Colombia.</p>
-    </div>
+    </article>
   </div>
 </section>

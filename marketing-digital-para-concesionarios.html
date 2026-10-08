@@ -144,19 +144,19 @@ sitemap:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia de otra agencia de marketing para el sector automotor</h2>
   </div>
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Foco en pruebas de manejo agendadas</h3>
       <p>No medimos éxito en cotizaciones sueltas. Medimos cuántas se convierten en una cita real en tu concesionario.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Seguimiento constante al lead frío</h3>
       <p>Nadie se queda sin seguimiento. Trabajamos remarketing para reactivar a quien cotizó y no cerró de inmediato.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Reportes por modelo y por asesor</h3>
       <p>Sabrás qué vehículos generan más interés y qué campañas realmente llevan gente a tu sala de ventas.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -186,46 +186,30 @@ sitemap:
       <h2>Llenemos tu agenda de pruebas de manejo</h2>
       <p>Cada lead que se enfría es una venta de alto ticket que se va con otro concesionario.</p>
       <p>Cuéntanos tu portafolio de vehículos y tu meta de ventas, y te decimos exactamente cómo llevaríamos más compradores calificados a tu sala.</p>
+      <p>{% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}</p>
     </div>
-      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre marketing digital para concesionarios</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuánto cuesta el marketing digital para un concesionario?</h3>
-      <p>Depende del portafolio de vehículos que manejes y de tu meta de pruebas de manejo o cierres mensuales. Trabajamos planes mensuales de gestión de campañas y te damos una cotización exacta después de conocer tus marcas, modelos y zonas de venta.</p>
-      <h3>¿En cuánto tiempo empiezo a recibir leads calificados?</h3>
-      <p>Con campañas de generación de leads bien configuradas, los primeros contactos suelen llegar en la primera semana. Lo que trabajamos con más cuidado es la calidad: filtrar curiosos y llevar solo a quien tiene intención real de compra hasta tu equipo comercial.</p>
-      <h3>¿Qué hacen con quien cotiza y no cierra?</h3>
-      <p>Ahí está gran parte del negocio que se pierde. Implementamos remarketing y flujos de seguimiento para volver a impactar a quien cotizó, vio un modelo o agendó una cita y no cerró, en vez de dejarlo ir después del primer contacto.</p>
-      <h3>¿Qué los diferencia de otra agencia que también trabaje con el sector automotor?</h3>
-      <p>No medimos éxito en clics ni en formularios llenados a la ligera. Medimos leads que agendan prueba de manejo y leads que cierran, porque en vehículos el ticket es alto y cada oportunidad mal trabajada es una venta real que se pierde.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital para concesionarios" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>También ayudamos a otros sectores en Colombia</h3>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-ecommerce/'|relative_url}}" title="Agencia de marketing digital para e-commerce">E-commerce y marcas de producto</a></h4>
       <p>Escalamos ventas online con campañas rentables y foco en recompra.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-constructoras/'|relative_url}}" title="Agencia de marketing digital para constructoras">Constructoras y arquitectura</a></h4>
       <p>Generamos leads de alto valor para proyectos de construcción y diseño.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital por sector en Colombia">Guía completa por sector</a></h4>
       <p>Conoce la estrategia recomendada para cada industria en Colombia.</p>
-    </div>
+    </article>
   </div>
 </section>

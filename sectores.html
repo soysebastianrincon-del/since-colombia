@@ -18,12 +18,12 @@ sitemap: {changefreq: monthly, priority: 0.7}
     <p>Cada sector tiene un ciclo de compra, un ticket y unos canales distintos. Estas páginas explican qué funciona en cada uno y cómo lo trabajamos.</p>
   </div>
   {%- assign sectores = site.pages | where_exp: "p", "p.sector" | sort: "sector" -%}
-  <div class="three_columns">
+  <div class="tarjetas-2col">
     {%- for s in sectores %}
-    <div class="hover flow">
+    <article class="testimonio-card">
       <h3><a href="{{ s.url | relative_url }}" title="{{ s.title | escape }}">{{ s.sector }}</a></h3>
       <p>{{ s.excerpt | default: s.description | strip_html }}</p>
-    </div>
+    </article>
     {%- endfor %}
   </div>
   <p class="text_center">Para una visión general, lee la guía de <a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital para empresas por sector en Colombia">marketing digital para empresas por sector en Colombia</a>.</p>

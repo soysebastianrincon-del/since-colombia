@@ -42,14 +42,9 @@ testimonios_filas_2:
     image: "/img/logos-social-media/abby-coffee.avif"
 ---
 
-<section class="wrapper_no_padding highlighted-title text_center">
-  <h2>Opiniones de clientes sobre Since, agencia de marketing digital</h2>
-  <p>Ellos son quienes mejor pueden hablar de la calidad y efectividad de nuestros servicios</p>
-</section>
-
 {% include testimonios-video.html
-  eyebrow="Dale play"
-  heading="Testimonios en video de clientes de Since"
+  eyebrow="Testimonios en video"
+  heading="Opiniones de clientes sobre Since, agencia de marketing digital"
   copy="Escucha, sin filtros, cómo ha sido trabajar con nuestro equipo de marketing digital: qué les preocupaba antes, qué cambió y por qué nos recomiendan."
 %}
 
@@ -58,16 +53,12 @@ testimonios_filas_2:
   heading="Testimonios escritos de nuestros clientes"
   copy="Experiencias reales de empresarios que confiaron en nosotros"
 %}
+{% assign historias = page.testimonios_filas_1 | concat: page.testimonios_filas_2 %}
 {% include testimonios.html
-  testimonials=page.testimonios_filas_1
+  testimonials=historias
+  filas=true
   heading="Historias reales de crecimiento con Since"
   copy="Emprendedores que transformaron su presencia digital con nuestro acompañamiento"
-  invertido=true
-%}
-{% include testimonios.html
-  testimonials=page.testimonios_filas_2
-  heading="Resultados que hablan por nuestros clientes"
-  copy="Marcas que confían en Since y ven crecer su comunidad día a día"
 %}
 
 <section class="wrapper text_center">
@@ -84,21 +75,21 @@ testimonios_filas_2:
     <h2>Nuestras garantías de servicio en marketing digital</h2>
     <p>En Since Agencia de Marketing Digital no solo prometemos, cumplimos</p>
   </div>
-  <div class="three_columns">
-    <div class="">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h3>Transparencia total</h3>
       <p>Te proporcionamos informes claros y detallados que realmente entenderás. Sin jerga técnica innecesaria ni métricas confusas. Los datos presentados de forma transparente para que sepas exactamente qué está funcionando y qué no, y cómo estamos ajustando la estrategia.</p>
-    </div>
+    </article>
 
-    <div class="">
+    <article class="testimonio-card">
       <h3>Servicio premium personalizado</h3>
       <p>Somos una agencia premium porque asignamos profesionales expertos a tu cuenta, no practicantes o juniors. Nuestro director supervisa personalmente cada proyecto, asegurando que recibas la atención y los resultados que mereces. Tu inversión se traduce en calidad real.</p>
-    </div>
+    </article>
 
-    <div class="">
+    <article class="testimonio-card">
       <h3>Resultados medibles y optimización constante</h3>
       <p>No nos conformamos con métricas superficiales. Definimos KPIs relevantes para tu negocio y trabajamos incansablemente para alcanzarlos. Analizamos constantemente los datos para optimizar cada estrategia, asegurando que tu inversión genere el máximo retorno posible.</p>
-    </div>
+    </article>
   </div>
 </section>
 

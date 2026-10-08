@@ -145,19 +145,19 @@ sitemap:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia de otra agencia digital B2B</h2>
   </div>
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Segmentación por cargo e industria</h3>
       <p>Llegamos a gerentes de compra, directores técnicos y tomadores de decisión reales, no a cualquier perfil que haga clic.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Contenido para cada etapa del comité de compra</h3>
       <p>Material técnico para el usuario final y material ejecutivo para quien aprueba el presupuesto.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Reportes alineados con tu pipeline comercial</h3>
       <p>Medimos leads calificados y reuniones agendadas, los indicadores que sí le importan a tu equipo de ventas.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -187,46 +187,30 @@ sitemap:
       <h2>Alimentemos tu pipeline con leads que sí avanzan</h2>
       <p>Cada mes sin una estrategia B2B clara es presupuesto comercial gastado persiguiendo contactos sin potencial real.</p>
       <p>Cuéntanos tu producto o servicio y tu ciclo de venta, y te decimos exactamente cómo llevaríamos más reuniones calificadas a tu equipo comercial.</p>
+      <p>{% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}</p>
     </div>
-      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes antes de contratar una agencia de marketing B2B</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuánto cuesta el marketing digital B2B?</h3>
-      <p>Depende del ciclo de venta de tu producto o servicio y de cuántos leads calificados necesitas alimentar a tu equipo comercial cada mes. Trabajamos planes mensuales de gestión y te damos una cotización exacta después de conocer tu sector y ticket promedio.</p>
-      <h3>¿Cómo generan leads B2B calificados?</h3>
-      <p>Combinamos LinkedIn Ads segmentado por cargo e industria, SEO para búsquedas de intención comercial y formularios que filtran por tamaño de empresa y presupuesto. El objetivo es que tu equipo comercial reciba conversaciones con tomadores de decisión, no contactos sin potencial.</p>
-      <h3>¿Cuánto tarda en verse resultados en un ciclo de venta B2B largo?</h3>
-      <p>Las primeras conversaciones calificadas suelen llegar entre la tercera y sexta semana de campaña activa. Como el ciclo de venta B2B puede tomar meses, medimos también indicadores intermedios: leads calificados, reuniones agendadas y avance en el embudo, no solo cierres.</p>
-      <h3>¿Qué los diferencia de una agencia de marketing genérica que dice hacer B2B?</h3>
-      <p>No aplicamos tácticas de e-commerce a un negocio B2B. Entendemos que aquí decide un comité, no una persona con tarjeta de crédito, y diseñamos contenido y campañas pensadas para nutrir a varios interlocutores durante un ciclo de venta largo.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes antes de contratar una agencia de marketing B2B" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>También ayudamos a otros sectores en Colombia</h3>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-ecommerce/'|relative_url}}" title="Agencia de marketing digital para e-commerce">E-commerce</a></h4>
       <p>Campañas y SEO para tiendas en línea que quieren vender más.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-constructoras/'|relative_url}}" title="Agencia de marketing digital para constructoras">Constructoras</a></h4>
       <p>Estrategias digitales para el lanzamiento y venta de proyectos de vivienda.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital por sector en Colombia">Guía completa por sector</a></h4>
       <p>Conoce la estrategia recomendada para cada industria en Colombia.</p>
-    </div>
+    </article>
   </div>
 </section>

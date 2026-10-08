@@ -145,19 +145,19 @@ sitemap:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia de otra agencia de marketing para abogados</h2>
   </div>
-  <div class="three_columns">
-    <div class="animate-element">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card animate-element">
       <h3>Contenido que educa antes de vender</h3>
       <p>Diseñamos artículos y publicaciones que responden dudas reales, generando autoridad antes de pedir una venta.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Menos consultas, mejor calificadas</h3>
       <p>Preferimos menos consultas mejor calificadas que un número inflado de contactos que nunca contratan.</p>
-    </div>
-    <div class="animate-element">
+    </article>
+    <article class="testimonio-card animate-element">
       <h3>Reportes claros de consultas y casos generados</h3>
       <p>Sabrás exactamente cuántas consultas nuevas llegaron por cada canal y cuáles se convirtieron en clientes.</p>
-    </div>
+    </article>
   </div>
 </section>
 
@@ -187,46 +187,30 @@ sitemap:
       <h2>Construyamos la autoridad digital de tu firma</h2>
       <p>Cada mes sin presencia digital sólida es un cliente potencial que eligió a otra firma por parecer más confiable en Google.</p>
       <p>Cuéntanos tu área de práctica y ciudad, y te decimos exactamente cómo llevaríamos más consultas calificadas a tu firma.</p>
+      <p>{% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}</p>
     </div>
-      {% include button.html text="Escríbenos por WhatsApp ahora" icon="whatsapp" %}
     {% include formulario.html %}
   </div>
 </section>
 
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Preguntas frecuentes sobre marketing digital para abogados y contadores</h2>
-  </div>
-  <div class="two_columns">
-    <div>
-      <h3>¿Cuánto cuesta el marketing digital para un despacho o firma de contadores?</h3>
-      <p>Depende de tu especialidad y del volumen de clientes nuevos que necesites captar cada mes. Trabajamos planes mensuales de gestión y te damos una cotización exacta después de conocer tu área de práctica, ciudad y objetivos de crecimiento.</p>
-      <h3>¿Cómo se hace marketing digital sin parecer una firma "que se vende demasiado"?</h3>
-      <p>Con contenido que educa antes de vender: artículos, videos cortos y publicaciones que responden dudas reales de tus clientes potenciales sobre temas legales o contables. Eso construye autoridad, y la autoridad convierte mejor que cualquier anuncio agresivo.</p>
-      <h3>¿En cuánto tiempo veo consultas nuevas llegando?</h3>
-      <p>Con campañas de búsqueda bien segmentadas, las primeras consultas suelen llegar en las primeras 2 a 3 semanas. El posicionamiento SEO, que es el canal que más autoridad y clientes recurrentes genera a largo plazo, toma entre 4 y 6 meses en consolidarse.</p>
-      <h3>¿Trabajan solo con abogados o también con contadores y otros servicios profesionales?</h3>
-      <p>Trabajamos con ambos, y con servicios profesionales en general: consultores, firmas de auditoría, asesores financieros. El principio es el mismo en todos los casos: la confianza se construye con contenido y prueba social antes de que alguien agende una cita.</p>
-    </div>
-  </div>
-</section>
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital para abogados y contadores" %}
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h3>También ayudamos a otros sectores en Colombia</h3>
   </div>
-  <div class="three_columns">
-    <div class="hover flow">
+  <div class="tarjetas-3col">
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-clinicas-y-consultorios/'|relative_url}}" title="Agencia de marketing digital para clínicas y consultorios">Clínicas y consultorios</a></h4>
       <p>Captación de pacientes particulares con SEO local y reputación online.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/marketing-digital-para-colegios-y-universidades/'|relative_url}}" title="Agencia de marketing digital para colegios y universidades">Colegios y universidades</a></h4>
       <p>Estrategias digitales para captación de estudiantes y matrículas.</p>
-    </div>
-    <div class="hover flow">
+    </article>
+    <article class="testimonio-card">
       <h4><a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital por sector en Colombia">Guía completa por sector</a></h4>
       <p>Conoce la estrategia recomendada para cada industria en Colombia.</p>
-    </div>
+    </article>
   </div>
 </section>

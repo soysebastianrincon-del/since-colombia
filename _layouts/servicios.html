@@ -35,13 +35,13 @@ layout: default
   <div class="highlighted-title text_center">
     <h2>Otros servicios de marketing digital en Colombia</h2>
   </div>
-  <div class="three_columns">
+  <div class="tarjetas-3col">
     {% for service in related_services %}
-    <div class="hover">
+    <article class="testimonio-card">
       <h3>{{ service.h1 }}</h3>
       <p>{{ service.excerpt }}</p>
       <a href="{{ service.url | relative_url }}" class="service-link">Conocer {{ service.h1 }}</a>
-    </div>
+    </article>
     {% endfor %}
   </div>
 </section>

@@ -18,12 +18,12 @@ sitemap: {changefreq: monthly, priority: 0.7}
     <p>Una campaña en Bogotá compite con cientos de agencias; en Tunja o Pereira, con muy pocas. Por eso cada ciudad tiene su propia página con precios, sectores con más oportunidad y preguntas frecuentes del mercado local.</p>
   </div>
   {%- assign ciudades = site.pages | where_exp: "p", "p.ciudad" | where_exp: "p", "p.geo_region == nil" | sort: "ciudad" -%}
-  <div class="three_columns">
+  <div class="tarjetas-2col">
     {%- for c in ciudades %}
-    <div class="hover flow">
+    <article class="testimonio-card">
       <h3><a href="{{ c.url | relative_url }}" title="{{ c.title | escape }}">Marketing digital en {{ c.ciudad }}</a></h3>
       <p>{{ c.excerpt | default: c.description | strip_html }}</p>
-    </div>
+    </article>
     {%- endfor %}
   </div>
 </section>
@@ -35,12 +35,12 @@ sitemap: {changefreq: monthly, priority: 0.7}
     <h2>Marketing digital en español fuera de Colombia</h2>
     <p>También trabajamos en remoto con negocios hispanos en otros países, con precios en dólares.</p>
   </div>
-  <div class="three_columns">
+  <div class="tarjetas-3col">
     {%- for c in internacionales %}
-    <div class="hover flow">
+    <article class="testimonio-card">
       <h3><a href="{{ c.url | relative_url }}" title="{{ c.title | escape }}">Marketing digital en {{ c.ciudad }}</a></h3>
       <p>{{ c.excerpt | default: c.description | strip_html }}</p>
-    </div>
+    </article>
     {%- endfor %}
   </div>
 </section>

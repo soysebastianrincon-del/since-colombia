@@ -24,6 +24,7 @@
   --text-black: #18181a;
   --shadow-card: rgba(0, 0, 0, 0.15) 0px 6px 20px 2px;
   --radius-sm: 12px;
+  --radius-card: 20px;
   --radius-lg: 6rem;
   --font: "Roboto", "Roboto Fallback", sans-serif;
   --fw-bold: 700;
@@ -69,7 +70,7 @@ h5 {
 }
 
 h1 {
-  font-size: clamp(3.5rem, 3.02rem + 2.4vw, 5rem);
+  font-size: clamp(2.5rem, 1.2rem + 4.4vw, 5rem);
   font-weight: var(--fw-black);
   font-stretch: 88%;
   letter-spacing: -0.02em;
@@ -145,6 +146,15 @@ a {
     color: var(--color-primary);
     transform: translateY(-2px);
   }
+}
+
+/* Enlaces dentro de texto corrido y listas: mismo tamaño que el texto que los rodea */
+:is(p, small, blockquote, li) a {
+  font-size: inherit;
+}
+
+address {
+  font-style: normal;
 }
 
 {% comment %} Navegación base {% endcomment %}
@@ -439,7 +449,7 @@ img {
     inline-size: min(100%, 680px);
   }
 
-  iframe{width: min(100%, 600px);}
+  iframe{width: min(100%, 600px); border: 0;}
 }
 
 .two_columns_left {

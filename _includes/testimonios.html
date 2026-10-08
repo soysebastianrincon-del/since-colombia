@@ -6,12 +6,24 @@
        una misma pagina y evitar que se vean todas igual).
        Usalo en paginas de servicio que no tienen su propio encabezado para esta seccion.
      - Con `filas=true`: filas a todo el ancho con imagen (logo/foto) a un lado y cita al otro.
-       Requiere que cada testimonial traiga `image`. Usa `invertido=true` para poner la imagen
+       Requiere que cada testimonial traiga `image`. Si trae `heading`/`copy`, van centrados arriba. Usa `invertido=true` para poner la imagen
        a la izquierda y el texto a la derecha (util para alternar el orden entre secciones).
      - Sin `heading` ni `filas`: muro tipo masonry con las tarjetas, sin columna de intro.
        Usalo en paginas que ya traen su propio encabezado arriba (ej. testimonios-de-clientes, home). -->
 <section class="testimonios wrapper">
+  {% if include.filas %}
   {% if include.heading %}
+  <div class="highlighted-title text_center">
+    <h2>{{ include.heading }}</h2>
+    {% if include.copy %}<p>{{ include.copy }}</p>{% endif %}
+  </div>
+  {% endif %}
+  <div class="testimonios-filas">
+    {% for testimonial in include.testimonials %}
+      {% include testimonio-fila.html testimonial=testimonial invertido=include.invertido %}
+    {% endfor %}
+  </div>
+  {% elsif include.heading %}
   <div class="testimonios-split two_columns{% unless include.invertido %} two_columns_left{% endunless %}">
     <div class="testimonios-intro flow">
       <span class="testimonios-flourish" aria-hidden="true">
@@ -35,12 +47,6 @@
         {% include testimonio-card.html testimonial=testimonial destacado=forloop.first %}
       {% endfor %}
     </div>
-  </div>
-  {% elsif include.filas %}
-  <div class="testimonios-filas">
-    {% for testimonial in include.testimonials %}
-      {% include testimonio-fila.html testimonial=testimonial invertido=include.invertido %}
-    {% endfor %}
   </div>
   {% else %}
   <div class="testimonios-grid">

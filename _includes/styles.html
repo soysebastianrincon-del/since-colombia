@@ -8,9 +8,7 @@
   {% if page.url == '/nosotros/' %}
   {% include css/slider.css %}
   {% endif %}
-  {% if page.testimonios.size > 0 or page.testimonios_grid.size > 0 or page.testimonios_filas_1.size > 0 or page.testimonios_filas_2.size > 0 %}
-  {% include css/testimonios.css %}
-  {% endif %}
+  {%- comment -%} testimonios.css (tarjetas, FAQ, testimonios) va en css/styles-home.css y css/styles-pages.css {%- endcomment -%}
   {% if page.testimonios_video %}
   {% include css/testimonios-video.css %}
   {% endif %}

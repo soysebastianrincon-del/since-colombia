@@ -107,6 +107,8 @@
 .numbered-section {
   position: relative;
   padding: 4rem 0;
+
+  h3 { color: var(--text-grey-dark); }
   
   .content {
     position: relative;
@@ -301,6 +303,12 @@
 }
 
 /* Experience items */
+.experience-item lord-icon {
+  display: inline-block;
+  width: 120px;
+  height: 120px;
+}
+
 .experience-item {
   text-align: center;
   
@@ -402,7 +410,7 @@
 
 .post_content{
   display: grid;
-  grid-template-columns: 1fr 400px;
+  grid-template-columns: minmax(0, 1fr) 400px;
   gap: 2em;
   align-items: start;
   background: var(--bg-content);
@@ -422,6 +430,7 @@
   position: sticky;
   top: 120px;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   justify-items: start;
   border-left: 2px solid var(--text-grey-dark);
   box-shadow: var(--shadow-card);
@@ -436,7 +445,7 @@
 @media (max-width: 768px) {
 .post_content {
   margin-right: 0;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .post_aside {
@@ -530,6 +539,9 @@
 }
 
 .paquete-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
   background-color: var(--bg-grey);
 
   .popular-badge{
@@ -562,6 +574,17 @@
   h4, .h4 {
     color: var(--text-black);
     margin-bottom: 1rem;
+  }
+
+  .h3 {
+    color: var(--text-black);
+    margin-bottom: 0.5rem;
+  }
+
+  .logo-rating span {
+    color: var(--text-black);
+    font-weight: 700;
+    font-size: 1rem;
   }
 
   p, .service-results, .service-results li{color: var(--text-black);}
@@ -801,6 +824,7 @@
   padding: 3rem;
   background: rgba(1, 1, 1, 0.95);
   border: 1px solid rgba(221, 179, 8, 0.3);
+  border-radius: var(--radius-card);
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
   
   &:hover {
@@ -1929,29 +1953,36 @@
    .text_center fija inline-size: min(100%, 720px); en las fichas las apilaba
    en una sola columna. Se centra el texto sin esa clase.
    =================================== */
-.stats .three_columns > div {
+.stats .testimonio-card {
   text-align: center;
+
+  /* Cifra grande: siempre en una línea */
+  .highlight {
+    font-size: clamp(2rem, 1.5rem + 1.6vw, 3rem);
+    white-space: nowrap;
+  }
 }
 
 /* ===================================
    PRECIOS POR SERVICIO - Home
    =================================== */
 .precios-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 1.5rem;
   padding: 0;
   list-style: none;
 }
 
 .precio-card {
+  flex: 1 1 min(100%, 320px);
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
   margin: 0;
   padding: 2rem 1.75rem;
   background: #111313;
-  border-radius: var(--radius-sm, 24px);
+  border-radius: var(--radius-card);
 
   h3, .h3 {
     margin: 0;
@@ -2000,6 +2031,11 @@
 
 /* Párrafo centrado con enlaces. .text_center usa display: grid y convierte
    cada enlace en una celda (una palabra por línea); aquí solo se centra. */
+/* Precio destacado dentro de un párrafo ("Inversión: $600.000") */
+p > strong.highlight {
+  font-size: clamp(1.5rem, 2vw, 1.8rem);
+}
+
 .parrafo-centrado {
   max-width: 70ch;
   margin-inline: auto;

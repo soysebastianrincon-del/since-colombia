@@ -78,7 +78,7 @@
   padding: 2.25rem 1.75rem 1.5rem;
   background: linear-gradient(160deg, var(--bg-main, #141820) 0%, #000 75%);
   border: 1px solid rgba(221, 179, 8, 0.16);
-  border-radius: 20px;
+  border-radius: var(--radius-card);
   position: relative;
   transition: var(--transition-standard, transform 0.35s ease, border-color 0.35s ease);
 }
@@ -182,6 +182,43 @@
   letter-spacing: 1px;
   align-self: start;
   white-space: nowrap;
+}
+
+/* Grilla de tarjetas con texto (FAQ, diferenciales, sectores, servicios relacionados).
+   Flex con wrap: las tarjetas de una fila incompleta se estiran hasta llenar el ancho. */
+:is(.tarjetas-2col, .tarjetas-3col) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-inline: auto;
+
+  .testimonio-card {
+    flex: 1 1 var(--tarjeta-base);
+    margin-bottom: 0;
+
+    :is(h3, h4) {
+      font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem);
+      max-width: none;
+      margin: 0 0 0.75em;
+    }
+
+    :is(p, li) { color: var(--text-grey-dark); }
+    p { margin: 0 0 1em; }
+    > :last-child { margin-bottom: 0; }
+  }
+}
+
+.tarjetas-2col {
+  --tarjeta-base: min(100%, 380px);
+  width: min(100%, 1000px);
+}
+
+.tarjetas-3col {
+  --tarjeta-base: min(100%, 300px);
+  width: min(100%, 1200px);
+
+  /* 4 tarjetas: 2 + 2 en vez de 3 + 1 */
+  &:has(> :nth-child(4):last-child) { --tarjeta-base: min(100%, max(40%, 300px)); }
 }
 
 @media (max-width: 640px) {

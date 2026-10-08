@@ -251,12 +251,14 @@
   }
 
   .barra-fill {
+    width: 21%;
     height: 100%;
     border-radius: 999px;
     background: var(--color-secondary);
   }
 
   &.barra-fila--agente .barra-fill {
+    width: 82%;
     background: var(--color-primary);
   }
 }
@@ -298,4 +300,24 @@
     color: var(--text-black);
     opacity: 0.85;
   }
+}
+
+/* Etiqueta pequeña sobre un título */
+.ia-kicker {
+  color: var(--color-primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+/* H2 dentro de la columna del chat: más compacto que el H2 de sección */
+.ia-titulo {
+  font-size: clamp(1.8rem, 1.5rem + 1.2vw, 2.5rem);
+}
+
+/* Emoji de las tarjetas de resultados y de siguiente paso */
+.ia-icono {
+  font-size: 2.5rem;
+  margin-bottom: 0.25em;
 }
