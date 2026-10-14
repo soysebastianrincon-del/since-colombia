@@ -238,8 +238,8 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag() { dataLayer.push(arguments); }
-      // Si el visitante ya eligió en una visita anterior, se aplica su elección
-      // desde el primer hit (antes se restauraba en window.onload, tarde para GTM).
+      /* Si el visitante ya eligió en una visita anterior, se aplica su elección
+         desde el primer hit (antes se restauraba en window.onload, tarde para GTM). */
       var savedConsent = (document.cookie.match(/(?:^|; )cookie-consent=(granted|denied)/) || [])[1] || 'denied';
       gtag('consent', 'default', {
         'ad_storage':         savedConsent,
