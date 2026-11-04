@@ -240,13 +240,31 @@
       function gtag() { dataLayer.push(arguments); }
       /* Si el visitante ya eligió en una visita anterior, se aplica su elección
          desde el primer hit (antes se restauraba en window.onload, tarde para GTM). */
-      var savedConsent = (document.cookie.match(/(?:^|; )cookie-consent=(granted|denied)/) || [])[1] || 'denied';
+      /* Analítica activa por defecto (el aviso informa del uso de estadísticas) salvo que el visitante
+         haya elegido "Solo esenciales"; publicidad solo con "Aceptar todas". En el EEE, Reino Unido
+         y Suiza todo arranca denegado hasta aceptar (RGPD). Antes la analítica arrancaba denegada
+         para todos y GA4 veía menos de la mitad de las visitas que reporta Search Console. */
+      var savedConsent = (document.cookie.match(/(?:^|; )cookie-consent=(granted|denied)/) || [])[1] || '';
+      var adsConsent = savedConsent === 'granted' ? 'granted' : 'denied';
       gtag('consent', 'default', {
-        'ad_storage':         savedConsent,
-        'analytics_storage':  savedConsent,
-        'ad_user_data':       savedConsent,
-        'ad_personalization': savedConsent,
+        'ad_storage':         'denied',
+        'analytics_storage':  'denied',
+        'ad_user_data':       'denied',
+        'ad_personalization': 'denied',
+        'region': ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT',
+                   'NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
         'wait_for_update':    500
+      });
+      gtag('consent', 'default', {
+        'ad_storage':         adsConsent,
+        'analytics_storage':  savedConsent === 'denied' ? 'denied' : 'granted',
+        'ad_user_data':       adsConsent,
+        'ad_personalization': adsConsent,
+        'wait_for_update':    500
+      });
+      if (savedConsent) gtag('consent', 'update', {
+        'ad_storage': adsConsent, 'analytics_storage': savedConsent,
+        'ad_user_data': adsConsent, 'ad_personalization': adsConsent
       });
     </script>
 
