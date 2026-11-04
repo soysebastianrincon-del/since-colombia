@@ -1,8 +1,7 @@
 source "https://rubygems.org"
 
 # Core gems
-gem "jekyll"
-gem "github-pages"
+gem "jekyll", "~> 4.4"
 gem "webrick", "~> 1.8"
 
 # Platform specific
@@ -12,3 +11,6 @@ end
 
 # Compatibility
 gem "public_suffix", "~> 5.1"
+group :jekyll_plugins do
+  gem "jekyll-redirect-from"
+end
