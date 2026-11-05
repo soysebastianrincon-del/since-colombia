@@ -21,7 +21,8 @@ layout: compress
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   {% include nav.html %}
-  <main id="contenido">
+  {% include buscador-dialogo.html %}
+  <main id="contenido"{% include buscador-indice.html %}>
   {% include header.html %}
   {% if page.resumen %}
   <section class="wrapper">

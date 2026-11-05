@@ -12,11 +12,16 @@
   text-decoration: none;
   cursor: pointer;
   transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
-  -webkit-animation: astronaut-gentle-float 5s ease-in-out infinite;
-          animation: astronaut-gentle-float 5s ease-in-out infinite;
   max-width: -webkit-max-content;
   max-width: -moz-max-content;
   max-width: max-content;
+}
+
+{% comment %} Aire y flotacion del boton, salvo en el buscador: alli el CTA va en linea con el texto
+   y quieto, dentro de una lista que se desplaza. {% endcomment %}
+.btn:where(:not(.buscador *, .buscador-pagina *)) {
+  -webkit-animation: astronaut-gentle-float 5s ease-in-out infinite;
+          animation: astronaut-gentle-float 5s ease-in-out infinite;
   margin-top: var(--space-l);
 }
 
