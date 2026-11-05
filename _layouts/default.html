@@ -23,7 +23,8 @@ layout: compress
   {% include nav.html %}
   {% include buscador-dialogo.html %}
   <main id="contenido"{% include buscador-indice.html %}>
-  {% include header.html %}
+  {%- comment -%} sin_hero: true en el front matter quita la cabecera (la 404 usa default y heredaba el hero de la portada) {%- endcomment -%}
+  {% unless page.sin_hero %}{% include header.html %}{% endunless %}
   {% if page.resumen %}
   <section class="wrapper">
     <p class="resumen"><strong>En resumen:</strong> {{ page.resumen }}</p>
