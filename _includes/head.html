@@ -6,7 +6,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, minimal-ui"
     />
-    <meta name="robots" content="{% if page.noindex %}noindex, nofollow{% else %}index, follow{% endif %}" />
+    <meta name="robots" content="{% if page.robots %}{{ page.robots }}{% elsif page.noindex %}noindex, nofollow{% else %}index, follow{% endif %}" />
     <meta name="geo.region" content="{{ page.geo_region | default: 'CO' }}" />
     <meta name="geo.placename" content="{% if page.geo_placename %}{{ page.geo_placename }}{% else %}Bogotá{% endif %}" />
     {% assign seo_title = page.seo_title | default: page.title %}
