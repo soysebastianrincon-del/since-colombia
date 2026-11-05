@@ -10,6 +10,11 @@
 # una variante, Pages sirve el stub de redirect_from (200) o normaliza la barra con un
 # 308 antes del 301 (dos saltos). El destino siempre es la URL canonica con "/" final.
 
+# --- Dominio canonico: www -> sin www (2026-11-05) ---
+# www.agenciasincemarketing.com respondia 200 con el mismo contenido (duplicado de host).
+# Regla por host (Pages admite URL absoluta como origen). Va primero para que aplique a cualquier ruta.
+https://www.agenciasincemarketing.com/*  https://agenciasincemarketing.com/:splat  301
+
 # --- Servicios eliminados / renombrados ---
 /servicios/creacion-audiovisual/       /servicios/branding/                                  301
 /servicios/creacion-audiovisual                  /servicios/branding/                                           301
