@@ -46,7 +46,7 @@ h5 {
 }
 
 /* Listas optimizadas */
-ol li {
+ol li:where(:not(.buscador *, .buscador-pagina *)) {
   -webkit-margin-start: 3em;
           margin-inline-start: 3em;
   list-style: none;

@@ -1,5 +1,7 @@
 <style>
   {% include css/critical.css %}
+  {%- comment -%} Lupa del buscador en el menú (primer pantallazo); el diálogo va en css/styles-*.css {%- endcomment -%}
+  {% include css/buscador-boton.css %}
   {%- comment -%} Primer pantallazo (hero + botones): en linea para evitar CLS. No volver a incluirlos en css/styles-*.css {%- endcomment -%}
   {% include css/header.css %}
   {% include css/buttons.css %}

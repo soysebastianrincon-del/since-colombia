@@ -21,8 +21,10 @@ layout: compress
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   {% include nav.html %}
-  <main id="contenido">
-  {% include header.html %}
+  {% include buscador-dialogo.html %}
+  <main id="contenido"{% include buscador-indice.html %}>
+  {%- comment -%} sin_hero: true en el front matter quita la cabecera (la 404 usa default y heredaba el hero de la portada) {%- endcomment -%}
+  {% unless page.sin_hero %}{% include header.html %}{% endunless %}
   {% if page.resumen %}
   <section class="wrapper">
     <p class="resumen"><strong>En resumen:</strong> {{ page.resumen }}</p>

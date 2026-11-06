@@ -18,7 +18,7 @@ layout: default
       </section>
       {% endif %}
       {% include fuente-preferida.html marca="Since Marketing" lang=page.lang %}
-      <div class="highlight-card">
+      <div class="highlight-card" data-pagefind-ignore>
 
         <div class="card-content flow">
           <p class="h3">¿Te está funcionando este contenido?</p>
@@ -28,7 +28,7 @@ layout: default
         </div>
       </div>
     </div>
-    <aside class="post_aside">
+    <aside class="post_aside" data-pagefind-ignore>
       <p class="h3">¿Listo para implementar estas estrategias?</p>
       <p>No necesitas más teoría. Necesitas ejecución profesional.</p>
       <p class="h4">Consultoría</p>
@@ -40,7 +40,7 @@ layout: default
     </aside>
   </div>
   
-  <footer class="flow">
+  <footer class="flow" data-pagefind-ignore>
     <div>
       <p class="h4">Comparte:</p>
       <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url }}" target="_blank" class="btn btn-secondary">LinkedIn</a>
@@ -51,7 +51,7 @@ layout: default
 
 {% if page.author %}
 {% assign author = site.data.authors[page.author] %}
-<section class="wrapper author-bio">
+<section class="wrapper author-bio" data-pagefind-ignore>
   <div class="highlight-card">
     <div class="card-content flow">
       <div class="author-bio__header">
@@ -87,7 +87,7 @@ layout: default
 {% include blog-related-posts.html %}
 
 {% if page.related_services and page.related_services.size > 0 %}
-<section class="related-services wrapper">
+<section class="related-services wrapper" data-pagefind-ignore>
   <div class="highlighted-title text_center">
     <h2>Servicios relacionados con este artículo</h2>
   </div>

@@ -1,0 +1,98 @@
+# Buscador del sitio (js/buscador.js, _includes/buscador-*.html, buscar.html). Kit de metodo-web.
+# Los textos de las tarjetas salen del title/H1 y la description de cada página destino:
+# nada inventado. Las búsquedas populares salen de Search Console (90 días a 2026-11-02),
+# sin marca ni consultas genéricas de "agencia".
+#
+# promos: tarjeta fija arriba de los resultados. `match` es una lista de palabras o frases
+# completas (minúsculas, las tildes dan igual); gana la PRIMERA promo con una coincidencia,
+# por eso los servicios van antes que contacto y precios ("precio redes sociales" -> redes).
+# `conversion: true` marca la tarjeta que ya es la conversión: entonces no se repite el CTA.
+# pesos: multiplicador del puntaje de Pagefind por tipo (los tipos los pone buscador-indice.html).
+# Los 37 posts del blog pesan 1: los servicios suben para que el blog no los entierre.
+
+es:
+  url_pagina: /buscar/
+  populares:
+    - manejo de redes sociales
+    - manejo de redes sociales precios
+    - posicionamiento web
+    - marketing digital B2B
+    - agencia de marketing Medellín
+    - marketing digital en Venezuela
+  atajos:
+    - texto: Servicios de marketing digital en Colombia
+      url: /servicios/
+    - texto: ¿Cuánto cobra una agencia de marketing digital en Colombia? Guía de precios 2026
+      url: /blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/
+    - texto: Casos de éxito en Venezuela, Ecuador y Colombia
+      url: /casos-exito-latinoamerica/
+  respaldo:
+    - texto: Manejo y administración de redes sociales en Colombia
+      url: /servicios/administracion-redes-sociales/
+    - texto: Diseño de páginas web en Colombia
+      url: /servicios/creacion-paginas-web/
+    - texto: Agencia SEO en Colombia
+      url: /servicios/posicionamiento-web-seo/
+    - texto: Campañas de Google Ads, Meta Ads y embudos de venta
+      url: /servicios/campanas-ads-y-embudos-de-venta/
+  tipos: [Servicio, Sector, Ciudad, Caso de éxito, Artículo, Página]
+  pesos:
+    Servicio: 2
+    Sector: 1.2
+    Ciudad: 1.2
+    Caso de éxito: 1.3
+  promos:
+    - match: [ads, google ads, meta ads, facebook ads, instagram ads, linkedin ads, pauta, pautar, campana, campanas, embudo, embudos, ppc, sem]
+      titulo: "Campañas de Google Ads, Meta Ads y embudos de venta en Bogotá"
+      texto: "Campañas digitales supervisadas por expertos: embudos de venta completos, métricas claras y LinkedIn Ads para B2B."
+      url: /servicios/campanas-ads-y-embudos-de-venta/
+    - match: [redes, redes sociales, community, community manager, instagram, facebook, tiktok, contenido]
+      titulo: "Manejo de redes sociales en Colombia desde $750.000"
+      texto: "Community manager, contenido, diseño y pauta. Paquetes desde $750.000 hasta $2.600.000 COP al mes."
+      url: /servicios/administracion-redes-sociales/
+    - match: [pagina web, paginas web, sitio web, sitios web, diseno web, desarrollo web, landing, tienda virtual, tienda online, shopify, wordpress]
+      titulo: "Diseño de páginas web en Colombia desde $3.000.000"
+      texto: "Web corporativa, catálogo y tienda Shopify desde $3.000.000 COP, pago único y sin mensualidades. SEO incluido."
+      url: /servicios/creacion-paginas-web/
+    - match: [seo, posicionamiento, posicionar, posicionamiento web, link building, backlinks, auditoria seo]
+      titulo: "Agencia SEO en Colombia: posicionamiento web"
+      texto: "Auditoría técnica, contenido y link building para ganar tráfico y leads. Planes desde $1.500.000 COP."
+      url: /servicios/posicionamiento-web-seo/
+    - match: [branding, marca, logo, logotipo, identidad, identidad corporativa, brandbook, manual de marca, imagen corporativa]
+      titulo: "Agencia de identidad corporativa en Colombia: brandbook y manual de marca"
+      texto: "Identidad corporativa y branding con paquetes desde $600.000 COP."
+      url: /servicios/branding/
+    - match: [ia, inteligencia artificial, agente, agentes, chatbot, bot, automatizacion, crm, go high level]
+      titulo: "Agente de IA para ventas en Colombia"
+      texto: "Agente comercial que atiende 24/7 por WhatsApp, califica leads y agenda citas de venta. Incluye CRM Go High Level."
+      url: /servicios/agente-ia-ventas/
+    - match: [contacto, contactar, contactarlos, contactenos, whatsapp, telefono, celular, correo, email, llamada, reunion, cita, cotizar, cotizacion]
+      titulo: "Contacto: hablemos de tu proyecto"
+      texto: "Respuesta en menos de 2 horas para empresas en Colombia y Latinoamérica. Escríbenos por WhatsApp."
+      url: /contacto/
+      conversion: true
+    - match: [precio, precios, costo, costos, cuesta, cuestan, cuanto, cobra, cobran, tarifa, tarifas, valor, presupuesto, paquetes, planes]
+      titulo: "¿Cuánto cobra una agencia de marketing digital en Colombia? Guía de precios 2026"
+      texto: "Precios 2026 por servicio: redes, Ads, SEO, web y branding, más tarifas de publicidad tradicional y 360."
+      url: /blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/
+  wa: "Hola, busqué «{q}» en agenciasincemarketing.com y quiero información sobre sus servicios de marketing digital"
+  t:
+    etiqueta: Buscar en Since Marketing
+    boton: Buscar
+    placeholder: Busca servicios, precios y casos de éxito
+    cerrar: Cerrar
+    populares: Búsquedas populares
+    atajos: Ir directo a
+    filtrar: Filtrar resultados por tipo
+    todos: Todos
+    resultado: resultado
+    resultados: resultados
+    para: para
+    ver_mas: Ver todos los resultados
+    ver_todos: "Ver los {n} resultados"
+    sin_resultados: No hay resultados para
+    prueba: "Prueba con una palabra más corta o más general, o con una de estas:"
+    vacio_cta: "¿No lo encuentras? Escríbenos por WhatsApp: respondemos en menos de 2 horas."
+    cta: "<strong>¿Buscas una estrategia para tu negocio?</strong> Cuéntanos qué necesitas y te respondemos por WhatsApp."
+    no_disponible: El buscador no está disponible en este momento.
+    tipo_defecto: Página

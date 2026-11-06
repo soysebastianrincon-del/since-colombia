@@ -38,12 +38,19 @@
   --fw-black: 900;
 }
 
-*,
-*::after,
-*::before {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+{% comment %} Orden de capas. El CSS del sitio va sin capa; solo el reset (base) y el buscador
+   (componentes, _includes/css/buscador*.css) van en capa. El reset es la primera regla y la de menor
+   especificidad, asi que en capa se comporta igual para el sitio y deja ganar al buscador. {% endcomment %}
+@layer base, componentes;
+
+@layer base {
+  *,
+  *::after,
+  *::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
 }
 
 html {
@@ -130,8 +137,9 @@ h3 {
   color: inherit;
 }
 
-p,
-li {
+{% comment %} :where(:not(...)) deja fuera el buscador sin cambiar la especificidad (0,0,1) {% endcomment %}
+p:where(:not(.buscador *, .buscador-pagina *)),
+li:where(:not(.buscador *, .buscador-pagina *)) {
   font-size: clamp(1.125rem, 1.085rem + 0.2vw, 1.25rem);
   max-width: 70ch;
   margin-bottom: 1rem;
@@ -140,7 +148,7 @@ li {
   letter-spacing: 0.05em;
 }
 
-a {
+a:where(:not(.buscador *, .buscador-pagina *, .buscador-boton)) {
   font-size: clamp(1.5rem, 1.1vw, 1.8rem);
   color: var(--text-grey-dark);
   text-decoration: underline;
@@ -157,7 +165,7 @@ a {
 }
 
 /* Enlaces dentro de texto corrido y listas: mismo tamaño que el texto que los rodea */
-:is(p, small, blockquote, li) a {
+:is(p, small, blockquote, li) a:where(:not(.buscador *, .buscador-pagina *, .buscador-boton)) {
   font-size: inherit;
 }
 
@@ -205,7 +213,7 @@ address {
   justify-self: end;
 }
 
-.navegacion > li > a {
+.navegacion > li > a:where(:not(.buscador-boton)) {
   color: var(--color-primary);
   font-weight: var(--fw-bold);
   font-size: 16px;
@@ -327,8 +335,9 @@ address {
   }
 }
 
-{% comment %} Responsive {% endcomment %}
-@media (width < 768px) {
+{% comment %} Responsive. Menu hamburguesa hasta 1023px: entre 768 y 1023 el menu de escritorio no cabia
+   (el logo se encogia hasta desaparecer y "Nosotros" quedaba cortado), y con la lupa del buscador menos. {% endcomment %}
+@media (width < 1024px) {
   .menu-icon {
     display: flex;
   }
@@ -385,7 +394,7 @@ address {
   }
 
   .dropdown-toggle,
-  .navegacion > li > a {
+  .navegacion > li > a:where(:not(.buscador-boton)) {
     padding-block: 1rem;
     padding-inline: 2rem;
     justify-content: space-between;

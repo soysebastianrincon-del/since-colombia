@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<div class="breadcrumbs wrapper" itemscope itemtype="http://schema.org/BreadcrumbList">
+<div class="breadcrumbs wrapper" data-pagefind-ignore itemscope itemtype="http://schema.org/BreadcrumbList">
   <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
     <a itemprop="item" href="{{ '/' | relative_url }}">
       <span itemprop="name">Inicio</span>
@@ -31,7 +31,7 @@ layout: default
 {% endif %}
 {% assign related_services = site.servicios | where_exp: "item", "item.url != page.url" | sample: 3 %}
 {% if related_services.size > 0 %}
-<section class="related-services wrapper">
+<section class="related-services wrapper" data-pagefind-ignore>
   <div class="highlighted-title text_center">
     <h2>Otros servicios de marketing digital en Colombia</h2>
   </div>
