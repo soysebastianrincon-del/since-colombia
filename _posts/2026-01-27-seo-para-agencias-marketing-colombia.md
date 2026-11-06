@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "SEO para agencias de marketing en Colombia: guía 2026"
-description: "SEO para agencias de marketing digital en Colombia. Estrategias on-page, off-page y local SEO que generan leads constantes. Posicionamiento web Bogotá, Medellín, Cali."
+description: "SEO para agencias de marketing digital en Colombia. Estrategias on-page, off-page y local SEO que generan leads constantes para tu agencia."
 h1: "SEO para agencias de marketing: estrategias que generan resultados en Colombia"
 category: estrategias-marketing
 author: "Julián Franco"
@@ -151,7 +151,7 @@ El SEO no es gasto – es inversión en visibilidad constante. En un mercado com
 
 ¿Listo para que tu agencia brille en Google? En Since, entendemos las frustraciones del SEO porque las hemos vivido.
 
-[Descubre nuestros servicios de posicionamiento SEO]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}) que han posicionado decenas de agencias. O [contáctanos para una auditoría SEO]({{ '/contacto/' | relative_url }}) – el primer paso hacia leads constantes.
+[Conoce nuestra agencia de posicionamiento SEO]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}) que han posicionado decenas de agencias. O [contáctanos para una auditoría SEO]({{ '/contacto/' | relative_url }}) – el primer paso hacia leads constantes.
 
 ---
 

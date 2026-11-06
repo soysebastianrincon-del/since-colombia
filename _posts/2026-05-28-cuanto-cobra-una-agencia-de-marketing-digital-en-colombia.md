@@ -185,7 +185,7 @@ Estos factores explican por qué dos agencias cobran distinto por el mismo servi
 
 **Herramientas y tecnología:** Agencias profesionales invierten $300-$800 USD/mes en herramientas como Semrush, HubSpot, Ahrefs o Canva Enterprise. Ese costo se refleja en el precio del servicio.
 
-**Ubicación geográfica:** Las agencias en Bogotá y Medellín tienden a ser 20-30% más caras que en ciudades intermedias como Bucaramanga, Manizales o Tunja, por costos operativos.
+**Ubicación geográfica:** Las agencias en Bogotá y Medellín tienden a ser 20-30% más caras que en ciudades intermedias como Bucaramanga, Manizales o Tunja, por costos operativos. Si buscas una [agencia de marketing en Bogotá]({{ '/publicidad-digital-bogota/' | relative_url }}), revisa lo que incluye y desde cuánto parte nuestro servicio en la ciudad.
 
 **Equipo vs freelancer:** Una agencia con equipo multidisciplinario (estratega, diseñador, copywriter, community manager) cuesta más que un freelancer que hace todo solo. La ventaja: consistencia y respaldo.
 

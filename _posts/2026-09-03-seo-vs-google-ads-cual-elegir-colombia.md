@@ -52,6 +52,6 @@ Elige SEO si tu negocio tiene búsquedas recurrentes, ticket suficiente y pacien
 
 Usa Google Ads para descubrir qué keywords convierten y qué objeciones aparecen. Luego usa SEO para construir páginas y contenidos alrededor de esas búsquedas validadas. Así no escribes por intuición: escribes desde datos.
 
-Para profundizar en SEO, revisa nuestro [servicio de posicionamiento web]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}). Si necesitas leads en el corto plazo, mira nuestras [campañas Ads y embudos de venta]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}). Para definir presupuesto total, lee [cuánto cuesta el marketing digital en Colombia]({{ '/blog/cuanto-cuesta-marketing-digital-colombia/' | relative_url }}).
+Para profundizar en SEO, revisa nuestra [agencia SEO en Bogotá y Colombia]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}). Si necesitas leads en el corto plazo, mira nuestras [campañas Ads y embudos de venta]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}). Para definir presupuesto total, lee [cuánto cuesta el marketing digital en Colombia]({{ '/blog/cuanto-cuesta-marketing-digital-colombia/' | relative_url }}).
 
 {% include button.html text="Elegir el canal correcto" %}

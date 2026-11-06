@@ -91,6 +91,7 @@ exclude:
   - package-lock.json
   - gulpfile.js
   - _plans
+  - scripts
   - .agents
   - .claude
   - .playwright-mcp

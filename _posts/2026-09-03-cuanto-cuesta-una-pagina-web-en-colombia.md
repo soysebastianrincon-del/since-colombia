@@ -62,7 +62,7 @@ Si todavía no tienes claro cuánto presupuesto total asignar a marketing, revis
 - Velocidad de carga cuidada, especialmente en móvil.
 - Analítica para medir conversiones.
 
-Si necesitas una web pensada para captar leads y no solo para existir, revisa nuestro [servicio de creación de páginas web]({{ '/servicios/creacion-paginas-web/' | relative_url }}). Para proyectos que también buscan tráfico orgánico, conviene conectarla desde el inicio con [posicionamiento web SEO]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}).
+Si necesitas una web pensada para captar leads y no solo para existir, revisa nuestra [agencia de diseño web en Colombia]({{ '/servicios/creacion-paginas-web/' | relative_url }}). Para proyectos que también buscan tráfico orgánico, conviene conectarla desde el inicio con [posicionamiento web SEO]({{ '/servicios/posicionamiento-web-seo/' | relative_url }}).
 
 ## Preguntas frecuentes sobre el costo de una página web en Colombia
 

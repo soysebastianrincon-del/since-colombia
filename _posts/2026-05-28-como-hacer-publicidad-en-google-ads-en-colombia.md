@@ -123,6 +123,8 @@ Antes de crear campañas, investiga qué palabras usa tu cliente ideal para busc
 - "publicidad digital bogotá" - 500 búsquedas/mes, CPC $3,000
 - "manejo de redes sociales bogotá" - 800 búsquedas/mes, CPC $1,800
 
+Si prefieres delegar la gestión, conoce nuestra [publicidad digital en Bogotá]({{ '/publicidad-digital-bogota/' | relative_url }}), con gestión de Google Ads y Meta Ads.
+
 ### Paso 3: estructura tu cuenta
 
 Una cuenta de Google Ads bien estructurada tiene:
