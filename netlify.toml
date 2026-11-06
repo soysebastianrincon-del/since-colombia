@@ -1,9 +1,0 @@
-# Build en Netlify: Jekyll + índice del buscador (Pagefind, ver _includes/buscador-indice.html).
-# Solo fija el comando y la carpeta publicada; el resto sigue en el panel de Netlify.
-# Versión de Pagefind fijada: subirla a mano y probar.
-# Ojo (2026-11-05): el dominio agenciasincemarketing.com usa DNS de Cloudflare y hoy lo sirve
-# Cloudflare Pages (proyecto since-web), no este sitio de Netlify. Para que el dominio muestre este
-# build hay que apuntar el DNS de Cloudflare al sitio de Netlify.
-[build]
-  command = "bundle exec jekyll build && npx -y pagefind@1.5.2 --site _site"
-  publish = "_site"
