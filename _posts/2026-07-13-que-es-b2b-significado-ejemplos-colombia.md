@@ -45,7 +45,7 @@ Lectura de 5 minutos
 **En resumen:** B2B (Business-to-Business) es el modelo de negocio donde una empresa vende productos o servicios a otras empresas. Aquí el comprador no es un consumidor final, sino una organización que toma decisiones de compra basadas en ROI, eficiencia operativa y necesidades del negocio. Si tu empresa le vende a otras empresas, eres B2B.
 {: .resumen}
 
-En Colombia, el marketing B2B está menos saturado que el B2C, lo que representa una oportunidad para las empresas que saben cómo llegar a tomadores de decisión con [estrategias digitales especializadas]({{ '/servicios/' | relative_url }}).
+En Colombia, el marketing B2B está menos saturado que el B2C, lo que representa una oportunidad para las empresas que saben cómo llegar a tomadores de decisión con [estrategias de marketing digital B2B]({{ '/marketing-digital-para-empresas-b2b/' | relative_url }} "Agencia de marketing digital B2B").
 
 ## ¿Qué es B2B y qué significa?
 

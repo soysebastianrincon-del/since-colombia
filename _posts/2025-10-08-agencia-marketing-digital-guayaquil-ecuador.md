@@ -90,7 +90,7 @@ No todas las agencias necesitan hacer todo, pero hay servicios core que cualquie
 
 **Diseño web orientado a conversión:** No brochures digitales, sino herramientas de ventas. Velocidad de carga <3 segundos, mobile-first design, CTAs claros, formularios optimizados, copywriting persuasivo. Inversión única razonable: $1,500-4,000 según complejidad.
 
-**SEO local:** Optimización para búsquedas específicas de Guayaquil y Ecuador. Google My Business gestionado profesionalmente, contenido optimizado para keywords locales, link building local. Servicio mensual: $600-1,200/mes para empresas locales.
+**[SEO local]({{ '/servicios/posicionamiento-web-seo/' | relative_url }} "Posicionamiento web SEO"):** Optimización para búsquedas específicas de Guayaquil y Ecuador. Google My Business gestionado profesionalmente, contenido optimizado para keywords locales, link building local. Servicio mensual: $600-1,200/mes para empresas locales.
 
 **Email marketing automatizado:** Secuencias de nurturing, segmentación por comportamiento, diseño responsive. Muchas agencias ecuatorianas ignoran email porque piensan que "nadie lo lee". Error. El email sigue siendo el canal con mejor ROI (42:1 promedio) cuando se hace bien.
 

@@ -36,7 +36,7 @@ faq:
     respuesta: "Con estrategia correcta hemos logrado ROAS de 5x y 20+ leads diarios para Haskell Venezuela, y CTR del 7% con 15+ leads diarios para Holographic Ecuador."
 ---
 
-**En resumen:** El marketing B2B genera leads cualificados cuando combina LinkedIn y Google Ads con contenido técnico orientado a ROI, nutrición de leads por email y alineación entre marketing y ventas. A diferencia del B2C, vendes a comités con ciclos de decisión de semanas o meses, así que el contenido debe demostrar autoridad y resultados verificables.
+**En resumen:** El [marketing B2B]({{ '/marketing-digital-para-empresas-b2b/' | relative_url }} "Agencia de marketing digital B2B") genera leads cualificados cuando combina LinkedIn y Google Ads con contenido técnico orientado a ROI, nutrición de leads por email y alineación entre marketing y ventas. A diferencia del B2C, vendes a comités con ciclos de decisión de semanas o meses, así que el contenido debe demostrar autoridad y resultados verificables.
 {: .resumen}
 
 El marketing B2B no es marketing B2C con PowerPoint. Es un sistema completamente diferente donde vendes a comités, no a personas, y donde el ciclo de decisión puede tomar meses. Si aplicas tácticas de e-commerce a ventas empresariales, fracasarás rápido y perderás presupuesto.

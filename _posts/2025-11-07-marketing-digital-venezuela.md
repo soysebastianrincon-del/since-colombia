@@ -494,7 +494,7 @@ Si las restricciones de Meta son el problema, WhatsApp Business es la solución 
 
 **Catálogo de WhatsApp Business:** Configuramos tu catálogo de productos directamente en WhatsApp Business para que cualquier usuario pueda ver tu oferta sin salir de la app. Esto reduce la fricción de compra drásticamente.
 
-**Respuestas automatizadas con inteligencia artificial:** Implementamos chatbots en WhatsApp Business API que califican leads automáticamente, responden preguntas frecuentes y agendan llamadas con tu equipo de ventas. Esto funciona incluso con las restricciones de Meta porque el chatbot opera 100% dentro de WhatsApp.
+**Respuestas automatizadas con inteligencia artificial:** Implementamos [chatbots en WhatsApp Business API]({{ '/servicios/agente-ia-ventas/' | relative_url }} "Agente de IA para ventas en Colombia") que califican leads automáticamente, responden preguntas frecuentes y agendan llamadas con tu equipo de ventas. Esto funciona incluso con las restricciones de Meta porque el chatbot opera 100% dentro de WhatsApp.
 
 **Broadcasting segmentado:** Usamos listas de difusión de WhatsApp Business segmentadas por tipo de cliente, historial de compras e intereses. No es spam: es contenido relevante que tus clientes ya esperan recibir.
 

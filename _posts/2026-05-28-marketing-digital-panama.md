@@ -76,7 +76,7 @@ La clave está en entender que el consumidor panameño valora la inmediatez y la
 
 **Logística y comercio internacional:** Con el Canal de Panamá y la Zona Libre de Colón, el sector logístico es el corazón de la economía panameña. Las empresas de logística, almacenamiento y transporte tienen una oportunidad enorme de posicionarse digitalmente, ya que la mayoría aún depende de relaciones comerciales tradicionales.
 
-**Turismo y hospitalidad:** Panamá recibe más de 2 millones de turistas anuales. Hoteles, restaurantes y operadores turísticos necesitan presencia digital bilingüe (español/inglés) para captar tanto el mercado local como el internacional.
+**Turismo y hospitalidad:** Panamá recibe más de 2 millones de turistas anuales. [Hoteles, restaurantes y operadores turísticos]({{ '/marketing-digital-para-hoteles-y-turismo/' | relative_url }} "Agencia de marketing digital para hoteles y turismo") necesitan presencia digital bilingüe (español/inglés) para captar tanto el mercado local como el internacional.
 
 **Servicios financieros:** Con más de 90 bancos internacionales operando en el país, el sector financiero panameño es sofisticado y competitivo. El marketing digital B2B para servicios financieros está en plena expansión.
 

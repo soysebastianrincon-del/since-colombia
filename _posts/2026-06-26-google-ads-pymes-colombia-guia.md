@@ -71,7 +71,7 @@ No todos los tipos de campaña sirven para presupuestos pequeños. Esta es la pr
 
 **3. Campañas de Display:** No las recomiendo para PYMES con presupuesto ajustado. El CTR promedio en Display es 0.35% y los leads son de menor calidad. Úsalas solo para remarketing después de tener campañas de búsqueda funcionando.
 
-**4. Campañas de YouTube:** Efectivas para servicios visuales (restaurantes, clínicas, turismo) pero requieren producción de video. El CPV en Colombia va de $150 a $400 COP.
+**4. Campañas de YouTube:** Efectivas para servicios visuales ([restaurantes]({{ '/marketing-digital-para-restaurantes/' | relative_url }} "Agencia de marketing digital para restaurantes"), clínicas, turismo) pero requieren producción de video. El CPV en Colombia va de $150 a $400 COP.
 
 <figure class="wrapper">
   <img src="{{ '/img/tipos-campana-google-ads-pymes.avif' | relative_url }}"
@@ -155,7 +155,7 @@ Google Ads no funciona solo por quien gasta más. Un anuncio bien escrito con un
 
 **¿Google Ads funciona para negocios en ciudades intermedias?**
 
-Sí, y muchas veces mejor que en ciudades grandes. En ciudades como Bucaramanga, Manizales o Pereira la competencia es menor y el CPC es más bajo. Una PYME en una ciudad intermedia puede conseguir leads a la mitad del costo que en Bogotá.
+Sí, y muchas veces mejor que en ciudades grandes. En ciudades como Bucaramanga, Manizales o [Pereira]({{ '/marketing-digital-pereira/' | relative_url }} "Marketing digital en Pereira") la competencia es menor y el CPC es más bajo. Una PYME en una ciudad intermedia puede conseguir leads a la mitad del costo que en Bogotá.
 
 **¿Necesito una página web para usar Google Ads?**
 

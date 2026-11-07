@@ -477,7 +477,7 @@ Pasar TODO lead al equipo comercial satura el pipeline y frustra vendedores.
 
 **Implementa proceso de calificación básico:**
 1. Formulario con preguntas filtro (presupuesto, timeline, rol)
-2. Chatbot que precalifica antes de agendar llamada
+2. [Chatbot que precalifica]({{ '/servicios/agente-ia-ventas/' | relative_url }} "Agente de IA para ventas") antes de agendar llamada
 3. Scoring automático que prioriza mejores leads
 
 ### Error 4: Abandonar leads fríos inmediatamente

@@ -46,7 +46,7 @@ Elige Google Ads si necesitas ventas este trimestre, si tienes una oferta probad
 
 ## ¿Cuándo elegir SEO antes que Google Ads?
 
-Elige SEO si tu negocio tiene búsquedas recurrentes, ticket suficiente y paciencia para construir. Servicios profesionales, salud, B2B, educación e inmobiliarias suelen beneficiarse porque el usuario investiga antes de contactar.
+Elige SEO si tu negocio tiene búsquedas recurrentes, ticket suficiente y paciencia para construir. Servicios profesionales, salud, B2B, educación e [inmobiliarias]({{ '/marketing-digital-para-inmobiliarias/' | relative_url }} "Agencia de marketing digital para inmobiliarias") suelen beneficiarse porque el usuario investiga antes de contactar.
 
 ## Cómo combinar SEO y Google Ads en Colombia
 
