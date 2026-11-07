@@ -141,17 +141,17 @@ sitemap: false
       <h3>📞 Llamada directa</h3>
       <p>Horario de atención:</p>
       <p><strong>Lunes a Viernes: 9:00 AM - 6:00 PM</strong></p>
-      <a href="tel:+57{{ site.telefono }}" class="btn btn-secondary">
+      {% capture enlace_texto %}
         Llamar ahora: +57 {{ site.telefono }}
-      </a>
+      {% endcapture %}{% include enlace-contacto.html tipo="tel" class="btn btn-secondary" texto=enlace_texto %}
     </div>
 
     <div class="contact-info-card text_center">
       <h3>📧 Email directo</h3>
       <p>Para consultas específicas o propuestas detalladas</p>
-      <a href="mailto:{{ site.email }}" class="btn btn-secondary">
+      {% capture enlace_texto %}
         Escribir a: {{ site.email }}
-      </a>
+      {% endcapture %}{% include enlace-contacto.html tipo="mailto" class="btn btn-secondary" texto=enlace_texto %}
     </div>
   </div>
 </section>

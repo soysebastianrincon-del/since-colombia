@@ -1,3 +1,12 @@
+{%- comment -%}
+  Sección activa: el enlace a la página exacta lleva aria-current="page" y el botón del desplegable
+  que la contiene, aria-current="true". Servicios: prefijo /servicios/ y las páginas con `sector:`
+  (marcan también «Marketing por sector»). Zonas: las páginas con `ciudad:` y /ciudades/. Más
+  información: sus hijos y todo /blog/… (marca «Blog de Marketing»). El inicio es el logo, sin marca.
+{%- endcomment -%}
+{%- assign _u = page.url -%}
+{%- assign _seg = _u | remove_first: "/" | split: "/" | first -%}
+{%- assign _info = "/testimonios-de-clientes/,/casos-exito-latinoamerica/,/recursos-gratuitos/" | split: "," -%}
 <nav class="nav">
   <div class="main-menu">
     <a href="{{ site.baseurl }}/" class="logo">
@@ -13,62 +22,63 @@
     
     <ul class="navegacion">
       <li class="dropdown">
-        <button class="dropdown-toggle" aria-expanded="false">
+        <button class="dropdown-toggle" aria-expanded="false"{% if _seg == "servicios" or page.sector or _u == "/sectores/" %} aria-current="true"{% endif %}>
           Servicios
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
         <ul class="dropdown-menu">
-          <li><a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Administración de redes sociales">Administración de redes sociales</a></li>
-          <li><a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Diseño páginas web">Diseño páginas web</a></li>
-          <li><a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}" title="Agente de IA para ventas">Agente de IA para ventas</a></li>
-          <li><a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" title="Posicionamiento SEO">Posicionamiento SEO</a></li>
-          <li><a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" title="Publicidad digital">Publicidad digital</a></li>
-          <li><a href="{{ '/servicios/branding/' | relative_url }}" title="Diseño y branding">Diseño y branding</a></li>
-          <li><a href="{{ '/sectores/' | relative_url }}" title="Marketing digital por sector">Marketing por sector</a></li>
+          <li><a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}"{% if _u == "/servicios/administracion-redes-sociales/" %} aria-current="page"{% endif %} title="Administración de redes sociales">Administración de redes sociales</a></li>
+          <li><a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}"{% if _u == "/servicios/creacion-paginas-web/" %} aria-current="page"{% endif %} title="Diseño páginas web">Diseño páginas web</a></li>
+          <li><a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}"{% if _u == "/servicios/agente-ia-ventas/" %} aria-current="page"{% endif %} title="Agente de IA para ventas">Agente de IA para ventas</a></li>
+          <li><a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}"{% if _u == "/servicios/posicionamiento-web-seo/" %} aria-current="page"{% endif %} title="Posicionamiento SEO">Posicionamiento SEO</a></li>
+          <li><a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}"{% if _u == "/servicios/campanas-ads-y-embudos-de-venta/" %} aria-current="page"{% endif %} title="Publicidad digital">Publicidad digital</a></li>
+          <li><a href="{{ '/servicios/branding/' | relative_url }}"{% if _u == "/servicios/branding/" %} aria-current="page"{% endif %} title="Diseño y branding">Diseño y branding</a></li>
+          <li><a href="{{ '/sectores/' | relative_url }}"{% if _u == "/sectores/" %} aria-current="page"{% elsif page.sector %} aria-current="true"{% endif %} title="Marketing digital por sector">Marketing por sector</a></li>
         </ul>
       </li>
       
       <li class="dropdown">
-        <button class="dropdown-toggle" aria-expanded="false">
+        <button class="dropdown-toggle" aria-expanded="false"{% if page.ciudad or _u == "/ciudades/" %} aria-current="true"{% endif %}>
           Zonas
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
         <ul class="dropdown-menu">
-          <li><a href="{{ '/publicidad-digital-bogota/' | relative_url }}" title="Publicidad en Bogotá">Publicidad Bogotá</a></li>
-          <li><a href="{{ '/marketing-digital-medellin/' | relative_url }}" title="Publicidad en Medellín">Publicidad Medellín</a></li>
-          <li><a href="{{ '/marketing-digital-cali/' | relative_url }}" title="Publicidad en Cali">Publicidad Cali</a></li>
-          <li><a href="{{ '/marketing-digital-bucaramanga/' | relative_url }}" title="Publicidad en Bucaramanga">Publicidad Bucaramanga</a></li>
-          <li><a href="{{ '/marketing-digital-manizales/' | relative_url }}" title="Publicidad en Manizales">Publicidad Manizales</a></li>
-          <li><a href="{{ '/publicidad-digital-tunja/' | relative_url }}" title="Publicidad en Tunja">Publicidad Tunja</a></li>
-          <li><a href="{{ '/publicidad-digital-zipaquira/' | relative_url }}" title="Publicidad en Zipaquirá">Publicidad Zipaquirá</a></li>
-          <li><a href="{{ '/publicidad-digital-villavicencio/' | relative_url }}" title="Publicidad en Villavicencio">Publicidad Villavicencio</a></li>
-          <li><a href="{{ '/marketing-digital-barranquilla/' | relative_url }}" title="Marketing digital en Barranquilla">Marketing Digital Barranquilla</a></li>
-          <li><a href="{{ '/marketing-digital-pereira/' | relative_url }}" title="Marketing digital en Pereira">Marketing Digital Pereira</a></li>
-          <li><a href="{{ '/ciudades/' | relative_url }}" title="Marketing digital por ciudad">Todas las ciudades</a></li>
+          <li><a href="{{ '/publicidad-digital-bogota/' | relative_url }}"{% if _u == "/publicidad-digital-bogota/" %} aria-current="page"{% endif %} title="Publicidad en Bogotá">Publicidad Bogotá</a></li>
+          <li><a href="{{ '/marketing-digital-medellin/' | relative_url }}"{% if _u == "/marketing-digital-medellin/" %} aria-current="page"{% endif %} title="Publicidad en Medellín">Publicidad Medellín</a></li>
+          <li><a href="{{ '/marketing-digital-cali/' | relative_url }}"{% if _u == "/marketing-digital-cali/" %} aria-current="page"{% endif %} title="Publicidad en Cali">Publicidad Cali</a></li>
+          <li><a href="{{ '/marketing-digital-bucaramanga/' | relative_url }}"{% if _u == "/marketing-digital-bucaramanga/" %} aria-current="page"{% endif %} title="Publicidad en Bucaramanga">Publicidad Bucaramanga</a></li>
+          <li><a href="{{ '/marketing-digital-manizales/' | relative_url }}"{% if _u == "/marketing-digital-manizales/" %} aria-current="page"{% endif %} title="Publicidad en Manizales">Publicidad Manizales</a></li>
+          <li><a href="{{ '/publicidad-digital-tunja/' | relative_url }}"{% if _u == "/publicidad-digital-tunja/" %} aria-current="page"{% endif %} title="Publicidad en Tunja">Publicidad Tunja</a></li>
+          <li><a href="{{ '/publicidad-digital-zipaquira/' | relative_url }}"{% if _u == "/publicidad-digital-zipaquira/" %} aria-current="page"{% endif %} title="Publicidad en Zipaquirá">Publicidad Zipaquirá</a></li>
+          <li><a href="{{ '/publicidad-digital-villavicencio/' | relative_url }}"{% if _u == "/publicidad-digital-villavicencio/" %} aria-current="page"{% endif %} title="Publicidad en Villavicencio">Publicidad Villavicencio</a></li>
+          <li><a href="{{ '/marketing-digital-barranquilla/' | relative_url }}"{% if _u == "/marketing-digital-barranquilla/" %} aria-current="page"{% endif %} title="Marketing digital en Barranquilla">Marketing Digital Barranquilla</a></li>
+          <li><a href="{{ '/marketing-digital-pereira/' | relative_url }}"{% if _u == "/marketing-digital-pereira/" %} aria-current="page"{% endif %} title="Marketing digital en Pereira">Marketing Digital Pereira</a></li>
+          <li><a href="{{ '/agencia-marketing-digital-houston/' | relative_url }}"{% if _u == "/agencia-marketing-digital-houston/" %} aria-current="page"{% endif %}>Marketing digital en Houston</a></li>
+          <li><a href="{{ '/ciudades/' | relative_url }}"{% if _u == "/ciudades/" %} aria-current="page"{% endif %} title="Marketing digital por ciudad">Todas las ciudades</a></li>
         </ul>
       </li>
       
       <li class="dropdown">
-        <button class="dropdown-toggle" aria-expanded="false">
+        <button class="dropdown-toggle" aria-expanded="false"{% if _info contains _u or _seg == "blog" %} aria-current="true"{% endif %}>
           Más Información
           <svg class="arrow" viewBox="0 0 12 8" aria-hidden="true">
             <path d="M6 8L0 2l1.5-1.5L6 5 10.5.5 12 2z"/>
           </svg>
         </button>
         <ul class="dropdown-menu">
-          <li><a href="{{ '/testimonios-de-clientes/' | relative_url }}" title="Clientes de Since">Testimonios de Clientes</a></li>
-          <li><a href="{{ '/casos-exito-latinoamerica/' | relative_url }}" title="Casos de éxito de Since">Casos de Éxito</a></li>
-          <li><a href="{{ '/blog/' | relative_url }}" title="Blog de marketing de Since">Blog de Marketing</a></li>
-          <li><a href="{{ '/recursos-gratuitos/' | relative_url }}" title="Recursos gratuitos de marketing digital">Recursos gratuitos</a></li>
+          <li><a href="{{ '/testimonios-de-clientes/' | relative_url }}"{% if _u == "/testimonios-de-clientes/" %} aria-current="page"{% endif %} title="Clientes de Since">Testimonios de Clientes</a></li>
+          <li><a href="{{ '/casos-exito-latinoamerica/' | relative_url }}"{% if _u == "/casos-exito-latinoamerica/" %} aria-current="page"{% endif %} title="Casos de éxito de Since">Casos de Éxito</a></li>
+          <li><a href="{{ '/blog/' | relative_url }}"{% if _u == "/blog/" %} aria-current="page"{% elsif _seg == "blog" %} aria-current="true"{% endif %} title="Blog de marketing de Since">Blog de Marketing</a></li>
+          <li><a href="{{ '/recursos-gratuitos/' | relative_url }}"{% if _u == "/recursos-gratuitos/" %} aria-current="page"{% endif %} title="Recursos gratuitos de marketing digital">Recursos gratuitos</a></li>
         </ul>
       </li>
       
-      <li><a href="{{ '/contacto/' | relative_url }}" title="Página de contacto de Since">Contacto</a></li>
-      <li><a href="{{ '/nosotros/' | relative_url }}" title="Página de nosotros de Since">Nosotros</a></li>
+      <li><a href="{{ '/contacto/' | relative_url }}"{% if _u == "/contacto/" %} aria-current="page"{% endif %} title="Página de contacto de Since">Contacto</a></li>
+      <li><a href="{{ '/nosotros/' | relative_url }}"{% if _u == "/nosotros/" %} aria-current="page"{% endif %} title="Página de nosotros de Since">Nosotros</a></li>
       <li class="navegacion__buscar">{% include buscador-boton.html con_texto=true %}</li>
     </ul>
   </div>

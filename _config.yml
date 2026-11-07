@@ -6,6 +6,7 @@ description: Agencia de Marketing Digital especializada en estrategias de crecim
 lang: "es"
 email: contacto@agenciasincemarketing.com
 telefono: 3160520942
+telefono_visible: "+57 316 052 0942"  # mismo número que telefono, con indicativo y espacios para mostrarlo en texto
 telefono_ec: "+593995171362"
 telefono_ve: "+584141489073"
 

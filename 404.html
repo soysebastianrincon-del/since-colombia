@@ -39,17 +39,21 @@ description: "Lo sentimos, la página que buscas no existe. Explora nuestros ser
 <section class="bgr_cta">
   <div class="wrapper">
     <div class="contact-circles">
-      {%- comment -%} capture (no assign con comillas): Liquid no interpola llaves dentro de un literal y los href salian con llaves {%- endcomment -%}{%- capture contacts_raw -%}tel:+57{{ site.telefono }}|phone-icon.svg|+57 {{ site.telefono }}|Teléfono Colombia,https://wa.me/57{{ site.telefono }}|whatsapp-icon.svg|+57 {{ site.telefono }}|WhatsApp Colombia,mailto:{{ site.email }}|email-icon.svg|{{ site.email }}|Email{%- endcapture -%}{% assign contacts = contacts_raw | split: "," %}
-
-
-      {% for contact in contacts %}
-      {% assign info = contact | split: "|" %}
       <div class="contact-overlay">
-        <img src="{{ info[1] | prepend: 'img/' | relative_url }}" width="128" height="128" alt="{{ info[3] }}" title="{{ info[3] }}"
+        <img src="{{ 'img/phone-icon.svg' | relative_url }}" width="128" height="128" alt="Teléfono Colombia" title="Teléfono Colombia"
           class="contact-circle">
-        <a href="{{ info[0] | strip }}" class="contact-link">{{ info[2] }}</a>
+        {% capture enlace_texto %}+57 {{ site.telefono }}{% endcapture %}{% include enlace-contacto.html tipo="tel" class="contact-link" texto=enlace_texto %}
       </div>
-      {% endfor %}
+      <div class="contact-overlay">
+        <img src="{{ 'img/whatsapp-icon.svg' | relative_url }}" width="128" height="128" alt="WhatsApp Colombia" title="WhatsApp Colombia"
+          class="contact-circle">
+        {% include enlace-contacto.html class="contact-link" texto=enlace_texto %}
+      </div>
+      <div class="contact-overlay">
+        <img src="{{ 'img/email-icon.svg' | relative_url }}" width="128" height="128" alt="Email" title="Email"
+          class="contact-circle">
+        {% include enlace-contacto.html tipo="mailto" class="contact-link" texto=site.email %}
+      </div>
     </div>
   </div>
 </section>

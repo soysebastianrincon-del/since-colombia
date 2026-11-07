@@ -419,6 +419,23 @@ address {
   outline-offset: 2px;
 }
 
+{% comment %} Sección activa (aria-current en nav.html): dorado de marca con subrayado de 2 px sobre la barra
+   oscura. En el desplegable blanco de escritorio el dorado no llega a 3:1 y va --color-primary-dark
+   (5,7:1) en texto y barra lateral; en el móvil el desplegable es oscuro y vuelve el dorado. {% endcomment %}
+.navegacion > li > :is(a, .dropdown-toggle)[aria-current] {
+  color: var(--color-primary);
+  text-decoration: underline 2px;
+  text-underline-offset: 0.35em;
+}
+.dropdown-menu a[aria-current] {
+  color: var(--color-primary-dark);
+  box-shadow: inset 2px 0 0 currentColor;
+  padding-inline-start: 0.75rem;
+}
+@media (width < 1024px) {
+  .dropdown-menu li a[aria-current] { color: var(--color-primary); }
+}
+
 img {
   border-style: none;
   max-width: 100%;
