@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "¿Qué es B2B? Significado y ejemplos en Colombia"
-description: "Descubre qué es B2B, cómo funciona el modelo business-to-business, ejemplos reales de empresas en Colombia y diferencias clave con B2C. Guía actualizada 2026."
+title: "¿Qué es B2B? Venta entre empresas y ejemplos en Colombia"
+description: "B2B significa business-to-business: una empresa vende a otra empresa. Conoce ejemplos en Colombia, cómo funciona este modelo y en qué se diferencia del B2C."
 h1: "¿Qué es B2B? Significado, ejemplos en Colombia y diferencias con B2C"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-07-13 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-11-09
 hero: /img/que-es-b2b-ejemplos-colombia.avif
 jpg: /img/que-es-b2b-ejemplos-colombia.jpg
 alt: "Qué es B2B significado ejemplos empresas Colombia diferencias con B2C guía 2026"
@@ -46,6 +46,8 @@ Lectura de 5 minutos
 {: .resumen}
 
 En Colombia, el marketing B2B está menos saturado que el B2C, lo que representa una oportunidad para las empresas que saben cómo llegar a tomadores de decisión con [estrategias de marketing digital B2B]({{ '/marketing-digital-para-empresas-b2b/' | relative_url }} "Agencia de marketing digital B2B").
+
+Si buscas atraer clientes para tu empresa, consulta nuestros [servicios de marketing digital]({{ '/servicios/' | relative_url }}) para conocer las opciones de SEO, publicidad y creación de páginas web.
 
 ## ¿Qué es B2B y qué significa?
 
