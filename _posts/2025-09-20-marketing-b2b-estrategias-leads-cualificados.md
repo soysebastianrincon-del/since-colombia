@@ -705,13 +705,13 @@ Presupuesto para operaciones B2B establecidas con equipo de ventas estructurado.
 
 **Mejor para:** Empresas B2B grandes (50+ empleados) o alto ticket (>USD $15,000)
 
-## Tu siguiente paso: de la teoría a leads cualificados
+## Cómo pasar de la teoría a leads cualificados B2B
 
 Has llegado hasta aquí. Eso te pone en el top 5% de empresarios B2B que realmente estudian antes de ejecutar. El conocimiento no es el problema. El problema es la ejecución.
 
 **Tienes dos caminos:**
 
-### Camino 1: Implementación interna
+### Camino 1: equipo interno de marketing B2B
 
 Usa esta guía completa. Contrata freelancer o arma equipo in-house. Invierte 4-8 meses aprendiendo, testeando, optimizando. Es totalmente posible. Tomará tiempo y tendrás curva de aprendizaje costosa.
 
@@ -722,7 +722,7 @@ Usa esta guía completa. Contrata freelancer o arma equipo in-house. Invierte 4-
 
 Tiempo estimado hasta tener sistema funcionando: 6-9 meses.
 
-### Camino 2: Delegar a especialistas
+### Camino 2: agencia especializada en leads B2B
 
 Enfocas tu energía en cerrar ventas y dirigir la empresa. Nosotros manejamos generación de leads cualificados.
 

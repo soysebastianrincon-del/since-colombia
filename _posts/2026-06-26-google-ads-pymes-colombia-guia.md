@@ -161,7 +161,7 @@ Sí, y muchas veces mejor que en ciudades grandes. En ciudades como Bucaramanga,
 
 Técnicamente sí, pero no necesitas un sitio costoso. Una landing page bien diseñada con un formulario de contacto y carga rápida es suficiente para empezar. En Since ofrecemos <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}">páginas web optimizadas</a> para conversión desde $1,200,000 COP que funcionan como destino de campañas.
 
-## Tu siguiente paso con Google Ads para tu PYME
+## Cómo empezar con Google Ads en tu PYME
 
 Si además de Google Ads quieres saber cuánto cobra una agencia por gestionar tu cuenta completa, revisa nuestra guía de [cuánto cobra una agencia de marketing digital en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}) o compara opciones en [mejor agencia de publicidad en Colombia]({{ '/blog/mejor-agencia-publicidad-colombia/' | relative_url }}). Si tu cuenta ya está activa y quieres exprimir el presupuesto al máximo, revisa [cómo optimizar el ROI de tus campañas de Google Ads]({{ '/blog/optimizar-roi-campaigns-ads/' | relative_url }}).
 

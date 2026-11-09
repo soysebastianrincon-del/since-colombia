@@ -80,7 +80,7 @@ Una agencia confiable puede mostrar casos, explicar procesos y hablar de número
   </table>
 </div>
 
-### Así se ve un caso verificable
+### Ejemplo de un caso de éxito verificable
 
 [Holographic Ecuador]({{ '/casos-exito-latinoamerica/' | relative_url }}#holographic-ecuador) buscaba entrar al mercado ecuatoriano. Resultado: más de 15 leads diarios cualificados, CTR superior al 7% y entrada al mercado en menos de 6 meses. Puedes revisar su perfil de Instagram y confirmar que la marca existe y publica. Exige ese nivel de detalle a cualquier agencia: cliente, métrica, plazo y una forma de verificarlo.
 
@@ -286,7 +286,7 @@ Cotiza con 3 a 5 agencias, haz las preguntas anteriores y puntúa cada propuesta
 - **40 a 59:** probablemente hay mejores opciones.
 - **Menos de 40:** alto riesgo.
 
-## Cómo trabajamos en Since
+## Since, agencia de marketing boutique para pymes en Colombia
 
 En Since, [agencia de marketing]({{ '/' | relative_url }}) para pymes en Colombia, somos una agencia boutique a propósito: un equipo base de 4 a 6 especialistas y Sebastián involucrado en todas las estrategias. Hablas con quien hace el trabajo y los cambios en una campaña se aplican en 24 horas. La contraparte: trabajamos con 8 a 10 clientes a la vez, así que no somos la opción si necesitas 50 publicaciones semanales en 10 plataformas.
 

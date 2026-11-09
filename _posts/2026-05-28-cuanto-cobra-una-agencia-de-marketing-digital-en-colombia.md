@@ -227,7 +227,7 @@ Una campaña completa (estrategia, creatividad, producción y pauta) cuesta entr
 
 Diseñar una pieza gráfica cuesta entre $200.000 y $800.000 COP en el mercado colombiano.
 
-## Tu siguiente paso: cotiza según tu etapa de crecimiento
+## Paquetes de marketing digital según tu etapa de crecimiento
 
 Con las tarifas claras, define qué servicios necesita tu negocio según tu etapa de crecimiento. Si prefieres probar por tu cuenta antes de contratar, revisa [cómo hacer publicidad en Google Ads en Colombia]({{ '/blog/como-hacer-publicidad-en-google-ads-en-colombia/' | relative_url }}).
 

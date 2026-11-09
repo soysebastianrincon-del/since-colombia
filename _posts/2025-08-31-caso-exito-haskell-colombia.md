@@ -47,9 +47,9 @@ No es un caso de éxito maquillado para marketing. Es el proceso real, con núme
   <figcaption>Contexto inicial de Haskell Colombia: dependencia total del boca a boca y necesidad de diversificar canales de adquisición.</figcaption>
 </figure>
 
-## Contexto: Haskell Colombia antes del marketing digital
+## Haskell Colombia antes de invertir en marketing digital
 
-### Quién es Haskell Colombia
+### Haskell Colombia, distribuidora B2B de productos industriales
 
 Haskell es empresa colombiana fundada en 2011 por Emilia Lizcano. Se dedican a la distribución B2B de productos industriales y materiales eléctricos a empresas pequeñas y medianas: ferreterías, constructoras, talleres, empresas de mantenimiento.
 
@@ -65,7 +65,7 @@ Haskell es empresa colombiana fundada en 2011 por Emilia Lizcano. Se dedican a l
 - Clientes activos: ~120 empresas
 - Facturación mensual promedio: $15M COP
 
-### El problema que los trajo a nosotros
+### El reto comercial de Haskell en 2021
 
 En enero de 2021, Emilia nos contactó con un desafío claro:
 
@@ -114,7 +114,7 @@ Antes de gastar un peso en publicidad, invertimos 6 semanas en entender profunda
 - Investigación de volúmenes de búsqueda en Google para keywords de industria
 - Revisión de grupos de Facebook y foros especializados donde se discuten proveedores
 
-### Hallazgos que definieron la estrategia
+### Hallazgos del diagnóstico B2B que definieron la estrategia
 
 **1. Perfil del cliente ideal (ICP refinado)**
 
@@ -502,7 +502,7 @@ El crecimiento en ventas forzó cambios operativos que Haskell tuvo que gestiona
 
 ## Lecciones de marketing digital B2B: qué funcionó y qué no
 
-### Lo que sí funcionó y se puede replicar
+### Tácticas de marketing B2B que funcionaron y se pueden replicar
 
 **1. Investigación exhaustiva antes de ejecutar**
 
@@ -524,7 +524,7 @@ No "set and forget". Cada semana ajustábamos algo: audiencias, presupuestos, cr
 
 Emilia entendió desde el inicio que los primeros 3-4 meses serían de construcción, no de retornos inmediatos. Esa paciencia permitió construir sistema sólido en vez de buscar hacks rápidos.
 
-### Lo que no funcionó: errores a evitar
+### Errores de marketing B2B que conviene evitar
 
 **1. Intentar vender desde el primer contacto**
 
@@ -550,7 +550,7 @@ Primeras semanas medimos "alcance", "impresiones", "engagement". Después cambia
 
 **Lección:** Solo mide lo que impacta revenue. Todo lo demás es ruido.
 
-## Testimonio: palabras de Emilia Lizcano (CEO Haskell)
+## Emilia Lizcano, CEO de Haskell, sobre el crecimiento en ventas
 
 > "Hace 3 años que Since y Sebastián me acompañan con todo el marketing digital, diseño y planeación de contenido. Aprovechando al máximo nuestra presencia en redes sociales, lo que nos ha permitido acercarnos cada vez más a nuestros clientes.
 >
@@ -560,11 +560,11 @@ Primeras semanas medimos "alcance", "impresiones", "engagement". Después cambia
 
 **— Emilia Lizcano, CEO Haskell Colombia**
 
-## Qué sigue para Haskell: hoja de ruta 2025-2026
+## Hoja de ruta de marketing digital de Haskell para 2025-2026
 
 El caso no termina en mes 12. Haskell continúa creciendo y optimizando:
 
-### Objetivos 2025
+### Objetivos de expansión de Haskell para 2025
 
 **1. Expansión geográfica a Medellín**
 - Replicar modelo de marketing digital exitoso en nueva ciudad
@@ -588,7 +588,7 @@ El caso no termina en mes 12. Haskell continúa creciendo y optimizando:
 
 **Proyección 2026:** $80M COP mensuales, 100+ leads digitales/mes, expansión a 3 ciudades.
 
-## Tu siguiente paso si vendes B2B en Colombia
+## Agencia de marketing B2B en Colombia para replicar este caso
 
 Este caso es replicable si tienes:
 

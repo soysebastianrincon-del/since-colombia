@@ -118,7 +118,7 @@ Cuando los leads empiecen a llegar, gestiona el seguimiento con un [CRM para age
 
 ## Cómo medir el posicionamiento web de tu agencia
 
-### KPIs que importan
+### KPIs de SEO que importan
 - **Posición promedio** en keywords principales
 - **Tráfico orgánico** mensual
 - **Conversión de leads** a clientes

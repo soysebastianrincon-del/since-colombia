@@ -105,7 +105,7 @@ Si tu presupuesto actual está por debajo del mínimo viable, concéntralo en un
 
 El presupuesto solo tiene sentido frente a lo que vuelve: cuánto puede volver, en cuánto tiempo y qué debe pasar para que la inversión se convierta en ventas.
 
-### Las métricas que importan
+### Métricas para medir el retorno del marketing digital
 
 | Métrica | Qué responde |
 |---|---|
@@ -143,7 +143,7 @@ El branding es una inversión a largo plazo. SEO y marca tardan más que la paut
   <figcaption>Tiempo de recuperación de la inversión según el canal de marketing digital.</figcaption>
 </figure>
 
-### ¿Cuándo vale la pena invertir?
+### ¿Cuándo vale la pena invertir en publicidad digital?
 
 Vale la pena cuando tienes una oferta clara, margen suficiente, capacidad de atender nuevos leads y paciencia para medir. No vale la pena si esperas que el marketing arregle una oferta que el mercado no entiende o un equipo comercial que no responde.
 
@@ -169,7 +169,7 @@ Con costo por lead, tasa de cierre, ticket promedio, margen, ROAS y ROI. La mét
 
 Con pauta, los primeros resultados aparecen en 2-4 semanas y la inversión puede recuperarse en 30 a 90 días si la oferta ya está validada. Con SEO, las mejoras en rankings llegan en 2-3 meses y los resultados significativos entre 4 y 6 meses; en términos competitivos, entre 6 y 12 meses.
 
-## Tu siguiente paso
+## Cotiza tu presupuesto de marketing digital en Colombia
 
 Con una referencia de cuánto presupuestar y qué retorno esperar, define en qué canal invertir primero según tu situación actual. Si aún estás eligiendo con quién trabajar, revisa nuestra comparativa de [mejor agencia de publicidad en Colombia]({{ '/blog/mejor-agencia-publicidad-colombia/' | relative_url }}).
 

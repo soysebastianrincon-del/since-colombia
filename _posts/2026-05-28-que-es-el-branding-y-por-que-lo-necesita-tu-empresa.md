@@ -42,7 +42,7 @@ En Colombia, donde el 99.5% de las empresas son pymes compitiendo por la misma a
   <figcaption>El branding va más allá del logo: se trata de la percepción que construyes en la mente de tus clientes.</figcaption>
 </figure>
 
-## ¿Qué es el branding?
+## Qué significa branding y qué incluye
 
 El branding es el proceso estratégico de definir, construir y gestionar la identidad de una marca. Incluye:
 
@@ -165,7 +165,7 @@ La identidad de marca debe ser la misma, pero las aplicaciones se adaptan al med
 
 Puedes definir conceptos básicos tú mismo: misión, visión, valores, público objetivo. Pero para la parte visual y la creación del brandbook, recomendamos contratar profesionales. Un diseñador o agencia de branding sabe cosas que tú no sabes que no sabes: retículas, psicología del color, legibilidad, jerarquía visual.
 
-## Tu próximo paso para el branding de tu empresa
+## Cotiza el branding de tu empresa en Colombia
 
 El branding no es un gasto, es la inversión que define cómo te percibe el mercado. Una marca sin identidad clara es invisible en un mar de competencia.
 

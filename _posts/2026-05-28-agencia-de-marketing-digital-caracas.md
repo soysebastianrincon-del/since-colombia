@@ -146,7 +146,7 @@ Antes de contratar una agencia de marketing o de publicidad en Caracas, pide pru
 
 Si tu empresa vende en Caracas y además quiere llegar al público hispano en Estados Unidos, aplicamos el mismo enfoque allá: anuncios en español, WhatsApp como canal de venta y precios en dólares sin permanencia. Lo explicamos en nuestra página de <a href="{{ '/agencia-marketing-digital-houston/' | relative_url }}">agencia de marketing digital en Houston</a>.
 
-## Tu próximo paso con una agencia digital en Caracas
+## Cotiza con una agencia digital en Caracas
 
 Si tienes una empresa en Caracas (o quieres vender allá desde otro país), el momento de invertir en marketing digital es ahora. La competencia digital en Venezuela es baja, pero cada mes que pasa, más empresas están descubriendo cómo sortear las restricciones técnicas.
 

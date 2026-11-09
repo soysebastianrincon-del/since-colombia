@@ -188,7 +188,7 @@ Restaurantes: Google My Business + Instagram. Clínicas: SEO local + Google Ads.
 
 Entre $1.500.000 y $4.000.000 COP mensuales, combinando SEO local, Google Ads y gestión de reputación online.
 
-## Tu siguiente paso
+## Cómo elegir la estrategia de marketing digital para tu sector
 
 Si tu sector no aparece exactamente aquí, los principios se adaptan: identifica cómo decide tu cliente (rápido o lento, emocional o racional) y elige el canal que mejor capture ese momento de decisión.
 

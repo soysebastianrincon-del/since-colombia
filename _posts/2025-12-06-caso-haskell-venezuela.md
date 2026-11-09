@@ -47,9 +47,9 @@ No es un caso de éxito "editado para marketing". Es el proceso real, con númer
   <figcaption>Caso de éxito Haskell Venezuela: expansión estratégica y superación de restricciones Meta Ads para lograr ROAS 5x.</figcaption>
 </figure>
 
-## Contexto: la expansión de Haskell a Venezuela
+## Expansión de Haskell al mercado venezolano
 
-### Quién es Haskell
+### Haskell, distribuidora B2B de materiales eléctricos e industriales
 
 Haskell es empresa colombiana de distribución B2B fundada hace 12 años. Distribuyen productos industriales y materiales eléctricos a pequeñas y medianas empresas: ferreterías, constructoras, talleres, empresas de mantenimiento.
 
@@ -204,7 +204,7 @@ Sin WhatsApp directo, alternativas eran:
 2. Llevar a Messenger → nadie en Venezuela lo usa para negocios
 3. Formularios en web → tasa de llenado <5%
 
-### La solución técnica (resumida)
+### La solución técnica para WhatsApp con Meta Ads, resumida
 
 Desarrollamos proceso específico que permite habilitar mensajería desde Meta Ads a WhatsApp Business en Venezuela. No voy a revelar cada detalle técnico (es parte de nuestro expertise), pero el approach general fue:
 
@@ -231,7 +231,7 @@ Desarrollamos proceso específico que permite habilitar mensajería desde Meta A
 <div class="numbered-section">
   <div class="background-number">1</div>
   <div class="content">
-    <h3>Por qué esto marca la diferencia</h3>
+    <h3>Por qué WhatsApp habilitado cambió los resultados</h3>
     
     <p>Una vez teníamos WhatsApp funcionando, todo cambió. Ahora podíamos:</p>
     
@@ -311,7 +311,7 @@ Antes de invertir fuerte en publicidad, necesitábamos contenido base sólido en
 - Intereses: Ferretería, construcción, electricidad, herramientas, negocios
 - Comportamientos: Dueños de negocio pequeño, emprendedores
 
-### Qué aprendimos en las primeras 2 semanas
+### Aprendizajes de las primeras 2 semanas de campañas
 
 #### Lo que sí funcionó desde el inicio
 
@@ -534,7 +534,7 @@ Al escalar, es normal que eficiencia baje ligeramente. Alcanzamos audiencias men
 
 ## Lecciones para hacer publicidad en Venezuela: qué funcionó y qué no
 
-### Lo que sí funcionó y por qué
+### Tácticas de Meta Ads que funcionaron en Venezuela
 
 #### 1. Resolver el problema técnico prime 
 
@@ -556,7 +556,7 @@ El 40% de ventas Mes 5-6 venían de personas que interactuaron 2-3 veces antes d
 
 Cada semana ajustábamos algo: audiencias, creativos, copy, horarios. La mejora incremental acumulada hizo la diferencia.
 
-### Lo que no funcionó y qué aprendimos
+### Errores de publicidad en Venezuela y qué aprendimos
 
 #### 1. Videos largos (>30 seg)
 
@@ -592,7 +592,7 @@ Inicialmente probamos con la app gratuita. Limitaciones: no podías conectar con
   <figcaption>Lecciones clave del caso Haskell Venezuela: qué funcionó y qué no en marketing digital B2B con restricciones.</figcaption>
 </figure>
 
-## Testimonio: palabras de Emilia Lizcano (CEO Haskell)
+## Emilia Lizcano, CEO de Haskell, sobre el ROAS en Venezuela
 
 > "Hace 3 años que Since y Sebastián me acompañan con todo el marketing digital. Su transparencia y dedicación han sido fundamentales para nuestro crecimiento.
 >
@@ -602,7 +602,7 @@ Inicialmente probamos con la app gratuita. Limitaciones: no podías conectar con
 
 **— Emilia Lizcano, CEO Haskell**
 
-## Qué sigue para Haskell Venezuela: hoja de ruta 2025
+## Hoja de ruta 2025 de Haskell en Venezuela
 
 El caso no termina en Mes 6. Estos son los siguientes pasos que Haskell está implementando para escalar más:
 
@@ -624,7 +624,7 @@ Testear TikTok (Videos cortos de productos) + LinkedIn (para clientes B2B más g
 
 **Proyección 2025:** Duplicar ventas Venezuela (180 ventas/mes), mantener ROAS >6x, expandir equipo dedicado Venezuela de 2 a 4 personas.
 
-## Tu siguiente paso si quieres vender en Venezuela con Meta Ads
+## Cómo vender en Venezuela con Meta Ads
 
 Este caso no es accidental. Es el resultado de:
 

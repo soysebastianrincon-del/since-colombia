@@ -58,7 +58,7 @@ Si tienes una empresa en Venezuela (o quieres vender allá desde otro país), es
 
 Empecemos por lo que todos saben pero pocos hablan: **Meta (Facebook, Instagram, WhatsApp) tiene restricciones específicas para Venezuela** que no existen en otros países latinoamericanos.
 
-### Qué puedes hacer y qué no
+### Funciones de Meta Ads disponibles y bloqueadas
 
 <div class="table_blog">
   <table>
@@ -104,7 +104,7 @@ Empecemos por lo que todos saben pero pocos hablan: **Meta (Facebook, Instagram,
   </table>
 </div>
 
-### Por qué existen estas restricciones
+### Por qué existen las restricciones de Meta en Venezuela
 
 Sin entrar en política (que no es el tema aquí), las restricciones responden a sanciones internacionales que afectan transacciones financieras y servicios digitales en Venezuela. Meta, como empresa estadounidense, debe cumplir estas regulaciones.
 
@@ -470,7 +470,7 @@ No son vanity metrics. Cada uno impacta directamente el negocio:
 
 Puedes ver el perfil real: [@haskellvenezuela](https://instagram.com/haskellvenezuela){:rel="nofollow noopener noreferrer" target="_blank"}. El crecimiento es verificable. Lee el <a href="{{ '/blog/caso-haskell-venezuela/' | relative_url }}">caso completo con análisis mes a mes aquí</a>.
 
-### Testimonio: palabras de Emilia Lizcano (CEO Haskell)
+### Opinión de la CEO de Haskell sobre Meta Ads en Venezuela
 
 > "Hace 3 años que Since y Sebastián me acompañan con todo el marketing digital. Su transparencia y dedicación han sido fundamentales para nuestro crecimiento. La expansión a Venezuela parecía complicada por las restricciones técnicas, pero encontraron la solución y ahora Venezuela es uno de nuestros mercados más rentables digitalmente."
 
@@ -555,7 +555,7 @@ Depende de tu negocio. Google Ads no tiene restricciones técnicas, lo cual es v
 
 Primeros leads: 2-4 semanas (si setup técnico es correcto). Resultados consistentes y escalables: 3-4 meses. No es instantáneo.
 
-## Tu siguiente paso si tienes empresa en Venezuela
+## Cómo empezar con publicidad digital para tu empresa en Venezuela
 
 Tienes dos opciones:
 

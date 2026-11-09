@@ -67,7 +67,7 @@ La regla tiene tres componentes que funcionan en cascada:
 
 ## Cómo aplicar la regla 3-3-3 en marketing digital
 
-### En Google Ads
+### Regla 3-3-3 en Google Ads
 
 El anuncio de búsqueda en Google tiene exactamente 3 líneas visibles antes de que el usuario decida hacer clic. La regla 3-3-3 aplica de forma natural:
 
@@ -75,7 +75,7 @@ El anuncio de búsqueda en Google tiene exactamente 3 líneas visibles antes de 
 - **3 minutos (en este caso, 3 líneas):** Las dos descripciones de 90 caracteres cada una desarrollan el beneficio y el llamado a la acción.
 - **3 puntos clave:** Marca + servicio + beneficio. Ejemplo: "Since Marketing | Google Ads para PYMES | Resultados en 30 días"
 
-### En redes sociales
+### Regla 3-3-3 en redes sociales
 
 En plataformas como Instagram, TikTok y LinkedIn, la regla 3-3-3 se aplica al contenido vertical:
 
@@ -87,13 +87,13 @@ En plataformas como Instagram, TikTok y LinkedIn, la regla 3-3-3 se aplica al co
 
 Los primeros 3 segundos muestran el resultado ("Pasamos de 10 a 50 leads mensuales"). Los siguientes 30 segundos explican cómo. Los últimos 5 segundos muestran el CTA ("Escríbenos para el caso completo").
 
-### En páginas web
+### Regla 3-3-3 en páginas web
 
 - **3 segundos:** El hero section debe comunicar tu propuesta de valor de forma instantánea. Nada de sliders automáticos ni texto genérico.
 - **3 secciones principales:** Beneficio, cómo funciona, prueba social (casos de éxito). No más de 3 secciones visibles sin hacer scroll.
 - **3 CTAs visibles:** Uno en el hero, uno en medio del contenido, uno al final.
 
-### En email marketing
+### Regla 3-3-3 en email marketing
 
 - **3 segundos:** La línea de asunto decide si abren o no. Debe ser clara y personalizada.
 - **3 minutos (lectura rápida):** El cuerpo del email no debe superar 150 palabras. Si es más largo, que el beneficio principal esté en los primeros 3 párrafos.

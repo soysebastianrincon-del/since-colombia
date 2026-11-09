@@ -277,7 +277,7 @@ El 80% de leads B2B no están listos para comprar HOY. Pero el 30% comprará en 
 <div class="numbered-section">
   <div class="background-number">2</div>
   <div class="content">
-    <h3>30 días después de lead generado</h3>
+    <h3>Nurturing B2B 30 días después del lead</h3>
     
     <p><strong>Emails automatizados (6 emails en 4 semanas):</strong></p>
     
@@ -518,7 +518,7 @@ Necesitas mínimo 4 meses para evaluar realmente si funciona.
   <figcaption>Estrategias probadas para generar leads cualificados en marketing digital B2B y mejorar la tasa de conversión.</figcaption>
 </figure>
 
-## Tu siguiente paso en marketing para empresas B2B
+## Cómo empezar con marketing para empresas B2B
 
 Tienes dos caminos:
 
@@ -547,7 +547,7 @@ Enfocas energía en cerrar ventas y dirigir empresa. Nosotros manejamos generaci
 
 ---
 
-### Recursos relacionados
+### Guías relacionadas de marketing B2B
 
 Si quieres profundizar en marketing B2B, revisa estos contenidos:
 
