@@ -11,10 +11,12 @@ layout: null
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-  <!-- Página principal -->
+  <!-- Página principal. lastmod solo con fecha real: site.time le decía a Google y a Bing que todo
+       cambió en cada build; sin fecha, el aviso a buscadores compara el contenido publicado. -->
+  {%- assign inicio = site.pages | where: "url", "/" | first %}
   <url>
-    <loc>https://agenciasincemarketing.com/</loc>
-    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+    <loc>https://agenciasincemarketing.com/</loc>{% if inicio.last_modified_at %}
+    <lastmod>{{ inicio.last_modified_at | date_to_xmlschema }}</lastmod>{% endif %}
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -31,7 +33,8 @@ layout: null
     {% unless exclude_page %}
       <url>
         <loc>https://agenciasincemarketing.com{{ page.url | remove: "index.html" }}</loc>
-        <lastmod>{% if page.last_modified_at %}{{ page.last_modified_at | date_to_xmlschema }}{% elsif page.date %}{{ page.date | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</lastmod>
+        {%- assign lastmod_pagina = page.last_modified_at | default: page.date %}{% if lastmod_pagina %}
+        <lastmod>{{ lastmod_pagina | date_to_xmlschema }}</lastmod>{% endif %}
         <changefreq>{% if page.sitemap and page.sitemap.changefreq %}{{ page.sitemap.changefreq }}{% else %}monthly{% endif %}</changefreq>
         <priority>{% if page.sitemap and page.sitemap.priority %}{{ page.sitemap.priority }}{% else %}0.7{% endif %}</priority>
         {% if page.hero %}
@@ -68,7 +71,13 @@ layout: null
     {% unless service.noindex or service.robots contains "noindex" %}
     <url>
       <loc>https://agenciasincemarketing.com{{ service.url }}</loc>
-      <lastmod>{% if service.last_modified_at %}{{ service.last_modified_at | date_to_xmlschema }}{% elsif service.date %}{{ service.date | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</lastmod>
+      {%- comment %} En una colección, service.date sin fecha propia es la hora del build: solo cuenta si es distinta {% endcomment %}
+      {%- assign fecha_s = service.date | date: '%s' %}{% assign build_s = site.time | date: '%s' %}
+      {%- if service.last_modified_at %}
+      <lastmod>{{ service.last_modified_at | date_to_xmlschema }}</lastmod>
+      {%- elsif fecha_s != build_s %}
+      <lastmod>{{ service.date | date_to_xmlschema }}</lastmod>
+      {%- endif %}
       <changefreq>weekly</changefreq>
       <priority>0.9</priority>
       {% if service.hero %}
