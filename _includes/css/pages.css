@@ -1251,15 +1251,6 @@
   font-weight: var(--fw-bold);
 }
 
-.read-more {
-  color: var(--color-primary);
-  text-decoration: none;
-  font-weight: var(--fw-bold);
-  transition: color 0.2s ease;
-  
-  &:hover { color: var(--color-secondary); }
-}
-
 /* CTAs */
 .category-cta {
   background: linear-gradient(135deg, var(--color-primary) 0%, #f59e0b 100%);
