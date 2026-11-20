@@ -61,6 +61,24 @@
   box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15);
 }
 
+{% comment %} Contorno: acciones secundarias sobre fondo claro (fuente preferida al final de los posts).
+   Sin la flotación de .btn: el movimiento queda para el botón sólido. El texto largo pasa a
+   varias líneas en móvil. .btn.btn-outline:hover gana al :hover de los enlaces de .post_content. {% endcomment %}
+.btn-outline {
+  border: 2px solid currentColor;
+  background-color: transparent;
+  color: var(--text-black);
+  white-space: normal;
+  padding-inline: 16px;
+  animation: none;
+}
+
+.btn.btn-outline:hover {
+  color: var(--text-black);
+  background-color: rgb(24 24 26 / 0.06);
+  transform: none;
+}
+
 {% comment %} Botón de contacto por WhatsApp — mismo verde que .whatsapp-float {% endcomment %}
 .btn-wa {
   background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
