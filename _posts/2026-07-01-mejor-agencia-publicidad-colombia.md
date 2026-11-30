@@ -180,6 +180,8 @@ No somos la agencia más grande de Colombia ni la más antigua. Pero para PYMES 
 
 Como [agencia de marketing digital]({{ '/' | relative_url }}), trabajamos con empresas colombianas de todos los tamaños, desde startups hasta compañías con operación en varios países. Nuestro enfoque es modular: empiezas con los servicios que necesitas y escalas cuando ves resultados.
 
+Si tu empresa busca una [agencia de publicidad en Bogotá]({{ '/publicidad-digital-bogota/' | relative_url }}), conoce cómo planificamos y gestionamos campañas para atraer clientes en la ciudad. Allí puedes revisar el alcance del servicio antes de solicitar una propuesta.
+
 No prometemos posiciones #1 en Google en una semana ni miles de seguidores falsos. Prometemos estrategia clara, ejecución profesional y transparencia total en cada peso invertido.
 
 Antes de decidir, compara precios reales con nuestras guías de [cuánto cobra una agencia de marketing digital en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}) y [cuánto cobra una agencia de publicidad en Colombia]({{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}).
