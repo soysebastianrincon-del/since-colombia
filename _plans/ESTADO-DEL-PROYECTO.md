@@ -1,44 +1,41 @@
 # Estado del proyecto Since Marketing Colombia (since-web)
 
-> Actualizado: 2026-11-30 · último commit registrado: d49acad
+> Actualizado: 2026-11-30 · último commit registrado: 42e9fcb
 
-El sitio está en SEO continuo. Desde el 28-nov hay una pausa de cambios en páginas existentes hasta medir el 3-dic la caída de noviembre (posición media 21,7 → 30,8 tras el core update del 10 al 24-nov y los cambios propios del 6 y 9-nov).
+El sitio está en SEO continuo. El 28-nov se acordó no tocar páginas existentes hasta medir el 3-dic la caída de noviembre (posición media 21,7 → 30,8 tras el core update del 10 al 24-nov y los cambios propios del 6 y 9-nov). **La pausa se rompió el 30-nov:** el commit `625a358` (Camilo) cambió dos H2 de la home y añadió un enlace en un post; ver el pendiente 1.
 
-Antes de planear contenido nuevo (post, página de sector, ciudad, schema), revisa `archivo/2026-11-28-estado-por-iniciativa.md`: lista qué URL y qué schema ya existen, para no repetir trabajo ni canibalizar una keyword.
+Antes de editar, lee `.claude/CLAUDE.md`: en este repo no se usa la herramienta Edit (corrompe los archivos; se escribe con Python y `newline="\n"`), los finales de línea son LF, cada `hero:` necesita 5 variantes de tamaño y `last_modified_at` solo cambia con contenido real. Antes de planear contenido nuevo (post, página de sector, ciudad, schema), revisa `archivo/2026-11-28-estado-por-iniciativa.md`: lista qué URL y qué schema ya existen, para no canibalizar una keyword.
 
 ## agenciasincemarketing.com en Cloudflare Pages desde el 2026-10-07
 
-- **Repo y publicación:** rama `main`; Cloudflare Pages (proyecto `since-web`) detrás del proxy de Cloudflare. No se usa Netlify ni GitHub Pages.
-- **Redirecciones:** lista de Bulk Redirects de Cloudflare (`datos/cloudflare-bulk-redirects.csv`) y `_redirects` con sintaxis de Pages (`301`, nunca `301!`). Toda redirección nueva va en el CSV, en `_redirects` y en el `redirect_from:` del destino.
-- **Medición:** GA4 con `whatsapp_contact` como evento clave desde el 7-oct (lo dispara `js/canales.js` al abrir WhatsApp, commit `352bf19`). Hasta el 4-nov el aviso de cookies arrancaba en denegado y GA4 veía cerca de la mitad de las visitas de Search Console. Search Console: propiedad `https://agenciasincemarketing.com/`, cuenta «seo».
-- **Indexación:** `sitemap.xml` con `lastmod` real desde el 10-nov (commit `06492a1`); el aviso a buscadores sale de `C:\dev\apps\indexar-clientes`.
-- **Ficha de Google:** existe en Bogotá («Since | Agencia de marketing digital», Cra. 59 #152-52 piso 4). El 7-oct tenía 5,0 con 2 reseñas y un teléfono (301 329 1994) distinto al del sitio (316 052 0942). Sin fichas en EC, VE, PA ni MX.
+- **Repo y publicación:** `Klerpson/since-web`, rama `main`. Cada push lo despliega la integración de Git de Cloudflare Pages (proyecto `since-web`), detrás del proxy de Cloudflare. No hay workflow en el repo, ni Netlify ni GitHub Pages. En local: `bundle exec jekyll serve`.
+- **Redirecciones:** lista de Bulk Redirects de Cloudflare (`datos/cloudflare-bulk-redirects.csv`, 81 reglas) y `_redirects` con sintaxis de Pages (`301`, nunca `301!`). Comprobado el 30-nov: 7 de 7 reglas probadas dan 301 al destino correcto. Toda redirección nueva va en el CSV, en `_redirects` y en el `redirect_from:` del destino.
+- **Medición:** GA4 `properties/497036253`. Eventos clave (30-nov): `whatsapp_contact`, `contact_click`, `generate_lead`, `qualify_lead`, `close_convert_lead` y `purchase`; `page_view` ya no lo es. `whatsapp_contact` es evento clave desde el 7-oct y desde el 18-nov se dispara al abrir WhatsApp (`js/canales.js`, commit `352bf19`): las conversiones de antes y después del 18-nov no son comparables. Hasta el 4-nov el aviso de cookies arrancaba en denegado y GA4 veía cerca de la mitad de las visitas de Search Console.
+- **Search Console:** propiedad `https://agenciasincemarketing.com/`, cuenta «seo».
+- **Indexación:** `sitemap.xml` con `lastmod` real desde el 10-nov (`06492a1`); el aviso a buscadores sale de `C:\dev\apps\indexar-clientes`.
+- **Ficha de Google:** existe en Bogotá («Since | Agencia de marketing digital», Cra. 59 #152-52 piso 4); su mapa está incrustado en `/contacto/` desde el 24-nov. El 7-oct tenía 5,0 con 2 reseñas y un teléfono (301 329 1994) distinto al del sitio (316 052 0942). Sin fichas en EC, VE, PA ni MX.
 - **Sitio hermano:** `C:\dev\sitios\since-ecuador`; Guayaquil lleva canonical cruzado.
 
 ## En curso: 4 iniciativas; las de Colombia esperan la medición del 3-dic
 
 | Iniciativa | Estado | Siguiente paso | Documento |
 |---|---|---|---|
-| Caída de noviembre | Diagnosticada el 28-nov, sin cambios en el sitio | Medir el 3-dic. Si no hay recuperación: devolver los H2 del servicio SEO (posición 11 → 50) y «Significado» al title de «Qué es B2B» | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
+| Caída de noviembre | Diagnosticada el 28-nov | Medir el 3-dic. Si no hay recuperación: devolver los H2 del servicio SEO (posición 11 → 50) y «Significado» al title de «Qué es B2B» | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Gaps TF-IDF frente al top 10 en 7 páginas, y bloques tomados de páginas en inglés, portugués, alemán y francés | Pendiente, después del 3-dic | Un tipo de cambio por página y como máximo un tercio de las páginas con clics a la vez. 9 tarjetas en Trello (tablero Juli, etiqueta Since Colombia; enlaces en el plan) | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Since México con diseño nuevo como tema compartido; luego migrar Colombia y Ecuador | Decidido el 2-dic; keywords de México en primera pasada | Chat nuevo con el prompt del plan (§6): estudio de SERP, arquitectura, tema compartido, home y flagship de México | `planes/2026-12-02-mexico-y-rediseno.md` |
 | Sección «presencia internacional» (Colombia, Ecuador y México) | Demo aprobada el 2-dic | Implementar en la home y /nosotros/ después del 3-dic, como componente del tema compartido | `planes/2026-12-02-mexico-y-rediseno.md` §5 |
 
-## Pendientes nuestros: 11
+## Pendientes nuestros: 7
 
-1. **Hasta el 3-dic no se toca ninguna página existente.**
-2. **Bulk Redirects de Cloudflare:** el 7-oct, 0 de 81 reglas daban 301 y faltaba activar la regla con la lista; después faltó volver a subir el CSV con los 3 destinos con noindex [confirmar si ya se activó y se subió].
-3. **GA4:** desmarcar `page_view` como evento clave en el .com (quedó marcado el 7-oct) [confirmar].
-4. **Schema `Service` con `geo` por página de ciudad:** `archivo/plan-mejora-schema.md`, punto 9. El plan dice que se añadió el 3-sep y el estado anterior lo daba por pendiente [confirmar contra `_includes/schema.html`].
-5. **MOFU y pilares de autoridad:** el estado anterior los daba por pendientes y `archivo/plan-contenido-embudo-cliente.md` dice que se implementaron el 3-sep [confirmar contra `_posts/` antes de escribir nada].
-6. **`/autor/julian-franco/` aparece en 2 sitemaps:** sin causa confirmada desde el código.
-7. **Houston:** enlazar `/agencia-marketing-digital-houston/` desde el refuerzo de Caracas. Miami sigue en espera por riesgo de páginas puerta.
-8. **Venezuela:** reforzar `/blog/agencia-de-marketing-digital-caracas/`, sin URL nueva.
-9. **Enlaces externos** (DA 11 frente a 17-31 de la competencia): lista de directorios y medios en `archivo/2026-09-26-caida-home-canibalizacion.md`. Trabajo fuera del repo.
-10. **Paddings internos de componentes** a tokens `--space-*` (`archivo/2026-10-08-espaciado-uniforme.md`).
-11. **Service worker** para imágenes, CSS y JS, como `C:\dev\sitios\hermes-gamba\sw.js`: antes hay que versionar con `?v=` los 5 archivos CSS/JS locales que no lo llevan (anotado el 2-nov, sin implementar).
+1. **Decidir qué hacer con `625a358` (30-nov):** cambió en la home «Agencia de publicidad digital enfocada en ventas desde 2018» y «¿Buscas una agencia de publicidad que rinda cuentas?» por «marketing digital», y añadió en `_posts/2026-07-01-mejor-agencia-publicidad-colombia.md` un enlace a `/publicidad-digital-bogota/`. Cae dentro de la ventana que se mide el 3-dic (25-nov a 1-dic). Opciones: revertirlo, o medir la home aparte y anotar el cambio como factor. Hasta decidir, no se toca ninguna otra página existente.
+2. **`/autor/julian-franco/` aparece en 2 sitemaps:** sin causa confirmada desde el código.
+3. **Houston:** enlazar `/agencia-marketing-digital-houston/` desde el refuerzo de Caracas. Miami sigue en espera por riesgo de páginas puerta.
+4. **Venezuela:** reforzar `/blog/agencia-de-marketing-digital-caracas/`, sin URL nueva.
+5. **Enlaces externos** (DA 11 frente a 17-31 de la competencia): lista de directorios y medios en `archivo/2026-09-26-caida-home-canibalizacion.md`. Trabajo fuera del repo.
+6. **Paddings internos de componentes** a tokens `--space-*` (`archivo/2026-10-08-espaciado-uniforme.md`).
+7. **Service worker** para imágenes, CSS y JS, como `C:\dev\sitios\hermes-gamba\sw.js`: antes hay que versionar con `?v=` los 5 archivos CSS/JS locales que no lo llevan (anotado el 2-nov, sin implementar).
 
-## Pendientes de Since: 4 datos para los bloques nuevos, y la ficha de Google
+## Pendientes de Since: 6 datos
 
 1. Plazo de entrega por plan de diseño web (pedido previsto en el plan del 28-nov).
 2. A nombre de quién quedan dominio, hosting y cuentas.
@@ -52,7 +49,7 @@ Antes de planear contenido nuevo (post, página de sector, ciudad, schema), revi
 | Fecha | Qué se mide | Dónde queda |
 |---|---|---|
 | 2026-12-03 | Posición y clics del 25-nov al 1-dic contra 26-oct a 1-nov y 2 a 8-nov | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
-| 2026-12-10 | Revisión en Search Console de la ronda de enlazado interno de noviembre | `.claude/docs/plan-enlazado-interno.md` |
+| 2026-12-10 | Clics e impresiones de las páginas enlazadas en la ronda de enlazado interno de noviembre (10 sitios). La ronda no dejó línea base en este repo: se compara contra los 28 días anteriores al 7-nov | `.claude/docs/plan-enlazado-interno.md` |
 
 ## Mapa de `_plans`
 
@@ -62,4 +59,4 @@ Antes de planear contenido nuevo (post, página de sector, ciudad, schema), revi
 | `planes/` | Plan vigente: caída de noviembre y gaps TF-IDF |
 | `estrategia/` | Mapa de keywords y subtítulos por URL (28-sep) |
 | `datos/` | CSV de redirecciones para Cloudflare, keywords crudas (`temas/`) y exportación de cuentas de Facebook |
-| `archivo/` | Estado por iniciativa hasta el 28-nov, las 13 bitácoras de sesión (ago a nov) y los dos planes superados el 3-sep (schema y contenido por embudo) |
+| `archivo/` | Estado por iniciativa hasta el 28-nov, las 13 bitácoras de sesión (ago a nov) y los dos planes ejecutados el 3-sep (schema y contenido por embudo) |

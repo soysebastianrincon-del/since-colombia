@@ -16,7 +16,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 ### 2026-09-03 — Planes de schema y de contenido por embudo dados por superados
 
-- Según la cabecera de los dos planes, ese día se implementaron las páginas, los posts MOFU y los pilares, y se añadió `ProfessionalService`, `Service`, `geo` y `areaServed`. No hay bitácora de esa sesión.
+- Commit `c809efa` («gu'g»): 5 posts MOFU (agencia frente a equipo interno, cómo saber si la agencia funciona, cuánto tarda, cuánto cuesta y rinde, guía para conseguir clientes de forma predecible), 5 posts más, página de Pereira y `ProfessionalService`, `Service`, `geo` y `areaServed` por ciudad en `_includes/schema.html`. No hay bitácora de esa sesión: reconstruido desde el diff el 30-nov.
 - Planes: `archivo/plan-mejora-schema.md` y `archivo/plan-contenido-embudo-cliente.md`.
 
 ### 2026-09-26 — Caída orgánica de la home: canibalización de «agencia de marketing» entre 8 URL
@@ -54,9 +54,10 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - «Fuente preferida en Google» como botón de contorno con ↗ al final de los posts (`35eb6da`, `e3295fc`).
 - Reconstruido desde `git log` el 30-nov.
 
-### 2026-11-25 — Paquete Júpiter de redes sociales y datos de contacto
+### 2026-11-25 — Mapa de Google Maps en contacto y paquete Saturno de redes (24 y 25-nov)
 
-- Cambios en `_config.yml`, `_includes/mapa.html` y `contacto.html` (`c6d546b`, mensaje «updates») y en el post de precios y el servicio de redes (`aa243f5`, `946a03b`). Los dos primeros commits no describen el cambio [confirmar qué se cambió].
+- `c6d546b` («updates»): el iframe del mapa de la sede pasa a `_includes/mapa.html` con la URL en `_config.yml` (`mapa:`), usado en `/contacto/`.
+- `aa243f5` («aaa») y `946a03b`: el paquete «Saturn» pasa a «Saturno» y «Jupiter» a «Júpiter» en el post de precios y en el servicio de redes. Descripción reconstruida desde los diffs el 30-nov.
 
 ### 2026-11-27 — Meta de «Qué es B2B» acortada a 144 caracteres y gemas al día
 
@@ -67,11 +68,21 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Posición media 21,7 → 30,8 tras el core update del 10 al 24-nov y los cambios propios del 6 y 9-nov. Gaps TF-IDF en 7 páginas y 9 tarjetas en Trello.
 - `_plans` vuelve a versionarse (`d49acad`). Plan: `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md`. Nota de sesión: `archivo/2026-11-28-nota-sesion-caida-core-update.md`.
 
+### 2026-11-30 — Dos H2 de la home pasan de «publicidad» a «marketing digital», en plena pausa de cambios
+
+- Commit `625a358` («hjk,hfg», Camilo): en `index.html`, «Agencia de publicidad digital enfocada en ventas desde 2018» y «¿Buscas una agencia de publicidad que rinda cuentas?» pasan a «marketing digital»; el post «mejor agencia de publicidad en Colombia» gana un enlace a `/publicidad-digital-bogota/`.
+- Rompe la pausa acordada el 28-nov y cae en la ventana que se mide el 3-dic. Sin decisión todavía: pendiente 1 del estado.
+
 ### 2026-11-30 — `_plans` pasa al formato único de la skill estado-proyecto
 
 - Motivo: unificación de las carpetas de planes de todos los sitios (`C:\dev\sitios\_estrategia-agencia\planes\2026-11-30-formato-unico-plans.md`).
 - `history/ESTADO_ACTUAL.md` se reparte: lo abierto pasa a `ESTADO-DEL-PROYECTO.md`, lo hecho a este historial y la tabla completa queda en `archivo/2026-11-28-estado-por-iniciativa.md`. Las 13 bitácoras de `history/log/` y los dos planes superados pasan a `archivo/`.
 - `_plans/AGENTS.md` se borra (copia vieja de `.claude/CLAUDE.md`); el pendiente del service worker pasa a una línea del estado; CSV y keywords crudas a `datos/`.
+
+### 2026-11-30 — Pendientes dudosos comprobados contra el sitio en vivo, GA4 y el repo
+
+- Bulk Redirects de Cloudflare activos: 7 de 7 reglas probadas dan 301 al destino correcto. `page_view` ya no es evento clave en GA4. `geo` por ciudad existe en `_includes/schema.html` y los posts MOFU existen desde el 3-sep (`c809efa`). Los cuatro salen de los pendientes.
+- Una prueba de arranque en frío (un agente leyó solo el estado y lo contrastó con el repo) encontró el commit `625a358` sin registrar y la falta de las reglas de edición de `.claude/CLAUDE.md`: corregido en el estado.
 
 ### 2026-12-02 — Enlaces a la web de Sebastián Rincón (sebastianrincon.co)
 

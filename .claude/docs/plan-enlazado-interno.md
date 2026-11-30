@@ -1,6 +1,6 @@
 # Plan de enlazado interno de agenciasincemarketing.com
 
-Versión 2 (2026-11-07). Sustituye a una copia del plan de SR Expertos en Piel. Método completo: skill `metodo-web`, `references/03-arquitectura.md` §6. Dueños de keyword por URL: `_plans/2026-09-28-mapa-keywords-subtitulos.md` (actualizar: aún cita `/publicidad-digital-cali/` y `/publicidad-digital-medellin/`, que ahora son `/marketing-digital-*/`).
+Versión 2 (2026-11-07). Sustituye a una copia del plan de SR Expertos en Piel. Método completo: skill `metodo-web`, `references/03-arquitectura.md` §6. Dueños de keyword por URL: `_plans/estrategia/2026-09-28-mapa-keywords-subtitulos.md` (actualizar: aún cita `/publicidad-digital-cali/` y `/publicidad-digital-medellin/`, que ahora son `/marketing-digital-*/`).
 
 ## Recorrido: artículo → servicio o sector → contacto
 
