@@ -2,7 +2,7 @@
 # Hosting: Cloudflare Pages (proyecto since-web). Pages lee este archivo desde _site
 # (include en _config.yml). Codigos validos: 200, 301, 302, 303, 307 y 308, sin "!".
 # Fuente principal de los 301: lista de Bulk Redirects de Cloudflare
-# (_plans/cloudflare-bulk-redirects.csv). Toda regla nueva va en el CSV, aqui y en el
+# (_plans/datos/cloudflare-bulk-redirects.csv). Toda regla nueva va en el CSV, aqui y en el
 # `redirect_from:` del destino (respaldo con meta refresh de jekyll-redirect-from).
 #
 # REGLA DE BARRA FINAL: Pages y Bulk Redirects comparan la ruta exacta, asi que cada

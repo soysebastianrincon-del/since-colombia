@@ -1,3 +1,5 @@
+> Estado: en curso (2026-11-28; medición el 2026-12-03)
+
 # Caída de noviembre y gaps frente al top 10 — Since Colombia (2026-11-28)
 
 Documento hermano en `since-ecuador/_plans/2026-11-28-caida-core-update-y-gaps-tfidf.md`.

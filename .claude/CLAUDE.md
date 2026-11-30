@@ -1,7 +1,7 @@
 # CLAUDE.md - Archivo Maestro de Skills para Since Marketing
 
-> ⚠️ **LEER PRIMERO:** antes de planear o implementar cualquier contenido SEO nuevo (posts, páginas de sector, schema, etc.), consulta `plans/history/ESTADO_ACTUAL.md`. Ahí está el estado real de cada iniciativa (qué ya se implementó, qué está pendiente) para no repetir trabajo ni canibalizar keywords/URLs con algo que ya existe.
-> Al terminar una sesión de trabajo que implemente algo de `plans/`, actualiza `plans/history/ESTADO_ACTUAL.md` y agrega una entrada en `plans/history/log/YYYY-MM-DD-descripcion.md`.
+> **Leer primero:** `_plans/ESTADO-DEL-PROYECTO.md` (skill global `estado-proyecto`): qué está en curso, los pendientes y la próxima medición. Antes de planear contenido SEO nuevo (posts, páginas de sector, ciudades, schema), revisa también `_plans/archivo/2026-11-28-estado-por-iniciativa.md` para no repetir trabajo ni canibalizar keywords o URL que ya existen.
+> Al terminar una sesión con cambios: una entrada al final de `_plans/HISTORIAL.md` y el estado al día.
 
 ## Descripción del Proyecto: Since Marketing
 
@@ -43,7 +43,7 @@ Since Marketing es una agencia de marketing digital especializada en estrategias
 - Blanco: #fbfbfb
 - Border radius: 24px
 
-**IMPORTANTE — hosting y redirecciones solo por Cloudflare:** desde 2026-10-07 el sitio se sirve con Cloudflare Pages (proyecto `since-web`) detrás del proxy de Cloudflare. No se usa Netlify. Los 301 se gestionan en Cloudflare: lista de Bulk Redirects (`_plans/cloudflare-bulk-redirects.csv`) y `_redirects` con sintaxis de Pages (`301`, nunca `301!`). Toda redirección nueva va en el CSV, en `_redirects` y en el `redirect_from:` del destino.
+**IMPORTANTE — hosting y redirecciones solo por Cloudflare:** desde 2026-10-07 el sitio se sirve con Cloudflare Pages (proyecto `since-web`) detrás del proxy de Cloudflare. No se usa Netlify. Los 301 se gestionan en Cloudflare: lista de Bulk Redirects (`_plans/datos/cloudflare-bulk-redirects.csv`) y `_redirects` con sintaxis de Pages (`301`, nunca `301!`). Toda redirección nueva va en el CSV, en `_redirects` y en el `redirect_from:` del destino.
 
 **IMPORTANTE — finales de línea (LF, no CRLF):** el repo tiene `.gitattributes` (`* text=auto eol=lf`) que fuerza LF en todos los archivos de texto, sin importar el sistema operativo o editor. Si alguna vez ves ruido de CRLF en `git diff` (archivos marcados como modificados sin cambios reales), corre `git add --renormalize .` una vez y listo. No uses la herramienta `Edit` nativa para modificar archivos de este repo — corrompe el archivo (agrega bytes NUL y convierte LF a CRLF). Usa `bash`/`python3` con `open(path, "w", encoding="utf-8", newline="\n")` para cualquier edición.
 

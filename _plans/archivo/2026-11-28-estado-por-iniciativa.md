@@ -1,3 +1,5 @@
+> Estado: archivado el 2026-11-30. Lo abierto pasó a `ESTADO-DEL-PROYECTO.md` y lo hecho a `HISTORIAL.md`. Se conserva como inventario de qué URL y schema existen. Las rutas `log/` de este archivo son hoy `archivo/`.
+
 # Estado Actual — Since Marketing Colombia (since-web)
 
 > **Este archivo es la fuente única de verdad sobre qué está implementado y qué falta.**
