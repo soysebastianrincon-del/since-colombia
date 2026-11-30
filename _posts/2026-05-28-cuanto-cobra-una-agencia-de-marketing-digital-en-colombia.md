@@ -70,8 +70,8 @@ El precio depende del número de redes, la cantidad de diseños al mes y las cam
 |---|---|---|
 | Mercurio | $750.000 COP | 6 diseños, 1 red social, 1 campaña básica en Meta |
 | Urano | $1.150.000 COP | 15 diseños, 2 redes, 3 campañas en Meta, reporte mensual |
-| Saturn | $1.500.000 COP | 25 diseños, 3 redes, embudo de ventas básico, seguimiento semanal |
-| Jupiter Premium | $2.600.000 COP | 35 diseños, 4 redes, embudo avanzado con Meta y Google Ads |
+| Saturno | $1.500.000 COP | 25 diseños, 3 redes, embudo de ventas básico, seguimiento semanal |
+| Júpiter Premium | $2.600.000 COP | 35 diseños, 4 redes, embudo avanzado con Meta y Google Ads |
 
 El detalle de cada plan está en nuestro <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}">servicio de administración de redes sociales</a>. Para ver qué incluye el trabajo del día a día, revisa [cómo funciona el manejo de redes sociales para empresas]({{ '/blog/como-funciona-manejo-redes-sociales-empresas-colombia/' | relative_url }}).
 
