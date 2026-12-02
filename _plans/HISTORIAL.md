@@ -110,3 +110,4 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 - Search Status Dashboard: el core update de noviembre terminó el 24-nov (06:03 PST) y el de diciembre está preanunciado desde el 24-nov, sin lanzar. La ventana 25-nov a 1-dic cae en los 7 días posteriores al update.
 - Decisión de Julián: lectura preliminar el 3-dic y veredicto el 10-dic con la ventana del 2 al 8-dic. Ninguna página tocada.
+- Inventario de lo que le falta a `since-tema` para alojar Colombia y Ecuador sin cambiar SEO: `planes/2026-12-02-requisitos-migracion-tema.md` (4 decisiones de Julián pendientes).

@@ -16,13 +16,14 @@ Antes de editar, lee `.claude/CLAUDE.md`: en este repo no se usa la herramienta 
 - **Ficha de Google:** existe en Bogotá («Since | Agencia de marketing digital», Cra. 59 #152-52 piso 4); su mapa está incrustado en `/contacto/` desde el 24-nov. El 7-oct tenía 5,0 con 2 reseñas y un teléfono (301 329 1994) distinto al del sitio (316 052 0942). Sin fichas en EC, VE, PA ni MX.
 - **Sitio hermano:** `C:\dev\sitios\since-ecuador`; Guayaquil lleva canonical cruzado.
 
-## En curso: 4 iniciativas; las de Colombia esperan el veredicto del 10-dic
+## En curso: 5 iniciativas; las de Colombia esperan el veredicto del 10-dic
 
 | Iniciativa | Estado | Siguiente paso | Documento |
 |---|---|---|---|
 | Caída de noviembre | Diagnosticada el 28-nov. El 2-dic Julián decidió: lectura preliminar el 3-dic y veredicto el 10-dic | Veredicto el 10-dic con la ventana del 2 al 8-dic. Si no hay recuperación: devolver los H2 del servicio SEO (posición 11 → 50) y «Significado» al title de «Qué es B2B» | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Gaps TF-IDF frente al top 10 en 7 páginas, y bloques tomados de páginas en inglés, portugués, alemán y francés | Pendiente, después del 3-dic | Un tipo de cambio por página y como máximo un tercio de las páginas con clics a la vez. 9 tarjetas en Trello (tablero Juli, etiqueta Since Colombia; enlaces en el plan) | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Since México con diseño nuevo como tema compartido; luego migrar Colombia y Ecuador | Estudio, arquitectura, tema (v0.1.0) y demo de home + manejo de redes hechos el 2-dic (`~/dev/sitios/since-mexico/_plans/`) | Que Julián apruebe la demo; luego datos pendientes (WhatsApp, dominio, IVA, CFDI, resultados de la clínica dental), repo `since-tema` y el resto de URL por lotes | `planes/2026-12-02-mexico-y-rediseno.md` |
+| Requisitos para migrar Colombia y Ecuador al tema | Inventario hecho el 2-dic: al tema le faltan enganches, unos 15 componentes y un script que compare antes y después | Julián decide D1 a D4 (CSS de compatibilidad, marca por página, selector de país, build de Cloudflare) | `planes/2026-12-02-requisitos-migracion-tema.md` |
 | Sección «presencia internacional» (Colombia, Ecuador y México) | Demo aprobada el 2-dic | Implementar en la home y /nosotros/ después del 3-dic, como componente del tema compartido | `planes/2026-12-02-mexico-y-rediseno.md` §5 |
 
 ## Pendientes nuestros: 7
