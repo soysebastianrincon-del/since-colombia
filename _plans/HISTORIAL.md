@@ -105,3 +105,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Demo navegable (home + manejo de redes sociales + decisiones): https://claude.ai/artifact/Nnf9hPuUyitz78tze7cgss
 - Colombia y Ecuador sin cambios.
 
+
+## 2026-12-02 (noche): la medición de la caída se pasa al 10-dic
+
+- Search Status Dashboard: el core update de noviembre terminó el 24-nov (06:03 PST) y el de diciembre está preanunciado desde el 24-nov, sin lanzar. La ventana 25-nov a 1-dic cae en los 7 días posteriores al update.
+- Decisión de Julián: lectura preliminar el 3-dic y veredicto el 10-dic con la ventana del 2 al 8-dic. Ninguna página tocada.

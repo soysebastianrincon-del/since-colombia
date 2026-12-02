@@ -1,6 +1,6 @@
 # Estado del proyecto Since Marketing Colombia (since-web)
 
-> Actualizado: 2026-11-30 · último commit registrado: 42e9fcb
+> Actualizado: 2026-12-02 · último commit registrado: 02f4f47
 
 El sitio está en SEO continuo. El 28-nov se acordó no tocar páginas existentes hasta medir el 3-dic la caída de noviembre (posición media 21,7 → 30,8 tras el core update del 10 al 24-nov y los cambios propios del 6 y 9-nov). **La pausa se rompió el 30-nov:** el commit `625a358` (Camilo) cambió dos H2 de la home y añadió un enlace en un post; ver el pendiente 1.
 
@@ -16,11 +16,11 @@ Antes de editar, lee `.claude/CLAUDE.md`: en este repo no se usa la herramienta 
 - **Ficha de Google:** existe en Bogotá («Since | Agencia de marketing digital», Cra. 59 #152-52 piso 4); su mapa está incrustado en `/contacto/` desde el 24-nov. El 7-oct tenía 5,0 con 2 reseñas y un teléfono (301 329 1994) distinto al del sitio (316 052 0942). Sin fichas en EC, VE, PA ni MX.
 - **Sitio hermano:** `C:\dev\sitios\since-ecuador`; Guayaquil lleva canonical cruzado.
 
-## En curso: 4 iniciativas; las de Colombia esperan la medición del 3-dic
+## En curso: 4 iniciativas; las de Colombia esperan el veredicto del 10-dic
 
 | Iniciativa | Estado | Siguiente paso | Documento |
 |---|---|---|---|
-| Caída de noviembre | Diagnosticada el 28-nov | Medir el 3-dic. Si no hay recuperación: devolver los H2 del servicio SEO (posición 11 → 50) y «Significado» al title de «Qué es B2B» | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
+| Caída de noviembre | Diagnosticada el 28-nov. El 2-dic Julián decidió: lectura preliminar el 3-dic y veredicto el 10-dic | Veredicto el 10-dic con la ventana del 2 al 8-dic. Si no hay recuperación: devolver los H2 del servicio SEO (posición 11 → 50) y «Significado» al title de «Qué es B2B» | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Gaps TF-IDF frente al top 10 en 7 páginas, y bloques tomados de páginas en inglés, portugués, alemán y francés | Pendiente, después del 3-dic | Un tipo de cambio por página y como máximo un tercio de las páginas con clics a la vez. 9 tarjetas en Trello (tablero Juli, etiqueta Since Colombia; enlaces en el plan) | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Since México con diseño nuevo como tema compartido; luego migrar Colombia y Ecuador | Estudio, arquitectura, tema (v0.1.0) y demo de home + manejo de redes hechos el 2-dic (`~/dev/sitios/since-mexico/_plans/`) | Que Julián apruebe la demo; luego datos pendientes (WhatsApp, dominio, IVA, CFDI, resultados de la clínica dental), repo `since-tema` y el resto de URL por lotes | `planes/2026-12-02-mexico-y-rediseno.md` |
 | Sección «presencia internacional» (Colombia, Ecuador y México) | Demo aprobada el 2-dic | Implementar en la home y /nosotros/ después del 3-dic, como componente del tema compartido | `planes/2026-12-02-mexico-y-rediseno.md` §5 |
@@ -48,7 +48,8 @@ Antes de editar, lee `.claude/CLAUDE.md`: en este repo no se usa la herramienta 
 
 | Fecha | Qué se mide | Dónde queda |
 |---|---|---|
-| 2026-12-03 | Posición y clics del 25-nov al 1-dic contra 26-oct a 1-nov y 2 a 8-nov | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
+| 2026-12-03 | Lectura preliminar, sin veredicto: posición y clics del 25-nov al 1-dic contra 26-oct a 1-nov y 2 a 8-nov. Esa ventana cae en los 7 días posteriores al core update de noviembre (terminó el 24-nov, 06:03 PST, según el Search Status Dashboard) | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
+| 2026-12-10 | **Veredicto de la caída** (decisión de Julián del 2-dic): ventana del 2 al 8-dic contra las mismas bases. Solo vale si el «December 2026 core update» (preanunciado el 24-nov) no empezó antes del 8-dic; si empieza, se espera a que termine y pasen 7 días | mismo plan |
 | 2026-12-10 | Clics e impresiones de las páginas enlazadas en la ronda de enlazado interno de noviembre (10 sitios). La ronda no dejó línea base en este repo: se compara contra los 28 días anteriores al 7-nov | `.claude/docs/plan-enlazado-interno.md` |
 
 ## Mapa de `_plans`
