@@ -22,7 +22,7 @@ Antes de editar, lee `.claude/CLAUDE.md`: en este repo no se usa la herramienta 
 |---|---|---|---|
 | Caída de noviembre | Diagnosticada el 28-nov | Medir el 3-dic. Si no hay recuperación: devolver los H2 del servicio SEO (posición 11 → 50) y «Significado» al title de «Qué es B2B» | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Gaps TF-IDF frente al top 10 en 7 páginas, y bloques tomados de páginas en inglés, portugués, alemán y francés | Pendiente, después del 3-dic | Un tipo de cambio por página y como máximo un tercio de las páginas con clics a la vez. 9 tarjetas en Trello (tablero Juli, etiqueta Since Colombia; enlaces en el plan) | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
-| Since México con diseño nuevo como tema compartido; luego migrar Colombia y Ecuador | Decidido el 2-dic; keywords de México en primera pasada | Chat nuevo con el prompt del plan (§6): estudio de SERP, arquitectura, tema compartido, home y flagship de México | `planes/2026-12-02-mexico-y-rediseno.md` |
+| Since México con diseño nuevo como tema compartido; luego migrar Colombia y Ecuador | Estudio, arquitectura, tema (v0.1.0) y demo de home + manejo de redes hechos el 2-dic (`~/dev/sitios/since-mexico/_plans/`) | Que Julián apruebe la demo; luego datos pendientes (WhatsApp, dominio, IVA, CFDI, resultados de la clínica dental), repo `since-tema` y el resto de URL por lotes | `planes/2026-12-02-mexico-y-rediseno.md` |
 | Sección «presencia internacional» (Colombia, Ecuador y México) | Demo aprobada el 2-dic | Implementar en la home y /nosotros/ después del 3-dic, como componente del tema compartido | `planes/2026-12-02-mexico-y-rediseno.md` §5 |
 
 ## Pendientes nuestros: 7

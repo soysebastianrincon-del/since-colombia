@@ -95,3 +95,13 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Edit probada en Linux sin corromper archivos; la regla de `.claude/CLAUDE.md` queda solo para Windows.
 - Demo aprobada de la sección «presencia internacional» (mapa con rutas que se dibujan con el scroll, tarjetas por país y selector; 0 JS), con referencias de 21st estudiadas a nivel de código.
 - Decisión: México se crea primero con el diseño nuevo como tema compartido y después se migran Colombia y Ecuador. Primera pasada de keywords de México (Ubersuggest, 2484). Todo en `planes/2026-12-02-mexico-y-rediseno.md`.
+
+## 2026-12-02 (tarde) — Since México: estudio, arquitectura, tema compartido y demo
+
+- Proyecto nuevo `~/dev/sitios/since-mexico` (sin git todavía) y tema `~/dev/sitios/since-tema` (gema v0.1.0, sin repo). Documentos en `since-mexico/_plans/estrategia/` 01 a 04 y `investigacion/B-competidores.md`; animaciones en `since-mexico/_plans/animaciones.md`.
+- 14 SERP de México. «diseño de paginas web» descartada (SERP de gigantes); la página web apunta a «agencia de diseño web». Ciudades a fase 2, solo con caso local.
+- Tema: gema git con tag y token de solo lectura (Colombia en Cloudflare Pages y Ecuador en GitHub Actions; los tres repos son privados).
+- Decisiones de Julián: precio MXN = COP ÷ tasa oficial del día + 20 %, redondeado al centenar (TRM 3.490,60 y FIX DOF 19,6533 del 2-dic); factura con CFDI; WhatsApp mexicano pendiente; dominio pendiente, preferido sincemarketing.mx; flagship = manejo de redes sociales.
+- Demo navegable (home + manejo de redes sociales + decisiones): https://claude.ai/artifact/Nnf9hPuUyitz78tze7cgss
+- Colombia y Ecuador sin cambios.
+
