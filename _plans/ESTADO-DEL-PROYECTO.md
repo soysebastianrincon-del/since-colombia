@@ -15,12 +15,14 @@ Antes de planear contenido nuevo (post, página de sector, ciudad, schema), revi
 - **Ficha de Google:** existe en Bogotá («Since | Agencia de marketing digital», Cra. 59 #152-52 piso 4). El 7-oct tenía 5,0 con 2 reseñas y un teléfono (301 329 1994) distinto al del sitio (316 052 0942). Sin fichas en EC, VE, PA ni MX.
 - **Sitio hermano:** `C:\dev\sitios\since-ecuador`; Guayaquil lleva canonical cruzado.
 
-## En curso: 2 iniciativas, las dos esperan la medición del 3-dic
+## En curso: 4 iniciativas; las de Colombia esperan la medición del 3-dic
 
 | Iniciativa | Estado | Siguiente paso | Documento |
 |---|---|---|---|
 | Caída de noviembre | Diagnosticada el 28-nov, sin cambios en el sitio | Medir el 3-dic. Si no hay recuperación: devolver los H2 del servicio SEO (posición 11 → 50) y «Significado» al title de «Qué es B2B» | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Gaps TF-IDF frente al top 10 en 7 páginas, y bloques tomados de páginas en inglés, portugués, alemán y francés | Pendiente, después del 3-dic | Un tipo de cambio por página y como máximo un tercio de las páginas con clics a la vez. 9 tarjetas en Trello (tablero Juli, etiqueta Since Colombia; enlaces en el plan) | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
+| Since México con diseño nuevo como tema compartido; luego migrar Colombia y Ecuador | Decidido el 2-dic; keywords de México en primera pasada | Chat nuevo con el prompt del plan (§6): estudio de SERP, arquitectura, tema compartido, home y flagship de México | `planes/2026-12-02-mexico-y-rediseno.md` |
+| Sección «presencia internacional» (Colombia, Ecuador y México) | Demo aprobada el 2-dic | Implementar en la home y /nosotros/ después del 3-dic, como componente del tema compartido | `planes/2026-12-02-mexico-y-rediseno.md` §5 |
 
 ## Pendientes nuestros: 11
 

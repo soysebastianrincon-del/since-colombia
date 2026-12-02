@@ -72,3 +72,15 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Motivo: unificación de las carpetas de planes de todos los sitios (`C:\dev\sitios\_estrategia-agencia\planes\2026-11-30-formato-unico-plans.md`).
 - `history/ESTADO_ACTUAL.md` se reparte: lo abierto pasa a `ESTADO-DEL-PROYECTO.md`, lo hecho a este historial y la tabla completa queda en `archivo/2026-11-28-estado-por-iniciativa.md`. Las 13 bitácoras de `history/log/` y los dos planes superados pasan a `archivo/`.
 - `_plans/AGENTS.md` se borra (copia vieja de `.claude/CLAUDE.md`); el pendiente del service worker pasa a una línea del estado; CSV y keywords crudas a `datos/`.
+
+### 2026-12-02 — Enlaces a la web de Sebastián Rincón (sebastianrincon.co)
+
+- `authors.yml`: `website` y `website_label` para Sebastián; Julián recibe `website_label`. La caja de autor de `post.html` ya no tiene fijo «Mira la web del SEO Julián Franco»: usa el texto de cada autor.
+- `/autor/sebastian-rincon/`: botón a su web y `sameAs` en el schema Person. Footer de `/contacto/`: crédito de pauta y redes junto al de juli.com.co.
+- Mismo cambio en since-ecuador. Sin cambio de contenido, así que `last_modified_at` no se toca.
+
+### 2026-12-02 — Decisión de México, demo de presencia internacional y regla de Edit
+
+- Edit probada en Linux sin corromper archivos; la regla de `.claude/CLAUDE.md` queda solo para Windows.
+- Demo aprobada de la sección «presencia internacional» (mapa con rutas que se dibujan con el scroll, tarjetas por país y selector; 0 JS), con referencias de 21st estudiadas a nivel de código.
+- Decisión: México se crea primero con el diseño nuevo como tema compartido y después se migran Colombia y Ecuador. Primera pasada de keywords de México (Ubersuggest, 2484). Todo en `planes/2026-12-02-mexico-y-rediseno.md`.

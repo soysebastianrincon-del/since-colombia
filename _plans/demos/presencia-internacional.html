@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Since presencia internacional</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE  everyday: demo de un componente para que Juli lo apruebe desde el celular
+   IDEA   la sección tal como iría en la home de Since: mapa de rutas desde la sede de Bogotá
+   PICTURE mapa de puntos de Latinoamérica con arcos que se dibujan con el scroll, tarjetas por país al lado
+   COLOUR fondo Since #141820, dorado #ddb308 solo en rutas y país actual, crema #f8f6f2 para texto
+   TYPE   Roboto 900 / 400, la tipografía real de Since
+   LAYOUT escritorio: mapa a la izquierda, tres tarjetas apiladas a la derecha; móvil: título, mapa, tarjetas */
+
+@layer base, componentes, movimiento, demo;
+
+@layer base {
+  :root { color-scheme: dark; --bg: #141820; --bg-2: #1c2030; --ink: #f8f6f2; --gris: #a9adb8; --oro: #ddb308; --oro-2: #b3953b; --linea: rgb(248 246 242 / .12); --radio: 20px; --curva: cubic-bezier(.23, 1, .32, 1); }
+  * { box-sizing: border-box; min-width: 0; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 "Roboto", system-ui, sans-serif; overflow-x: clip; }
+  a { color: inherit; }
+  .band { padding-block: clamp(28px, 4vw, 64px); padding-inline: max(5vw, 16px); }
+  .ancho { max-width: 1180px; margin-inline: auto; }
+  h1, h2, h3 { line-height: 1.08; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+}
+
+@layer componentes {
+  /* ---- Sección presencia ---- */
+  .presencia { background: var(--bg); border-block: 1px solid var(--linea); }
+  .presencia__cabeza { display: grid; gap: 12px; max-width: 760px; margin-bottom: clamp(20px, 3vw, 40px); }
+  .presencia__cabeza h2 { font-size: clamp(30px, 4.2vw, 46px); font-weight: 900; }
+  .presencia__cabeza p { margin: 0; color: var(--gris); font-size: 17px; max-width: 62ch; }
+  .presencia__cuerpo { display: grid; gap: clamp(20px, 3vw, 40px); grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; }
+
+  .mapa { position: relative; aspect-ratio: 97.5 / 70.3; }
+  .mapa svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .mapa__puntos { stroke: rgb(248 246 242 / .2); stroke-width: .62; stroke-linecap: round; fill: none; }
+  .ruta { fill: none; stroke: var(--oro); stroke-width: .55; stroke-linecap: round; }
+  .ruta--futura { stroke: var(--oro-2); stroke-width: .45; }
+  .pin { fill: var(--oro); transform-box: fill-box; transform-origin: center; transition: transform .2s var(--curva); }
+  .pin--sede { fill: var(--ink); }
+  .pin--anillo { fill: var(--bg); stroke: var(--oro); stroke-width: .45; }
+  .etq { position: absolute; font-size: 13px; font-weight: 700; line-height: 1.2; white-space: nowrap; padding: 2px 7px; border-radius: 99px; background: rgb(20 24 32 / .82); }
+  .etq small { display: block; font-weight: 400; color: var(--gris); font-size: 12px; text-align: center; }
+  .etq--bog { left: 70.3%; top: 56.6%; translate: 10px -50%; }
+  .etq--uio { left: 62.1%; top: 69%; translate: calc(-100% - 8px) -50%; }
+  .etq--gye { left: 59%; top: 74%; translate: -50% 8px; }
+  .etq--mex { left: 23.6%; top: 18.5%; translate: -50% 8px; }
+  code { overflow-wrap: anywhere; font-size: .92em; }
+
+  .paises { display: grid; gap: 14px; }
+  .pais { position: relative; display: grid; gap: 8px; padding: 18px 20px; border-radius: var(--radio); background: var(--bg-2); border: 1px solid var(--linea); }
+  .pais h3 { font-size: 22px; font-weight: 900; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .pais__dominio { margin: 0; color: var(--gris); font-size: 14px; }
+  .pais ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 15px; }
+  .pais li { padding-left: 16px; position: relative; }
+  .pais li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--oro-2); }
+  .pais__enlaces { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; }
+  .sello { font-size: 12px; font-weight: 700; letter-spacing: 0; padding: 3px 10px; border-radius: 99px; background: var(--oro); color: #141820; }
+  .sello--pronto { background: transparent; color: var(--oro); border: 1px solid var(--oro-2); }
+  .pais--mx { border-style: dashed; border-color: rgb(179 149 59 / .55); }
+
+  /* Enlace con flecha: subrayado que crece y flecha que avanza (referencia: Expanded Map) */
+  .flecha { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; font-weight: 700; text-decoration: none; position: relative; color: var(--ink); }
+  .flecha::after { content: "→"; color: var(--oro); transition: translate .2s var(--curva); }
+  .flecha span { position: relative; }
+  .flecha span::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 1px; background: var(--oro); transform-origin: left; scale: .3 1; transition: scale .2s var(--curva); }
+  .flecha:focus-visible { outline: 2px solid var(--oro); outline-offset: 4px; border-radius: 6px; }
+
+  .confianza { margin-top: clamp(20px, 3vw, 36px); padding-top: 18px; border-top: 1px solid var(--linea); color: var(--gris); font-size: 15px; display: flex; flex-wrap: wrap; gap: 6px 28px; }
+  .confianza strong { color: var(--ink); }
+
+  /* País actual: lo decide el sitio (en Jekyll, un parámetro del include) */
+  [data-actual="ec"] .pais--ec, [data-actual="co"] .pais--co { border-color: var(--oro); order: -1; }
+  [data-actual="ec"] .pais--ec .solo-otro, [data-actual="co"] .pais--co .solo-otro { display: none; }
+  [data-actual="ec"] .pais--co .solo-actual, [data-actual="co"] .pais--ec .solo-actual { display: none; }
+
+  /* ---- Selector de país (footer de todas las páginas) ---- */
+  .selector { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .selector p { margin: 0; color: var(--gris); font-size: 14px; }
+  .selector ul { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 4px; list-style: none; border-radius: 99px; border: 1px solid var(--linea); background: var(--bg-2); }
+  .selector a, .selector span { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 99px; font-size: 15px; font-weight: 500; text-decoration: none; color: var(--gris); transition: background-color .15s var(--curva), color .15s var(--curva); }
+  .selector a[aria-current="page"] { background: var(--ink); color: #141820; font-weight: 700; }
+  .selector span { opacity: .7; }
+  .selector a:focus-visible { outline: 2px solid var(--oro); outline-offset: 2px; }
+
+  @media (max-width: 860px) {
+    .presencia__cuerpo { grid-template-columns: minmax(0, 1fr); }
+  }
+}
+
+@layer movimiento {
+  /* 1. Firma: rutas que se dibujan con el scroll. Referencia: World Map de Aceternity (pathLength 0 → 1 con Framer Motion).
+        Aquí: CSS puro con animation-timeline: view(). Sin soporte o con movimiento reducido, las rutas se ven completas. */
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      .ruta { stroke-dasharray: 1; animation: trazar linear both; animation-timeline: --mapa; animation-range: cover 12% cover 42%; }
+      .ruta--b { animation-range: cover 16% cover 46%; }
+      .ruta--futura { animation-range: cover 20% cover 52%; }
+      .pin--llega { animation: aparecer linear both; animation-timeline: --mapa; animation-range: cover 36% cover 46%; }
+      .pin--mex { animation-range: cover 46% cover 54%; }
+      .mapa { view-timeline: --mapa block; }
+
+      /* 2. Apoyo: tarjetas escalonadas (sibling-index(), Baseline desde ago-2026). Solo transform y opacity. */
+      .pais { animation: entrar linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+      .pais { animation-range: entry calc(sibling-index() * 6%) entry calc(45% + sibling-index() * 6%); }
+    }
+  }
+  @keyframes trazar { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes aparecer { from { opacity: 0; scale: .6; } to { opacity: 1; scale: 1; } }
+  @keyframes entrar { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+
+  /* 3. Apoyo: hover en dispositivos con ratón. La tarjeta enciende su ciudad en el mapa con :has(), sin JS
+        (referencia: Interactive Globe Explorer, que sincroniza lista y globo con React). */
+  @media (hover: hover) and (pointer: fine) {
+    .flecha:hover::after { translate: 4px 0; }
+    .flecha:hover span::after { scale: 1 1; }
+    .presencia:has(.pais--co:hover) .pin--bog, .presencia:has(.pais--ec:hover) :is(.pin--uio, .pin--gye), .presencia:has(.pais--mx:hover) .pin--mex { transform: scale(1.8); }
+    .selector a:not([aria-current]):hover { background: rgb(248 246 242 / .08); color: var(--ink); }
+  }
+  .flecha:focus-visible::after { translate: 4px 0; }
+  .flecha:focus-visible span::after { scale: 1 1; }
+}
+
+@layer demo {
+  .intro { min-height: 62svh; display: grid; align-content: center; gap: 16px; }
+  .intro h1 { font-size: clamp(30px, 4.6vw, 48px); font-weight: 900; max-width: 18ch; }
+  .intro p { margin: 0; max-width: 60ch; color: var(--gris); font-size: 17px; }
+  .control { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 8px; }
+  .control p { font-size: 14px; }
+  .control button { min-height: 44px; padding: 0 18px; border-radius: 99px; border: 1px solid var(--linea); background: var(--bg-2); color: var(--ink); font: 500 15px "Roboto", sans-serif; cursor: pointer; }
+  .control button[aria-pressed="true"] { background: var(--ink); color: #141820; font-weight: 700; }
+  .control button:focus-visible { outline: 2px solid var(--oro); outline-offset: 2px; }
+  .pista { color: var(--oro); font-weight: 700; }
+  .sin-soporte { display: none; color: var(--oro); font-size: 14px; }
+  @supports not (animation-timeline: view()) { .sin-soporte { display: block; } }
+  .pie-demo { background: #0f1218; }
+  .decisiones { background: var(--ink); color: #18181a; }
+  .decisiones h2 { font-size: clamp(28px, 3.6vw, 40px); font-weight: 900; margin-bottom: 8px; }
+  .decisiones > .ancho > p { margin: 0 0 24px; max-width: 64ch; color: #45474d; }
+  .cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(10em, 1fr)); gap: 12px; margin-bottom: 28px; }
+  .cifras div { background: #fff; border: 1px solid #e2ded5; border-radius: 16px; padding: 14px 16px; }
+  .cifras b { display: block; font-size: clamp(26px, 3vw, 34px); font-weight: 900; line-height: 1.1; white-space: nowrap; }
+  .cifras span { font-size: 14px; color: #45474d; }
+  .tabla { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 10px; border-bottom: 1px solid #e2ded5; }
+  th { font-size: 13px; color: #45474d; font-weight: 700; }
+  .si { color: #1d6b3a; font-weight: 700; white-space: nowrap; }
+  .no { color: #a32020; font-weight: 700; white-space: nowrap; }
+  .nota { font-size: 14px; color: #45474d; margin-top: 20px; }
+  @media (max-width: 600px) {
+    table { font-size: 14px; }
+    .stack thead { display: none; }
+    .stack tr { display: grid; padding-block: 10px; border-bottom: 1px solid #e2ded5; }
+    .stack td { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 10px; border: 0; padding: 3px 0; }
+    .stack td::before { content: attr(data-l); font-size: 13px; color: #45474d; font-weight: 700; }
+  }
+}
+</style>
+</head>
+<body>
+
+<header class="band intro">
+  <div class="ancho">
+    <h1>Sección «presencia internacional» para Since</h1>
+    <p>Así quedaría en la home y en /nosotros/ de los dos sitios. Es el CSS real que iría al repo: las rutas se dibujan con el scroll, sin JavaScript. <span class="pista">Baja despacio.</span></p>
+    <p class="sin-soporte">Tu navegador no soporta animaciones con scroll: ves el mapa ya dibujado, que es justo lo que verían esos visitantes.</p>
+    <div class="control" role="group" aria-label="Ver la sección como">
+      <p>Ver como el sitio de:</p>
+      <button type="button" id="ver-ec" data-pais="ec" aria-pressed="true">Ecuador</button>
+      <button type="button" id="ver-co" data-pais="co" aria-pressed="false">Colombia</button>
+    </div>
+  </div>
+</header>
+
+<section class="band presencia" id="presencia" data-actual="ec" aria-labelledby="presencia-titulo">
+  <div class="ancho">
+    <div class="presencia__cabeza">
+      <h2 id="presencia-titulo">Una sola agencia en Colombia, Ecuador y México</h2>
+      <p>Since trabaja desde 2018 con el mismo equipo para empresas de varios países. Cada país tiene su sitio, sus precios y su WhatsApp; la estrategia, los reportes y la responsabilidad son los mismos.</p>
+    </div>
+
+    <div class="presencia__cuerpo">
+      <div class="mapa" role="img" aria-label="Mapa: rutas desde la sede de Since en Bogotá hacia Quito, Guayaquil y Nezahualcóyotl, en México">
+        <svg viewBox="0 0 97.5 70.3" aria-hidden="true" focusable="false">
+          <path class="mapa__puntos" d="M0.5 0.0h0M5.5 0.0h0M6.5 0.0h0M7.5 0.0h0M8.5 0.0h0M9.5 0.0h0M10.5 0.0h0M11.5 0.0h0M12.5 0.0h0M13.5 0.0h0M14.5 0.0h0M15.5 0.0h0M16.5 0.0h0M17.5 0.0h0M18.5 0.0h0M19.5 0.0h0M20.5 0.0h0M21.5 0.0h0M22.5 0.0h0M23.5 0.0h0M24.5 0.0h0M25.5 0.0h0M26.5 0.0h0M54.5 0.0h0M55.5 0.0h0M56.5 0.0h0M62.5 0.0h0M0.0 0.9h0M1.0 0.9h0M5.0 0.9h0M6.0 0.9h0M7.0 0.9h0M8.0 0.9h0M9.0 0.9h0M10.0 0.9h0M11.0 0.9h0M12.0 0.9h0M13.0 0.9h0M14.0 0.9h0M15.0 0.9h0M16.0 0.9h0M17.0 0.9h0M18.0 0.9h0M19.0 0.9h0M20.0 0.9h0M21.0 0.9h0M22.0 0.9h0M23.0 0.9h0M24.0 0.9h0M25.0 0.9h0M26.0 0.9h0M56.0 0.9h0M57.0 0.9h0M0.5 1.7h0M1.5 1.7h0M7.5 1.7h0M8.5 1.7h0M9.5 1.7h0M10.5 1.7h0M11.5 1.7h0M12.5 1.7h0M13.5 1.7h0M14.5 1.7h0M15.5 1.7h0M16.5 1.7h0M17.5 1.7h0M18.5 1.7h0M19.5 1.7h0M20.5 1.7h0M21.5 1.7h0M22.5 1.7h0M23.5 1.7h0M24.5 1.7h0M25.5 1.7h0M0.0 2.6h0M1.0 2.6h0M2.0 2.6h0M8.0 2.6h0M9.0 2.6h0M10.0 2.6h0M11.0 2.6h0M12.0 2.6h0M13.0 2.6h0M14.0 2.6h0M15.0 2.6h0M16.0 2.6h0M17.0 2.6h0M18.0 2.6h0M19.0 2.6h0M20.0 2.6h0M21.0 2.6h0M22.0 2.6h0M23.0 2.6h0M24.0 2.6h0M25.0 2.6h0M61.0 2.6h0M1.5 3.5h0M2.5 3.5h0M8.5 3.5h0M9.5 3.5h0M10.5 3.5h0M11.5 3.5h0M12.5 3.5h0M13.5 3.5h0M14.5 3.5h0M15.5 3.5h0M16.5 3.5h0M17.5 3.5h0M18.5 3.5h0M19.5 3.5h0M20.5 3.5h0M21.5 3.5h0M22.5 3.5h0M23.5 3.5h0M24.5 3.5h0M25.5 3.5h0M61.5 3.5h0M3.0 4.3h0M4.0 4.3h0M10.0 4.3h0M11.0 4.3h0M12.0 4.3h0M13.0 4.3h0M14.0 4.3h0M15.0 4.3h0M16.0 4.3h0M17.0 4.3h0M18.0 4.3h0M19.0 4.3h0M20.0 4.3h0M21.0 4.3h0M22.0 4.3h0M23.0 4.3h0M24.0 4.3h0M25.0 4.3h0M3.5 5.2h0M4.5 5.2h0M10.5 5.2h0M11.5 5.2h0M12.5 5.2h0M13.5 5.2h0M14.5 5.2h0M15.5 5.2h0M16.5 5.2h0M17.5 5.2h0M18.5 5.2h0M19.5 5.2h0M20.5 5.2h0M21.5 5.2h0M22.5 5.2h0M23.5 5.2h0M24.5 5.2h0M25.5 5.2h0M4.0 6.1h0M11.0 6.1h0M12.0 6.1h0M13.0 6.1h0M14.0 6.1h0M15.0 6.1h0M16.0 6.1h0M17.0 6.1h0M18.0 6.1h0M19.0 6.1h0M20.0 6.1h0M21.0 6.1h0M22.0 6.1h0M23.0 6.1h0M24.0 6.1h0M25.0 6.1h0M52.0 6.1h0M53.0 6.1h0M54.0 6.1h0M55.0 6.1h0M56.0 6.1h0M57.0 6.1h0M11.5 6.9h0M12.5 6.9h0M13.5 6.9h0M14.5 6.9h0M15.5 6.9h0M16.5 6.9h0M17.5 6.9h0M18.5 6.9h0M19.5 6.9h0M20.5 6.9h0M21.5 6.9h0M22.5 6.9h0M23.5 6.9h0M24.5 6.9h0M50.5 6.9h0M51.5 6.9h0M54.5 6.9h0M55.5 6.9h0M56.5 6.9h0M57.5 6.9h0M58.5 6.9h0M60.5 6.9h0M12.0 7.8h0M13.0 7.8h0M14.0 7.8h0M15.0 7.8h0M16.0 7.8h0M17.0 7.8h0M18.0 7.8h0M19.0 7.8h0M20.0 7.8h0M21.0 7.8h0M22.0 7.8h0M23.0 7.8h0M24.0 7.8h0M25.0 7.8h0M49.0 7.8h0M50.0 7.8h0M57.0 7.8h0M58.0 7.8h0M59.0 7.8h0M60.0 7.8h0M61.0 7.8h0M12.5 8.7h0M13.5 8.7h0M14.5 8.7h0M15.5 8.7h0M16.5 8.7h0M17.5 8.7h0M18.5 8.7h0M19.5 8.7h0M20.5 8.7h0M21.5 8.7h0M22.5 8.7h0M23.5 8.7h0M24.5 8.7h0M25.5 8.7h0M60.5 8.7h0M61.5 8.7h0M62.5 8.7h0M13.0 9.5h0M14.0 9.5h0M15.0 9.5h0M16.0 9.5h0M17.0 9.5h0M18.0 9.5h0M19.0 9.5h0M20.0 9.5h0M21.0 9.5h0M22.0 9.5h0M23.0 9.5h0M24.0 9.5h0M25.0 9.5h0M26.0 9.5h0M40.0 9.5h0M41.0 9.5h0M42.0 9.5h0M43.0 9.5h0M44.0 9.5h0M45.0 9.5h0M61.0 9.5h0M62.0 9.5h0M63.0 9.5h0M64.0 9.5h0M12.5 10.4h0M13.5 10.4h0M14.5 10.4h0M15.5 10.4h0M16.5 10.4h0M17.5 10.4h0M18.5 10.4h0M19.5 10.4h0M20.5 10.4h0M21.5 10.4h0M22.5 10.4h0M23.5 10.4h0M24.5 10.4h0M25.5 10.4h0M26.5 10.4h0M39.5 10.4h0M40.5 10.4h0M41.5 10.4h0M42.5 10.4h0M43.5 10.4h0M44.5 10.4h0M62.5 10.4h0M63.5 10.4h0M64.5 10.4h0M65.5 10.4h0M66.5 10.4h0M12.0 11.3h0M13.0 11.3h0M14.0 11.3h0M15.0 11.3h0M16.0 11.3h0M17.0 11.3h0M18.0 11.3h0M19.0 11.3h0M20.0 11.3h0M21.0 11.3h0M22.0 11.3h0M23.0 11.3h0M24.0 11.3h0M25.0 11.3h0M26.0 11.3h0M27.0 11.3h0M39.0 11.3h0M40.0 11.3h0M41.0 11.3h0M42.0 11.3h0M43.0 11.3h0M44.0 11.3h0M63.0 11.3h0M64.0 11.3h0M65.0 11.3h0M66.0 11.3h0M67.0 11.3h0M12.5 12.1h0M13.5 12.1h0M14.5 12.1h0M15.5 12.1h0M16.5 12.1h0M17.5 12.1h0M18.5 12.1h0M19.5 12.1h0M20.5 12.1h0M21.5 12.1h0M22.5 12.1h0M23.5 12.1h0M24.5 12.1h0M25.5 12.1h0M26.5 12.1h0M27.5 12.1h0M38.5 12.1h0M39.5 12.1h0M40.5 12.1h0M41.5 12.1h0M42.5 12.1h0M43.5 12.1h0M70.5 12.1h0M71.5 12.1h0M72.5 12.1h0M73.5 12.1h0M13.0 13.0h0M14.0 13.0h0M15.0 13.0h0M16.0 13.0h0M17.0 13.0h0M18.0 13.0h0M19.0 13.0h0M20.0 13.0h0M21.0 13.0h0M22.0 13.0h0M23.0 13.0h0M24.0 13.0h0M25.0 13.0h0M26.0 13.0h0M27.0 13.0h0M28.0 13.0h0M39.0 13.0h0M40.0 13.0h0M41.0 13.0h0M42.0 13.0h0M43.0 13.0h0M44.0 13.0h0M71.0 13.0h0M72.0 13.0h0M73.0 13.0h0M74.0 13.0h0M75.0 13.0h0M14.5 13.9h0M15.5 13.9h0M16.5 13.9h0M17.5 13.9h0M18.5 13.9h0M19.5 13.9h0M20.5 13.9h0M21.5 13.9h0M22.5 13.9h0M23.5 13.9h0M24.5 13.9h0M25.5 13.9h0M26.5 13.9h0M27.5 13.9h0M28.5 13.9h0M37.5 13.9h0M38.5 13.9h0M39.5 13.9h0M40.5 13.9h0M41.5 13.9h0M42.5 13.9h0M43.5 13.9h0M71.5 13.9h0M72.5 13.9h0M73.5 13.9h0M74.5 13.9h0M75.5 13.9h0M76.5 13.9h0M77.5 13.9h0M16.0 14.7h0M17.0 14.7h0M18.0 14.7h0M19.0 14.7h0M20.0 14.7h0M21.0 14.7h0M22.0 14.7h0M23.0 14.7h0M24.0 14.7h0M25.0 14.7h0M26.0 14.7h0M27.0 14.7h0M28.0 14.7h0M29.0 14.7h0M30.0 14.7h0M31.0 14.7h0M34.0 14.7h0M35.0 14.7h0M36.0 14.7h0M37.0 14.7h0M38.0 14.7h0M39.0 14.7h0M40.0 14.7h0M41.0 14.7h0M42.0 14.7h0M61.0 14.7h0M62.0 14.7h0M68.0 14.7h0M69.0 14.7h0M70.0 14.7h0M71.0 14.7h0M72.0 14.7h0M73.0 14.7h0M74.0 14.7h0M75.0 14.7h0M76.0 14.7h0M78.0 14.7h0M81.0 14.7h0M82.0 14.7h0M83.0 14.7h0M18.5 15.6h0M19.5 15.6h0M20.5 15.6h0M21.5 15.6h0M22.5 15.6h0M23.5 15.6h0M24.5 15.6h0M25.5 15.6h0M26.5 15.6h0M27.5 15.6h0M28.5 15.6h0M29.5 15.6h0M30.5 15.6h0M31.5 15.6h0M32.5 15.6h0M33.5 15.6h0M34.5 15.6h0M35.5 15.6h0M36.5 15.6h0M37.5 15.6h0M38.5 15.6h0M39.5 15.6h0M40.5 15.6h0M41.5 15.6h0M42.5 15.6h0M61.5 15.6h0M62.5 15.6h0M63.5 15.6h0M72.5 15.6h0M20.0 16.5h0M21.0 16.5h0M22.0 16.5h0M23.0 16.5h0M24.0 16.5h0M25.0 16.5h0M26.0 16.5h0M27.0 16.5h0M28.0 16.5h0M29.0 16.5h0M30.0 16.5h0M31.0 16.5h0M32.0 16.5h0M33.0 16.5h0M34.0 16.5h0M35.0 16.5h0M36.0 16.5h0M37.0 16.5h0M38.0 16.5h0M39.0 16.5h0M40.0 16.5h0M41.0 16.5h0M42.0 16.5h0M21.5 17.3h0M22.5 17.3h0M23.5 17.3h0M24.5 17.3h0M25.5 17.3h0M26.5 17.3h0M27.5 17.3h0M28.5 17.3h0M29.5 17.3h0M30.5 17.3h0M31.5 17.3h0M32.5 17.3h0M33.5 17.3h0M34.5 17.3h0M35.5 17.3h0M36.5 17.3h0M37.5 17.3h0M38.5 17.3h0M39.5 17.3h0M40.5 17.3h0M41.5 17.3h0M42.5 17.3h0M24.0 18.2h0M25.0 18.2h0M26.0 18.2h0M27.0 18.2h0M28.0 18.2h0M29.0 18.2h0M30.0 18.2h0M31.0 18.2h0M32.0 18.2h0M33.0 18.2h0M34.0 18.2h0M35.0 18.2h0M36.0 18.2h0M37.0 18.2h0M38.0 18.2h0M39.0 18.2h0M40.0 18.2h0M41.0 18.2h0M42.0 18.2h0M25.5 19.1h0M26.5 19.1h0M27.5 19.1h0M28.5 19.1h0M29.5 19.1h0M32.5 19.1h0M33.5 19.1h0M34.5 19.1h0M35.5 19.1h0M36.5 19.1h0M37.5 19.1h0M38.5 19.1h0M39.5 19.1h0M40.5 19.1h0M41.5 19.1h0M34.0 19.9h0M35.0 19.9h0M36.0 19.9h0M37.0 19.9h0M38.0 19.9h0M39.0 19.9h0M40.0 19.9h0M41.0 19.9h0M42.0 19.9h0M43.0 19.9h0M44.0 19.9h0M45.0 19.9h0M46.0 19.9h0M47.0 19.9h0M48.0 19.9h0M49.0 19.9h0M50.0 19.9h0M34.5 20.8h0M35.5 20.8h0M36.5 20.8h0M37.5 20.8h0M38.5 20.8h0M39.5 20.8h0M40.5 20.8h0M41.5 20.8h0M42.5 20.8h0M43.5 20.8h0M44.5 20.8h0M45.5 20.8h0M46.5 20.8h0M47.5 20.8h0M48.5 20.8h0M49.5 20.8h0M50.5 20.8h0M51.5 20.8h0M36.0 21.7h0M37.0 21.7h0M38.0 21.7h0M39.0 21.7h0M40.0 21.7h0M41.0 21.7h0M42.0 21.7h0M43.0 21.7h0M44.0 21.7h0M45.0 21.7h0M46.0 21.7h0M47.0 21.7h0M48.0 21.7h0M49.0 21.7h0M50.0 21.7h0M51.0 21.7h0M36.5 22.5h0M37.5 22.5h0M38.5 22.5h0M39.5 22.5h0M40.5 22.5h0M41.5 22.5h0M42.5 22.5h0M43.5 22.5h0M44.5 22.5h0M45.5 22.5h0M46.5 22.5h0M47.5 22.5h0M48.5 22.5h0M49.5 22.5h0M50.5 22.5h0M51.5 22.5h0M40.0 23.4h0M41.0 23.4h0M42.0 23.4h0M43.0 23.4h0M44.0 23.4h0M45.0 23.4h0M46.0 23.4h0M47.0 23.4h0M48.0 23.4h0M49.0 23.4h0M50.0 23.4h0M51.0 23.4h0M41.5 24.2h0M42.5 24.2h0M44.5 24.2h0M45.5 24.2h0M46.5 24.2h0M47.5 24.2h0M48.5 24.2h0M49.5 24.2h0M50.5 24.2h0M44.0 25.1h0M45.0 25.1h0M46.0 25.1h0M47.0 25.1h0M48.0 25.1h0M49.0 25.1h0M50.0 25.1h0M51.0 25.1h0M45.5 26.0h0M46.5 26.0h0M47.5 26.0h0M48.5 26.0h0M49.5 26.0h0M50.5 26.0h0M72.5 26.0h0M46.0 26.8h0M47.0 26.8h0M48.0 26.8h0M49.0 26.8h0M50.0 26.8h0M72.0 26.8h0M73.0 26.8h0M75.0 26.8h0M47.5 27.7h0M48.5 27.7h0M49.5 27.7h0M50.5 27.7h0M70.5 27.7h0M71.5 27.7h0M75.5 27.7h0M76.5 27.7h0M77.5 27.7h0M47.0 28.6h0M48.0 28.6h0M49.0 28.6h0M50.0 28.6h0M67.0 28.6h0M68.0 28.6h0M69.0 28.6h0M70.0 28.6h0M71.0 28.6h0M72.0 28.6h0M73.0 28.6h0M74.0 28.6h0M75.0 28.6h0M76.0 28.6h0M77.0 28.6h0M78.0 28.6h0M47.5 29.4h0M48.5 29.4h0M49.5 29.4h0M50.5 29.4h0M66.5 29.4h0M67.5 29.4h0M68.5 29.4h0M69.5 29.4h0M70.5 29.4h0M71.5 29.4h0M72.5 29.4h0M73.5 29.4h0M74.5 29.4h0M75.5 29.4h0M76.5 29.4h0M77.5 29.4h0M78.5 29.4h0M79.5 29.4h0M80.5 29.4h0M81.5 29.4h0M82.5 29.4h0M86.5 29.4h0M87.5 29.4h0M88.5 29.4h0M90.5 29.4h0M91.5 29.4h0M48.0 30.3h0M49.0 30.3h0M50.0 30.3h0M51.0 30.3h0M52.0 30.3h0M66.0 30.3h0M67.0 30.3h0M68.0 30.3h0M69.0 30.3h0M70.0 30.3h0M71.0 30.3h0M74.0 30.3h0M75.0 30.3h0M76.0 30.3h0M77.0 30.3h0M78.0 30.3h0M79.0 30.3h0M80.0 30.3h0M81.0 30.3h0M82.0 30.3h0M83.0 30.3h0M84.0 30.3h0M85.0 30.3h0M86.0 30.3h0M87.0 30.3h0M88.0 30.3h0M89.0 30.3h0M50.5 31.2h0M51.5 31.2h0M52.5 31.2h0M58.5 31.2h0M65.5 31.2h0M66.5 31.2h0M67.5 31.2h0M68.5 31.2h0M69.5 31.2h0M70.5 31.2h0M71.5 31.2h0M73.5 31.2h0M74.5 31.2h0M75.5 31.2h0M76.5 31.2h0M77.5 31.2h0M78.5 31.2h0M79.5 31.2h0M80.5 31.2h0M81.5 31.2h0M82.5 31.2h0M83.5 31.2h0M84.5 31.2h0M85.5 31.2h0M86.5 31.2h0M87.5 31.2h0M88.5 31.2h0M89.5 31.2h0M90.5 31.2h0M91.5 31.2h0M51.0 32.0h0M52.0 32.0h0M53.0 32.0h0M57.0 32.0h0M58.0 32.0h0M59.0 32.0h0M60.0 32.0h0M61.0 32.0h0M64.0 32.0h0M65.0 32.0h0M66.0 32.0h0M67.0 32.0h0M68.0 32.0h0M69.0 32.0h0M70.0 32.0h0M71.0 32.0h0M72.0 32.0h0M73.0 32.0h0M74.0 32.0h0M75.0 32.0h0M76.0 32.0h0M77.0 32.0h0M78.0 32.0h0M79.0 32.0h0M80.0 32.0h0M81.0 32.0h0M82.0 32.0h0M83.0 32.0h0M84.0 32.0h0M85.0 32.0h0M86.0 32.0h0M87.0 32.0h0M88.0 32.0h0M89.0 32.0h0M90.0 32.0h0M91.0 32.0h0M92.0 32.0h0M51.5 32.9h0M52.5 32.9h0M53.5 32.9h0M54.5 32.9h0M55.5 32.9h0M56.5 32.9h0M57.5 32.9h0M60.5 32.9h0M61.5 32.9h0M62.5 32.9h0M63.5 32.9h0M64.5 32.9h0M65.5 32.9h0M66.5 32.9h0M67.5 32.9h0M68.5 32.9h0M69.5 32.9h0M70.5 32.9h0M71.5 32.9h0M72.5 32.9h0M73.5 32.9h0M74.5 32.9h0M75.5 32.9h0M76.5 32.9h0M77.5 32.9h0M78.5 32.9h0M79.5 32.9h0M80.5 32.9h0M81.5 32.9h0M82.5 32.9h0M83.5 32.9h0M84.5 32.9h0M85.5 32.9h0M86.5 32.9h0M87.5 32.9h0M88.5 32.9h0M89.5 32.9h0M90.5 32.9h0M91.5 32.9h0M92.5 32.9h0M55.0 33.8h0M56.0 33.8h0M61.0 33.8h0M62.0 33.8h0M63.0 33.8h0M64.0 33.8h0M65.0 33.8h0M66.0 33.8h0M67.0 33.8h0M68.0 33.8h0M69.0 33.8h0M70.0 33.8h0M71.0 33.8h0M72.0 33.8h0M73.0 33.8h0M74.0 33.8h0M75.0 33.8h0M76.0 33.8h0M77.0 33.8h0M78.0 33.8h0M79.0 33.8h0M80.0 33.8h0M81.0 33.8h0M82.0 33.8h0M83.0 33.8h0M84.0 33.8h0M85.0 33.8h0M86.0 33.8h0M87.0 33.8h0M88.0 33.8h0M89.0 33.8h0M90.0 33.8h0M91.0 33.8h0M92.0 33.8h0M93.0 33.8h0M94.0 33.8h0M56.5 34.6h0M61.5 34.6h0M62.5 34.6h0M63.5 34.6h0M64.5 34.6h0M65.5 34.6h0M66.5 34.6h0M67.5 34.6h0M68.5 34.6h0M69.5 34.6h0M70.5 34.6h0M71.5 34.6h0M72.5 34.6h0M73.5 34.6h0M74.5 34.6h0M75.5 34.6h0M76.5 34.6h0M77.5 34.6h0M78.5 34.6h0M79.5 34.6h0M80.5 34.6h0M81.5 34.6h0M82.5 34.6h0M83.5 34.6h0M84.5 34.6h0M85.5 34.6h0M86.5 34.6h0M87.5 34.6h0M88.5 34.6h0M89.5 34.6h0M90.5 34.6h0M91.5 34.6h0M92.5 34.6h0M93.5 34.6h0M94.5 34.6h0M95.5 34.6h0M62.0 35.5h0M63.0 35.5h0M64.0 35.5h0M65.0 35.5h0M66.0 35.5h0M67.0 35.5h0M68.0 35.5h0M69.0 35.5h0M70.0 35.5h0M71.0 35.5h0M72.0 35.5h0M73.0 35.5h0M74.0 35.5h0M75.0 35.5h0M76.0 35.5h0M77.0 35.5h0M78.0 35.5h0M79.0 35.5h0M80.0 35.5h0M81.0 35.5h0M82.0 35.5h0M83.0 35.5h0M84.0 35.5h0M85.0 35.5h0M86.0 35.5h0M87.0 35.5h0M88.0 35.5h0M89.0 35.5h0M90.0 35.5h0M91.0 35.5h0M92.0 35.5h0M93.0 35.5h0M94.0 35.5h0M95.0 35.5h0M96.0 35.5h0M62.5 36.4h0M63.5 36.4h0M64.5 36.4h0M65.5 36.4h0M66.5 36.4h0M67.5 36.4h0M68.5 36.4h0M69.5 36.4h0M70.5 36.4h0M71.5 36.4h0M72.5 36.4h0M73.5 36.4h0M74.5 36.4h0M75.5 36.4h0M76.5 36.4h0M77.5 36.4h0M78.5 36.4h0M79.5 36.4h0M80.5 36.4h0M81.5 36.4h0M82.5 36.4h0M83.5 36.4h0M84.5 36.4h0M85.5 36.4h0M86.5 36.4h0M87.5 36.4h0M88.5 36.4h0M89.5 36.4h0M90.5 36.4h0M91.5 36.4h0M92.5 36.4h0M93.5 36.4h0M94.5 36.4h0M95.5 36.4h0M96.5 36.4h0M63.0 37.2h0M64.0 37.2h0M65.0 37.2h0M66.0 37.2h0M67.0 37.2h0M68.0 37.2h0M69.0 37.2h0M70.0 37.2h0M71.0 37.2h0M72.0 37.2h0M73.0 37.2h0M74.0 37.2h0M75.0 37.2h0M76.0 37.2h0M77.0 37.2h0M78.0 37.2h0M79.0 37.2h0M80.0 37.2h0M81.0 37.2h0M82.0 37.2h0M83.0 37.2h0M84.0 37.2h0M85.0 37.2h0M86.0 37.2h0M87.0 37.2h0M88.0 37.2h0M89.0 37.2h0M90.0 37.2h0M91.0 37.2h0M92.0 37.2h0M93.0 37.2h0M94.0 37.2h0M95.0 37.2h0M96.0 37.2h0M62.5 38.1h0M63.5 38.1h0M64.5 38.1h0M65.5 38.1h0M66.5 38.1h0M67.5 38.1h0M68.5 38.1h0M69.5 38.1h0M70.5 38.1h0M71.5 38.1h0M72.5 38.1h0M73.5 38.1h0M74.5 38.1h0M75.5 38.1h0M76.5 38.1h0M77.5 38.1h0M78.5 38.1h0M79.5 38.1h0M80.5 38.1h0M81.5 38.1h0M82.5 38.1h0M83.5 38.1h0M84.5 38.1h0M85.5 38.1h0M86.5 38.1h0M87.5 38.1h0M88.5 38.1h0M89.5 38.1h0M90.5 38.1h0M91.5 38.1h0M92.5 38.1h0M93.5 38.1h0M94.5 38.1h0M95.5 38.1h0M96.5 38.1h0M63.0 39.0h0M64.0 39.0h0M65.0 39.0h0M66.0 39.0h0M67.0 39.0h0M68.0 39.0h0M69.0 39.0h0M70.0 39.0h0M71.0 39.0h0M72.0 39.0h0M73.0 39.0h0M74.0 39.0h0M75.0 39.0h0M76.0 39.0h0M77.0 39.0h0M78.0 39.0h0M79.0 39.0h0M80.0 39.0h0M81.0 39.0h0M82.0 39.0h0M83.0 39.0h0M84.0 39.0h0M85.0 39.0h0M86.0 39.0h0M87.0 39.0h0M88.0 39.0h0M89.0 39.0h0M90.0 39.0h0M91.0 39.0h0M92.0 39.0h0M93.0 39.0h0M94.0 39.0h0M95.0 39.0h0M96.0 39.0h0M62.5 39.8h0M63.5 39.8h0M64.5 39.8h0M65.5 39.8h0M66.5 39.8h0M67.5 39.8h0M68.5 39.8h0M69.5 39.8h0M70.5 39.8h0M71.5 39.8h0M72.5 39.8h0M73.5 39.8h0M74.5 39.8h0M75.5 39.8h0M76.5 39.8h0M77.5 39.8h0M78.5 39.8h0M79.5 39.8h0M80.5 39.8h0M81.5 39.8h0M82.5 39.8h0M83.5 39.8h0M84.5 39.8h0M85.5 39.8h0M86.5 39.8h0M87.5 39.8h0M88.5 39.8h0M89.5 39.8h0M90.5 39.8h0M91.5 39.8h0M92.5 39.8h0M93.5 39.8h0M94.5 39.8h0M95.5 39.8h0M96.5 39.8h0M63.0 40.7h0M64.0 40.7h0M65.0 40.7h0M66.0 40.7h0M67.0 40.7h0M68.0 40.7h0M69.0 40.7h0M70.0 40.7h0M71.0 40.7h0M72.0 40.7h0M73.0 40.7h0M74.0 40.7h0M75.0 40.7h0M76.0 40.7h0M77.0 40.7h0M78.0 40.7h0M79.0 40.7h0M80.0 40.7h0M81.0 40.7h0M82.0 40.7h0M83.0 40.7h0M84.0 40.7h0M85.0 40.7h0M86.0 40.7h0M87.0 40.7h0M88.0 40.7h0M89.0 40.7h0M90.0 40.7h0M91.0 40.7h0M92.0 40.7h0M93.0 40.7h0M94.0 40.7h0M95.0 40.7h0M96.0 40.7h0M63.5 41.6h0M64.5 41.6h0M65.5 41.6h0M66.5 41.6h0M67.5 41.6h0M68.5 41.6h0M69.5 41.6h0M70.5 41.6h0M71.5 41.6h0M72.5 41.6h0M73.5 41.6h0M74.5 41.6h0M75.5 41.6h0M76.5 41.6h0M77.5 41.6h0M78.5 41.6h0M79.5 41.6h0M80.5 41.6h0M81.5 41.6h0M82.5 41.6h0M83.5 41.6h0M84.5 41.6h0M85.5 41.6h0M86.5 41.6h0M87.5 41.6h0M88.5 41.6h0M89.5 41.6h0M90.5 41.6h0M91.5 41.6h0M92.5 41.6h0M93.5 41.6h0M94.5 41.6h0M95.5 41.6h0M96.5 41.6h0M62.0 42.4h0M63.0 42.4h0M64.0 42.4h0M65.0 42.4h0M66.0 42.4h0M67.0 42.4h0M68.0 42.4h0M69.0 42.4h0M70.0 42.4h0M71.0 42.4h0M72.0 42.4h0M73.0 42.4h0M74.0 42.4h0M75.0 42.4h0M76.0 42.4h0M77.0 42.4h0M78.0 42.4h0M79.0 42.4h0M80.0 42.4h0M81.0 42.4h0M82.0 42.4h0M83.0 42.4h0M84.0 42.4h0M85.0 42.4h0M86.0 42.4h0M87.0 42.4h0M88.0 42.4h0M89.0 42.4h0M90.0 42.4h0M91.0 42.4h0M92.0 42.4h0M93.0 42.4h0M94.0 42.4h0M95.0 42.4h0M96.0 42.4h0M61.5 43.3h0M62.5 43.3h0M63.5 43.3h0M64.5 43.3h0M65.5 43.3h0M66.5 43.3h0M67.5 43.3h0M68.5 43.3h0M69.5 43.3h0M70.5 43.3h0M71.5 43.3h0M72.5 43.3h0M73.5 43.3h0M74.5 43.3h0M75.5 43.3h0M76.5 43.3h0M77.5 43.3h0M78.5 43.3h0M79.5 43.3h0M80.5 43.3h0M81.5 43.3h0M82.5 43.3h0M83.5 43.3h0M84.5 43.3h0M85.5 43.3h0M86.5 43.3h0M87.5 43.3h0M88.5 43.3h0M89.5 43.3h0M90.5 43.3h0M91.5 43.3h0M92.5 43.3h0M93.5 43.3h0M94.5 43.3h0M95.5 43.3h0M96.5 43.3h0M60.0 44.2h0M61.0 44.2h0M62.0 44.2h0M63.0 44.2h0M64.0 44.2h0M65.0 44.2h0M66.0 44.2h0M67.0 44.2h0M68.0 44.2h0M69.0 44.2h0M70.0 44.2h0M71.0 44.2h0M72.0 44.2h0M73.0 44.2h0M74.0 44.2h0M75.0 44.2h0M76.0 44.2h0M77.0 44.2h0M78.0 44.2h0M79.0 44.2h0M80.0 44.2h0M81.0 44.2h0M82.0 44.2h0M83.0 44.2h0M84.0 44.2h0M85.0 44.2h0M86.0 44.2h0M87.0 44.2h0M88.0 44.2h0M89.0 44.2h0M90.0 44.2h0M91.0 44.2h0M92.0 44.2h0M93.0 44.2h0M94.0 44.2h0M95.0 44.2h0M96.0 44.2h0M60.5 45.0h0M61.5 45.0h0M62.5 45.0h0M63.5 45.0h0M64.5 45.0h0M65.5 45.0h0M66.5 45.0h0M67.5 45.0h0M68.5 45.0h0M69.5 45.0h0M70.5 45.0h0M71.5 45.0h0M72.5 45.0h0M73.5 45.0h0M74.5 45.0h0M75.5 45.0h0M76.5 45.0h0M77.5 45.0h0M78.5 45.0h0M79.5 45.0h0M80.5 45.0h0M81.5 45.0h0M82.5 45.0h0M83.5 45.0h0M84.5 45.0h0M85.5 45.0h0M86.5 45.0h0M87.5 45.0h0M88.5 45.0h0M89.5 45.0h0M90.5 45.0h0M91.5 45.0h0M92.5 45.0h0M93.5 45.0h0M94.5 45.0h0M95.5 45.0h0M96.5 45.0h0M60.0 45.9h0M61.0 45.9h0M62.0 45.9h0M63.0 45.9h0M64.0 45.9h0M65.0 45.9h0M66.0 45.9h0M67.0 45.9h0M68.0 45.9h0M69.0 45.9h0M70.0 45.9h0M71.0 45.9h0M72.0 45.9h0M73.0 45.9h0M74.0 45.9h0M75.0 45.9h0M76.0 45.9h0M77.0 45.9h0M78.0 45.9h0M79.0 45.9h0M80.0 45.9h0M81.0 45.9h0M82.0 45.9h0M83.0 45.9h0M84.0 45.9h0M85.0 45.9h0M86.0 45.9h0M87.0 45.9h0M88.0 45.9h0M89.0 45.9h0M90.0 45.9h0M91.0 45.9h0M92.0 45.9h0M93.0 45.9h0M94.0 45.9h0M95.0 45.9h0M96.0 45.9h0M58.5 46.8h0M59.5 46.8h0M60.5 46.8h0M61.5 46.8h0M62.5 46.8h0M63.5 46.8h0M64.5 46.8h0M65.5 46.8h0M66.5 46.8h0M67.5 46.8h0M68.5 46.8h0M69.5 46.8h0M70.5 46.8h0M71.5 46.8h0M72.5 46.8h0M73.5 46.8h0M74.5 46.8h0M75.5 46.8h0M76.5 46.8h0M77.5 46.8h0M78.5 46.8h0M79.5 46.8h0M80.5 46.8h0M81.5 46.8h0M82.5 46.8h0M83.5 46.8h0M84.5 46.8h0M85.5 46.8h0M86.5 46.8h0M87.5 46.8h0M88.5 46.8h0M89.5 46.8h0M90.5 46.8h0M91.5 46.8h0M92.5 46.8h0M93.5 46.8h0M94.5 46.8h0M95.5 46.8h0M96.5 46.8h0M58.0 47.6h0M59.0 47.6h0M60.0 47.6h0M61.0 47.6h0M62.0 47.6h0M63.0 47.6h0M64.0 47.6h0M65.0 47.6h0M66.0 47.6h0M67.0 47.6h0M68.0 47.6h0M69.0 47.6h0M70.0 47.6h0M71.0 47.6h0M72.0 47.6h0M73.0 47.6h0M74.0 47.6h0M75.0 47.6h0M76.0 47.6h0M77.0 47.6h0M78.0 47.6h0M79.0 47.6h0M80.0 47.6h0M81.0 47.6h0M82.0 47.6h0M83.0 47.6h0M84.0 47.6h0M85.0 47.6h0M86.0 47.6h0M87.0 47.6h0M88.0 47.6h0M89.0 47.6h0M90.0 47.6h0M91.0 47.6h0M92.0 47.6h0M93.0 47.6h0M94.0 47.6h0M95.0 47.6h0M96.0 47.6h0M57.5 48.5h0M58.5 48.5h0M59.5 48.5h0M60.5 48.5h0M61.5 48.5h0M62.5 48.5h0M63.5 48.5h0M64.5 48.5h0M65.5 48.5h0M66.5 48.5h0M67.5 48.5h0M68.5 48.5h0M69.5 48.5h0M70.5 48.5h0M71.5 48.5h0M72.5 48.5h0M73.5 48.5h0M74.5 48.5h0M75.5 48.5h0M76.5 48.5h0M77.5 48.5h0M78.5 48.5h0M79.5 48.5h0M80.5 48.5h0M81.5 48.5h0M82.5 48.5h0M83.5 48.5h0M84.5 48.5h0M85.5 48.5h0M86.5 48.5h0M87.5 48.5h0M88.5 48.5h0M89.5 48.5h0M90.5 48.5h0M91.5 48.5h0M92.5 48.5h0M93.5 48.5h0M94.5 48.5h0M95.5 48.5h0M96.5 48.5h0M57.0 49.4h0M58.0 49.4h0M59.0 49.4h0M60.0 49.4h0M61.0 49.4h0M62.0 49.4h0M63.0 49.4h0M64.0 49.4h0M65.0 49.4h0M66.0 49.4h0M67.0 49.4h0M68.0 49.4h0M69.0 49.4h0M70.0 49.4h0M71.0 49.4h0M72.0 49.4h0M73.0 49.4h0M74.0 49.4h0M75.0 49.4h0M76.0 49.4h0M77.0 49.4h0M78.0 49.4h0M79.0 49.4h0M80.0 49.4h0M81.0 49.4h0M82.0 49.4h0M83.0 49.4h0M84.0 49.4h0M85.0 49.4h0M86.0 49.4h0M87.0 49.4h0M88.0 49.4h0M89.0 49.4h0M90.0 49.4h0M91.0 49.4h0M92.0 49.4h0M93.0 49.4h0M94.0 49.4h0M95.0 49.4h0M96.0 49.4h0M56.5 50.2h0M57.5 50.2h0M58.5 50.2h0M59.5 50.2h0M60.5 50.2h0M61.5 50.2h0M62.5 50.2h0M63.5 50.2h0M64.5 50.2h0M65.5 50.2h0M66.5 50.2h0M67.5 50.2h0M68.5 50.2h0M69.5 50.2h0M70.5 50.2h0M71.5 50.2h0M72.5 50.2h0M73.5 50.2h0M74.5 50.2h0M75.5 50.2h0M76.5 50.2h0M77.5 50.2h0M78.5 50.2h0M79.5 50.2h0M80.5 50.2h0M81.5 50.2h0M82.5 50.2h0M83.5 50.2h0M84.5 50.2h0M85.5 50.2h0M86.5 50.2h0M87.5 50.2h0M88.5 50.2h0M89.5 50.2h0M90.5 50.2h0M91.5 50.2h0M92.5 50.2h0M93.5 50.2h0M94.5 50.2h0M95.5 50.2h0M96.5 50.2h0M56.0 51.1h0M57.0 51.1h0M58.0 51.1h0M59.0 51.1h0M60.0 51.1h0M61.0 51.1h0M62.0 51.1h0M63.0 51.1h0M64.0 51.1h0M65.0 51.1h0M66.0 51.1h0M67.0 51.1h0M68.0 51.1h0M69.0 51.1h0M70.0 51.1h0M71.0 51.1h0M72.0 51.1h0M73.0 51.1h0M74.0 51.1h0M75.0 51.1h0M76.0 51.1h0M77.0 51.1h0M78.0 51.1h0M79.0 51.1h0M80.0 51.1h0M81.0 51.1h0M82.0 51.1h0M83.0 51.1h0M84.0 51.1h0M85.0 51.1h0M86.0 51.1h0M87.0 51.1h0M88.0 51.1h0M89.0 51.1h0M90.0 51.1h0M91.0 51.1h0M92.0 51.1h0M93.0 51.1h0M94.0 51.1h0M95.0 51.1h0M96.0 51.1h0M56.5 52.0h0M57.5 52.0h0M58.5 52.0h0M59.5 52.0h0M60.5 52.0h0M61.5 52.0h0M62.5 52.0h0M63.5 52.0h0M64.5 52.0h0M65.5 52.0h0M66.5 52.0h0M67.5 52.0h0M68.5 52.0h0M69.5 52.0h0M70.5 52.0h0M71.5 52.0h0M72.5 52.0h0M73.5 52.0h0M74.5 52.0h0M75.5 52.0h0M76.5 52.0h0M77.5 52.0h0M78.5 52.0h0M79.5 52.0h0M80.5 52.0h0M81.5 52.0h0M82.5 52.0h0M83.5 52.0h0M84.5 52.0h0M85.5 52.0h0M86.5 52.0h0M87.5 52.0h0M88.5 52.0h0M89.5 52.0h0M90.5 52.0h0M91.5 52.0h0M92.5 52.0h0M93.5 52.0h0M94.5 52.0h0M95.5 52.0h0M96.5 52.0h0M57.0 52.8h0M58.0 52.8h0M59.0 52.8h0M60.0 52.8h0M61.0 52.8h0M62.0 52.8h0M63.0 52.8h0M64.0 52.8h0M65.0 52.8h0M66.0 52.8h0M67.0 52.8h0M68.0 52.8h0M69.0 52.8h0M70.0 52.8h0M71.0 52.8h0M72.0 52.8h0M73.0 52.8h0M74.0 52.8h0M75.0 52.8h0M76.0 52.8h0M77.0 52.8h0M78.0 52.8h0M79.0 52.8h0M80.0 52.8h0M81.0 52.8h0M82.0 52.8h0M83.0 52.8h0M84.0 52.8h0M85.0 52.8h0M86.0 52.8h0M87.0 52.8h0M88.0 52.8h0M89.0 52.8h0M90.0 52.8h0M91.0 52.8h0M92.0 52.8h0M93.0 52.8h0M94.0 52.8h0M95.0 52.8h0M96.0 52.8h0M57.5 53.7h0M58.5 53.7h0M59.5 53.7h0M60.5 53.7h0M61.5 53.7h0M62.5 53.7h0M63.5 53.7h0M64.5 53.7h0M65.5 53.7h0M66.5 53.7h0M67.5 53.7h0M68.5 53.7h0M69.5 53.7h0M70.5 53.7h0M71.5 53.7h0M72.5 53.7h0M73.5 53.7h0M74.5 53.7h0M75.5 53.7h0M76.5 53.7h0M77.5 53.7h0M78.5 53.7h0M79.5 53.7h0M80.5 53.7h0M81.5 53.7h0M82.5 53.7h0M83.5 53.7h0M84.5 53.7h0M85.5 53.7h0M86.5 53.7h0M87.5 53.7h0M88.5 53.7h0M89.5 53.7h0M90.5 53.7h0M91.5 53.7h0M92.5 53.7h0M93.5 53.7h0M94.5 53.7h0M95.5 53.7h0M96.5 53.7h0M57.0 54.6h0M58.0 54.6h0M59.0 54.6h0M60.0 54.6h0M61.0 54.6h0M62.0 54.6h0M63.0 54.6h0M64.0 54.6h0M65.0 54.6h0M66.0 54.6h0M67.0 54.6h0M68.0 54.6h0M69.0 54.6h0M70.0 54.6h0M71.0 54.6h0M72.0 54.6h0M73.0 54.6h0M74.0 54.6h0M75.0 54.6h0M76.0 54.6h0M77.0 54.6h0M78.0 54.6h0M79.0 54.6h0M80.0 54.6h0M81.0 54.6h0M82.0 54.6h0M83.0 54.6h0M84.0 54.6h0M85.0 54.6h0M86.0 54.6h0M87.0 54.6h0M88.0 54.6h0M89.0 54.6h0M90.0 54.6h0M91.0 54.6h0M92.0 54.6h0M93.0 54.6h0M94.0 54.6h0M95.0 54.6h0M96.0 54.6h0M56.5 55.4h0M57.5 55.4h0M58.5 55.4h0M59.5 55.4h0M60.5 55.4h0M61.5 55.4h0M62.5 55.4h0M63.5 55.4h0M64.5 55.4h0M65.5 55.4h0M66.5 55.4h0M67.5 55.4h0M68.5 55.4h0M69.5 55.4h0M70.5 55.4h0M71.5 55.4h0M72.5 55.4h0M73.5 55.4h0M74.5 55.4h0M75.5 55.4h0M76.5 55.4h0M77.5 55.4h0M78.5 55.4h0M79.5 55.4h0M80.5 55.4h0M81.5 55.4h0M82.5 55.4h0M83.5 55.4h0M84.5 55.4h0M85.5 55.4h0M86.5 55.4h0M87.5 55.4h0M88.5 55.4h0M89.5 55.4h0M90.5 55.4h0M91.5 55.4h0M92.5 55.4h0M93.5 55.4h0M94.5 55.4h0M95.5 55.4h0M96.5 55.4h0M56.0 56.3h0M57.0 56.3h0M58.0 56.3h0M59.0 56.3h0M60.0 56.3h0M61.0 56.3h0M62.0 56.3h0M63.0 56.3h0M64.0 56.3h0M65.0 56.3h0M66.0 56.3h0M67.0 56.3h0M68.0 56.3h0M69.0 56.3h0M70.0 56.3h0M71.0 56.3h0M72.0 56.3h0M73.0 56.3h0M74.0 56.3h0M75.0 56.3h0M76.0 56.3h0M77.0 56.3h0M78.0 56.3h0M79.0 56.3h0M80.0 56.3h0M81.0 56.3h0M82.0 56.3h0M83.0 56.3h0M84.0 56.3h0M85.0 56.3h0M86.0 56.3h0M87.0 56.3h0M88.0 56.3h0M89.0 56.3h0M90.0 56.3h0M91.0 56.3h0M92.0 56.3h0M93.0 56.3h0M94.0 56.3h0M95.0 56.3h0M96.0 56.3h0M55.5 57.2h0M56.5 57.2h0M57.5 57.2h0M58.5 57.2h0M59.5 57.2h0M60.5 57.2h0M61.5 57.2h0M62.5 57.2h0M63.5 57.2h0M64.5 57.2h0M65.5 57.2h0M66.5 57.2h0M67.5 57.2h0M68.5 57.2h0M69.5 57.2h0M70.5 57.2h0M71.5 57.2h0M72.5 57.2h0M73.5 57.2h0M74.5 57.2h0M75.5 57.2h0M76.5 57.2h0M77.5 57.2h0M78.5 57.2h0M79.5 57.2h0M80.5 57.2h0M81.5 57.2h0M82.5 57.2h0M83.5 57.2h0M84.5 57.2h0M85.5 57.2h0M86.5 57.2h0M87.5 57.2h0M88.5 57.2h0M89.5 57.2h0M90.5 57.2h0M91.5 57.2h0M92.5 57.2h0M93.5 57.2h0M94.5 57.2h0M95.5 57.2h0M96.5 57.2h0M56.0 58.0h0M57.0 58.0h0M58.0 58.0h0M59.0 58.0h0M60.0 58.0h0M61.0 58.0h0M62.0 58.0h0M63.0 58.0h0M64.0 58.0h0M65.0 58.0h0M66.0 58.0h0M67.0 58.0h0M68.0 58.0h0M69.0 58.0h0M70.0 58.0h0M71.0 58.0h0M72.0 58.0h0M73.0 58.0h0M74.0 58.0h0M75.0 58.0h0M76.0 58.0h0M77.0 58.0h0M78.0 58.0h0M79.0 58.0h0M80.0 58.0h0M81.0 58.0h0M82.0 58.0h0M83.0 58.0h0M84.0 58.0h0M85.0 58.0h0M86.0 58.0h0M87.0 58.0h0M88.0 58.0h0M89.0 58.0h0M90.0 58.0h0M91.0 58.0h0M92.0 58.0h0M93.0 58.0h0M94.0 58.0h0M95.0 58.0h0M96.0 58.0h0M56.5 58.9h0M57.5 58.9h0M58.5 58.9h0M59.5 58.9h0M60.5 58.9h0M61.5 58.9h0M62.5 58.9h0M63.5 58.9h0M64.5 58.9h0M65.5 58.9h0M66.5 58.9h0M67.5 58.9h0M68.5 58.9h0M69.5 58.9h0M70.5 58.9h0M71.5 58.9h0M72.5 58.9h0M73.5 58.9h0M74.5 58.9h0M75.5 58.9h0M76.5 58.9h0M77.5 58.9h0M78.5 58.9h0M79.5 58.9h0M80.5 58.9h0M81.5 58.9h0M82.5 58.9h0M83.5 58.9h0M84.5 58.9h0M85.5 58.9h0M86.5 58.9h0M87.5 58.9h0M88.5 58.9h0M89.5 58.9h0M90.5 58.9h0M91.5 58.9h0M92.5 58.9h0M93.5 58.9h0M94.5 58.9h0M95.5 58.9h0M96.5 58.9h0M56.0 59.8h0M57.0 59.8h0M58.0 59.8h0M59.0 59.8h0M60.0 59.8h0M61.0 59.8h0M62.0 59.8h0M63.0 59.8h0M64.0 59.8h0M65.0 59.8h0M66.0 59.8h0M67.0 59.8h0M68.0 59.8h0M69.0 59.8h0M70.0 59.8h0M71.0 59.8h0M72.0 59.8h0M73.0 59.8h0M74.0 59.8h0M75.0 59.8h0M76.0 59.8h0M77.0 59.8h0M78.0 59.8h0M79.0 59.8h0M80.0 59.8h0M81.0 59.8h0M82.0 59.8h0M83.0 59.8h0M84.0 59.8h0M85.0 59.8h0M86.0 59.8h0M87.0 59.8h0M88.0 59.8h0M89.0 59.8h0M90.0 59.8h0M91.0 59.8h0M92.0 59.8h0M93.0 59.8h0M94.0 59.8h0M95.0 59.8h0M96.0 59.8h0M57.5 60.6h0M58.5 60.6h0M59.5 60.6h0M60.5 60.6h0M61.5 60.6h0M62.5 60.6h0M63.5 60.6h0M64.5 60.6h0M65.5 60.6h0M66.5 60.6h0M67.5 60.6h0M68.5 60.6h0M69.5 60.6h0M70.5 60.6h0M71.5 60.6h0M72.5 60.6h0M73.5 60.6h0M74.5 60.6h0M75.5 60.6h0M76.5 60.6h0M77.5 60.6h0M78.5 60.6h0M79.5 60.6h0M80.5 60.6h0M81.5 60.6h0M82.5 60.6h0M83.5 60.6h0M84.5 60.6h0M85.5 60.6h0M86.5 60.6h0M87.5 60.6h0M88.5 60.6h0M89.5 60.6h0M90.5 60.6h0M91.5 60.6h0M92.5 60.6h0M93.5 60.6h0M94.5 60.6h0M95.5 60.6h0M96.5 60.6h0M59.0 61.5h0M60.0 61.5h0M61.0 61.5h0M62.0 61.5h0M63.0 61.5h0M64.0 61.5h0M65.0 61.5h0M66.0 61.5h0M67.0 61.5h0M68.0 61.5h0M69.0 61.5h0M70.0 61.5h0M71.0 61.5h0M72.0 61.5h0M73.0 61.5h0M74.0 61.5h0M75.0 61.5h0M76.0 61.5h0M77.0 61.5h0M78.0 61.5h0M79.0 61.5h0M80.0 61.5h0M81.0 61.5h0M82.0 61.5h0M83.0 61.5h0M84.0 61.5h0M85.0 61.5h0M86.0 61.5h0M87.0 61.5h0M88.0 61.5h0M89.0 61.5h0M90.0 61.5h0M91.0 61.5h0M92.0 61.5h0M93.0 61.5h0M94.0 61.5h0M95.0 61.5h0M96.0 61.5h0M58.5 62.4h0M59.5 62.4h0M60.5 62.4h0M61.5 62.4h0M62.5 62.4h0M63.5 62.4h0M64.5 62.4h0M65.5 62.4h0M66.5 62.4h0M67.5 62.4h0M68.5 62.4h0M69.5 62.4h0M70.5 62.4h0M71.5 62.4h0M72.5 62.4h0M73.5 62.4h0M74.5 62.4h0M75.5 62.4h0M76.5 62.4h0M77.5 62.4h0M78.5 62.4h0M79.5 62.4h0M80.5 62.4h0M81.5 62.4h0M82.5 62.4h0M83.5 62.4h0M84.5 62.4h0M85.5 62.4h0M86.5 62.4h0M87.5 62.4h0M88.5 62.4h0M89.5 62.4h0M90.5 62.4h0M91.5 62.4h0M92.5 62.4h0M93.5 62.4h0M94.5 62.4h0M95.5 62.4h0M96.5 62.4h0M60.0 63.2h0M61.0 63.2h0M62.0 63.2h0M63.0 63.2h0M64.0 63.2h0M65.0 63.2h0M66.0 63.2h0M67.0 63.2h0M68.0 63.2h0M69.0 63.2h0M70.0 63.2h0M71.0 63.2h0M72.0 63.2h0M73.0 63.2h0M74.0 63.2h0M75.0 63.2h0M76.0 63.2h0M77.0 63.2h0M78.0 63.2h0M79.0 63.2h0M80.0 63.2h0M81.0 63.2h0M82.0 63.2h0M83.0 63.2h0M84.0 63.2h0M85.0 63.2h0M86.0 63.2h0M87.0 63.2h0M88.0 63.2h0M89.0 63.2h0M90.0 63.2h0M91.0 63.2h0M92.0 63.2h0M93.0 63.2h0M94.0 63.2h0M95.0 63.2h0M96.0 63.2h0M60.5 64.1h0M61.5 64.1h0M62.5 64.1h0M63.5 64.1h0M64.5 64.1h0M65.5 64.1h0M66.5 64.1h0M67.5 64.1h0M68.5 64.1h0M69.5 64.1h0M70.5 64.1h0M71.5 64.1h0M72.5 64.1h0M73.5 64.1h0M74.5 64.1h0M75.5 64.1h0M76.5 64.1h0M77.5 64.1h0M78.5 64.1h0M79.5 64.1h0M80.5 64.1h0M81.5 64.1h0M82.5 64.1h0M83.5 64.1h0M84.5 64.1h0M85.5 64.1h0M86.5 64.1h0M87.5 64.1h0M88.5 64.1h0M89.5 64.1h0M90.5 64.1h0M91.5 64.1h0M92.5 64.1h0M93.5 64.1h0M94.5 64.1h0M95.5 64.1h0M96.5 64.1h0M60.0 65.0h0M61.0 65.0h0M62.0 65.0h0M63.0 65.0h0M64.0 65.0h0M65.0 65.0h0M66.0 65.0h0M67.0 65.0h0M68.0 65.0h0M69.0 65.0h0M70.0 65.0h0M71.0 65.0h0M72.0 65.0h0M73.0 65.0h0M74.0 65.0h0M75.0 65.0h0M76.0 65.0h0M77.0 65.0h0M78.0 65.0h0M79.0 65.0h0M80.0 65.0h0M81.0 65.0h0M82.0 65.0h0M83.0 65.0h0M84.0 65.0h0M85.0 65.0h0M86.0 65.0h0M87.0 65.0h0M88.0 65.0h0M89.0 65.0h0M90.0 65.0h0M91.0 65.0h0M92.0 65.0h0M93.0 65.0h0M94.0 65.0h0M95.0 65.0h0M96.0 65.0h0M60.5 65.8h0M61.5 65.8h0M62.5 65.8h0M63.5 65.8h0M64.5 65.8h0M65.5 65.8h0M66.5 65.8h0M67.5 65.8h0M68.5 65.8h0M69.5 65.8h0M70.5 65.8h0M71.5 65.8h0M72.5 65.8h0M73.5 65.8h0M74.5 65.8h0M75.5 65.8h0M76.5 65.8h0M77.5 65.8h0M78.5 65.8h0M79.5 65.8h0M80.5 65.8h0M81.5 65.8h0M82.5 65.8h0M83.5 65.8h0M84.5 65.8h0M85.5 65.8h0M86.5 65.8h0M87.5 65.8h0M88.5 65.8h0M89.5 65.8h0M90.5 65.8h0M91.5 65.8h0M92.5 65.8h0M93.5 65.8h0M94.5 65.8h0M95.5 65.8h0M96.5 65.8h0M61.0 66.7h0M62.0 66.7h0M63.0 66.7h0M64.0 66.7h0M65.0 66.7h0M66.0 66.7h0M67.0 66.7h0M68.0 66.7h0M69.0 66.7h0M70.0 66.7h0M71.0 66.7h0M72.0 66.7h0M73.0 66.7h0M74.0 66.7h0M75.0 66.7h0M76.0 66.7h0M77.0 66.7h0M78.0 66.7h0M79.0 66.7h0M80.0 66.7h0M81.0 66.7h0M82.0 66.7h0M83.0 66.7h0M84.0 66.7h0M85.0 66.7h0M86.0 66.7h0M87.0 66.7h0M88.0 66.7h0M89.0 66.7h0M90.0 66.7h0M91.0 66.7h0M92.0 66.7h0M93.0 66.7h0M94.0 66.7h0M95.0 66.7h0M96.0 66.7h0M61.5 67.5h0M62.5 67.5h0M63.5 67.5h0M64.5 67.5h0M65.5 67.5h0M66.5 67.5h0M67.5 67.5h0M68.5 67.5h0M69.5 67.5h0M70.5 67.5h0M71.5 67.5h0M72.5 67.5h0M73.5 67.5h0M74.5 67.5h0M75.5 67.5h0M76.5 67.5h0M77.5 67.5h0M78.5 67.5h0M79.5 67.5h0M80.5 67.5h0M81.5 67.5h0M82.5 67.5h0M83.5 67.5h0M84.5 67.5h0M85.5 67.5h0M86.5 67.5h0M87.5 67.5h0M88.5 67.5h0M89.5 67.5h0M90.5 67.5h0M91.5 67.5h0M92.5 67.5h0M93.5 67.5h0M94.5 67.5h0M95.5 67.5h0M96.5 67.5h0M62.0 68.4h0M63.0 68.4h0M64.0 68.4h0M65.0 68.4h0M66.0 68.4h0M67.0 68.4h0M68.0 68.4h0M69.0 68.4h0M70.0 68.4h0M71.0 68.4h0M72.0 68.4h0M73.0 68.4h0M74.0 68.4h0M75.0 68.4h0M76.0 68.4h0M77.0 68.4h0M78.0 68.4h0M79.0 68.4h0M80.0 68.4h0M81.0 68.4h0M82.0 68.4h0M83.0 68.4h0M84.0 68.4h0M85.0 68.4h0M86.0 68.4h0M87.0 68.4h0M88.0 68.4h0M89.0 68.4h0M90.0 68.4h0M91.0 68.4h0M92.0 68.4h0M93.0 68.4h0M94.0 68.4h0M95.0 68.4h0M96.0 68.4h0M62.5 69.3h0M63.5 69.3h0M64.5 69.3h0M65.5 69.3h0M66.5 69.3h0M67.5 69.3h0M68.5 69.3h0M69.5 69.3h0M70.5 69.3h0M71.5 69.3h0M72.5 69.3h0M73.5 69.3h0M74.5 69.3h0M75.5 69.3h0M76.5 69.3h0M77.5 69.3h0M78.5 69.3h0M79.5 69.3h0M80.5 69.3h0M81.5 69.3h0M82.5 69.3h0M83.5 69.3h0M84.5 69.3h0M85.5 69.3h0M86.5 69.3h0M87.5 69.3h0M88.5 69.3h0M89.5 69.3h0M90.5 69.3h0M91.5 69.3h0M92.5 69.3h0M93.5 69.3h0M94.5 69.3h0M95.5 69.3h0M96.5 69.3h0"/>
+          <path class="ruta ruta--a" pathLength="1" d="M68.5 39.8 Q63.5 39 60.5 48.5"/>
+          <path class="ruta ruta--b" pathLength="1" d="M68.5 39.8 Q58.5 37 57.5 52"/>
+          <path class="ruta ruta--futura" pathLength="1" d="M68.5 39.8 Q50 10 23 13"/>
+          <circle class="pin pin--llega pin--uio" cx="60.5" cy="48.5" r="1.1"/>
+          <circle class="pin pin--llega pin--gye" cx="57.5" cy="52" r="1.1"/>
+          <circle class="pin pin--anillo pin--llega pin--mex" cx="23" cy="13" r="1.2"/>
+          <circle class="pin pin--sede pin--bog" cx="68.5" cy="39.8" r="1.5"/>
+        </svg>
+        <span class="etq etq--bog">Bogotá<small>sede</small></span>
+        <span class="etq etq--uio">Quito</span>
+        <span class="etq etq--gye">Guayaquil</span>
+        <span class="etq etq--mex">Nezahualcóyotl<small>Estado de México</small></span>
+      </div>
+
+      <div class="paises">
+        <article class="pais pais--ec">
+          <h3>Ecuador <span class="sello solo-actual">Estás aquí</span></h3>
+          <p class="pais__dominio">agenciamarketingecuador.com</p>
+          <ul>
+            <li>WhatsApp +593 99 517 1362</li>
+            <li>Precios en dólares, planes desde $180/mes</li>
+            <li>Quito, Guayaquil, Cuenca, Ambato, Loja y Manta</li>
+          </ul>
+          <div class="pais__enlaces">
+            <a class="flecha" href="https://agenciamarketingecuador.com/casos-exito/#holographic-ecuador"><span>Caso Holographic Ecuador</span></a>
+            <a class="flecha solo-otro" href="https://agenciamarketingecuador.com/"><span>Visitar Since Ecuador</span></a>
+          </div>
+        </article>
+
+        <article class="pais pais--co">
+          <h3>Colombia <span class="sello solo-actual">Estás aquí</span></h3>
+          <p class="pais__dominio">agenciasincemarketing.com</p>
+          <ul>
+            <li>WhatsApp +57 316 052 0942</li>
+            <li>Precios en pesos, redes sociales desde $750.000/mes</li>
+            <li>Sede en Bogotá: Cra. 59 #152-52, piso 4</li>
+          </ul>
+          <div class="pais__enlaces">
+            <a class="flecha" href="https://agenciasincemarketing.com/casos-exito-latinoamerica/"><span>Casos de éxito</span></a>
+            <a class="flecha solo-otro" href="https://agenciasincemarketing.com/"><span>Visitar Since Colombia</span></a>
+          </div>
+        </article>
+
+        <article class="pais pais--mx">
+          <h3>México <span class="sello sello--pronto">Sitio próximamente</span></h3>
+          <p class="pais__dominio">Ya trabajamos con clientes allí</p>
+          <ul>
+            <li>Servicios Dentales Personalizados, en Nezahualcóyotl</li>
+          </ul>
+          <div class="pais__enlaces">
+            <a class="flecha" href="https://serviciosdentalespersonalizados.mx/"><span>Ver el sitio del cliente</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <p class="confianza"><span><strong>Facturamos desde Colombia</strong> y firmamos los contratos en línea, con validez legal en Colombia y en Ecuador.</span></p>
+  </div>
+</section>
+
+<footer class="band pie-demo">
+  <div class="ancho">
+    <nav class="selector" aria-label="Since en otros países">
+      <p>Since en:</p>
+      <ul>
+        <li><a href="https://agenciasincemarketing.com/" id="sel-co">Colombia</a></li>
+        <li><a href="https://agenciamarketingecuador.com/" id="sel-ec" aria-current="page">Ecuador</a></li>
+        <li><span>México, pronto</span></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<section class="band decisiones" aria-labelledby="dec-titulo">
+  <div class="ancho">
+    <h2 id="dec-titulo">Qué se tomó de 21st y qué se dejó fuera</h2>
+    <p>Cada animación de las referencias se tradujo a CSS y se juzgó con las reglas de interactividad y los estándares de revisión de animaciones. Entró lo que explica o invita a hacer clic; lo decorativo quedó fuera.</p>
+    <div class="cifras">
+      <div><b>0 B</b><span>JavaScript nuevo</span></div>
+      <div><b>4,5 KB</b><span>mapa de puntos (gzip)</span></div>
+      <div><b>1 + 2</b><span>animación firma + de apoyo</span></div>
+      <div><b>3</b><span>referencias de 21st usadas</span></div>
+    </div>
+    <div class="tabla">
+      <table class="stack">
+        <thead><tr><th>Referencia</th><th>En Since</th><th>Veredicto</th><th>Por qué</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Referencia">World Map: arcos que se dibujan</td><td data-l="En Since">Trazo SVG con <code>animation-timeline: view()</code></td><td data-l="Veredicto"><span class="si">Entra, firma</span></td><td data-l="Por qué">Cuenta la historia: todo sale de Bogotá. Sin JS y ligado al scroll</td></tr>
+          <tr><td data-l="Referencia">World Map: puntos que laten sin fin</td><td data-l="En Since">México con anillo fijo</td><td data-l="Veredicto"><span class="no">No entra</span></td><td data-l="Por qué">Se mueve sin acción del usuario y solo decora</td></tr>
+          <tr><td data-l="Referencia">Interactive Globe Explorer: lista sincronizada con el globo</td><td data-l="En Since">La tarjeta enciende su ciudad con <code>:has()</code></td><td data-l="Veredicto"><span class="si">Entra, apoyo</span></td><td data-l="Por qué">Une texto y mapa sin JS; solo con ratón</td></tr>
+          <tr><td data-l="Referencia">Entrada escalonada</td><td data-l="En Since"><code>sibling-index()</code> en el rango del scroll</td><td data-l="Veredicto"><span class="si">Entra, apoyo</span></td><td data-l="Por qué">Evita que las tres tarjetas aparezcan de golpe</td></tr>
+          <tr><td data-l="Referencia">Expanded Map: subrayado y flecha</td><td data-l="En Since">Transición de 200 ms en los enlaces</td><td data-l="Veredicto"><span class="si">Entra, parte del apoyo</span></td><td data-l="Por qué">Indica qué es clicable</td></tr>
+          <tr><td data-l="Referencia">Expanded Map: inclinación 3D con el cursor</td><td data-l="En Since">Nada</td><td data-l="Veredicto"><span class="no">No entra</span></td><td data-l="Por qué">Necesita JS y no existe en móvil</td></tr>
+          <tr><td data-l="Referencia">Expanded Map: se expande con mapa real</td><td data-l="En Since">Nada</td><td data-l="Veredicto"><span class="no">No entra</span></td><td data-l="Por qué">Anima ancho y alto, y carga teselas externas</td></tr>
+          <tr><td data-l="Referencia">Language Switcher Pill: indicador con resorte</td><td data-l="En Since">Píldora con el país actual marcado</td><td data-l="Veredicto"><span class="no">No entra</span></td><td data-l="Por qué">Cada opción lleva a otro dominio: el deslizamiento nunca se vería</td></tr>
+          <tr><td data-l="Referencia">Connection Globe en 3D</td><td data-l="En Since">Nada</td><td data-l="Veredicto"><span class="no">No entra</span></td><td data-l="Por qué">WebGL: prohibido por peso y rendimiento</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="nota">Soporte: Chrome y Edge 115+, Safari 26+. En otros navegadores, o con «reducir movimiento» activo, las rutas y las tarjetas aparecen completas. Datos tomados de los dos sitios publicados; el interruptor de arriba es solo de la demo: en el sitio, cada uno marca su país desde Jekyll.</p>
+  </div>
+</section>
+
+<script>
+{
+  const sec = document.getElementById('presencia');
+  const botones = document.querySelectorAll('.control button');
+  const sel = { co: document.getElementById('sel-co'), ec: document.getElementById('sel-ec') };
+  botones.forEach(b => b.addEventListener('click', () => {
+    const p = b.dataset.pais;
+    sec.dataset.actual = p;
+    botones.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    Object.entries(sel).forEach(([k, a]) => k === p ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+  }));
+}
+</script>
+</body>
+</html>

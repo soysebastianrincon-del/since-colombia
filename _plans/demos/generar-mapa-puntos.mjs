@@ -1,0 +1,10 @@
+import pkg from 'dotted-map'; const DottedMap = pkg.default || pkg;
+const map = new DottedMap({ height: 70, grid: 'diagonal', region: { lat: { min: -12, max: 26 }, lng: { min: -112, max: -58 } } });
+const pts = map.getPoints();
+const pins = { bog:[4.711,-74.072], uio:[-0.180,-78.467], gye:[-2.170,-79.922], mex:[19.400,-99.015] };
+const out = {}; for (const [k,[lat,lng]] of Object.entries(pins)) out[k] = map.getPin({lat,lng});
+const xs = pts.map(p=>p.x), ys = pts.map(p=>p.y);
+const W = Math.max(...xs)+1, H = Math.max(...ys)+1;
+const d = pts.map(p=>`M${p.x.toFixed(1)} ${p.y.toFixed(1)}h0`).join('');
+console.log(JSON.stringify({n:pts.length, W, H, pins:out}));
+import fs from 'fs'; fs.writeFileSync('dots.txt', d);
