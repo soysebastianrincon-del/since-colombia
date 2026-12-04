@@ -116,3 +116,11 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 - SERP de Google del 2-dic con `gl=co` (8 consultas, incluida «agencia de branding», antes sin datos) y páginas del top leídas con `curl`; `since_tfidf.py` reescrito, 0 créditos de Ubersuggest. Ninguna página tocada.
 - Tabla de gaps: `planes/2026-12-02-gaps-tfidf-serp-refrescadas.md`.
+
+### 2026-12-04 — Menos repetición de «Colombia» y «brandbook» según el TF-IDF del 2-dic
+
+- Julián pidió el 3-dic editar con lo descubierto. Un solo tipo de cambio por página: bajar el término que más sobra frente al top.
+- `/blog/que-es-b2c-significado-ejemplos-colombia/`: 8 menciones de «Colombia» fuera del cuerpo útil (frases, alt y una FAQ). Title, H1 y URL sin cambios.
+- `/servicios/creacion-paginas-web/`: «Colombia» fuera de un H2, del título de las FAQ y de una tarjeta de blog.
+- `/servicios/branding/`: 10 «brandbook» cambiados por «manual de marca» o «identidad visual» en texto, H3 y título de FAQ. Nombres de paquete sin cambios.
+- Tarjeta: https://trello.com/c/kN0K7wzo
