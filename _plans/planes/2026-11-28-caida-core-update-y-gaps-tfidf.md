@@ -107,3 +107,18 @@ Ninguna en el sitio. Este documento y sus scripts de lectura (`since_gsc.py`, `s
 | Sofia | Costo de un empleado con prestaciones frente a la agencia en «cómo elegir agencia» | https://trello.com/c/BaDMWzsW |
 
 Se crearon 13 en total; las otras 4 son solo del sitio hermano. Ninguna página existente se toca antes de la medición del 3-dic.
+
+## Lectura del 3-dic (hecha el 4-dic): no hay recuperación
+
+Search Console, solo Colombia. Clics / impresiones / posición. Base 1 = 26-oct a 1-nov; base 2 = 2 a 8-nov; después = 25-nov a 1-dic.
+
+| Página | Base 1 | Base 2 | Después | Lectura |
+|---|---|---|---|---|
+| Sitio completo | 54 / 8.061 / 21,8 | 43 / 9.395 / 20,1 | 30 / 9.065 / 34,7 | No recuperó |
+| `/` | 1 / 1.392 / 32,3 | 2 / 1.535 / 31,4 | 1 / 2.336 / 43,2 | No recuperó |
+| `/publicidad-digital-bogota/` | 7 / 806 / 34,6 | 3 / 749 / 31,1 | 1 / 1.388 / 41,9 | No recuperó |
+| `/servicios/posicionamiento-web-seo/` | 2 / 745 / 10,4 | 0 / 246 / 10,8 | 0 / 83 / 51,1 | No recuperó (la peor) |
+| `/servicios/branding/` | 0 / 151 / 12,3 | 0 / 176 / 24,9 | 0 / 255 / 45,8 | No recuperó |
+| `/blog/que-es-b2b-…/` | 1 / 852 / 9,2 | 0 / 1.982 / 7,7 | 1 / 488 / 15,4 | No recuperó: pierde 3 de cada 4 impresiones |
+
+Decisión: se mantienen las dos reversiones de la tarjeta https://trello.com/c/ZEdKS6Zq (H2 del servicio SEO y «Significado» en B2B). Se aplican el 10-dic si la ventana del 2 al 8-dic confirma esta lectura, como decidió Julián el 2-dic. Ojo: el 4-dic se publicaron cambios de repetición en B2C, diseño web y branding (`1935406`); branding queda fuera de la comparación del 10-dic.
