@@ -7,3 +7,6 @@ claude/
 .playwright-mcp/
 .agents/
 *.log
+
+# Material de _plans (fuera de git)
+_plans/material/
