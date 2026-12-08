@@ -124,3 +124,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - `/servicios/creacion-paginas-web/`: «Colombia» fuera de un H2, del título de las FAQ y de una tarjeta de blog.
 - `/servicios/branding/`: 10 «brandbook» cambiados por «manual de marca» o «identidad visual» en texto, H3 y título de FAQ. Nombres de paquete sin cambios.
 - Tarjeta: https://trello.com/c/kN0K7wzo
+
+### 2026-12-08 - Colombia como proyecto propio: ficha, estudio de keywords y respuesta de Since
+- Por qué: Julián cree que Ecuador está penalizado por compartir contenido con Colombia. Search Console no muestra penalización por duplicado: las 10 URL principales de Ecuador están indexadas con su propia canónica. Decisiones de Julián: cada sitio atiende solo su país, Venezuela y Panamá van con Colombia y el teléfono de Colombia es 316 052 0942.
+- Respuesta de Since (13:17): el mismo diseño en los tres países con `since-tema`; logo amarillo y blanco sobre fondo negro, menú y página en blanco, separadores plateados, pie negro y sin naranja; cada sitio se presenta como agencia de su país; se retira el plan más pequeño de redes; el equipo propone los precios de web y SEO de 2027. La fase 4 del plan vuelve al tema compartido.
+- Creados: `_plans/ficha.md` y `_plans/informes/2026-12-08-fichas-hallazgos.md`, `-keywords-colombia.md`, `-mercados.md` y `-pedido-since.md` (11 tandas, sin enviar). Ninguna página tocada. Sin commits todavía.
+- Plan y orden: `~/dev/claude-personal/planes/2026-12-08-since-tres-proyectos-por-pais-plan.md` y `2026-12-08-since-por-pais-fichas-y-estudio-de-keywords-de-colombia-ecua.md`.
