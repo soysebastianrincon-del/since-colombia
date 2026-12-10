@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "¿Qué es B2B? Venta entre empresas y ejemplos en Colombia"
+title: "¿Qué es B2B? Significado y ejemplos en Colombia"
 description: "B2B significa business-to-business: una empresa vende a otra empresa. Conoce ejemplos en Colombia, cómo funciona y en qué se diferencia del B2C."
 h1: "¿Qué es B2B? Significado, ejemplos en Colombia y diferencias con B2C"
 category: estrategias-marketing
