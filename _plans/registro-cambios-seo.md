@@ -1,0 +1,9 @@
+# Registro de cambios SEO de since-web
+
+> Una fila por cambio publicado en una URL. La base es Search Console de los 28 días anteriores (país: Colombia), para medir con ventanas comparables. Lo marcado `[experimento]` no se toca hasta su medición.
+
+| Fecha | URL | Cambio | Tipo | Base (10-nov a 7-dic, país col) | Commit | Tarjeta |
+|---|---|---|---|---|---|---|
+| 2026-12-10 | `/servicios/creacion-paginas-web/` | Línea «Plazo, propiedad y costo anual» bajo los planes; FAQ de plazo y de pago único corregidas; 3 párrafos de relleno fuera (la página no se alargó) | mejora | 1 clic, 4.144 impresiones, posición 56 | [pendiente] | https://trello.com/c/PhrdcGSn |
+| 2026-12-10 | `/publicidad-digital-bogota/` | «Bogotá» de 35 a 10 menciones en texto visible; frase de qué es Since (experiencia desde 2018, más de 100 empresas), redes sociales y marca en servicios, caso de la Dra. Jazmín Landazábal; cifras sin fuente fuera (también del excerpt). Title, description, H1 y H2 con clics sin cambios | mejora | 9 clics, 4.639 impresiones, posición 40,9 | [pendiente] | https://trello.com/c/7YZk4kAO |
+| 2026-12-10 | `/blog/como-elegir-agencia-marketing-digital-colombia/` | Bloque con el costo mensual de un community manager en nómina (tabla con fuente por fila) frente a dos agencias con precio publicado; FAQ nueva | mejora | 0 clics, 40 impresiones | [pendiente] | https://trello.com/c/BaDMWzsW |

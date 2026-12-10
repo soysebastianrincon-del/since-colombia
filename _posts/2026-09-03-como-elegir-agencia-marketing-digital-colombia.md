@@ -7,7 +7,7 @@ excerpt: "Elegir agencia no debería depender de quién promete más. Debería d
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-09-03 10:00:00 -0500
-last_modified_at: 2026-09-26
+last_modified_at: 2026-12-10
 hero: /img/elegir-agencia-marketing-digital-colombia.avif
 alt: "Cómo elegir una agencia de marketing digital en Colombia"
 tags: [elegir-agencia-marketing-digital-colombia, agencia-marketing-colombia, contratar-agencia]
@@ -28,6 +28,8 @@ faq:
     respuesta: "Primeros lugares garantizados en Google, resultados sin números concretos, reportes confidenciales o incomprensibles, cuentas publicitarias a nombre de la agencia, permanencias de 6 a 12 meses desde el inicio y equipos sin nombres verificables."
   - pregunta: "¿Es mejor una agencia o un freelancer?"
     respuesta: "Un freelancer puede servir para tareas puntuales. Una agencia conviene cuando necesitas estrategia, diseño, pauta, contenido, analítica y continuidad sin depender de una sola persona."
+  - pregunta: "¿Cuánto le cuesta a una empresa un community manager en nómina en Colombia?"
+    respuesta: "En 2026, con el salario mínimo ($1.750.905) más auxilio de transporte, prestaciones y aportes, unos $2.716.000 al mes si la empresa está exonerada de salud, SENA e ICBF por el artículo 114-1 del Estatuto Tributario, y unos $2.952.000 si no lo está. Con un salario de $2.500.000, el promedio de 10 avisos de community manager con rango salarial en elempleo.com (octubre de 2026), el costo sube a unos $3.752.000 al mes con la exoneración y a unos $4.089.000 sin ella."
 ---
 
 **En resumen:** Para elegir una agencia de marketing digital en Colombia revisa seis cosas: casos verificables, método de trabajo, claridad de precios, reportes orientados a negocio, propiedad de cuentas y equipo asignado. Una agencia seria no promete ventas inmediatas ni primer lugar en Google; explica qué puede controlar, qué depende del mercado y cómo va a medir el avance.
@@ -190,6 +192,85 @@ Estas otras preguntas revelan rápido si la agencia es profesional o improvisada
 </div>
 
 Una agencia conviene cuando necesitas varias habilidades coordinadas sin armar equipo desde cero: estrategia, contenido, diseño, campañas, SEO, analítica y optimización. Para muchas pymes colombianas, ese punto de equilibrio empieza cuando el presupuesto mensual supera $1.500.000 COP. La guía de [agencia vs equipo interno de marketing]({{ '/blog/agencia-vs-equipo-interno-marketing/' | relative_url }}) desglosa costos y riesgos de cada camino. Si también evalúas agencias creativas o de medios, mira la comparativa de la [mejor agencia de publicidad en Colombia]({{ '/blog/mejor-agencia-publicidad-colombia/' | relative_url }}).
+
+### Un community manager en nómina cuesta desde $2,7 millones al mes en Colombia (2026)
+
+Con el salario mínimo de 2026, un community manager contratado por la empresa le cuesta unos $2.716.000 al mes, 1,55 veces su salario, al sumar auxilio de transporte, prestaciones y aportes de ley. Con un salario de $2.500.000 el costo sube a unos $3.752.000 al mes.
+
+<div class="table_blog">
+  <table>
+    <thead>
+      <tr>
+        <th>Concepto y fuente</th>
+        <th>Con salario mínimo</th>
+        <th>Con salario de $2.500.000</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Salario<br>Fuente: <a href="https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1469_2025.htm" target="_blank" rel="noopener">Decreto 1469 de 2025</a> (mínimo) y <a href="https://www.elempleo.com/co/ofertas-empleo/trabajo-community-manager" target="_blank" rel="noopener">elempleo.com</a> (referencia)</td>
+        <td data-label="Con salario mínimo">$1.750.905</td>
+        <td data-label="Con salario de $2.500.000">$2.500.000</td>
+      </tr>
+      <tr>
+        <td>Auxilio de transporte (hasta 2 salarios mínimos)<br>Fuente: <a href="https://normograma.mintic.gov.co/mintic/compilacion/docs/decreto_1470_2025.htm" target="_blank" rel="noopener">Decreto 1470 de 2025</a></td>
+        <td data-label="Con salario mínimo">$249.095</td>
+        <td data-label="Con salario de $2.500.000">$249.095</td>
+      </tr>
+      <tr>
+        <td>Prima de servicios (30 días de salario por año, 8,33 %)<br>Fuente: <a href="https://cancilleria.gov.co/sites/default/files/Normograma/docs/codigo_sustantivo_trabajo_pr010.htm" target="_blank" rel="noopener">Código Sustantivo del Trabajo, art. 306</a></td>
+        <td data-label="Con salario mínimo">$166.667</td>
+        <td data-label="Con salario de $2.500.000">$229.091</td>
+      </tr>
+      <tr>
+        <td>Cesantías (un mes de salario por año, 8,33 %)<br>Fuente: <a href="https://www.forvismazars.com/co/es/acerca-de-nosotros/noticias-publicaciones-y-media/nuestras-publicaciones/outsourcing/cesantias-e-intereses-de-cesantias2" target="_blank" rel="noopener">Forvis Mazars</a></td>
+        <td data-label="Con salario mínimo">$166.667</td>
+        <td data-label="Con salario de $2.500.000">$229.091</td>
+      </tr>
+      <tr>
+        <td>Intereses de cesantías (12 % anual)<br>Fuente: <a href="https://www.forvismazars.com/co/es/acerca-de-nosotros/noticias-publicaciones-y-media/nuestras-publicaciones/outsourcing/cesantias-e-intereses-de-cesantias2" target="_blank" rel="noopener">Forvis Mazars</a></td>
+        <td data-label="Con salario mínimo">$20.000</td>
+        <td data-label="Con salario de $2.500.000">$27.491</td>
+      </tr>
+      <tr>
+        <td>Vacaciones (15 días hábiles por año, 4,17 %)<br>Fuente: <a href="https://www.gerencie.com/porcentajes-prestaciones-sociales.html" target="_blank" rel="noopener">Gerencie.com</a></td>
+        <td data-label="Con salario mínimo">$72.954</td>
+        <td data-label="Con salario de $2.500.000">$104.167</td>
+      </tr>
+      <tr>
+        <td>Pensión, parte del empleador (12 %)<br>Fuente: <a href="https://auren.com/co/wp-content/uploads/2026/06/Vademecum-legal.pdf" target="_blank" rel="noopener">Auren, Vademécum legal 2026</a></td>
+        <td data-label="Con salario mínimo">$210.109</td>
+        <td data-label="Con salario de $2.500.000">$300.000</td>
+      </tr>
+      <tr>
+        <td>ARL, riesgo I (0,522 %, tarifa inicial)<br>Fuente: <a href="https://cancilleria.gov.co/normograma/compilacion/docs/decreto_1772_1994.htm" target="_blank" rel="noopener">Decreto 1772 de 1994, art. 13</a></td>
+        <td data-label="Con salario mínimo">$9.140</td>
+        <td data-label="Con salario de $2.500.000">$13.050</td>
+      </tr>
+      <tr>
+        <td>Caja de compensación (4 %)<br>Fuente: <a href="https://ugpp.gov.co/sites/default/files/Parafiscales/Cartilla-anexo-detallado-empleadores-V4.pdf" target="_blank" rel="noopener">UGPP</a></td>
+        <td data-label="Con salario mínimo">$70.036</td>
+        <td data-label="Con salario de $2.500.000">$100.000</td>
+      </tr>
+      <tr>
+        <td>Salud (8,5 %), SENA (2 %) e ICBF (3 %)<br>Exonerados por el <a href="https://actualicese.com/estatutotributario/114-1/" target="_blank" rel="noopener">artículo 114-1 del Estatuto Tributario</a></td>
+        <td data-label="Con salario mínimo">$0</td>
+        <td data-label="Con salario de $2.500.000">$0</td>
+      </tr>
+      <tr>
+        <td><strong>Total mensual</strong><br>Cálculo de Since con las tarifas de esta tabla</td>
+        <td data-label="Con salario mínimo"><strong>≈ $2.716.000</strong></td>
+        <td data-label="Con salario de $2.500.000"><strong>≈ $3.752.000</strong></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+Montos mensuales redondeados al peso, con la prima, las cesantías y las vacaciones provisionadas mes a mes. Los $2.500.000 son el promedio de los puntos medios de 10 ofertas de community manager con rango salarial publicadas en elempleo.com (avisos vistos en octubre de 2026): es salario ofrecido en avisos, no un estudio salarial.
+
+La exoneración de salud, SENA e ICBF aplica a sociedades y personas jurídicas que declaran renta, y a personas naturales con dos o más trabajadores, por cada trabajador que gana menos de 10 salarios mínimos. Sin ella, el costo sube a unos $2.952.000 con el mínimo y a unos $4.089.000 con $2.500.000. Son cifras de 2026: el salario mínimo de 2027 todavía no está definido, el decreto del mínimo de 2026 [tenía un proceso de nulidad abierto en el Consejo de Estado a octubre de 2026](https://www.portafolio.co/economia/gobierno/consejo-de-estado-reactiva-el-aumento-del-23-del-salario-minimo-de-2026-esto-determino-498416){:rel="noopener" target="_blank"} y un [proyecto de ley radicado el 29 de octubre de 2026](https://actualicese.com/pagos-seguridad-social-ley-rescate-economico/){:rel="noopener" target="_blank"} propone reducir la exoneración desde 2027 para salarios de más de dos mínimos; los dos casos de la tabla seguirían exonerados.
+
+Frente a eso, [Imagina Colombia](https://www.imaginacolombia.com/marketing-digital/community-manager){:rel="noopener" target="_blank"} publica planes de community manager de $1.596.640 a $4.500.000 al mes con IVA incluido, y [Kerawa Creativa](https://kerawacreativa.com/gestion-de-redes-sociales/){:rel="noopener" target="_blank"}, de $320.000 a $1.300.000 sin indicar si incluyen IVA (precios consultados el 10 de diciembre de 2026). El costo de una persona en nómina con el salario mínimo queda entre el plan Negocios ($2.700.000) y el Corporativo ($4.500.000) de Imagina, y por encima de todos los de Kerawa. No es una comparación pareja: la nómina paga a una sola persona, sin contar selección, equipo, software ni puesto de trabajo, mientras que cada plan de agencia trae entregables definidos (en Imagina, publicaciones, reels, calendario y reporte). Para un freelance no encontramos tarifas mensuales publicadas con fuente verificable en Colombia: pide su cotización por escrito y compárala con estas cifras.
 
 ### Cómo elegir según tu etapa
 

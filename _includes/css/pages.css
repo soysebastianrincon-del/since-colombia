@@ -969,6 +969,22 @@
 }
 }
 
+/* Tablas del blog: enlaces al tamaño del texto y etiqueta de columna cuando la fila se apila */
+.table_blog {
+  a {
+    font-size: inherit;
+  }
+
+  @media (width < 700px) {
+    td[data-label]::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 0.8em;
+      font-weight: 700;
+    }
+  }
+}
+
 .post-meta {
   display: flex;
   gap: 1rem;

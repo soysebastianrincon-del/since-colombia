@@ -141,3 +141,11 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Por qué: medición acordada por Julián el 2-dic (ventana 2 a 8-dic). El core update de diciembre seguía sin desplegarse; el spam update de diciembre empezó el 8-dic.
 - Resultado: sin recuperación (sitio 13 clics y posición 35,7 frente a 54 y 21,8). Servicio SEO en posición 50,9 y «Qué es B2B» con 346 impresiones frente a 1.982.
 - Cambió: commit `5c509be` (6 encabezados del servicio SEO como antes de `a8bf202`; title de B2B con «Significado» como antes de `0be4277`), publicado en Cloudflare Pages y comprobado en vivo. Tabla y decisión en `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md`. Medición a 28 días: 2027-01-07.
+
+### 2026-12-10 (tarde) - Las 3 tarjetas de Colombia: diseño web, Bogotá y costo de un empleado
+- Por qué: mismas 3 tarjetas que se cerraron en Ecuador el 10-dic (traspaso `planes/2026-12-10-traspaso-tarjetas-colombia.md`). El core update de diciembre seguía sin desplegarse.
+- `/servicios/creacion-paginas-web/`: línea de plazo, propiedad y costo anual bajo los planes; FAQ de plazo y de pago único iguales a la línea. Datos comprobados el 10-dic en juli.com.co (cómo trabajamos, consultorio en Google y cuánto cuesta una página web). Sin alargar: se quitó relleno, incluida la cifra sin fuente del 87 %.
+- `/publicidad-digital-bogota/`: «Bogotá» de 35 a 10 en texto visible; cifras sin fuente fuera (11,9 millones, 62 %, 46 %, 791 startups, 84 %, 99,5 %, tres casos anónimos y «resultado típico»); suma redes sociales, marca, experiencia y el caso de la Dra. Jazmín Landazábal. Title, description, H1 y H2 con clics sin cambios.
+- `/blog/como-elegir-agencia-marketing-digital-colombia/`: bloque del costo de un community manager en nómina (≈ $2.716.000 con el mínimo, ≈ $3.752.000 con $2.500.000) con fuente por fila, comparación con Imagina Colombia y Kerawa Creativa (precios comprobados el 10-dic) y FAQ nueva. Freelance sin fuente: el texto lo dice.
+- Revisado por `eq-verificador` y `eq-revisor`. Sin build local (sin gemas en la sesión). Registro creado: `registro-cambios-seo.md`.
+- Fuera del alcance, para la orden de cambios del sitio: «+70 empresas» y precios de la FAQ y la description de Bogotá, «leads en 30 días» en su FAQ, «más de 150 proyectos», «hosting de por vida» del schema, «menos de 2 segundos» y «Descargar gratis» en diseño web.
