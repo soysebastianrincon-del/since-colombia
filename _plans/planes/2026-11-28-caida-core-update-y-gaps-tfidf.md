@@ -122,3 +122,30 @@ Search Console, solo Colombia. Clics / impresiones / posición. Base 1 = 26-oct 
 | `/blog/que-es-b2b-…/` | 1 / 852 / 9,2 | 0 / 1.982 / 7,7 | 1 / 488 / 15,4 | No recuperó: pierde 3 de cada 4 impresiones |
 
 Decisión: se mantienen las dos reversiones de la tarjeta https://trello.com/c/ZEdKS6Zq (H2 del servicio SEO y «Significado» en B2B). Se aplican el 10-dic si la ventana del 2 al 8-dic confirma esta lectura, como decidió Julián el 2-dic. Ojo: el 4-dic se publicaron cambios de repetición en B2C, diseño web y branding (`1935406`); branding queda fuera de la comparación del 10-dic.
+
+## Veredicto del 10-dic: no hay recuperación; se aplicaron las dos reversiones
+
+Comprobado antes en el Search Status Dashboard: el «December 2026 core update» sigue solo preanunciado (entrada informativa del 24-nov, sin aviso de despliegue al 10-dic), así que la ventana vale. Factor aparte: el «December 2026 spam update» empezó el 8-dic (duró 1 día y 4 horas) y toca el último día de la ventana.
+
+Search Console, solo Colombia (`col`). Clics / impresiones / posición. Base 1 = 26-oct a 1-nov; base 2 = 2 a 8-nov; después = 2 a 8-dic.
+
+| Página | Base 1 | Base 2 | Después | Lectura |
+|---|---|---|---|---|
+| Sitio completo | 54 / 8.061 / 21,8 | 43 / 9.395 / 20,1 | 13 / 9.042 / 35,7 | No recuperó; los clics bajan a un cuarto |
+| `/` | 1 / 1.392 / 32,3 | 2 / 1.535 / 31,4 | 0 / 1.887 / 41,6 | No recuperó (cambio propio `625a358` del 30-nov) |
+| `/publicidad-digital-bogota/` | 7 / 806 / 34,6 | 3 / 749 / 31,1 | 1 / 1.893 / 46,1 | No recuperó (tarjeta de Sofía) |
+| `/servicios/posicionamiento-web-seo/` | 2 / 745 / 10,4 | 0 / 246 / 10,8 | 0 / 124 / 50,9 | No recuperó: se revierte |
+| `/blog/que-es-b2b-significado-ejemplos-colombia/` | 1 / 852 / 9,2 | 0 / 1.982 / 7,7 | 2 / 346 / 18,6 | No recuperó (5,7 veces menos impresiones que la base 2): se revierte |
+| `/blog/que-es-b2c-significado-ejemplos-colombia/` | 1 / 280 / 8,6 | 0 / 340 / 8,1 | 0 / 127 / 11,3 | No recuperó (cambio `1935406` del 4-dic) |
+| `/servicios/creacion-paginas-web/` | 1 / 919 / 46,2 | 0 / 952 / 44,8 | 0 / 1.191 / 54,7 | No recuperó (cambio `1935406`) |
+| `/servicios/administracion-redes-sociales/` | 7 / 273 / 23,8 | 4 / 273 / 23,1 | 0 / 584 / 27,8 | No recuperó |
+| `/servicios/branding/` | 0 / 151 / 12,3 | 0 / 176 / 24,9 | 0 / 278 / 45,7 | Fuera de la comparación (cambio `1935406`) |
+| `/marketing-digital-cali/` | 0 / 394 / 46,2 | 0 / 462 / 48,7 | 0 / 960 / 36,1 | Mejora la posición |
+| `/blog/como-hacer-publicidad-en-google-ads-en-colombia/` | 0 / 119 / 10,4 | 0 / 226 / 13,6 | 0 / 41 / 26,0 | No recuperó |
+
+Decisión (tarjeta https://trello.com/c/ZEdKS6Zq), commit `5c509be`, publicado el 10-dic y comprobado en vivo:
+
+- Servicio SEO: los 6 encabezados del servicio vuelven a como estaban antes de `a8bf202` («Por qué elegir Since como agencia SEO en Bogotá…», «Agencia de posicionamiento web enfocada en ventas», «Cada página de tu web como parte del embudo de ventas», «Optimización técnica avanzada», «Desarrollo de contenido estratégico», «Análisis y optimización constante»). El 7.º cambio de ese commit (tarjeta de recursos, «Guía gratuita de estrategia digital») no se devolvió: choca con la decisión del 8-dic de retirar toda oferta gratis.
+- «Qué es B2B»: el title vuelve a «¿Qué es B2B? Significado y ejemplos en Colombia». La meta de `22ae8a4` y el enlace a servicios de `0be4277` se quedan (un solo tipo de cambio).
+- `last_modified_at` sin tocar: son reversiones de encabezados y title, no contenido nuevo.
+- Las dos páginas no se tocan durante 28 días. **Medición: 2027-01-07**, ventana del 31-dic al 6-ene contra 2 a 8-dic. Si el core update de diciembre empieza antes, se espera a que termine y pasen 7 días.

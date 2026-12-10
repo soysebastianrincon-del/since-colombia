@@ -136,3 +136,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Respuestas de Julián (14:41): ningún país incluye video; se retira toda oferta gratis; «desde 2018» y «más de 100 empresas»; Julián es el asociado profesional que gerencia la web y el SEO, y sus precios de web y SEO son los de juli.com.co; permanencia: ninguna; cada país es una agencia propia que enlaza a los otros dos como sedes aparte; facturación, impuestos, titularidad, aprobaciones y contactos de Ecuador y México están fuera del alcance.
 - Cambió: `_plans/ficha.md` (sin `[dato]` ni `[confirmar]` en lo respondido; 30/29 a 10/18), `_plans/informes/2026-12-08-fichas-hallazgos.md` (pedido reducido a teléfono de la ficha y 3 casos; 9 grupos de cambios de sitio, sin hacer) y `_plans/ESTADO-DEL-PROYECTO.md`. Ninguna página tocada. Commit previo: `2a5fa6a`.
 - Plan y orden: `~/dev/claude-personal/planes/2026-12-08-since-por-pais-fichas-y-estudio-de-keywords-de-colombia-ecua.md` (casilla 10).
+
+### 2026-12-10 - Veredicto de la caída de noviembre y reversiones del servicio SEO y B2B
+- Por qué: medición acordada por Julián el 2-dic (ventana 2 a 8-dic). El core update de diciembre seguía sin desplegarse; el spam update de diciembre empezó el 8-dic.
+- Resultado: sin recuperación (sitio 13 clics y posición 35,7 frente a 54 y 21,8). Servicio SEO en posición 50,9 y «Qué es B2B» con 346 impresiones frente a 1.982.
+- Cambió: commit `5c509be` (6 encabezados del servicio SEO como antes de `a8bf202`; title de B2B con «Significado» como antes de `0be4277`), publicado en Cloudflare Pages y comprobado en vivo. Tabla y decisión en `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md`. Medición a 28 días: 2027-01-07.
