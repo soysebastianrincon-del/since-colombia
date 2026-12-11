@@ -15,6 +15,8 @@
   {%- when 'tel' -%}{%- capture _href -%}tel:+57{{ site.telefono }}{%- endcapture -%}
   {%- when 'mailto' -%}{%- capture _href -%}mailto:{{ site.email }}{%- endcapture -%}
   {%- when 'compartir' -%}{%- capture _href -%}https://wa.me/?text={{ _msg }}{%- endcapture -%}
-  {%- else -%}{%- capture _href -%}https://wa.me/57{{ site.telefono }}{% if _msg %}?text={{ _msg }}{% endif %}{%- endcapture -%}
+  {%- else -%}
+    {%- unless _msg -%}{%- capture _wa_texto -%}{% include wa-mensaje.html %}{%- endcapture -%}{%- assign _msg = _wa_texto | strip | url_encode -%}{%- endunless -%}
+    {%- capture _href -%}https://wa.me/57{{ site.telefono }}?text={{ _msg }}{%- endcapture -%}
 {%- endcase -%}
-<a href="{{ _href }}"{% if include.location %} data-location="{{ include.location }}"{% endif %}{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.target %} target="{{ include.target }}"{% endif %}{% if include.rel %} rel="{{ include.rel }}"{% endif %}{% if include.attrs %} {{ include.attrs }}{% endif %}>{{ include.texto }}</a>
+<a href="{{ _href }}"{% if include.location %} data-location="{{ include.location }}"{% endif %}{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.target %} target="{{ include.target }}"{% elsif _href contains "wa.me/" %} target="_blank"{% endif %}{% if include.rel %} rel="{{ include.rel }}"{% elsif _href contains "wa.me/" and include.target == nil %} rel="noopener"{% endif %}{% if include.attrs %} {{ include.attrs }}{% endif %}>{{ include.texto }}</a>

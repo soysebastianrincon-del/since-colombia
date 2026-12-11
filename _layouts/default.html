@@ -103,13 +103,13 @@ layout: compress
   })();
   </script>
 {%- comment -%}
-  canales.js 3.1 (sustituye a lead-whatsapp.js 2.1) mide TODOS los clics hacia
-  WhatsApp, abre WhatsApp (movil: wa.me; computador: pregunta app o Web una
-  vez y lo recuerda) y ensena el cuadro de recuperacion de lead. Respeta el
-  numero propio de cada enlace, que en estas paginas de ciudad puede no ser
-  el general. Evento: data-wa-event="whatsapp_contact" del <body>.
+  canales.js 4.0 mide TODOS los clics hacia WhatsApp sin cambiar el destino: el
+  enlace es wa.me escrito en el HTML y el navegador lo sigue (en el computador,
+  WhatsApp ofrece la app o la web). Respeta el numero propio de cada enlace, que en
+  estas paginas de ciudad puede no ser el general. Evento: data-wa-event="whatsapp_contact"
+  del <body>.
 {%- endcomment -%}
-<script src="{{ '/js/canales.js' | relative_url }}?v=3.2" defer></script>
+<script src="{{ '/js/canales.js' | relative_url }}?v=4.0" defer></script>
 </body>
 
 </html>
