@@ -149,3 +149,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - `/blog/como-elegir-agencia-marketing-digital-colombia/`: bloque del costo de un community manager en nómina (≈ $2.716.000 con el mínimo, ≈ $3.752.000 con $2.500.000) con fuente por fila, comparación con Imagina Colombia y Kerawa Creativa (precios comprobados el 10-dic) y FAQ nueva. Freelance sin fuente: el texto lo dice.
 - Revisado por `eq-verificador` y `eq-revisor`. Sin build local (sin gemas en la sesión). Registro creado: `registro-cambios-seo.md`.
 - Fuera del alcance, para la orden de cambios del sitio: «+70 empresas» y precios de la FAQ y la description de Bogotá, «leads en 30 días» en su FAQ, «más de 150 proyectos», «hosting de por vida» del schema, «menos de 2 segundos» y «Descargar gratis» en diseño web.
+
+### 2026-12-11 - Titularidad de cuentas en redes y Ads
+- Por qué: tarjeta «Pedir a Since los 6 datos» (https://trello.com/c/uA7yMWpS). Julián respondió el 11-dic: todo queda a nombre del cliente, sin permanencia, el SEO lo hace él (desde 2019), el NIT no va y los plazos son los de juli.com.co.
+- Cambió: nota bajo los planes de `/servicios/campanas-ads-y-embudos-de-venta/` y `/servicios/administracion-redes-sociales/` (cuentas y perfiles a nombre del cliente).
+- En espera: la página de SEO (nota de quién hace el SEO, plazos de juli.com.co y SEO B2B desde $1.600.000 para 2027) no se toca antes de la lectura del 2027-01-07 de las reversiones del 10-dic.
