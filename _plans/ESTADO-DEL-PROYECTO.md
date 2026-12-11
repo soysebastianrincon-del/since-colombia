@@ -1,6 +1,6 @@
 # Estado del proyecto Since Marketing Colombia (since-web)
 
-> Actualizado: 2026-12-08 · último commit registrado: 2a5fa6a
+> Actualizado: 2026-12-11 · último commit registrado: 469617a
 
 El sitio está en SEO continuo. El 28-nov se acordó no tocar páginas existentes hasta medir el 3-dic la caída de noviembre (posición media 21,7 → 30,8 tras el core update del 10 al 24-nov y los cambios propios del 6 y 9-nov). **La pausa se rompió el 30-nov:** el commit `625a358` (Camilo) cambió dos H2 de la home y añadió un enlace en un post; ver el pendiente 1.
 
@@ -43,6 +43,7 @@ Antes de editar, lee `.claude/CLAUDE.md`: en este repo no se usa la herramienta 
 10. **Cambios de sitio por las respuestas del 8-dic** (9 grupos, `informes/2026-12-08-fichas-hallazgos.md`): quitar «gratis», «más de 70» a «más de 100», precio del agente de IA, precios de web y SEO iguales a los de juli, bloque del asociado con enlace a juli.com.co, sedes enlazadas, textos de permanencia, teléfono de Venezuela y Panamá. Orden aparte, después del veredicto del 10-dic y con `eq-guardian` por URL.
 
 Fuera de la lista de prioridad, sin fecha: enlaces externos (DA 11 frente a 17-31 de la competencia; directorios y medios en `archivo/2026-09-26-caida-home-canibalizacion.md`), paddings internos a tokens `--space-*` (`archivo/2026-10-08-espaciado-uniforme.md`) y service worker para imágenes, CSS y JS como en `C:\dev\sitios\hermes-gamba\sw.js`, después de versionar con `?v=` los 5 archivos CSS/JS locales que no lo llevan.
+- Push del cambio de WhatsApp sin cuadro (commit 469617a, local): espera el sí de Julián. Al publicar, medir la tasa de clics de WhatsApp por sesión y dispositivo, 4 semanas antes y 4 después (paso 6 del plan `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`).
 
 ## Pendientes de Since: 3 datos, reescritos en `informes/2026-12-08-pedido-since.md`
 
