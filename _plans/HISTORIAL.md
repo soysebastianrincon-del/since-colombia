@@ -158,3 +158,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 ### 2026-12-11 — WhatsApp sin cuadro «¿App o WhatsApp Web?»
 - Se quita el cuadro propio; cada botón es `https://wa.me/NUM?text=…` con `target="_blank"` y la medición es un solo push al dataLayer en el clic. Commit 469617a (local, sin push). Plan: `~/dev/claude-personal/planes/2026-12-11-whatsapp-sin-cuadro.md`.
 - Vuelve a medir en el clic; los botones salen con `?text=` y `_blank`.
+
+### 2026-12-13 — GTM solo en el dominio real
+- Por qué: GA4 recibía visitas de localhost, 127.0.0.1 y vistas previas (tarjeta https://trello.com/c/LGyHiMC7).
+- Cambió en `_includes/head.html`: gtm.js solo se pide si el host es `agenciasincemarketing.com`, con o sin www. Sin condición de Liquid: el build de Cloudflare Pages se configura en el panel y no se sabe si usa `JEKYLL_ENV=production` [confirmar].
+- Comprobado el 2026-12-14: build de producción y local sin errores (en local no sale el código de Google o solo se pide en el dominio real), el HTML cambia solo en ese bloque frente a `main`, y `auditoria.py` sin problemas nuevos.
+- Sin publicar: rama `gtm-solo-produccion`, espera el sí. Falta la excepción de host en el contenedor de GTM (cuenta de GTM, con el sí de Julián o Camilo).

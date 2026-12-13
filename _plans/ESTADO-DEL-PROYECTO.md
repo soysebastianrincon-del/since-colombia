@@ -1,6 +1,6 @@
 # Estado del proyecto Since Marketing Colombia (since-web)
 
-> Actualizado: 2026-12-11 · último commit registrado: 469617a
+> Actualizado: 2026-12-13 · último commit registrado: 469617a · rama local `gtm-solo-produccion` sin push (espera el sí)
 
 El sitio está en SEO continuo. El 28-nov se acordó no tocar páginas existentes hasta medir el 3-dic la caída de noviembre (posición media 21,7 → 30,8 tras el core update del 10 al 24-nov y los cambios propios del 6 y 9-nov). **La pausa se rompió el 30-nov:** el commit `625a358` (Camilo) cambió dos H2 de la home y añadió un enlace en un post; ver el pendiente 1.
 
@@ -12,7 +12,7 @@ Antes de editar, lee `.claude/CLAUDE.md`: en este repo no se usa la herramienta 
 
 - **Repo y publicación:** `Klerpson/since-web`, rama `main`. Cada push lo despliega la integración de Git de Cloudflare Pages (proyecto `since-web`), detrás del proxy de Cloudflare. No hay workflow en el repo, ni Netlify ni GitHub Pages. En local: `bundle exec jekyll serve`.
 - **Redirecciones:** lista de Bulk Redirects de Cloudflare (`datos/cloudflare-bulk-redirects.csv`, 81 reglas) y `_redirects` con sintaxis de Pages (`301`, nunca `301!`). Comprobado el 30-nov: 7 de 7 reglas probadas dan 301 al destino correcto. Toda redirección nueva va en el CSV, en `_redirects` y en el `redirect_from:` del destino.
-- **Medición:** GA4 `properties/497036253`. Eventos clave (30-nov): `whatsapp_contact`, `contact_click`, `generate_lead`, `qualify_lead`, `close_convert_lead` y `purchase`; `page_view` ya no lo es. `whatsapp_contact` es evento clave desde el 7-oct y desde el 18-nov se dispara al abrir WhatsApp (`js/canales.js`, commit `352bf19`): las conversiones de antes y después del 18-nov no son comparables. Hasta el 4-nov el aviso de cookies arrancaba en denegado y GA4 veía cerca de la mitad de las visitas de Search Console.
+- **Medición:** GA4 `properties/497036253`. Eventos clave (30-nov): `whatsapp_contact`, `contact_click`, `generate_lead`, `qualify_lead`, `close_convert_lead` y `purchase`; `page_view` ya no lo es. `whatsapp_contact` es evento clave desde el 7-oct y desde el 18-nov se dispara al abrir WhatsApp (`js/canales.js`, commit `352bf19`): las conversiones de antes y después del 18-nov no son comparables. Hasta el 4-nov el aviso de cookies arrancaba en denegado y GA4 veía cerca de la mitad de las visitas de Search Console. **2026-12-13, sin publicar (rama `gtm-solo-produccion`):** GTM solo carga en `agenciasincemarketing.com`; falta la excepción de host en el contenedor (https://trello.com/c/LGyHiMC7).
 - **Search Console:** propiedad `https://agenciasincemarketing.com/`, cuenta «seo».
 - **Indexación:** `sitemap.xml` con `lastmod` real desde el 10-nov (`06492a1`); el aviso a buscadores sale de `C:\dev\apps\indexar-clientes`.
 - **Ficha de Google:** existe en Bogotá («Since | Agencia de marketing digital», Cra. 59 #152-52 piso 4); su mapa está incrustado en `/contacto/` desde el 24-nov. El 7-oct tenía 5,0 con 2 reseñas y un teléfono distinto al del sitio (ver `ficha.md`). Sin fichas en EC, VE, PA ni MX.
