@@ -164,3 +164,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Cambió en `_includes/head.html`: gtm.js solo se pide si el host es `agenciasincemarketing.com`, con o sin www. Sin condición de Liquid: el build de Cloudflare Pages se configura en el panel y no se sabe si usa `JEKYLL_ENV=production` [confirmar].
 - Comprobado el 2026-12-14: build de producción y local sin errores (en local no sale el código de Google o solo se pide en el dominio real), el HTML cambia solo en ese bloque frente a `main`, y `auditoria.py` sin problemas nuevos.
 - Publicado el 2026-12-14 con el sí de Camilo (commit `65f8a6a` en `main`; despliegue correcto). Falta la excepción de host en el contenedor de GTM (cuenta de GTM, con el sí de Julián o Camilo).
+
+### 2026-12-14 — Eventos clave de GA4 (tarjeta https://trello.com/c/Dp0cOvdX)
+- Por qué: la tarjeta pedía quitar `page_view` de eventos clave porque inflaba los contactos. Revisado por la API el 13-dic: `page_view` solo fue evento clave del 7-oct al 9-nov (de ahí los 1.370 de la tarjeta); ya no lo era. Lo que sí inflaba era el recuento por evento: 422 `whatsapp_contact` en 178 sesiones (13-sep a 12-dic).
+- Cambió en GA4 `properties/497036253` (Administrar > Eventos > Eventos clave, desde el Chrome de Camilo con su sí): `whatsapp_contact`, `contact_click` y `generate_lead` pasan a «Una vez por sesión»; se desmarcan `qualify_lead` y `close_convert_lead`, que el sitio nunca envía. `purchase` queda (es de Google y no se puede borrar). Comprobado por la API el mismo día.
+- Sin Google Ads vinculado a la propiedad: el paso 3 de la tarjeta no aplica.
+- Efecto: desde el 14-dic un evento clave es una sesión con contacto real (WhatsApp, teléfono, correo, agenda o el formulario de recursos). No comparar con las cifras anteriores.
