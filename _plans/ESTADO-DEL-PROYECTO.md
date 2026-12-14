@@ -29,21 +29,21 @@ Antes de editar, lee `.claude/CLAUDE.md`: finales LF, cada `hero:` necesita 5 va
 
 ## Pendientes nuestros: 9
 
-1. **Cambios de sitio por las respuestas del 8 y 11-dic** (`informes/2026-12-08-fichas-hallazgos.md`), en tandas de 3 o 4 páginas, sin tocar el servicio SEO ni B2B antes del 2027-01-07:
+1. **Cambios de sitio por las respuestas del 8 y 11-dic** (`informes/2026-12-08-fichas-hallazgos.md`; cifras y ofertas: https://trello.com/c/frNTtmYE, Sofía; contacto, NIT, asociado y sedes: https://trello.com/c/WnmGdvx1, Camilo), en tandas de 3 o 4 páginas, sin tocar el servicio SEO ni B2B antes del 2027-01-07:
    - «+70» o «más de 70» → «más de 100» en 11 archivos (`index.html`, `contacto.html`, `servicios.html`, `nosotros.html`, `blog/index.html`, `landing-leadsy.html`, redes sociales, 2 posts, `autor/sebastian-rincon.html`, `_data/authors.yml`).
    - «gratis» en 15 archivos: quitar toda oferta gratis (`recursos-gratuitos.html`, `landing-leadsy.html`, servicios); en los posts, revisar uno por uno si es oferta o uso informativo.
    - Precio del agente de IA fuera; Shopify $5.000.000 → «desde $4.500.000»; precios de la FAQ y la description de Bogotá; «leads en 30 días» en la FAQ de Bogotá.
    - Diseño web: «más de 150 proyectos», «hosting de por vida» del schema, «menos de 2 segundos» y «Descargar gratis».
    - `telefono_ve` de `_config.yml` → teléfono de Colombia; mención del NIT fuera de `aviso-legal.md` y `terminos-condiciones.md`.
    - Bloque del asociado con enlace a juli.com.co y sedes enlazadas en el pie.
-2. **Fases 2 y 3 del plan:** sacar Ecuador del sitio (14 puntos de mercados §8.1, con `telefono_ec`, `areaServed`, `contactPoint` y `llms.txt` línea 22) y hreflang `es-CO`, `es-EC`, `es-MX` y `x-default` en la home y los servicios (mercados §3). Necesita las decisiones 2 a 4 de Julián.
-3. **Servicio SEO después del 2027-01-07:** nota de quién hace el SEO (Julián, desde 2019), plazos de juli.com.co y «SEO B2B desde $1.600.000».
+2. **Fases 2 y 3 del plan** (https://trello.com/c/WnmGdvx1, Camilo): sacar Ecuador del sitio (14 puntos de mercados §8.1, con `telefono_ec`, `areaServed`, `contactPoint` y `llms.txt` línea 22) y hreflang `es-CO`, `es-EC`, `es-MX` y `x-default` en la home y los servicios (mercados §3). Necesita las decisiones 2 a 4 de Julián.
+3. **Servicio SEO después del 2027-01-07** (nota en https://trello.com/c/BAHF6yBg): nota de quién hace el SEO (Julián, desde 2019), plazos de juli.com.co y «SEO B2B desde $1.600.000».
 4. **Excepción de host en el contenedor de GTM** (https://trello.com/c/LGyHiMC7), con el sí de Julián o Camilo.
-5. **Repo al estándar** (`revisar-repo.py since-web`): `CLAUDE.md` en la raíz con lo propio de `.claude/CLAUDE.md` (que aún lista Ecuador y la paleta vieja), retirar las 6 skills del kit viejo y sacar de git `.claude/settings.local.json` y `.vscode/`. Cabecera «> Estado:» en 3 planes y `demos/` a `archivo/`.
-6. **`/autor/julian-franco/` aparece en 2 sitemaps:** sin causa confirmada desde el código.
+5. **Repo al estándar** (`revisar-repo.py since-web`; https://trello.com/c/LE9CANEW, Camilo): `CLAUDE.md` en la raíz con lo propio de `.claude/CLAUDE.md` (que aún lista Ecuador y la paleta vieja), retirar las 6 skills del kit viejo y sacar de git `.claude/settings.local.json` y `.vscode/`. Cabecera «> Estado:» en 3 planes y `demos/` a `archivo/`.
+6. **`/autor/julian-franco/` aparece en 2 sitemaps:** sin causa confirmada desde el código (punto 6 de https://trello.com/c/WnmGdvx1).
 7. **Fase 4, tema compartido:** migrar a `since-tema` con la paleta nueva (negro, blanco roto, plata y amarillo `#FFC302`) y quitar el naranja `#f59e0b` de `css/pages.css`.
-8. **Ficha de Google de Bogotá:** comprobar el 2027-01-02 que Since cambió el teléfono a 316 052 0942.
-9. **Venezuela:** reforzar `/blog/agencia-de-marketing-digital-caracas/`, sin URL nueva. Miami en espera por riesgo de páginas puerta.
+8. **Ficha de Google de Bogotá** (nota en https://trello.com/c/DRUsEjHq): comprobar el 2027-01-02 que Since cambió el teléfono a 316 052 0942.
+9. **Venezuela** (https://trello.com/c/TyGPSKq3, Sofía): reforzar `/blog/agencia-de-marketing-digital-caracas/`, sin URL nueva. Miami en espera por riesgo de páginas puerta.
 
 Fuera de la lista, sin fecha: enlaces externos (DA 11 frente a 17-31 de la competencia; `archivo/2026-09-26-caida-home-canibalizacion.md`), paddings a tokens `--space-*` (`archivo/2026-10-08-espaciado-uniforme.md`) y service worker después de versionar con `?v=` los 5 archivos CSS/JS locales.
 
@@ -53,7 +53,7 @@ Fuera de la lista, sin fecha: enlaces externos (DA 11 frente a 17-31 de la compe
 2. Resultados de los casos de la Dra. Jazmín Landazábal y de Haskell Venezuela.
 3. Lista de planes de redes nuevos (Mercurio retirado; los demás en revisión: no se publican precios de redes nuevos).
 
-## Pendientes de Julián: 7 decisiones
+## Pendientes de Julián: 7 decisiones (https://trello.com/c/cMjj5nOG)
 
 1. El sí y las fechas para enviar el pedido a Since.
 2. **Houston** (`agencia-marketing-digital-houston.html`, enlazada desde `_includes/nav.html`): sale, se redirige o se mantiene con ficha propia.
