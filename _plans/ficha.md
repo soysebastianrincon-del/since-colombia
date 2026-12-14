@@ -1,6 +1,6 @@
 # Ficha de Since Marketing Colombia (since-web)
 
-> Actualizada: 2026-12-08 (tarde) · Fuente de cada dato entre paréntesis · Creada por `cli-arranque` con lo que hay en el repo; un dato tomado del sitio entra como `[confirmar]` y se pide a Since (regla 3 del protocolo). Respuestas de Julián del 2026-12-08 a las 14:41 incorporadas.
+> Actualizada: 2026-12-14 (precios de juli.com.co del 12-dic y respuestas de Julián del 11-dic) · Fuente de cada dato entre paréntesis · Creada por `cli-arranque` con lo que hay en el repo; un dato tomado del sitio entra como `[confirmar]` y se pide a Since (regla 3 del protocolo). Respuestas de Julián del 2026-12-08 a las 14:41 incorporadas.
 > Sitio hermano por país: `~/dev/sitios/since-ecuador` (Ecuador) y `~/dev/sitios/since-mexico` (México). Cada país es un proyecto independiente con su propia ficha.
 
 ## Negocio
@@ -8,7 +8,7 @@
 - **Nombre comercial y razón social:** la marca es «Since Marketing» (Julián, 2026-12-08). Razón social: fuera del alcance web y SEO (Julián, 2026-12-08). Grafía por país: propuesta en `_plans/informes/2026-12-08-nombre-por-pais.md`, pendiente de aprobación de Julián. Marca y diseño: ver el punto siguiente.
 - **Marca y diseño (Since, 2026-12-08):** el mismo diseño en los tres países, con el tema compartido `since-tema`. Logo amarillo y blanco sobre fondo negro; menú y página en blanco; separadores de sección plateados o difuminados; pie negro (el detalle lo decide el equipo). Nada de naranja. Cada sitio se presenta como agencia de su país: este, como agencia de Colombia. Grafía por país: propuesta en `_plans/informes/2026-12-08-nombre-por-pais.md`, pendiente de aprobación de Julián.
 - **Rol de Julián (Julián, 2026-12-08):** es el asociado profesional de Since que gerencia la web y el SEO. Los sitios deben transmitirlo y enlazar a su sitio, juli.com.co. Los precios, plazos, condiciones y cualquier aclaración sobre páginas web y SEO son los de juli.com.co (fuente: `~/dev/sitios/juli/_data/precios.yml`, `_data/proceso.yml` y `_plans/ficha.md`).
-- **Identificación fiscal:** fuera del alcance web y SEO (Julián, 2026-12-08). `aviso-legal.md` y `terminos-condiciones.md` imprimen `{{site.nit}}`, variable que `_config.yml` no define: hoy el NIT sale vacío (hallazgo; se corrige en la orden de cambios del sitio).
+- **Identificación fiscal:** el NIT no se publica (Julián, 2026-12-11). `aviso-legal.md` y `terminos-condiciones.md` imprimen `{{site.nit}}`, variable que `_config.yml` no define: hoy sale vacío y se quita la mención en la orden de cambios del sitio.
 - **Sector:** agencia de marketing digital (`.claude/CLAUDE.md`) [confirmar]. Sector con normas propias (salud, legal, financiero): no. Los clientes de salud no cambian la norma de Since.
 - **Sedes y dirección:** Bogotá, Cra. 59 #152-52, piso 4 (`_includes/schema.html`, `_config.yml` `mapa`; estado: ficha de Google de Bogotá) [confirmar]. Cada país se presenta como una agencia de ese país, para que el cliente no tema por facturación, impuestos ni bancos; este sitio es la agencia de Colombia y enlaza a los de Ecuador y México como sedes aparte, nunca como filiales. Ningún sitio dice que desde Colombia se atiende a los otros países; no se inventa ninguna dirección (Julián, 2026-12-08).
 - **Teléfono, WhatsApp y correo:**
@@ -42,8 +42,8 @@ Precios de redes, Ads y branding: los que hoy publica el sitio, todos `[confirma
 | Manejo de redes sociales, plan Júpiter Premium | $2.600.000/mes; en revisión | [dato] | `_servicios/administracion-redes-sociales.html`, línea 187 [confirmar] |
 | Manejo de redes sociales, «desde» nuevo | [dato] | [dato] | planes nuevos que Since va a definir |
 | Campañas Ads y embudos de venta (honorarios, pauta aparte) | desde $800.000/mes | «Desde $800.000/mes» más la pauta | `_servicios/campanas-ads-y-embudos-de-venta.html`, líneas 12 y 216 [confirmar] |
-| Posicionamiento web SEO | los de juli: SEO B2B desde $3.000.000 COP/mes; con equipo dedicado desde $4.500.000; growth desde $6.500.000; SEO médico desde $2.000.000; por hora $45,5 USD; SEO internacional bilingüe desde 1.500 USD/mes | «desde», como en juli.com.co | `~/dev/sitios/juli/_data/precios.yml`; el sitio hoy publica «desde $1.500.000» en `_servicios/posicionamiento-web-seo.html` y cambia |
-| Creación de páginas web (corporativa, catálogo, tienda Shopify) | los de juli: corporativa desde $3.000.000 COP, pago único; amplia con blog desde $5.000.000; bilingüe desde $7.000.000; tienda Shopify desde $4.500.000; mantenimiento 32 USD por hora | «desde», como en juli.com.co | `~/dev/sitios/juli/_data/precios.yml`; el sitio hoy publica Shopify desde $5.000.000 en `_servicios/creacion-paginas-web.html` e `index.html` y cambia |
+| Posicionamiento web SEO | los de juli: SEO B2B desde $1.600.000 COP/mes; con equipo dedicado desde $4.500.000; growth desde $6.500.000; SEO médico desde $1.600.000; por hora $45,5 USD; SEO internacional bilingüe desde 1.500 USD/mes | «desde», como en juli.com.co | `~/dev/sitios/juli/_data/precios.yml` (commit `a13ce64c` del 2026-12-12); el sitio hoy publica «desde $1.500.000» en `_servicios/posicionamiento-web-seo.html` y cambia después de la lectura del 2027-01-07 |
+| Creación de páginas web (corporativa, catálogo, tienda Shopify) | los de juli: corporativa desde $3.000.000 COP, pago único; amplia con blog desde $5.000.000; bilingüe desde $7.000.000; tienda Shopify desde $4.500.000; catálogo Shopify con WhatsApp desde $2.000.000; mantenimiento 32 USD por hora | «desde», como en juli.com.co | `~/dev/sitios/juli/_data/precios.yml` (12-dic); el sitio hoy publica Shopify desde $5.000.000 en `_servicios/creacion-paginas-web.html` e `index.html` y cambia |
 | Branding (brandbook y manual de marca) | desde $600.000 | «paquetes desde $600.000 COP» | `_servicios/branding.html` |
 | Agente de IA para ventas | no se publica precio; la información se da aparte (Julián, 2026-12-08) | sin cifra | `_servicios/agente-ia-ventas.html` líneas 364-365 publican $500.000 COP con $1.000.000 tachado: se quitan |
 
@@ -53,7 +53,8 @@ Precios de redes, Ads y branding: los que hoy publica el sitio, todos `[confirma
 - **Descuentos y promociones vigentes:** ninguno. Regla de Since para el sitio: nunca ofrecer descuentos ni promociones (`.claude/CLAUDE.md`).
 - **Garantías:** ninguna confirmada. Ningún servicio tiene permanencia mínima: Since apuesta por que el buen servicio haga quedarse al cliente (Julián, 2026-12-08). «Sin permanencia» y «mes a mes» aparecen hoy en la página de Houston y en el kit de Ecuador.
 - **Lo que este negocio no hace:** creación audiovisual ni producción de video: ningún país incluye video por ahora (Julián, 2026-12-08; `since-ecuador/.claude/CLAUDE.md`).
-- **Plazos, renovación y titularidad:** el plazo de entrega de la web y el costo de renovación son los de juli.com.co (`_data/proceso.yml`, `_data/precios.yml`; no se preguntan a Since). A nombre de quién quedan dominio, hosting y cuentas: fuera del alcance web y SEO (Julián, 2026-12-08).
+- **Plazos, renovación y titularidad:** el plazo de entrega de la web y el costo de renovación son los de juli.com.co (`_data/proceso.yml`, `_data/precios.yml`; no se preguntan a Since). Dominio, hosting, cuentas y perfiles (web, redes y Ads) quedan a nombre del cliente, sin permanencia (Julián, 2026-12-11; publicado en redes y Ads con `da55325`).
+- **Quién hace el SEO:** Julián, desde 2019 (Julián, 2026-12-11).
 
 ## Afirmaciones
 
@@ -97,7 +98,7 @@ Años de experiencia de Julián: los de juli.com.co (desarrollo web desde 2009, 
 - **Bing Webmaster Tools:** [dato] (el estado de Colombia no lo registra).
 - **GA4:** `properties/497036253` (estado); GTM `GTM-M8WXMRJW` (`_includes/head.html`, `_layouts/default.html`); eventos de contacto en «Conversión».
 - **Redirecciones:** `_redirects` y lista de Bulk Redirects de Cloudflare (`_plans/datos/cloudflare-bulk-redirects.csv`; estado).
-- **`_plans/material/`:** la carpeta no existe y `.gitignore` no la excluye (`git check-ignore` no la reconoce): se crea y se ignora antes de recibir material de Since.
+- **`_plans/material/`:** existe y está fuera de git (`.gitignore`, comprobado con `git check-ignore` el 2026-12-14).
 
 ## Terceros aceptados en este sitio
 

@@ -170,3 +170,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Cambió en GA4 `properties/497036253` (Administrar > Eventos > Eventos clave, desde el Chrome de Camilo con su sí): `whatsapp_contact`, `contact_click` y `generate_lead` pasan a «Una vez por sesión»; se desmarcan `qualify_lead` y `close_convert_lead`, que el sitio nunca envía. `purchase` queda (es de Google y no se puede borrar). Comprobado por la API el mismo día.
 - Sin Google Ads vinculado a la propiedad: el paso 3 de la tarjeta no aplica.
 - Efecto: desde el 14-dic un evento clave es una sesión con contacto real (WhatsApp, teléfono, correo, agenda o el formulario de recursos). No comparar con las cifras anteriores.
+
+### 2026-12-14 — `_plans` limpio de la copia vieja que trajo `dac77db`, ficha y estado al día
+- Por qué: `dac77db` (10-dic) se armó sobre una copia de `_plans` anterior al 30-nov y volvió a meter `history/`, `AGENTS.md`, `temas/`, `cuentas-facebook/` y un CSV de redirecciones viejo (83 reglas, `include_subdomains=TRUE`), distinto del vigente de `datos/`.
+- Cambió: se borraron los duplicados exactos y el CSV viejo; las 12 bitácoras del 17-sep al 18-nov, el estado viejo (18-nov) y las auditorías de septiembre pasaron a `archivo/`. `ficha.md`: SEO B2B y médico desde $1.600.000 (juli.com.co, 12-dic), titularidad a nombre del cliente, SEO de Julián desde 2019 y NIT que no se publica (Julián, 11-dic). Estado reescrito tras el veredicto del 10-dic.
+- Corrección: el commit de WhatsApp `469617a` que la entrada del 11-dic da como «sin push» se publicó como `3b988e7`.
