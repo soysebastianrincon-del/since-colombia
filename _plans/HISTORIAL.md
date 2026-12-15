@@ -181,3 +181,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Con componentes: home, `/servicios/`, redes, Ads, web, branding, agente de IA, contacto y nosotros. SEO y «Qué es B2B» sin tocar hasta el 2027-01-07; H2 de 625a358 conservados.
 - Fase 2: «más de 100», sin «gratis» como oferta, Mercurio fuera y redes «a cotizar», precios web de juli.com.co, agente de IA sin precio ni descuento, sin teléfonos de Ecuador y Venezuela, `areaServed` CO-VE-PA, NIT fuera, cifras sin fuente fuera (sectores, ciudades, testimonios sin respaldo en la ficha).
 - Comparador contra main: cero palabras ni enlaces internos perdidos salvo los 2 vídeos de testimonios de la home (y sus VideoObject). Cambian descriptions de home, contacto, nosotros, Bogotá, recursos y hub, y title de redes (quitaba el plan de $750.000, que ya no existe). Similitud con Ecuador entre 0,016 y 0,171.
+
+### 2026-12-15 — Ajustes al lote de Colombia (nota del proyecto sobre b4eee5f)
+- Fuera el horario «lunes a viernes, 9:00 a 18:00» del texto de contacto y nosotros (sin confirmar en la ficha). El `openingHoursSpecification` del schema ya existía antes del rediseño y sigue: decide Julián.
+- `casos-exito-latinoamerica` (H1 y description) y `testimonios-de-clientes` (description) sin Ecuador. Línea vacía de «Denominación social» fuera de los legales.
+- Houston ya tenía su propio `areaServed` (Houston, Estados Unidos) en su Service; el sitio sigue en CO, VE y PA. `/recursos-gratuitos/` mantiene «gratuitos» en title y URL.
+- Includes viejos sin uso (`head`, `nav`, `footer`, `styles`, `scripts`, `css/styles.css`): comprobado con grep que nadie los llama; no se borran sin el sí de Julián.
