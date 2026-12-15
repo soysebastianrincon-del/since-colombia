@@ -3,10 +3,11 @@
   Páginas armadas con los componentes del tema (tema: componentes): solo los widgets (WhatsApp flotante, cookies y buscador).
   El resto conserva su cuerpo de antes: capa compat del tema y el CSS viejo de Colombia dentro de @layer compat.viejo.
 {%- endcomment -%}
+{%- assign sitio_v = site.time | date: '%Y%m%d%H%M' %}
 {%- if page.tema == "componentes" %}
-  <link rel="stylesheet" href="{{ '/css/styles-home.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/css/styles-home.css' | relative_url }}?v={{ sitio_v }}">
 {%- else %}
-  <link rel="stylesheet" href="{{ '/assets/tema/compat.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/tema/compat.css' | relative_url }}?v={{ sitio_v }}">
   <style>
   @layer compat.viejo {
   {% include css/critical.css %}
@@ -19,5 +20,5 @@
   {% if page.url == '/servicios/agente-ia-ventas/' %}{% include css/agente-ia-ventas.css %}{% endif %}
   }
   </style>
-  <link rel="stylesheet" href="{{ '/css/styles-pages.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/css/styles-pages.css' | relative_url }}?v={{ sitio_v }}">
 {%- endif %}
