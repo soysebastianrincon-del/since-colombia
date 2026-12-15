@@ -1,5 +1,7 @@
 # Rediseño de Colombia con el tema since-tema v0.5.0 y fase 2 por país (2026-12-15)
 
+> Estado: ejecutado (2026-12-15, `b4eee5f`, `e57a8ec`, `4cca317` y `85cf921`; en vivo).
+
 Pedido de Julián (2026-12-15, 00:08): Ecuador primero como piloto (publicado el 15-dic, commits `7f4740b` y `e80c666` de `since-ecuador`) y después Colombia, con la fase 2 por país a la vez. «Cuida sobre todo el contenido SEO. Puedes aumentar el número de secciones si es necesario pero cuidando el diseño ya establecido.» Publicación por lotes en `main` (Cloudflare Pages), con el comparador antes de cada push.
 
 ## Qué ya está hecho (infraestructura, 15-dic)
