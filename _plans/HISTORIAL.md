@@ -96,7 +96,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Demo aprobada de la sección «presencia internacional» (mapa con rutas que se dibujan con el scroll, tarjetas por país y selector; 0 JS), con referencias de 21st estudiadas a nivel de código.
 - Decisión: México se crea primero con el diseño nuevo como tema compartido y después se migran Colombia y Ecuador. Primera pasada de keywords de México (Ubersuggest, 2484). Todo en `planes/2026-12-02-mexico-y-rediseno.md`.
 
-## 2026-12-02 (tarde) — Since México: estudio, arquitectura, tema compartido y demo
+### 2026-12-02 (tarde) — Since México: estudio, arquitectura, tema compartido y demo
 
 - Proyecto nuevo `~/dev/sitios/since-mexico` (sin git todavía) y tema `~/dev/sitios/since-tema` (gema v0.1.0, sin repo). Documentos en `since-mexico/_plans/estrategia/` 01 a 04 y `investigacion/B-competidores.md`; animaciones en `since-mexico/_plans/animaciones.md`.
 - 14 SERP de México. «diseño de paginas web» descartada (SERP de gigantes); la página web apunta a «agencia de diseño web». Ciudades a fase 2, solo con caso local.
@@ -106,7 +106,7 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Colombia y Ecuador sin cambios.
 
 
-## 2026-12-02 (noche): la medición de la caída se pasa al 10-dic
+### 2026-12-02 (noche): la medición de la caída se pasa al 10-dic
 
 - Search Status Dashboard: el core update de noviembre terminó el 24-nov (06:03 PST) y el de diciembre está preanunciado desde el 24-nov, sin lanzar. La ventana 25-nov a 1-dic cae en los 7 días posteriores al update.
 - Decisión de Julián: lectura preliminar el 3-dic y veredicto el 10-dic con la ventana del 2 al 8-dic. Ninguna página tocada.
@@ -192,3 +192,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 
 - Home, `/servicios/creacion-paginas-web/` y `/servicios/agente-ia-ventas/` anuncian es-CO, es-EC y x-default (es-CO) desde `_data/versiones.yml`, el mismo archivo que since-ecuador. El include va en `_includes/seo.html`, porque desde hoy el `<head>` lo arma el tema. Tarjeta WnmGdvx1.
 - La limpieza de Ecuador en textos, casos, testimonios y legales quedó como la dejó Julián en `e57a8ec`.
+
+### 2026-12-15 — Repo al estándar (tarjeta LE9CANEW)
+- `CLAUDE.md` en la raíz con lo propio de `.claude/CLAUDE.md` (Cloudflare, LF, 5 variantes de `hero:`, `last_modified_at`, front matter, CSS, hreflang) y el mercado Colombia, Venezuela y Panamá; fuera `.claude/CLAUDE.md` y las 6 skills del kit viejo, que no tenían nada propio fuera de eso.
+- `.claude/settings.json` de la plantilla; `.claude/settings.local.json` y `.vscode/` fuera de git; `.gitignore` estándar (ya no ignora `.claude/` entero).
+- Cabecera «> Estado:» en 3 planes; `demos/` pasa a `archivo/demos/`; las entradas «(tarde)» y «(noche)» del 2-dic pasan a `###`.
+- `CLAUDE.md` puesto al día con el tema since-tema (head, CSS, analítica y teléfonos).

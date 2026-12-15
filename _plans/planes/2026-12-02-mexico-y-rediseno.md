@@ -1,5 +1,7 @@
 # Since México y rediseño de Colombia y Ecuador
 
+> Estado: en curso (2026-12-02). México y el tema compartido siguen en la rama `remodelacion-2026-12`.
+
 > Fecha: 2026-12-02 · Autor: sesión con Claude (Julián) · Estado: decisión tomada, por ejecutar en un chat nuevo
 > Alcance: since-web (Colombia), since-ecuador (Ecuador) y un sitio nuevo para México.
 

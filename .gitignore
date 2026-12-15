@@ -2,7 +2,6 @@ _site/
 _site_test/
 _site_test2/
 claude/
-.claude/
 .jekyll-metadata
 .playwright-mcp/
 .agents/
@@ -10,3 +9,21 @@ claude/
 
 # Material de _plans (fuera de git)
 _plans/material/
+
+# Estándar de repo de cliente (revisar-repo.py --aplicar)
+.jekyll-cache/
+.sass-cache/
+node_modules/
+.claude/settings.local.json
+.impeccable/config.local.json
+.remember/
+.vscode/
+.vs/
+.DS_Store
+desktop.ini
+Thumbs.db
+docs/material/
+Claude outputs/
+.env
+.env.*
+!.env.ejemplo

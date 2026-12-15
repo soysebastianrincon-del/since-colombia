@@ -1,5 +1,7 @@
 # Traspaso: las 3 tarjetas de Since en Colombia (since-web)
 
+> Estado: ejecutado (2026-12-10, `dac77db` y `1145fc0`).
+
 > Para: la sesión de Claude que trabaja en `since-web`. Basta con que Sofía diga «sigue con esta tarea».
 > Escrito: 2026-12-10, al cerrar las mismas 3 tarjetas en Ecuador (`since-ecuador`, commits 5d95800, 11d60aa y el de diseño web de Sofía del 10-dic).
 > Material ya reunido, en esta misma carpeta: `_plans/informes/2026-12-10-consultas-gsc.md` (Search Console de las 3 URL de Colombia) y `_plans/informes/2026-12-10-material-costo-empleado.md` (cifras oficiales de salario y aportes de Colombia y Ecuador).

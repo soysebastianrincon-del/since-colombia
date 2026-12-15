@@ -1,5 +1,7 @@
 # Gaps TF-IDF con SERP refrescadas — Since Colombia (2026-12-02)
 
+> Estado: ejecutado (2026-12-02). El veredicto del 10-dic está en el estado.
+
 Repite el análisis del 28-nov (`2026-11-28-caida-core-update-y-gaps-tfidf.md`) con las SERP de Google del 2-dic, sacadas del Chrome de Camilo (`gl=co`, `hl=es`, `pws=0`) en vez de Ubersuggest: 0 créditos gastados. Cierra la tarjeta «Refrescar las SERP y repetir el TF-IDF antes de editar».
 
 ## Qué cambia frente al 28-nov

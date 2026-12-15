@@ -116,6 +116,7 @@ exclude:
   - "*.log"
   - _site_test
   - _site_test2
+  - "CLAUDE.md"
 
 # Incluir archivos
 include:
