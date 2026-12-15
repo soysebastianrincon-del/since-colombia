@@ -206,3 +206,12 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Comprobado: comparador sin pérdidas, QA a 1280, 390 y 320 px con y sin movimiento, y despliegue en vivo.
 - Falta: los posts (más de 70 tramos largos por sitio) y la tanda de astronautas sin fondo, que espera el visto bueno de Juli.
 
+### 2026-12-15 (tarde) — Home: animaciones de una sola vez y visuales en las secciones de texto (tema v0.8.0, rama `movimiento-2026-12`, sin publicar)
+- Por qué: al cliente no le gustaron las animaciones (a destiempo, mal al hacer scroll) ni los bloques de solo texto desde «Casos de éxito» hacia abajo.
+- Diagnóstico medido en vivo: todo iba atado al scroll (`animation-timeline: view()`). El hero era una escena fija de 330vh donde el H1 y el CTA se desvanecían a los 300 px y, a 1280 px, el H1 se montaba sobre la mesa. En celular, los bloques altos llegaban a opacidad completa con su borde ya al 15-33 % de la pantalla. Detenerse dejaba texto medio transparente y subir desarmaba las piezas.
+- Cambió en el tema (`since-tema` `84122a9`, `e8ee199`): `movimiento.js` anima cada bloque una vez y con su propio tiempo al entrar; la portada pierde la escena fija; `tema/mapa.html` (mapa de puntos de un país con pines); `casos.html` acepta `pantalla` y `faq.html` acepta `pieza`.
+- Cambió en la home: pantallas en casos y en las dos notas de precios, mapa de Colombia con las 10 ciudades, pieza en preguntas, guías en tarjetas con H3, cifra «6» y logo de D'Noir visible (`dnoir-partner-since-oscuro.avif`).
+- Herramienta: `secciones-sin-visual.py` no contaba las piezas y pantallas del tema porque descartaba `aria-hidden` antes de mirar si era visual; corregido y suma `mapa-pais`. La home pasa de 5 tramos de más de 150 palabras sin visual a 4, y con el umbral de 250 solo queda el bloque de preguntas (339).
+- Comprobado: comparador sin pérdidas (86 páginas, solo la home cambia: 4 H3 nuevos), similitud con Ecuador 0,029, barrido de scroll a 1280, 390 y 320 px sin bloques a medias ni reversiones, sin desbordes a 320 px, `tema.css` 5,75 KB con gzip.
+- Falta: el visto bueno de Julián y del cliente; publicar la etiqueta v0.8.0 del tema y pasar el Gemfile de Colombia a ella; Ecuador y México después.
+

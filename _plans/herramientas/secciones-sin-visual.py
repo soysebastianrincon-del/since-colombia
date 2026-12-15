@@ -69,6 +69,7 @@ VISUALES_CLASE = {
     "equipo",
     "logos",
     "mapa",
+    "mapa-pais",           # mapa de un país con sus ciudades (tema/mapa.html, v0.8.0)
 }
 
 # <svg> cuenta como visual si su ancho y alto (atributos o viewBox) son >= este valor.
@@ -255,12 +256,13 @@ class Recorrido:
             if n:
                 self.sumar(n, en_faq)
             return
-        if es_ignorado(el):
-            return
-        if es_visual(el):
+        # El visual se mira antes que lo ignorado: las piezas y pantallas del tema llevan aria-hidden y aun así son visuales.
+        if es_visual(el) and el.name not in IGNORAR_TAG and not IGNORAR_CLASE.intersection(clases(el)):
             # Un visual dentro de un bloque FAQ no lo parte: el FAQ es un solo tramo.
             if not en_faq:
                 self.cerrar_tramo("visual <%s%s>" % (el.name, "." + ".".join(clases(el)) if clases(el) else ""))
+            return
+        if es_ignorado(el):
             return
         if el.name == "h2":
             self.h2 = " ".join(el.get_text(" ", strip=True).split())
