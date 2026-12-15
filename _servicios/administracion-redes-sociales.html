@@ -1,7 +1,7 @@
 ---
 layout: servicios
 tema: componentes
-css: [portada]
+css: [portada, secciones]
 title: "Manejo de redes sociales: agencia en Colombia | Since"
 description: "Administración y gestión de redes sociales para empresas en Colombia: community manager, contenido, diseño y campañas en Meta. Planes mes a mes, sin permanencia."
 h1: Manejo y administración de redes sociales en Colombia que convierte seguidores en clientes
@@ -144,6 +144,7 @@ redirect_from:
     <div class="cabeza columnas__fija aparece">
       <h2 id="incluye">¿Qué incluye el manejo de redes sociales con Since además de publicar?</h2>
       <p>Nos gusta lo sencillo, pero nos gusta más lo que funciona. Estas son las tareas que el equipo suma al trabajo diario de un community manager.</p>
+      {% include tema/grupo.html tipo="redes" %}
     </div>
     <div class="srv__lista">
       {%- for f in page.incluye %}
@@ -160,10 +161,11 @@ redirect_from:
     <div class="cabeza aparece">
       <h2 id="planes-t">Precios de administración de redes sociales en Colombia: tres planes a cotizar según el alcance</h2>
       <p>Los planes cambian según cuántas redes llevamos, cuántos diseños hacemos al mes y cuántas campañas manejamos. Te enviamos el precio en pesos colombianos con lo que incluye por escrito, para que compares sin letra pequeña.</p>
+      {% include tema/grupo.html tipo="redes" %}
     </div>
-    <div class="columnas aparece">
+    <div class="cas__rejilla aparece">
       {%- for p in page.paquetes %}
-      <div class="pila">
+      <div class="cas__tarjeta">
         <h3>{{ p.titulo }}: {{ p.para | downcase }}</h3>
         <ul>
           {%- for i in p.incluye %}
@@ -195,6 +197,7 @@ redirect_from:
   <div class="ancho columnas">
     <div class="cabeza columnas__fija aparece">
       <h2 id="community">¿Cuánto cobra un community manager en Colombia y qué cambia con una agencia de redes sociales?</h2>
+      {% include tema/pantalla.html tipo="plan" %}
     </div>
     <div class="pila aparece">
       <p>El precio de un community manager depende de lo que haga: hay quien solo publica y hay quien además diseña, responde y maneja la pauta. Para comparar una propuesta con otra, pide la lista de tareas de cada mes y cuántas piezas entra a diseñar.</p>
@@ -243,6 +246,7 @@ redirect_from:
   <div class="ancho columnas">
     <div class="cabeza columnas__fija aparece">
       <h2 id="caso">Dra. Jazmín Landazábal: manejo de redes sociales desde cero para una consulta en Colombia</h2>
+      {% include tema/grupo.html tipo="salud" %}
     </div>
     <div class="pila aparece">
       <p>La doctora Jazmín Landazábal, profesional de la salud en Colombia, empezó sin presencia en redes. El reto era crecer en seguidores y que ese crecimiento se convirtiera en pacientes para su consulta.</p>
@@ -253,9 +257,12 @@ redirect_from:
 </section>
 
 <section class="banda" aria-labelledby="vender">
-  <div class="ancho cabeza cabeza--centro aparece">
-    <h2 id="vender">Contrata un manejo de redes sociales que venda: qué medimos desde el primer mes</h2>
-    <p>Las expectativas de tu audiencia cambian rápido y publicar no alcanza. Desde el primer reporte ves qué publicaciones trajeron mensajes, cuánto costó cada contacto en Meta y qué cambia el mes siguiente. Since no garantiza seguidores ni ventas: se compromete a medirlos y a corregir con datos.</p>
+  <div class="ancho columnas">
+    <div class="cabeza columnas__fija aparece">
+      <h2 id="vender">Contrata un manejo de redes sociales que venda: qué medimos desde el primer mes</h2>
+      {% include tema/grupo.html tipo="pauta" %}
+    </div>
+    <p class="aparece">Las expectativas de tu audiencia cambian rápido y publicar no alcanza. Desde el primer reporte ves qué publicaciones trajeron mensajes, cuánto costó cada contacto en Meta y qué cambia el mes siguiente. Since no garantiza seguidores ni ventas: se compromete a medirlos y a corregir con datos.</p>
   </div>
 </section>
 
@@ -269,6 +276,7 @@ redirect_from:
   <div class="ancho columnas">
     <div class="cabeza columnas__fija aparece">
       <h2 id="ciudades">Manejo de redes sociales en Bogotá, Medellín, Cali y otras ciudades de Colombia</h2>
+      {% include tema/grupo.html tipo="seo" %}
     </div>
     <div class="pila aparece">
       <p>Trabajamos desde la oficina de Bogotá con empresas de todo el país. Mira cómo trabajamos en

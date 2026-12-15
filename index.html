@@ -2,7 +2,7 @@
 version: home
 layout: default
 tema: componentes
-css: [portada]
+css: [portada, secciones]
 title: "Agencia de marketing digital en Colombia | Since Marketing"
 description: "Agencia de marketing digital en Colombia desde 2018: redes sociales, Google Ads, SEO, branding y páginas web para pymes. +100 empresas atendidas en la región. Cotiza hoy."
 h1: "Agencia de marketing digital en Colombia Since Marketing"
@@ -146,6 +146,7 @@ redirect_from:
     <div class="cabeza columnas__fija aparece">
       <h2 id="integrado">Empresa de marketing digital: publicidad, SEO y redes sociales</h2>
       <p>Estrategias integradas: desde redes sociales hasta publicidad digital y posicionamiento en Google, coordinadas por el mismo equipo para que un canal no contradiga al otro.</p>
+      {% include tema/grupo.html tipo="redes" %}
     </div>
     <div class="pila aparece">
       <h3>Publicidad digital medida en clientes</h3>
@@ -170,6 +171,7 @@ redirect_from:
     <div class="cabeza aparece">
       <h2 id="precios-t">Precios de marketing digital en Colombia por servicio</h2>
       <p>Precios publicados, sin letra pequeña. Lo que cobra una agencia de marketing digital en Colombia cambia según el servicio, el número de canales y si se paga cada mes o una sola vez. Estos son los valores de partida de Since en pesos colombianos; la inversión en pauta que pagas a Meta, Google o LinkedIn va aparte.</p>
+      {% include tema/pantalla.html tipo="plan" %}
     </div>
     <div class="scroll aparece">
       <table class="tabla stack">
@@ -208,6 +210,7 @@ redirect_from:
     <div class="cabeza aparece">
       <h2 id="ciudades-t">Agencia de marketing digital con clientes en toda Colombia</h2>
       <p>Empresas de <a href="{{ '/publicidad-digital-bogota/' | relative_url }}" title="Publicidad digital en Bogotá">Bogotá</a>, <a href="{{ '/publicidad-digital-zipaquira/' | relative_url }}" title="Publicidad digital en Zipaquirá">Zipaquirá</a> y <a href="{{ '/publicidad-digital-tunja/' | relative_url }}" title="Publicidad digital en Tunja">Tunja</a> trabajan con nuestra <a href="{{ '/publicidad-digital-bogota/' | relative_url }}" title="Agencia de marketing en Bogotá">agencia de marketing en Bogotá</a>. En <a href="{{ '/marketing-digital-medellin/' | relative_url }}" title="Marketing digital en Medellín">Medellín</a> y el Eje Cafetero ayudamos a destacar en mercados muy competidos; de <a href="{{ '/marketing-digital-cali/' | relative_url }}" title="Marketing digital en Cali">Cali</a> a <a href="{{ '/marketing-digital-bucaramanga/' | relative_url }}" title="Marketing digital en Bucaramanga">Bucaramanga</a> corren campañas bien ejecutadas, y en <a href="{{ '/marketing-digital-barranquilla/' | relative_url }}" title="Marketing digital en Barranquilla">Barranquilla</a> y <a href="{{ '/publicidad-digital-villavicencio/' | relative_url }}" title="Publicidad digital en Villavicencio">Villavicencio</a> acompañamos a empresas del Caribe y los Llanos con estrategias adaptadas a cada mercado.</p>
+      {% include tema/grupo.html tipo="seo" %}
     </div>
     <div class="columnas aparece">
       <div class="pila">
