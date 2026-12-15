@@ -198,3 +198,11 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - `.claude/settings.json` de la plantilla; `.claude/settings.local.json` y `.vscode/` fuera de git; `.gitignore` estándar (ya no ignora `.claude/` entero).
 - Cabecera «> Estado:» en 3 planes; `demos/` pasa a `archivo/demos/`; las entradas «(tarde)» y «(noche)» del 2-dic pasan a `###`.
 - `CLAUDE.md` puesto al día con el tema since-tema (head, CSS, analítica y teléfonos).
+
+### 2026-12-15 — Equipo duotono, tarjetas a 3 columnas y piezas que acompañan las secciones largas (tema v0.6.0 y v0.7.0)
+- Por qué: Juli vio servicios con bloques de solo texto, tarjetas apretadas en 4 o 5 columnas y el carrusel del equipo anticuado.
+- Cambió: Nosotros con `tema/equipo.html`, retratos duotono del 21st 38219, sin carrusel y a 3 columnas en celular. Las tarjetas `srv__lista` y `cas__rejilla` van a 3 columnas como máximo; los pasos de 5 o más van en filas de 3. Hay piezas `tema/grupo.html` y pantallas en las secciones largas de servicios y en la mitad baja de la home (`css: [portada, secciones]`; piezas nuevas `ia` y `marca`).
+- Herramienta: `_plans/herramientas/secciones-sin-visual.py`, que marca tramos de más de 250 palabras sin visual y rejillas de más de 3 columnas. La regla quedó en las skills `metodo-web` e `interactividad-wow-seo`.
+- Comprobado: comparador sin pérdidas, QA a 1280, 390 y 320 px con y sin movimiento, y despliegue en vivo.
+- Falta: los posts (más de 70 tramos largos por sitio) y la tanda de astronautas sin fondo, que espera el visto bueno de Juli.
+
