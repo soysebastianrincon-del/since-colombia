@@ -187,3 +187,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - `casos-exito-latinoamerica` (H1 y description) y `testimonios-de-clientes` (description) sin Ecuador. Línea vacía de «Denominación social» fuera de los legales.
 - Houston ya tenía su propio `areaServed` (Houston, Estados Unidos) en su Service; el sitio sigue en CO, VE y PA. `/recursos-gratuitos/` mantiene «gratuitos» en title y URL.
 - Includes viejos sin uso (`head`, `nav`, `footer`, `styles`, `scripts`, `css/styles.css`): comprobado con grep que nadie los llama; no se borran sin el sí de Julián.
+
+### 2026-12-15 — hreflang con Since Ecuador sobre el tema since-tema
+
+- Home, `/servicios/creacion-paginas-web/` y `/servicios/agente-ia-ventas/` anuncian es-CO, es-EC y x-default (es-CO) desde `_data/versiones.yml`, el mismo archivo que since-ecuador. El include va en `_includes/seo.html`, porque desde hoy el `<head>` lo arma el tema. Tarjeta WnmGdvx1.
+- La limpieza de Ecuador en textos, casos, testimonios y legales quedó como la dejó Julián en `e57a8ec`.

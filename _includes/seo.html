@@ -27,6 +27,7 @@
       rel="canonical"
       href="{% if page.canonical %}{{ page.canonical }}{% else %}{{ page.url | replace:'index.html','' | absolute_url }}{% endif %}"
     />
+    {% include hreflang.html %}
 
     <!-- DNS Prefetch y Preconexiones -->
     <link rel="dns-prefetch" href="//www.googletagmanager.com" />
