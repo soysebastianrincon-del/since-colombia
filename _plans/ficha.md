@@ -1,6 +1,6 @@
 # Ficha de Since Marketing Colombia (since-web)
 
-> Actualizada: 2026-12-14 (precios de juli.com.co del 12-dic y respuestas de Julián del 11-dic) · Fuente de cada dato entre paréntesis · Creada por `cli-arranque` con lo que hay en el repo; un dato tomado del sitio entra como `[confirmar]` y se pide a Since (regla 3 del protocolo). Respuestas de Julián del 2026-12-08 a las 14:41 incorporadas.
+> Actualizada: 2026-12-15 (precios de juli.com.co del 12-dic y respuestas de Julián del 11-dic) · Fuente de cada dato entre paréntesis · Creada por `cli-arranque` con lo que hay en el repo; un dato tomado del sitio entra como `[confirmar]` y se pide a Since (regla 3 del protocolo). Respuestas de Julián del 2026-12-08 a las 14:41 incorporadas.
 > Sitio hermano por país: `~/dev/sitios/since-ecuador` (Ecuador) y `~/dev/sitios/since-mexico` (México). Cada país es un proyecto independiente con su propia ficha.
 
 ## Negocio
@@ -62,7 +62,7 @@ Precios de redes, Ads y branding: los que hoy publica el sitio, todos `[confirma
   - Equipo y oficina en Bogotá (schema, ficha de Google) [confirmar].
   - «Desde 2018» (Julián, 2026-12-08). El commit `625a358` del 2026-11-30 reescribió dos H2 de la home que decían «desde 2018»: se decide qué hacer con él después del veredicto del 10-dic (pendiente 1 del estado).
   - «Más de 100 empresas» (Julián, 2026-12-08). El sitio dice «más de 70» (`index.html`, `contacto.html` y otros): cambia en la orden de cambios del sitio.
-  - Casos con nombre en `casos-exito-latinoamerica.html`: Haskell Venezuela (expansión Colombia a Venezuela), Holographic Ecuador (acepta ser referencia con nombre; kit, confirmado por Since el 2026-10-08) y Dra. Jazmín Landazábal (profesional de la salud en Colombia) [confirmar]. Los resultados de Haskell Venezuela y de la Dra. Jazmín Landazábal se piden a Since (Julián, 2026-12-08); hasta entonces sus cifras son [dato].
+  - Casos con nombre en `casos-exito-latinoamerica.html`: Haskell Venezuela (expansión Colombia a Venezuela), Holographic Ecuador (acepta ser referencia con nombre; kit, confirmado por Since el 2026-10-08) y Dra. Jazmín Landazábal (profesional de la salud en Colombia) [confirmar]. Testimonios con nombre aprobados por Julián el 2026-12-15 (home y páginas de servicio): Dra. Flor Arias (Dermatología Integral), T. M. (academia de ballet), Henry Franco (GurCoff), Dr. Daniel Cardona, Mía A.L y Abby (Abby Coffee). Los resultados de Haskell Venezuela y de la Dra. Jazmín Landazábal se piden a Since (Julián, 2026-12-08); hasta entonces sus cifras son [dato].
 - **Prohibidas:** resultados garantizados o «#1» asegurado, descuentos y promociones, cualquier oferta o recurso gratis (Julián, 2026-12-08) y nombrar clientes que no estén en la lista de arriba.
 
 ## Personas y credenciales

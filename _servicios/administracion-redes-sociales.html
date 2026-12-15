@@ -1,7 +1,7 @@
 ---
 layout: servicios
 tema: componentes
-css: [portada, secciones]
+css: [portada, secciones, testimonios]
 title: "Manejo de redes sociales: agencia en Colombia | Since"
 description: "Administración y gestión de redes sociales para empresas en Colombia: community manager, contenido, diseño y campañas en Meta. Planes mes a mes, sin permanencia."
 h1: Manejo y administración de redes sociales en Colombia que convierte seguidores en clientes
@@ -118,13 +118,26 @@ faq:
 redirect_from:
   - /blog/manejo-profesional-redes-sociales/
   - /blog/manejo-redes-sociales-empresas-colombia-guia/
+testimonios:
+  - { nombre: "Dr. Daniel Cardona", cita: "Nos ha ido muy bien en redes sociales. Todos los meses hemos tenido pacientes y los resultados han sido muy positivos. Los reels y las fotos están teniendo muy buena acogida." }
+  - { nombre: "Mía A.L", cita: "Gracias a su trabajo, dedicación y estrategias en redes sociales, hemos logrado aumentar significativamente nuestra comunidad de seguidores, fortalecer nuestra presencia digital y llegar a más personas." }
 ---
 {% include tema/hero.html h1="Manejo y administración de redes sociales en Colombia" h1_marca="que convierte seguidores en clientes" texto="Planeamos, diseñamos, escribimos, publicamos, respondemos y pautamos en tus redes cada mes, y te mostramos qué publicación trajo mensajes. Un equipo en Bogotá para Instagram, Facebook, TikTok y LinkedIn, con planes que se cotizan según el alcance." boton="Cotizar el manejo de mis redes" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver los planes" secundario_url="#planes" secundario_ubicacion="hero-redes-planes" garantia="Sin permanencia: el contrato es mes a mes." pantalla="redes" personas=page.equipo pie_foto="Parte del equipo de Since que maneja las redes sociales de empresas en Colombia." %}
 
 <section class="banda" aria-labelledby="que-hacemos">
   <div class="ancho columnas">
     <div class="cabeza aparece">
-      <p>Tu cliente revisa tu Instagram antes de escribirte. Si encuentra tres publicaciones de hace dos meses, le escribe a otro. El manejo de redes sociales de Since en Colombia se encarga del mes completo: estrategia, diseños con su texto, publicación, respuesta a comentarios y mensajes, campañas en Meta y un reporte que dice qué trajo clientes. Los planes se cotizan según el alcance, el contrato es mes a mes y los perfiles siguen a nombre de tu empresa.</p>
+      <p>Tu cliente revisa tu Instagram antes de escribirte. Si encuentra tres publicaciones de hace dos meses, le escribe a otro.</p>
+      <p>El manejo de redes sociales de Since en Colombia se encarga del mes completo:</p>
+      <ul class="panel__lista">
+        <li>Estrategia</li>
+        <li>Diseños con su texto</li>
+        <li>Publicación</li>
+        <li>Respuesta a comentarios y mensajes</li>
+        <li>Campañas en Meta</li>
+        <li>Un reporte que dice qué trajo clientes</li>
+      </ul>
+      <p>Los planes se cotizan según el alcance, el contrato es mes a mes y los perfiles siguen a nombre de tu empresa.</p>
     </div>
     <div class="pila aparece">
       <h2 id="que-hacemos">Agencia de manejo de redes sociales para empresas: qué hacemos por tu marca en cada red</h2>
@@ -267,6 +280,8 @@ redirect_from:
 </section>
 
 {% include tema/srv.html id="guias" clase="banda--plata" titulo="Guías sobre administración de redes sociales para empresas en Colombia" items=page.guias %}
+
+{% include tema/testimonios.html id="testimonios" titulo="Lo que dicen nuestros clientes sobre la administración de sus redes sociales" intro="Negocios y profesionales de la salud que le entregaron su comunidad digital a Since y hoy ven los resultados en su agenda y en sus redes." items=page.testimonios %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre manejo de redes sociales en Colombia" %}
 
