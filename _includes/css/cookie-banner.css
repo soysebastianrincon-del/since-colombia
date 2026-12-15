@@ -24,10 +24,13 @@
   margin: 0;
   flex: 1;
   min-width: 280px;
+  color: var(--blanco-d);
+  font-size: 15px;
+  letter-spacing: normal;
 }
 
 .cookie-content a {
-  color: var(--color-primary);
+  color: var(--blanco-d);
   font-size: inherit;
   text-decoration: underline;
 }
@@ -47,8 +50,8 @@ button:where(:not(.buscador *)) {
 }
 
 .button-accept {
-  background: var(--color-primary);
-  color: var(--text-black);
+  background: var(--blanco-d);
+  color: var(--negro);
 }
 
 .button-accept:hover {

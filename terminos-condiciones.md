@@ -1,7 +1,7 @@
 ---
 layout: legal
 title: Términos y condiciones - Since Marketing Digital | Agencia digital en Latinoamérica
-description: "Conoce los términos y condiciones que regulan el uso de nuestros servicios y sitio web. Since Agencia de Marketing Digital, tu aliado en estrategias digitales en Colombia y Ecuador."
+description: "Conoce los términos y condiciones que regulan el uso de nuestros servicios y sitio web. Since Agencia de Marketing Digital, tu aliado en estrategias digitales en Colombia, Venezuela y Panamá."
 h1: Términos y condiciones
 noindex: true
 excerpt: Bases legales que regulan la relación con nuestros clientes y usuarios
@@ -16,11 +16,10 @@ Al acceder a nuestro Sitio Web o contratar nuestros servicios, aceptas estos Té
 
 ## 2. Sobre nosotros
 
-Since Agencia de Marketing Digital es una agencia especializada en servicios de marketing digital con sede en Bogotá, que opera principalmente en Colombia y Ecuador.
+Since Agencia de Marketing Digital es una agencia especializada en servicios de marketing digital con sede en Bogotá, que opera principalmente en Colombia, Venezuela y Panamá.
 
 - **Denominación social:** {{site.name}}
-- **NIT/RUC:** {{site.nit}}
-- **Dirección:** {{site.direccion}}
+- **Dirección:** Cra. 59 #152-52, piso 4, Bogotá, Colombia
 - **Correo electrónico:** {{site.email}}
 - **Teléfono:** {{site.telefono}}
 

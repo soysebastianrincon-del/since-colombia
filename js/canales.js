@@ -41,7 +41,7 @@
 (function () {
   "use strict";
 
-  var VERSION = "4.0";
+  var VERSION = "4.1";
   var body = document.body;
   if (!body) return;
 
@@ -339,7 +339,7 @@
 
   (function () {
     var flotante = document.querySelector("[data-flotante]");
-    var hero = document.querySelector("[data-hero]");
+    var hero = document.querySelector("[data-hero], section.portada, section.hero");
     if (!flotante || !hero || !("IntersectionObserver" in window)) return;
     new IntersectionObserver(function (entradas) {
       var visible = entradas[0].isIntersecting;

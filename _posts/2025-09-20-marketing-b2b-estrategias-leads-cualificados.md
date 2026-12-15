@@ -6,7 +6,7 @@ h1: "Marketing B2B: estrategias comprobadas para generar leads cualificados [gu�
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2025-09-20 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-12-15
 hero: /img/marketing-b2b-estrategias-leads-cualificados.avif
 jpg: /img/marketing-b2b-estrategias-leads-cualificados.jpg
 alt: "Estrategias de marketing B2B para generar leads cualificados y aumentar conversiones"
@@ -739,7 +739,7 @@ Enfocas tu energía en cerrar ventas y dirigir la empresa. Nosotros manejamos ge
 - Proceso de ventas definido (no creamos tu modelo de negocio desde cero)
 - Timeline realista: 4-6 meses para ver sistema consolidado con ROI positivo
 
-Si cumples estos requisitos, la primera llamada es análisis estratégico sin costo donde:
+Si cumples estos requisitos, la primera llamada es un análisis estratégico donde:
 1. Auditamos tu situación actual de marketing
 2. Identificamos 2-3 quick wins específicos para tu negocio
 3. Te decimos honestamente si tu caso encaja con nuestro modelo (si no, te recomendamos alternativas)

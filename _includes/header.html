@@ -1,266 +1,54 @@
-{% assign layout = page.layout %}
-{% case layout %}
-{% when "default" %}
-<header class="hero"> 
-    <div class="hero-content wrapper">
-      <h1>Agencia de marketing digital en Colombia<br>Since Marketing</h1>
-        <p>¡Te damos la bienvenida a <span class="highlight">Since</span>!</p>
-        <p>Seguramente ya sabes a qué se dedica una agencia de marketing.</p>
-        <p><i>«Nosotros lo hacemos muy bien»</i></p>
-
-        {% include button.html text= "Clic y empecemos" %}
-
-    </div>
-  <div class="vertical-text"></div>
-
-  <picture>
-    <!-- Móviles pequeños (hasta 599px) -->
-    <source 
-      media="(max-width: 599px)"
-      type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-440.avif' | relative_url }}">
-    
-    <!-- Tabletas (600px - 991px) -->
-    <source 
-      media="(min-width: 600px) and (max-width: 991px)"
-      type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-768.avif' | relative_url }}">
-    
-    <!-- Laptops (992px - 1439px) -->
-    <source 
-      media="(min-width: 992px) and (max-width: 1439px)"
-      type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1024.avif' | relative_url }}">
-    
-    <!-- Escritorio HD (1440px - 1919px) -->
-    <source 
-      media="(min-width: 1440px) and (max-width: 1919px)"
-      type="image/avif"
-      srcset="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1440.avif' | relative_url }}">
-    
-    <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
-    <img 
-      src="{{ '/img/hero-since-agencia-marketing-digital.avif' | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="Estrella en el espacio vacío representando a Since agencia de marketing digital como la única que brilla en el universo digital"
-      title="Estrella en el espacio vacío representando a Since agencia de marketing digital como la única que brilla en el universo digital"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
-</header>
-
-{% when "servicios" %}
-<header class="hero-services">
-  <picture>
-    <!-- Móviles pequeños (hasta 599px) -->
-    <source 
-      media="(max-width: 599px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}">
-    
-    <!-- Tabletas (600px - 991px) -->
-    <source 
-      media="(min-width: 600px) and (max-width: 991px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}">
-    
-    <!-- Laptops (992px - 1439px) -->
-    <source 
-      media="(min-width: 992px) and (max-width: 1439px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}">
-    
-    <!-- Escritorio HD (1440px - 1919px) -->
-    <source 
-      media="(min-width: 1440px) and (max-width: 1919px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}">
-    
-    <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
-    <img 
-      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="{{ page.alt | default: page.h1 }}"
-      title="{{ page.alt | default: page.h1 }}"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
-  <div class=" two_columns wrapper">
-    <div>
-      <h1>{{ page.h1 }}</h1>
-      <p>{{ page.excerpt }}</p>
-      {% assign hero_cta_text = page.hero_cta_text | default: "Clic y empecemos" %}
-      {% include button.html
-        text=hero_cta_text
-        href=page.hero_cta_href
-        class=page.hero_cta_class
-        icon=page.hero_cta_icon
-        title=page.hero_cta_title
-        wa_text=page.hero_cta_wa_text
-        wa_msg=page.hero_cta_wa_msg
-        location=page.hero_cta_location
-      %}
-    </div>
-    <div class="img-bottom">
-      <img src="{{ 'img/since-marketing-digital-logotipo.avif' | relative_url }}" width="560" height="629" loading="eager" alt="Logotipo de la agencia de marketing digital Since" title="Logotipo de la agencia de marketing digital Since" decoding="async">
-    </div>
-  </div>
-  
-</header>
-{% when "categoria" %}
-<header class="hero-space wrapper">
-
-  <picture>
-    <source 
-      media="(max-width: 559px)" 
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}">
-  
-    <source 
-      media="(max-width: 992px)" 
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}">
-  
-    <source 
-      media="(max-width: 1439px)" 
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}">
-  
-    <source 
-      media="(min-width: 1440px)" 
-      type="image/avif" 
-      srcset="{{ page.hero | relative_url }}">
-  
-    <img 
-      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="{{ page.alt | default: page.h1 }}"
-      title="{{ page.alt | default: page.h1 }}"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
-
-  <div class="text-overlay">
-    <h1>Aprende con el blog de<br>marketing de Since</h1>
-  </div>
-</header>
-
-{% when "post" %}
-<header class="hero-services">
-  
-  <div class="wrapper header">
-    <h1 class="text-primary text_center">{{ page.h1 }}</h1>
-    {%- comment -%}
-      2026-09-28: el hero ya no muestra page.excerpt. El excerpt de Jekyll es
-      el primer bloque del cuerpo del post, así que salía dos veces: en el
-      hero y al inicio del artículo.
-    {%- endcomment -%}
-    {%- assign post_cat = page.categories | first -%}
-    <small class="post-date">
-      {{ page.date | date: "%d/%m/%Y" }} · {{ site.blog_categories[post_cat].name | default: post_cat }}
-    </small>
-    {% if page.button %}
-    {% include button.html text="Clic y empecemos" %}
-    {% endif %}
-  </div>
-
-  {%- comment -%} Imagen LCP del post: variantes -440/-768/-1024/-1440/-1920 (obligatorias, como en las demas plantillas) {%- endcomment -%}
-  <picture>
-    <img
-      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }} 440w, {{ page.hero | replace: '.avif', '-768.avif' | relative_url }} 768w, {{ page.hero | replace: '.avif', '-1024.avif' | relative_url }} 1024w, {{ page.hero | replace: '.avif', '-1440.avif' | relative_url }} 1440w, {{ page.hero | replace: '.avif', '-1920.avif' | relative_url }} 1920w"
-      sizes="100vw"
-      alt="{{ page.alt | default: page.h1 }}"
-      title="{{ page.alt | default: page.h1 }}"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
-</header>
-
-{% else %}
-<header class="hero-services">
-  {% if page.url == "/blog/"%}
-  <div class="header_general wrapper text_center">
-    <h1>{{ page.h1 }}</h1>
-  </div>
-  {% else %}
-  {% assign h1 = page.h1 %}
-  <div class="header_general wrapper flow">
-    <h1>{{ page.h1 }}</h1>
-    {% if page.h2 %}
-    <h2>{{ page.h2 }}</h2>
-    {% endif %}
-    {% if page.excerpt %}
-    <p>{{ page.excerpt }}</p>
-    {% endif %}
-    {% if page.button %}
-    {% assign hero_cta_text = page.hero_cta_text | default: "Clic y empecemos" %}
-    {% include button.html
-      text=hero_cta_text
-      href=page.hero_cta_href
-      class=page.hero_cta_class
-      icon=page.hero_cta_icon
-      title=page.hero_cta_title
-      wa_text=page.hero_cta_wa_text
-      wa_msg=page.hero_cta_wa_msg
-      location=page.hero_cta_location
-    %}
-    {% endif %}
-  </div>
-  {% endif %}
-  
-  {% if page.hero %}
-  <picture>
-    <!-- Móviles pequeños (hasta 599px) -->
-    <source
-      media="(max-width: 599px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-440.avif' | relative_url }}">
-
-    <!-- Tabletas (600px - 991px) -->
-    <source
-      media="(min-width: 600px) and (max-width: 991px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-768.avif' | relative_url }}">
-
-    <!-- Laptops (992px - 1439px) -->
-    <source
-      media="(min-width: 992px) and (max-width: 1439px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1024.avif' | relative_url }}">
-
-    <!-- Escritorio HD (1440px - 1919px) -->
-    <source
-      media="(min-width: 1440px) and (max-width: 1919px)"
-      type="image/avif"
-      srcset="{{ page.hero | replace: '.avif', '-1440.avif' | relative_url }}">
-
-    <!-- Escritorio Full HD (1920px+) e imagen por defecto -->
-    <img
-      src="{{ page.hero | replace: '.avif', '-1920.avif' | relative_url }}"
-      alt="{{ page.alt | default: page.h1 }}"
-      title="{{ page.alt | default: page.h1 }}"
-      width="1920"
-      height="1080"
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-      class="hero-background">
-  </picture>
-  {% endif %}
-
-</header>
-{% endcase %}
+{%- comment -%}
+  Hero de las páginas que conservan su cuerpo de antes, con la piel del tema (tema/hero-pagina.html).
+  Mismo H1, mismo texto, mismo botón y la misma foto que el header.html anterior al 2026-12-15; cambia el marcado.
+{%- endcomment -%}
+{%- assign layout = page.layout -%}
+{%- case layout -%}
+{%- when "default" -%}
+  {%- capture hp_foto %}{% include hero-picture.html src="/img/hero-since-agencia-marketing-digital.avif" alt="Estrella en el espacio vacío representando a Since agencia de marketing digital como la única que brilla en el universo digital" %}{% endcapture -%}
+  {%- capture hp_despues %}<p>¡Te damos la bienvenida a <span class="highlight">Since</span>!</p><p>Seguramente ya sabes a qué se dedica una agencia de marketing.</p><p><i>«Nosotros lo hacemos muy bien»</i></p><div class="cta">{% include button.html text="Clic y empecemos" %}</div>{% endcapture -%}
+  {% include tema/hero-pagina.html h1="Agencia de marketing digital en Colombia<br>Since Marketing" despues=hp_despues foto=hp_foto %}
+{%- when "servicios" -%}
+  {%- assign hero_alt = page.alt | default: page.h1 -%}
+  {%- capture hp_foto %}{% include hero-picture.html src=page.hero alt=hero_alt %}{% endcapture -%}
+  {%- assign hero_cta_text = page.hero_cta_text | default: "Clic y empecemos" -%}
+  {%- capture hp_despues %}<div class="cta">{% include button.html
+    text=hero_cta_text
+    href=page.hero_cta_href
+    class=page.hero_cta_class
+    icon=page.hero_cta_icon
+    title=page.hero_cta_title
+    wa_text=page.hero_cta_wa_text
+    wa_msg=page.hero_cta_wa_msg
+    location=page.hero_cta_location
+  %}</div>{% endcapture -%}
+  {% include tema/hero-pagina.html h1=page.h1 texto=page.excerpt despues=hp_despues foto=hp_foto %}
+{%- when "categoria" -%}
+  {%- assign hero_alt = page.alt | default: page.h1 -%}
+  {%- capture hp_foto %}{% include hero-picture.html src=page.hero alt=hero_alt %}{% endcapture -%}
+  {% include tema/hero-pagina.html h1="Aprende con el blog de<br>marketing de Since" foto=hp_foto %}
+{%- when "post" -%}
+  {%- assign post_cat = page.categories | first -%}
+  {%- assign hero_alt = page.alt | default: page.h1 -%}
+  {%- capture hp_despues %}<small class="post-date">{{ page.date | date: "%d/%m/%Y" }} · {{ site.blog_categories[post_cat].name | default: post_cat }}</small>{% if page.button %}<div class="cta">{% include button.html text="Clic y empecemos" %}</div>{% endif %}{% endcapture -%}
+  {%- capture hp_foto %}{% include hero-picture.html src=page.hero alt=hero_alt %}{% endcapture -%}
+  {% include tema/hero-pagina.html h1=page.h1 despues=hp_despues foto=hp_foto %}
+{%- else -%}
+  {%- if page.url == "/blog/" -%}
+    {% include tema/hero-pagina.html h1=page.h1 %}
+  {%- else -%}
+    {%- assign hero_cta_text = page.hero_cta_text | default: "Clic y empecemos" -%}
+    {%- capture hp_despues %}{% if page.h2 %}<h2>{{ page.h2 }}</h2>{% endif %}{% if page.button %}<div class="cta">{% include button.html
+    text=hero_cta_text
+    href=page.hero_cta_href
+    class=page.hero_cta_class
+    icon=page.hero_cta_icon
+    title=page.hero_cta_title
+    wa_text=page.hero_cta_wa_text
+    wa_msg=page.hero_cta_wa_msg
+    location=page.hero_cta_location
+  %}</div>{% endif %}{% endcapture -%}
+    {%- if page.hero %}{% assign hero_alt = page.alt | default: page.h1 %}{% capture hp_foto %}{% include hero-picture.html src=page.hero alt=hero_alt %}{% endcapture %}{% else %}{% assign hp_foto = nil %}{% endif -%}
+    {% include tema/hero-pagina.html h1=page.h1 texto=page.excerpt despues=hp_despues foto=hp_foto %}
+  {%- endif -%}
+{%- endcase -%}

@@ -6,7 +6,7 @@
 {%- endcomment -%}
 {%- assign lang = page.lang | default: 'es' -%}
 {%- assign b = site.data.buscador[lang] -%}
-<dialog class="buscador" id="buscador" aria-label="{{ b.t.etiqueta }}" closedby="any">
+<dialog class="buscador" id="buscador" aria-label="{{ b.t.etiqueta }}" closedby="any" data-pagefind-ignore>
   <form class="buscador-form" action="{{ b.url_pagina | relative_url }}" method="get" role="search">
     <label for="buscador-q" class="visualmente-oculto">{{ b.t.etiqueta }}</label>
     <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>

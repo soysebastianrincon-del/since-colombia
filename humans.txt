@@ -9,4 +9,4 @@ Components: Jekyll
 Software: Jekyll
 
 /* THANKS */
-To our +70 satisfied clients and partners in Colombia, Ecuador, and Venezuela.
+To our 100+ clients and partners in every country where Since works.

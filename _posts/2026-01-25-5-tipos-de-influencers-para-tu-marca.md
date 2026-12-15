@@ -6,7 +6,7 @@ h1: "5 tipos de influencers que revolucionarán tu marketing en Colombia"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-01-25 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-12-15
 hero: /img/influencers-marketing-digital-since.avif
 jpg: /img/influencers-marketing-digital-since.jpg
 alt: "5 tipos de influencers para marketing digital Colombia 2026"
@@ -132,4 +132,4 @@ Los influencers no son herramientas – son **catalizadores de cambio**. Elige s
 
 ¿Listo para revolucionar tu marketing con influencers? En Since, no solo conectamos – *transformamos*.
 
-[Descubre cómo nuestros servicios de administración de redes sociales]({{ '/servicios/administracion-redes-sociales/' | relative_url }}) potencian estrategias con influencers. O [contáctanos ahora]({{ '/contacto/' | relative_url }}) para una consulta gratuita que cambiará tu perspectiva.
+[Descubre cómo nuestros servicios de administración de redes sociales]({{ '/servicios/administracion-redes-sociales/' | relative_url }}) potencian estrategias con influencers. O [contáctanos ahora]({{ '/contacto/' | relative_url }}) para una consulta que cambiará tu perspectiva.

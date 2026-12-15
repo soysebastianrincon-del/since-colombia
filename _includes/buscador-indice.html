@@ -1,9 +1,11 @@
 {%- comment -%}
-  Atributos del <main> que meten la página en el índice de Pagefind y le ponen tipo.
+  Atributos del <body> (cuerpo-atributos.html) que meten la página en el índice de Pagefind y le ponen tipo.
   En cuanto una página lleva data-pagefind-body, Pagefind ignora las que no lo llevan: una
   página sale del índice solo con no recibirlo. Fuera: noindex (legales, gracias, /buscar/),
   sitemap: false, la 404 y los listados del blog (/blog/ y sus categorías), que solo repiten
   títulos de posts. Las páginas de redirect_from no llevan <main>: tampoco entran.
+  Desde el 2026-12-15 va en el <body> y no en el <main>: la navegación, el pie, el aviso de cookies, el WhatsApp flotante y el
+  diálogo del buscador llevan data-pagefind-ignore.
   Liquid evalúa and/or de derecha a izquierda y sin paréntesis: cada condición va sola.
   El tipo alimenta los filtros y los pesos de js/buscador.js (_data/buscador.yml → pesos).
 {%- endcomment -%}

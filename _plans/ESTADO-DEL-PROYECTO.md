@@ -29,19 +29,13 @@ Antes de editar, lee `.claude/CLAUDE.md`: finales LF, cada `hero:` necesita 5 va
 
 ## Pendientes nuestros: 9
 
-1. **Cambios de sitio por las respuestas del 8 y 11-dic** (`informes/2026-12-08-fichas-hallazgos.md`; cifras y ofertas: https://trello.com/c/frNTtmYE, Sofía; contacto, NIT, asociado y sedes: https://trello.com/c/WnmGdvx1, Camilo), en tandas de 3 o 4 páginas, sin tocar el servicio SEO ni B2B antes del 2027-01-07:
-   - «+70» o «más de 70» → «más de 100» en 11 archivos (`index.html`, `contacto.html`, `servicios.html`, `nosotros.html`, `blog/index.html`, `landing-leadsy.html`, redes sociales, 2 posts, `autor/sebastian-rincon.html`, `_data/authors.yml`).
-   - «gratis» en 15 archivos: quitar toda oferta gratis (`recursos-gratuitos.html`, `landing-leadsy.html`, servicios); en los posts, revisar uno por uno si es oferta o uso informativo.
-   - Precio del agente de IA fuera; Shopify $5.000.000 → «desde $4.500.000»; precios de la FAQ y la description de Bogotá; «leads en 30 días» en la FAQ de Bogotá.
-   - Diseño web: «más de 150 proyectos», «hosting de por vida» del schema, «menos de 2 segundos» y «Descargar gratis».
-   - `telefono_ve` de `_config.yml` → teléfono de Colombia; mención del NIT fuera de `aviso-legal.md` y `terminos-condiciones.md`.
-   - Bloque del asociado con enlace a juli.com.co y sedes enlazadas en el pie.
-2. **Fases 2 y 3 del plan** (https://trello.com/c/WnmGdvx1, Camilo): sacar Ecuador del sitio (14 puntos de mercados §8.1, con `telefono_ec`, `areaServed`, `contactPoint` y `llms.txt` línea 22) y hreflang `es-CO`, `es-EC`, `es-MX` y `x-default` en la home y los servicios (mercados §3). Necesita las decisiones 2 a 4 de Julián.
+1. **Rediseño con since-tema y fase 2 aplicados el 2026-12-15** (`planes/2026-12-15-rediseno-tema-colombia.md`; HISTORIAL del 15-dic). Quedan para Julián: title y description de `/recursos-gratuitos/`, `casos-exito-latinoamerica.html` y `testimonios-de-clientes.html` con Ecuador; tarifas de ciudades ($900.000 a $1.500.000) frente a Ads desde $800.000; página de Houston con `areaServed` sin EE. UU.; `site.name` vacío en la «Denominación social» de los legales; borrar los includes viejos sin uso (`head.html`, `nav.html`, `footer.html`, `styles.html`, `scripts.html`, `css/styles.css`), con su sí.
+2. **Fase 3 del plan** (https://trello.com/c/WnmGdvx1, Camilo): hreflang `es-CO`, `es-EC`, `es-MX` y `x-default` en la home y los servicios (mercados §3). La fase 2 (sacar Ecuador) quedó hecha el 15-dic.
 3. **Servicio SEO después del 2027-01-07** (nota en https://trello.com/c/BAHF6yBg): nota de quién hace el SEO (Julián, desde 2019), plazos de juli.com.co y «SEO B2B desde $1.600.000».
 4. **Excepción de host en el contenedor de GTM** (https://trello.com/c/LGyHiMC7), con el sí de Julián o Camilo.
 5. **Repo al estándar** (`revisar-repo.py since-web`; https://trello.com/c/LE9CANEW, Camilo): `CLAUDE.md` en la raíz con lo propio de `.claude/CLAUDE.md` (que aún lista Ecuador y la paleta vieja), retirar las 6 skills del kit viejo y sacar de git `.claude/settings.local.json` y `.vscode/`. Cabecera «> Estado:» en 3 planes y `demos/` a `archivo/`.
 6. **`/autor/julian-franco/` aparece en 2 sitemaps:** sin causa confirmada desde el código (punto 6 de https://trello.com/c/WnmGdvx1).
-7. **Fase 4, tema compartido:** migrar a `since-tema` con la paleta nueva (negro, blanco roto, plata y amarillo `#FFC302`) y quitar el naranja `#f59e0b` de `css/pages.css`.
+7. **Fase 4, tema compartido:** hecha el 15-dic para home, hub, servicios (menos SEO), contacto y nosotros; el resto lleva la piel por `compat`. Falta quitar el naranja `#f59e0b` de `css/pages.css` si sigue visible.
 8. **Ficha de Google de Bogotá** (nota en https://trello.com/c/DRUsEjHq): comprobar el 2027-01-02 que Since cambió el teléfono a 316 052 0942.
 9. **Venezuela** (https://trello.com/c/TyGPSKq3, Sofía): reforzar `/blog/agencia-de-marketing-digital-caracas/`, sin URL nueva. Miami en espera por riesgo de páginas puerta.
 

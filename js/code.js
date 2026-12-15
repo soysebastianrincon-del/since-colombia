@@ -201,7 +201,8 @@ class WhatsAppModule {
 
     tooltip.querySelector('.whatsapp-tooltip-close').addEventListener('click', () => tooltip.remove());
 
-    document.body.appendChild(tooltip);
+    // Dentro del contenedor flotante: se oculta con él mientras se ve el hero (canales.js)
+    (button.closest('[data-flotante]') || document.body).appendChild(tooltip);
     this.tooltip = tooltip;
     
     // Agregar pulso después de 3 segundos

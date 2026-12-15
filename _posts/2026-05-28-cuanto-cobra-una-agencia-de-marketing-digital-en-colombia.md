@@ -6,7 +6,7 @@ h1: "¿Cuánto cobra una agencia de marketing digital en Colombia? Guía de prec
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-05-28 09:00:00 -0500
-last_modified_at: 2026-09-26
+last_modified_at: 2026-12-15
 hero: /img/cuanto-cobra-agencia-marketing-digital-colombia.avif
 jpg: /img/cuanto-cobra-agencia-marketing-digital-colombia.jpg
 alt: "Precios de agencias de marketing digital en Colombia 2026"
@@ -41,12 +41,12 @@ faq:
     respuesta: "Diseñar una pieza gráfica cuesta entre $200.000 y $800.000 COP en el mercado colombiano."
 ---
 
-**En resumen:** Una agencia de marketing digital en Colombia cobra honorarios mensuales por redes sociales, campañas y SEO, y pago único por páginas web y branding. En Since Marketing, la administración de redes sociales cuesta entre $750.000 y $2.600.000 COP al mes, la gestión de campañas desde $800.000 COP (la pauta va aparte), el SEO desde $1.500.000 COP al mes y una web corporativa desde $3.000.000 COP. Las agencias de publicidad tradicional y 360 trabajan en otra escala: desde $3.000.000 COP.
+**En resumen:** Una agencia de marketing digital en Colombia cobra honorarios mensuales por redes sociales, campañas y SEO, y pago único por páginas web y branding. En Since Marketing, la administración de redes sociales se cotiza según el alcance, la gestión de campañas desde $800.000 COP (la pauta va aparte), el SEO desde $1.500.000 COP al mes y una web corporativa desde $3.000.000 COP. Las agencias de publicidad tradicional y 360 trabajan en otra escala: desde $3.000.000 COP.
 {: .resumen}
 
 ¿Cuánto cobra una agencia de marketing digital en Colombia? Depende del servicio, del alcance y de si la agencia trabaja solo en digital o también en medios tradicionales.
 
-En esta guía encuentras las tarifas por servicio que publicamos en Since Marketing, los rangos del mercado colombiano para agencias de publicidad tradicional y 360, y los factores que explican por qué dos cotizaciones por el mismo servicio difieren tanto. Los rangos de mercado salen de nuestra experiencia con más de 70 empresas en Colombia y del análisis de precios de la competencia en Bogotá, Medellín, Cali y otras ciudades.
+En esta guía encuentras las tarifas por servicio que publicamos en Since Marketing, los rangos del mercado colombiano para agencias de publicidad tradicional y 360, y los factores que explican por qué dos cotizaciones por el mismo servicio difieren tanto. Los rangos de mercado salen de nuestra experiencia con más de 100 empresas (sumando todos los países donde trabaja Since) y del análisis de precios de la competencia en Bogotá, Medellín, Cali y otras ciudades.
 
 <figure class="wrapper">
   <img src="{{ '/img/precios-agencia-marketing-digital-colombia-2026.avif' | relative_url }}"
@@ -68,10 +68,9 @@ El precio depende del número de redes, la cantidad de diseños al mes y las cam
 
 | Plan | Precio mensual | Incluye |
 |---|---|---|
-| Mercurio | $750.000 COP | 6 diseños, 1 red social, 1 campaña básica en Meta |
-| Urano | $1.150.000 COP | 15 diseños, 2 redes, 3 campañas en Meta, reporte mensual |
-| Saturno | $1.500.000 COP | 25 diseños, 3 redes, embudo de ventas básico, seguimiento semanal |
-| Júpiter Premium | $2.600.000 COP | 35 diseños, 4 redes, embudo avanzado con Meta y Google Ads |
+| Urano | A cotizar según el alcance | 15 diseños, 2 redes, 3 campañas en Meta, reporte mensual |
+| Saturno | A cotizar según el alcance | 25 diseños, 3 redes, embudo de ventas básico, seguimiento semanal |
+| Júpiter Premium | A cotizar según el alcance | 35 diseños, 4 redes, embudo avanzado con Meta y Google Ads |
 
 El detalle de cada plan está en nuestro <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}">servicio de administración de redes sociales</a>. Para ver qué incluye el trabajo del día a día, revisa [cómo funciona el manejo de redes sociales para empresas]({{ '/blog/como-funciona-manejo-redes-sociales-empresas-colombia/' | relative_url }}).
 
@@ -108,9 +107,11 @@ El desarrollo web se cobra en pago único, sin mensualidades de hosting.
 
 | Tipo de página | Precio único |
 |---|---|
+| Catálogo Shopify con WhatsApp (sin pago en línea) | Desde $2.000.000 COP |
 | Web corporativa | Desde $3.000.000 COP |
-| Página catálogo (sin pago en línea) | Desde $4.000.000 COP |
-| Tienda en línea con Shopify (hasta 200 productos) | Desde $5.000.000 COP |
+| Tienda en línea con Shopify | Desde $4.500.000 COP |
+| Web amplia con blog | Desde $5.000.000 COP |
+| Web bilingüe | Desde $7.000.000 COP |
 
 Nuestros <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}">paquetes de desarrollo web</a> incluyen SEO técnico desde el código base y carga en menos de 2 segundos. El desglose completo está en [cuánto cuesta una página web en Colombia]({{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}).
 

@@ -6,7 +6,7 @@ h1: Optimización del ROI de tus campañas - Los pasos definitivos
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2025-07-15 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-12-15
 jpg: /img/optimizacion-roi-ads.jpg
 hero: /img/optimizacion-roi-ads.avif
 alt: Gráficas con el ROI optimizado de un cliente que hace publicidad en Google Ads de la agencia de marketing Since
@@ -230,4 +230,4 @@ Este proceso requiere dedicación diaria y conocimiento técnico específico. La
 
 Si prefieres que nosotros lo implementemos en tus campañas mientras tú te enfocas en dirigir tu empresa, conoce nuestro [servicio de campañas ads y embudos de venta]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}).
 
-El primer paso es una auditoría completa de tus campañas actuales donde identificamos oportunidades específicas. Si quieres entender el proceso antes de dar ese paso, descarga gratis nuestra [guía de pautas publicitarias](/recursos-gratuitos/ "Recursos gratuitos de marketing digital") — cubre segmentación, presupuestos y métricas con ejemplos reales.
+El primer paso es una auditoría completa de tus campañas actuales donde identificamos oportunidades específicas. Si quieres entender el proceso antes de dar ese paso, descarga nuestra [guía de pautas publicitarias](/recursos-gratuitos/ "Recursos gratuitos de marketing digital") — cubre segmentación, presupuestos y métricas con ejemplos reales.

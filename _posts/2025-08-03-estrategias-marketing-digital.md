@@ -6,7 +6,7 @@ h1: "Estrategias de marketing digital que generarán resultados en 2026"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2025-08-03 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-12-15
 hero: /img/marketing-digital-con-since.avif
 jpg: /img/marketing-digital-con-since.jpg
 alt: "Estrategias de marketing digital efectivas para 2026 ilustradas con gráficos de crecimiento"
@@ -75,4 +75,4 @@ El marketing digital en 2026 requerirá un enfoque más estratégico, personaliz
 
 En Since Marketing Digital, estamos comprometidos con mantenernos a la vanguardia de estas tendencias para ofrecer a nuestros clientes las estrategias más efectivas y los resultados más impactantes.
 
-¿Estás listo para llevar tu marketing digital al siguiente nivel en 2026? Si quieres un punto de partida concreto, descarga gratis nuestra [guía de estrategia de marketing digital](/recursos-gratuitos/ "Recursos gratuitos de marketing digital") — resume exactamente el proceso que aplicamos con cada cliente nuevo.
+¿Estás listo para llevar tu marketing digital al siguiente nivel en 2026? Si quieres un punto de partida concreto, descarga nuestra [guía de estrategia de marketing digital](/recursos-gratuitos/ "Recursos gratuitos de marketing digital") — resume exactamente el proceso que aplicamos con cada cliente nuevo.

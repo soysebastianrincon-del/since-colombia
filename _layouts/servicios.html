@@ -1,7 +1,11 @@
 ---
 layout: default
 ---
-
+{%- comment -%} Servicio rehecho con los componentes del tema (tema: componentes): la página trae su propio hero, preguntas,
+otros servicios y cierre; la miga de pan visible sale. {%- endcomment -%}
+{%- if page.tema == "componentes" -%}
+{{ content }}
+{%- else %}
 <div class="breadcrumbs wrapper" data-pagefind-ignore itemscope itemtype="http://schema.org/BreadcrumbList">
   <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
     <a itemprop="item" href="{{ '/' | relative_url }}">
@@ -55,3 +59,4 @@ layout: default
   </div>
 </section>
 {% endif %}
+{%- endif %}
