@@ -1,7 +1,7 @@
 ---
 layout: servicios
 tema: componentes
-css: [portada, secciones]
+css: [portada, secciones, testimonios]
 title: "Manejo de redes sociales: agencia en Colombia | Since"
 description: "Administración y gestión de redes sociales para empresas en Colombia: community manager, contenido, diseño y campañas en Meta. Planes mes a mes, sin permanencia."
 h1: Manejo y administración de redes sociales en Colombia que convierte seguidores en clientes
@@ -118,6 +118,9 @@ faq:
 redirect_from:
   - /blog/manejo-profesional-redes-sociales/
   - /blog/manejo-redes-sociales-empresas-colombia-guia/
+testimonios:
+  - { nombre: "Dr. Daniel Cardona", cita: "Nos ha ido muy bien en redes sociales. Todos los meses hemos tenido pacientes y los resultados han sido muy positivos. Los reels y las fotos están teniendo muy buena acogida." }
+  - { nombre: "Mía A.L", cita: "Gracias a su trabajo, dedicación y estrategias en redes sociales, hemos logrado aumentar significativamente nuestra comunidad de seguidores, fortalecer nuestra presencia digital y llegar a más personas." }
 ---
 {% include tema/hero.html h1="Manejo y administración de redes sociales en Colombia" h1_marca="que convierte seguidores en clientes" texto="Planeamos, diseñamos, escribimos, publicamos, respondemos y pautamos en tus redes cada mes, y te mostramos qué publicación trajo mensajes. Un equipo en Bogotá para Instagram, Facebook, TikTok y LinkedIn, con planes que se cotizan según el alcance." boton="Cotizar el manejo de mis redes" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver los planes" secundario_url="#planes" secundario_ubicacion="hero-redes-planes" garantia="Sin permanencia: el contrato es mes a mes." pantalla="redes" personas=page.equipo pie_foto="Parte del equipo de Since que maneja las redes sociales de empresas en Colombia." %}
 
@@ -277,6 +280,8 @@ redirect_from:
 </section>
 
 {% include tema/srv.html id="guias" clase="banda--plata" titulo="Guías sobre administración de redes sociales para empresas en Colombia" items=page.guias %}
+
+{% include tema/testimonios.html id="testimonios" titulo="Lo que dicen nuestros clientes sobre la administración de sus redes sociales" intro="Negocios y profesionales de la salud que le entregaron su comunidad digital a Since y hoy ven los resultados en su agenda y en sus redes." items=page.testimonios %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre manejo de redes sociales en Colombia" %}
 

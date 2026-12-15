@@ -2,7 +2,7 @@
 version: home
 layout: default
 tema: componentes
-css: [portada, secciones]
+css: [portada, secciones, presencia, testimonios]
 title: "Agencia de marketing digital en Colombia | Since Marketing"
 description: "Agencia de marketing digital en Colombia desde 2018: redes sociales, Google Ads, SEO, branding y páginas web para pymes. +100 empresas atendidas en la región. Cotiza hoy."
 h1: "Agencia de marketing digital en Colombia Since Marketing"
@@ -87,6 +87,8 @@ redirect_from:
   - /REFACTORING_SUMMARY/
   - /landing-leadsy/
   - /landing-leadsy.html
+testimonios:
+  - { nombre: "Henry Franco", rol: "Propietario, GurCoff", cita: "No sabía que un negocio podía crecer tanto con la estrategia adecuada. Since y su equipo de trabajo fueron toda una revelación para lo que estábamos acostumbrados." }
 ---
 {%- capture portada_texto %}¿Pagas redes, anuncios o una página web y el teléfono no suena? Since es una agencia de marketing digital en Colombia, con oficina en Bogotá desde 2018, que junta redes sociales, Google Ads, SEO, branding y páginas web en un solo equipo y mide cada peso en contactos y ventas.{% endcapture -%}
 {% include tema/portada.html h1="Agencia de marketing digital en Colombia" h1_marca="Since Marketing" texto=portada_texto boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver servicios y precios en COP" secundario_url="#servicios" secundario_ubicacion="hero-home-servicios" garantia="Precios publicados en pesos y pago mes a mes: las cuentas de tu marca quedan a tu nombre." frase_1="Un freelancer para Instagram, otro para Google Ads y un tercero para la página web." frase_2="En Since," frase_2_marca="un equipo responde por todo y lo mide en ventas." %}
@@ -165,6 +167,9 @@ redirect_from:
 
 {%- capture casos_pie %}Más detalle en <a href="{{ '/blog/caso-exito-haskell-colombia/' | relative_url }}" title="Caso de éxito de Haskell en Colombia">la historia de Haskell en Colombia</a>, en los <a href="{{ '/casos-exito-latinoamerica/' | relative_url }}" title="Casos de éxito de Since Marketing en Latinoamérica">casos de éxito en Latinoamérica</a> y en los <a href="{{ '/testimonios-de-clientes/' | relative_url }}" title="Testimonios de clientes de Since Marketing">testimonios de clientes</a>. Cada caso pertenece a una empresa del país que indica su etiqueta.{% endcapture %}
 {% include tema/casos.html id="casos" titulo="Casos de éxito de marketing digital en Colombia y Latinoamérica" intro="Más de 100 empresas, contando todos los países donde trabaja Since, han confiado su crecimiento a la agencia. Estos tres casos muestran el reto de cada marca y lo que hizo el equipo." items=page.casos pie=casos_pie %}
+
+{%- capture tes_pie %}Más opiniones de empresas y profesionales en <a href="{{ '/testimonios-de-clientes/' | relative_url }}" title="Testimonios de clientes de Since Marketing">testimonios de clientes</a>.{% endcapture %}
+{% include tema/testimonios.html id="testimonios" titulo="Opiniones de clientes sobre Since Marketing" intro="Sin guiones ni actores: una dermatóloga y una academia de ballet cuentan qué cambió en sus redes y en su negocio desde que trabajan con Since, y el dueño de una heladería lo resume en una frase." videos=true items=page.testimonios pie=tes_pie %}
 
 <section class="banda" id="precios" aria-labelledby="precios-t">
   <div class="ancho pila">
@@ -249,6 +254,8 @@ redirect_from:
     <p class="aparece">Desde este sitio también atendemos empresas de <a href="{{ '/blog/agencia-de-marketing-digital-caracas/' | relative_url }}" title="Agencia de marketing digital en Caracas">Venezuela</a> y <a href="{{ '/blog/marketing-digital-panama/' | relative_url }}" title="Marketing digital en Panamá">Panamá</a>, con los mismos precios en pesos. Since tiene una sede aparte en Ecuador, con su propio equipo y sus precios en dólares, en <a href="https://agenciamarketingecuador.com/" title="Since, agencia de marketing digital en Ecuador" rel="noopener">agenciamarketingecuador.com</a>, y otra en México.</p>
   </div>
 </section>
+
+{% include tema/presencia.html id="sedes" titulo="Agencia de marketing digital con sedes en Colombia, Ecuador y México" texto="La sede de Colombia está en Bogotá. Ecuador y México son sedes aparte, cada una con sus precios en su propia moneda: el mapa muestra las rutas desde Bogotá hasta Quito, Guayaquil y Nezahualcóyotl." %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre nuestra agencia de marketing digital" intro="Lo que más nos preguntan las empresas colombianas antes de contratar. Si tu duda no aparece, escríbela por WhatsApp." %}
 

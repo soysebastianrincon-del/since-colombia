@@ -1,7 +1,7 @@
 ---
 layout: servicios
 tema: componentes
-css: [portada, secciones]
+css: [portada, secciones, testimonios]
 title: "Agencia de identidad corporativa en Colombia | Since"
 description: "Identidad corporativa y branding en Colombia: brandbook, manual de marca e imagen corporativa con paquetes desde $600.000 COP. Cotiza tu proyecto."
 h1: "Agencia de identidad corporativa en Colombia: brandbook y manual de marca"
@@ -76,6 +76,9 @@ otros:
   - { titulo: Campañas Ads y embudos de venta, url: /servicios/campanas-ads-y-embudos-de-venta/, enlace: Ver las campañas Ads, desde: "800.000", unidad: "al mes, más la pauta", texto: "Anuncios en Google y Meta que estrenan tu marca frente a quien ya busca lo que vendes." }
   - { titulo: Posicionamiento web SEO, url: /servicios/posicionamiento-web-seo/, enlace: Ver el posicionamiento SEO, desde: "1.500.000", unidad: al mes, texto: "Para que cuando busquen tu nombre o tu servicio en Google aparezca la marca que acabas de construir." }
   - { titulo: Manejo de redes sociales, url: /servicios/administracion-redes-sociales/, enlace: Ver el manejo de redes sociales, texto: "Contenido mensual que aplica el manual en cada publicación. El plan se cotiza según el alcance." }
+testimonios:
+  - { nombre: "Abby", rol: "Abby Coffee", cita: "Since, con su experiencia y profesionalismo, ha contribuido al crecimiento de nuestra marca y a su posicionamiento. Muy agradecido por su gestión." }
+  - { nombre: "Dra. Flor Arias", cita: "Todo el proceso ha sido excelente. Siempre han sido muy puntuales, me han tenido mucha paciencia y han estado pendientes de cada detalle. Se nota el compromiso y el acompañamiento que brindan en cada etapa del proceso." }
 ---
 {% include tema/hero.html h1="Agencia de identidad corporativa en Colombia:" h1_marca="brandbook y manual de marca" texto="Since crea el logo, los colores y las tipografías de tu empresa y los deja escritos en un manual que tu diseñador, tu imprenta y tu community manager pueden seguir. Tres paquetes con precio publicado, desde $600.000 COP." boton="Cotizar mi manual de marca" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver los paquetes" secundario_url="#paquetes" secundario_ubicacion="hero-branding-paquetes" garantia="Precio publicado en pesos antes de empezar" pantalla="redes" %}
 
@@ -170,6 +173,8 @@ otros:
 </section>
 
 {% include tema/srv.html id="recursos" titulo="Guías sobre branding e identidad de marca para empresas en Colombia" intro="Para leer antes de elegir paquete." items=page.recursos %}
+
+{% include tema/testimonios.html id="testimonios" titulo="Lo que dicen las marcas que confiaron su identidad a Since" intro="Marcas que dejaron de improvisar su imagen y hoy compiten con una identidad visual profesional." items=page.testimonios %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre branding, manual de marca e identidad corporativa" %}
 
