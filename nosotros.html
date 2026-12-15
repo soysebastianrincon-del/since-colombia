@@ -1,7 +1,7 @@
 ---
 layout: general
 tema: componentes
-css: [portada]
+css: [portada, equipo]
 title: Nosotros | Since Marketing Digital
 description: "Since, agencia de marketing digital en Bogotá desde 2018: equipo propio y más de 100 empresas atendidas entre todos sus países. Conoce quiénes somos."
 author: "Sebastián Rincón"
@@ -96,16 +96,8 @@ faq:
 
 {% include tema/dif.html id="cifras" titulo="Since en números: agencia desde 2018 con más de 100 empresas atendidas" items=page.cifras boton="Hablar con el equipo" mensaje="Hola, conocí a Since en su página de nosotros y quiero cotizar un servicio para mi empresa en Colombia." ubicacion="cifras-nosotros" garantia="Sin permanencia mínima en ningún servicio" %}
 
-<section class="banda" id="equipo" aria-labelledby="equipo-t">
-  <div class="ancho pila aparece">
-    <div class="cabeza">
-      <h2 id="equipo-t">Equipo de marketing y publicidad digital de Since</h2>
-      <p>Profesionales de marketing digital comprometidos con tus resultados, cada uno en su oficio: dirección, atención comercial, operación, diseño, pauta, redes, web e inteligencia artificial.</p>
-    </div>
-    {% include tema/equipo-fila.html personas=page.equipo titulo="Equipo de Since Marketing en Colombia." etiqueta="Equipo de Since Marketing" %}
-    {% include tema/logos.html sin_banda=true rotulo="Plataformas con las que trabaja Since" items=page.partners %}
-  </div>
-</section>
+{%- capture equipo_despues %}{% include tema/logos.html sin_banda=true rotulo="Plataformas con las que trabaja Since" items=page.partners %}{% endcapture %}
+{% include tema/equipo.html id="equipo" titulo="Equipo de marketing y publicidad digital de Since" intro="Profesionales de marketing digital comprometidos con tus resultados, cada uno en su oficio: dirección, atención comercial, operación, diseño, pauta, redes, web e inteligencia artificial." personas=page.equipo etiqueta="Equipo de Since Marketing en Colombia" despues=equipo_despues %}
 
 <section class="banda banda--plata" aria-labelledby="roles">
   <div class="ancho columnas">
