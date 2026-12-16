@@ -14,8 +14,8 @@ Julián: «las animaciones en mac mini en safari se ven mal», con dos capturas 
 - [x] Bajar y subir con la rueda deja el H1 visible y la frase final oculta arriba; FAQ visibles opacas · evidencia: h1=1, fraseFinal=0 al volver; FAQ [1,1,1,1]
 - [x] Chrome y Edge sin cambios; con «reducir movimiento» nada escondido · evidencia: Chromium sigue con 317 animaciones nativas; WebKit reduce: 0 animaciones, 0 elementos invisibles
 - [x] Coste por cuadro p95 ≤ 2 ms · evidencia: p95 2 ms en la home y 1 ms en servicios (WebKit sin pantalla); la medición completa tarda 30-64 ms y solo corre al cargar o al cambiar el alto
-- [ ] Tema v0.11.9 y Gemfile de since-web subidos · bloqueado: falta el sí de Julián para el push · destraba: Julián
-- [ ] Probado en Safari del Mac mini · bloqueado: necesita el despliegue · destraba: Julián
+- [x] Tema v0.11.9 y Gemfile de since-web subidos · evidencia: etiqueta v0.11.9 (e38dfff) y since-web c39dba0 en main; Cloudflare sirvió scroll-safari.js a los ~70 s, idéntico al del tema; en vivo, WebKit con H1 visible arriba y FAQ opacas
+- [ ] Probado en Safari del Mac mini · bloqueado: solo se puede en un Mac (WebKit de Windows no tiene el camino con fallos de Safari) · destraba: Julián
 
 ## Reparto
 
