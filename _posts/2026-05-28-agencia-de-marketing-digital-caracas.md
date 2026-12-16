@@ -36,6 +36,7 @@ faq:
     respuesta: "Sí. Google Ads opera normalmente en Venezuela sin las restricciones que tiene Meta. Puedes crear campañas de Search, Display, YouTube y Shopping sin limitaciones técnicas. Google Ads es la plataforma recomendada para empezar si quieres resultados rápidos en Venezuela."
   - pregunta: "¿Cuánto tiempo toma ver resultados en Caracas?"
     respuesta: "Primeros leads: 2-4 semanas si el setup técnico es correcto. Resultados consistentes: 3-4 meses. La clave está en resolver primero las limitaciones técnicas de Meta Ads y tener WhatsApp Business configurado profesionalmente antes de lanzar campañas."
+css: [portada, secciones]
 ---
 
 **En resumen:** Hacer marketing digital en Caracas exige adaptarse a las restricciones de Meta Ads en Venezuela, la dinámica del dólar y un consumidor hiperconectado a WhatsApp e Instagram. Una agencia con experiencia local resuelve esos obstáculos técnicos y convierte el peso económico de la capital en una ventaja para tu empresa.
@@ -72,6 +73,8 @@ Caracas no es "Venezuela en general". Es un mercado específico con característ
 ## Estrategias que aplicamos como agencia de marketing digital en Venezuela
 
 ### Meta Ads con solución técnica para Venezuela
+
+{% include tema/grupo.html tipo="pauta" %}
 
 El principal obstáculo para hacer marketing digital en Venezuela es la restricción de Meta Ads para enviar mensajes directos a WhatsApp. Sin embargo, existe una solución técnica probada que ya implementamos con éxito.
 
@@ -134,6 +137,8 @@ Si tu empresa en Caracas enfrenta desafíos similares, nuestro <a href="{{ '/ser
 
 ## Cómo elegir una agencia de marketing digital en Caracas
 
+{% include tema/grupo.html tipo="redes" %}
+
 Antes de contratar una agencia de marketing o de publicidad en Caracas, pide pruebas concretas de estos cinco puntos:
 
 1. **Que resuelva la restricción de Meta Ads.** Pregunta cómo va a llevar tus anuncios a WhatsApp desde Venezuela. Si la respuesta es "con campañas de tráfico", vas a pagar clics que no se convierten en conversaciones.
@@ -147,6 +152,8 @@ Antes de contratar una agencia de marketing o de publicidad en Caracas, pide pru
 Si tu empresa vende en Caracas y además quiere llegar al público hispano en Estados Unidos, aplicamos el mismo enfoque allá: anuncios en español, WhatsApp como canal de venta y precios en dólares sin permanencia. Lo explicamos en nuestra página de <a href="{{ '/agencia-marketing-digital-houston/' | relative_url }}">agencia de marketing digital en Houston</a>.
 
 ## Cotiza con una agencia digital en Caracas
+
+{% include tema/grupo.html tipo="pauta" %}
 
 Si tienes una empresa en Caracas (o quieres vender allá desde otro país), el momento de invertir en marketing digital es ahora. La competencia digital en Venezuela es baja, pero cada mes que pasa, más empresas están descubriendo cómo sortear las restricciones técnicas.
 

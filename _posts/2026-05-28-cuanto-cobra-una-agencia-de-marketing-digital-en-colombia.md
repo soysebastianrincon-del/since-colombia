@@ -202,6 +202,8 @@ Estos factores explican por qué dos agencias cobran distinto por el mismo servi
 
 ## ¿Cómo comparar cotizaciones y costos de marketing digital?
 
+{% include tema/grupo.html tipo="ficha" %}
+
 Pide casos de éxito en tu industria. Exige métricas de negocio (CPA, ROAS, ROI) además de alcance y seguidores. Pregunta quién ejecutará tu cuenta: un equipo dedicado o una sola persona. Verifica certificaciones como Google Partner si trabajan con anuncios. Confirma si el precio incluye IVA y si la pauta va aparte. Y desconfía de agencias que prometen resultados en una semana.
 
 Antes de pedir cotizaciones, define cuánto puedes invertir cada mes y qué retorno esperar: la guía de [presupuesto y retorno del marketing digital en Colombia]({{ '/blog/cuanto-cuesta-marketing-digital-colombia/' | relative_url }}) da rangos por tamaño de empresa, distribución por canal y cómo medir el ROI.

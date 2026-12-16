@@ -33,6 +33,7 @@ faq:
     respuesta: "Campañas de publicidad digital: 2-4 semanas para primeros resultados, 8-12 semanas para optimización completa. SEO: 8-12 semanas para rankings iniciales, 4-6 meses para posiciones top 3. Redes sociales orgánicas: 2-3 meses de crecimiento consistente."
   - pregunta: "¿Las mismas estrategias que funcionan en Colombia funcionan en Panamá?"
     respuesta: "No exactamente. Aunque hay similitudes culturales, Panamá tiene particularidades: economía dolarizada, alto poder adquisitivo, baja competencia digital y un consumidor que valora más la confianza y la prueba social que los descuentos agresivos. Las estrategias deben adaptarse a este contexto."
+css: [portada, secciones]
 ---
 
 **En resumen:** El marketing digital en Panamá tiene una particularidad que lo diferencia del resto de Latinoamérica: el país tiene el PIB per cápita más alto de la región, una economía dolarizada estable y una penetración digital del 78%, pero la oferta de agencias especializadas sigue siendo baja comparada con Colombia o México.
@@ -66,6 +67,8 @@ Panamá tiene un ecosistema digital particular que cualquier estrategia de marke
 
 ### Plataformas más usadas en Panamá
 
+{% include tema/grupo.html tipo="pauta" %}
+
 En Panamá, las plataformas dominantes son claras: Facebook e Instagram lideran en alcance, LinkedIn está infrautilizado para B2B, y TikTok crece rápidamente entre audiencias menores de 35 años.
 
 Google Ads funciona sin restricciones y tiene costos por clic competitivos ($0.30-$1.50 USD dependiendo de la keyword), mientras que Meta Ads tiene buena penetración y menores costos que en Estados Unidos.
@@ -84,6 +87,8 @@ La clave está en entender que el consumidor panameño valora la inmediatez y la
 
 ## Estrategia digital en Panamá: qué funciona
 
+{% include tema/grupo.html tipo="redes" %}
+
 ### Estrategia de contenidos en Panamá con enfoque local
 
 El consumidor panameño valora el contenido que entiende su contexto. No copies estrategias de otros países. Crea contenido que mencione la Zona Libre de Colón, el Canal, los corregimientos de Ciudad de Panamá y la cultura panameña.
@@ -98,11 +103,15 @@ Nuestro <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }
 
 ### LinkedIn Ads para empresas B2B
 
+{% include tema/grupo.html tipo="redes" %}
+
 LinkedIn está infrautilizado en Panamá, lo que significa menores costos por clic y menos competencia. Para empresas que venden a otras empresas (logística, servicios financieros, tecnología), LinkedIn Ads es el canal con mejor ROI.
 
 Segmenta por industria, cargo y ubicación (Ciudad de Panamá, David, Colón) y crea contenido que hable directamente a los tomadores de decisiones panameños.
 
 ### SEO local en Ciudad de Panamá
+
+{% include tema/grupo.html tipo="seo" %}
 
 El SEO local en Panamá tiene baja competencia. Optimizar tu Google Business Profile con fotos, reseñas y publicaciones semanales te puede posicionar en el top 3 de búsquedas locales en semanas, no meses.
 
