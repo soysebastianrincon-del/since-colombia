@@ -213,3 +213,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Tema v0.9.6 (rama `testimonios-google-v0.9.6` de since-tema, desde v0.9.5): campo `url` por cita, letra de lectura con más de 4 tarjetas y rejilla de 3 columnas como máximo.
 - Comprobado: build con el tema local, capturas a 1872, 390 y 320 px, sin desborde horizontal, CSS de testimonios en 867 B con gzip.
 - Falta: push de la etiqueta v0.9.6 de since-tema, subir el Gemfile a v0.9.6 y unir la rama `opiniones-google` a main (sin el tema nuevo la home pondría 10 tarjetas en una fila). `testimonios-de-clientes.html` sigue con los testimonios viejos. Dirección de la ficha distinta de la del sitio.
+
+### 2026-12-16 — Precios en tarjetas con neuromarketing y planes de redes del PDF de Since (tema v0.9.7)
+- Por qué: Juli pidió mostrar los precios en tarjetas con neuromarketing y Since entregó el PDF `_plans/Webs since.pdf` con los planes de redes: Urano $1.350.000, Saturno $1.850.000 y Júpiter $2.800.000 al mes.
+- Tema `since-tema` v0.9.7 en la rama `precios-neuro` (worktree `C:\dev\sitios\since-tema-precios`, commit 105a717, sobre v0.9.6, etiqueta `v0.9.7` en GitHub): `tema/paquetes.html` (destacado, sello, por_unidad, garantia, prefijo, grupo y boton por paquete), `tema/tarifas.html` y el módulo `precios.css`.
+- since-web: home con tarifas en tarjetas (sale la tabla); redes con los precios nuevos (paquetes, FAQ, H2, sin tabla); Ads y branding con destacado; diseño web con dos bloques de paquetes (web y Shopify); «desde $1.350.000» en `contacto.html`, `servicios.html`, la home y las tarjetas «otros» de 4 servicios; y el post de cuánto cobra una agencia. `_plans/ficha.md` con los planes del PDF.
+- Revisión `eq-revisor`: 4 fallos, corregidos. Commit: el de «Precios en tarjetas con neuromarketing» del 2026-12-16. Orden: `planes/2026-12-16-precios-en-tarjetas-con-neuromarketing-tema-y-since-web.md`.

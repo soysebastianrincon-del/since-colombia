@@ -1,6 +1,6 @@
 # Estado del proyecto Since Marketing Colombia (since-web)
 
-> Actualizado: 2026-12-15 · último commit registrado: e7b1d76
+> Actualizado: 2026-12-16 · último commit registrado: 0292450
 
 El sitio está en SEO continuo. **Veredicto del 10-dic sobre la caída de noviembre:** no hubo recuperación (13 clics y posición 35,7 del 2 al 8-dic, frente a 54 y 21,8 del 26-oct al 1-nov). Se revirtieron los encabezados del servicio SEO y el title de «Qué es B2B» (`5c509be`); esas dos páginas no se tocan hasta la lectura del 2027-01-07. El resto del sitio se puede editar con la regla de ventanas del 8-dic (`~/.claude/skills/equipo/metodos/ventanas-de-medicion.md`): una mejora se publica sin esperar, salvo durante un core update o en los 7 días después. El «December 2026 core update» estaba preanunciado y sin desplegar el 10-dic: comprobar el Search Status Dashboard antes de cada tanda.
 
@@ -27,7 +27,7 @@ Antes de editar, lee `CLAUDE.md` (raíz): finales LF, cada `hero:` necesita 5 va
 | Rediseño con el tema compartido `since-tema` | Tema 0.4.0 en curso en la rama `remodelacion-2026-12`; México en la misma rama, montaje pendiente en el PC Windows | Que Julián apruebe la demo de México; después migrar Colombia (fase 4) | `planes/2026-12-02-requisitos-migracion-tema.md`, `~/dev/claude-personal/planes/2026-12-09-since-remodelacion-tema-compartido-keywords-de-mexico-y-21st.md` |
 | Colombia como proyecto propio | Fases 0 y 1 hechas (ficha, keywords, mercados, SERP comercial del 9-dic) | Fases 2 y 3: sacar Ecuador y hreflang; cambios de sitio del 8-dic | `informes/2026-12-08-mercados.md`, `informes/2026-12-09-serp-colombia.md`, `informes/2026-12-08-fichas-hallazgos.md` |
 
-## Pendientes nuestros: 8
+## Pendientes nuestros: 9
 
 1. **Rediseño con since-tema y fase 2 aplicados el 2026-12-15** (`planes/2026-12-15-rediseno-tema-colombia.md`; HISTORIAL del 15-dic). Quedan para Julián: title y description de `/recursos-gratuitos/`, `casos-exito-latinoamerica.html` y `testimonios-de-clientes.html` con Ecuador; tarifas de ciudades ($900.000 a $1.500.000) frente a Ads desde $800.000; página de Houston con `areaServed` sin EE. UU.; `site.name` vacío en la «Denominación social» de los legales; borrar los includes viejos sin uso (`head.html`, `nav.html`, `footer.html`, `styles.html`, `scripts.html`, `css/styles.css`), con su sí.
 2. **México en el hreflang** (https://trello.com/c/WnmGdvx1): `es-CO`, `es-EC` y `x-default` en home, páginas web y agente de IA quedaron en vivo el 2026-12-15 (`_data/versiones.yml`). Falta `es-MX` cuando `sincemarketing.mx` responda 200 con canonical propio.
@@ -37,16 +37,16 @@ Antes de editar, lee `CLAUDE.md` (raíz): finales LF, cada `hero:` necesita 5 va
 6. **Fase 4, tema compartido:** hecha el 15-dic para home, hub, servicios (menos SEO), contacto y nosotros; el resto lleva la piel por `compat`. Falta quitar el naranja `#f59e0b` de `css/pages.css` si sigue visible.
 7. **Ficha de Google de Bogotá** (nota en https://trello.com/c/DRUsEjHq): comprobar el 2027-01-02 que Since cambió el teléfono a 316 052 0942.
 8. **Venezuela** (https://trello.com/c/TyGPSKq3, Sofía): reforzar `/blog/agencia-de-marketing-digital-caracas/`, sin URL nueva. Miami en espera por riesgo de páginas puerta.
+9. **Publicar precios en tarjetas** (orden `planes/2026-12-16-precios-en-tarjetas-con-neuromarketing-tema-y-since-web.md`): falta subir `since-tema` v0.9.6 (rama `testimonios-google-v0.9.6`) y v0.9.7 (rama `precios-neuro`) a GitHub, decidir el número de versión (México ya va en v0.10.0/v0.11.x), subir el Gemfile de since-web a esa etiqueta y publicar con el sí de Julián. Después, fila en `registro-cambios-seo.md` para redes, home, Ads, branding, diseño web y contacto con la fecha del despliegue.
 
 Fuera de la lista, sin fecha: enlaces externos (DA 11 frente a 17-31 de la competencia; `archivo/2026-09-26-caida-home-canibalizacion.md`), paddings a tokens `--space-*` (`archivo/2026-10-08-espaciado-uniforme.md`) y service worker después de versionar con `?v=` los 5 archivos CSS/JS locales.
 
-## Pendientes de Since: 3 datos (`informes/2026-12-08-pedido-since.md`)
+## Pendientes de Since: 2 datos (`informes/2026-12-08-pedido-since.md`)
 
 1. Teléfono de la ficha de Google de Bogotá: 316 052 0942 antes del 31-dic-2026.
 2. Resultados de los casos de la Dra. Jazmín Landazábal y de Haskell Venezuela.
-3. Lista de planes de redes nuevos (Mercurio retirado; los demás en revisión: no se publican precios de redes nuevos).
 
-## Pendientes de Julián: 7 decisiones (https://trello.com/c/cMjj5nOG)
+## Pendientes de Julián: 8 decisiones (https://trello.com/c/cMjj5nOG)
 
 1. El sí y las fechas para enviar el pedido a Since.
 2. **Houston** (`agencia-marketing-digital-houston.html`, enlazada desde `_includes/nav.html`): sale, se redirige o se mantiene con ficha propia.
@@ -55,6 +55,7 @@ Fuera de la lista, sin fecha: enlaces externos (DA 11 frente a 17-31 de la compe
 5. **Grafía del nombre por país:** `informes/2026-12-08-nombre-por-pais.md`.
 6. **Moneda de Venezuela y Panamá:** COP como en juli.com.co u otra.
 7. **`625a358` (30-nov, H2 de la home):** revertir o dejar. El veredicto midió la home sin recuperación (posición 41,6 del 2 al 8-dic).
+8. **Redes, entregables:** la página ofrece responder comentarios y mensajes (entregables, «incluye», proceso, description) y el PDF de Since dice que no lo hacen; y si los reels de los planes chocan con «sin producción audiovisual».
 
 ## Mediciones con fecha
 

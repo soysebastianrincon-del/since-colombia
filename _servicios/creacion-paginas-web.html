@@ -2,7 +2,7 @@
 version: paginas-web
 layout: servicios
 tema: componentes
-css: [portada, secciones]
+css: [portada, secciones, precios]
 title: "Agencia de diseño web en Colombia | Desde $3.000.000 | Since"
 description: "Agencia de diseño de páginas web en Colombia: web corporativa, catálogo y tienda Shopify desde $3.000.000 COP, pago único y sin mensualidades. Con SEO."
 h1: "Agencia de diseño de páginas web en Colombia: tres opciones profesionales"
@@ -33,6 +33,60 @@ cifras:
   - { valor: "+100", pieza: matriz, texto: "empresas atendidas por Since desde 2018, contando todos los países donde trabaja la agencia, no solo Colombia." }
   - { valor: "2009", pieza: anios, texto: "es el año en que Julián Franco empezó a programar páginas web; hace SEO desde 2016." }
   - { valor: "30", pieza: equipo, texto: "días de ajustes después de publicar, incluidos en el precio de la web a código." }
+precios_web:
+  - id: corporativa
+    nombre: Web corporativa
+    titulo: Web corporativa a código
+    para: "Para empresas de servicios, consultorios y profesionales que necesitan que les crean antes de escribir."
+    cop: 3000000
+    boton: Cotizar la web corporativa
+    incluye:
+      - "Diseño y desarrollo a código"
+      - "SEO técnico y de contenidos"
+      - "Publicación en hosting sin costo (GitHub Pages)"
+      - "Google Analytics y Search Console"
+      - "Capacitación para cambiar textos y fotos"
+  - id: blog
+    nombre: Web con blog
+    titulo: Web amplia con blog
+    para: "Para empresas con varias líneas de servicio que quieren crecer en búsquedas con contenido."
+    cop: 5000000
+    boton: Cotizar la web con blog
+    incluye:
+      - "Todo lo de la web corporativa"
+      - "Más páginas de servicio"
+      - "Blog para publicar artículos que respondan las preguntas de tus clientes en Google"
+  - id: bilingue
+    nombre: Web bilingüe
+    titulo: Web bilingüe español e inglés
+    para: "Para exportadores, turismo y empresas que venden a clientes de otros países."
+    cop: 7000000
+    boton: Cotizar la web bilingüe
+    incluye:
+      - "Todo lo de la web corporativa, en dos idiomas"
+      - "URL y búsquedas propias para cada idioma"
+      - "Sin traducción automática"
+precios_shopify:
+  - id: catalogo
+    nombre: Catálogo
+    titulo: Catálogo Shopify con WhatsApp
+    para: "Para negocios que hoy venden por chat y quieren dejar de mandar fotos una por una."
+    cop: 2000000
+    boton: Cotizar el catálogo
+    incluye:
+      - "Tus productos con foto, precio y descripción en Shopify"
+      - "El cliente arma el pedido y te lo envía por WhatsApp"
+      - "Sin pasarela de pago"
+  - id: tienda
+    nombre: Tienda
+    titulo: Tienda en línea con Shopify
+    para: "Para marcas que quieren cobrar en línea y despachar a toda Colombia."
+    cop: 4500000
+    boton: Cotizar la tienda
+    incluye:
+      - "Tienda configurada con pasarela de pago"
+      - "Fichas de producto para Google"
+      - "Inventario, órdenes y correos al comprador"
 faq:
   - pregunta: "¿Cuál es la diferencia entre las tres opciones de página web?"
     respuesta: "La web a código es para empresas de servicios que venden por confianza: desde $3.000.000 COP la corporativa, $5.000.000 la amplia con blog y $7.000.000 la bilingüe en español e inglés. El catálogo Shopify con WhatsApp, desde $2.000.000, muestra tus productos y el cliente te envía el pedido por WhatsApp sin pagar en línea. La tienda Shopify, desde $4.500.000, cobra en línea con pasarela de pago."
@@ -55,7 +109,7 @@ faq:
 otros:
   - { titulo: Agencia SEO en Colombia, url: /servicios/posicionamiento-web-seo/, enlace: Ver el posicionamiento web SEO, desde: "1.500.000", unidad: al mes, texto: "Contenidos, enlaces y ajustes mes a mes para que la web nueva suba en Google y aparezca en las respuestas de la IA." }
   - { titulo: Campañas de Google Ads y Meta Ads, url: /servicios/campanas-ads-y-embudos-de-venta/, enlace: Ver las campañas Ads y embudos, desde: "800.000", unidad: "al mes, más la pauta", texto: "Anuncios que mandan a cada página de servicio a la gente que ya está buscando lo que vendes." }
-  - { titulo: Manejo de redes sociales, url: /servicios/administracion-redes-sociales/, enlace: Ver el manejo de redes sociales, texto: "Publicaciones y campañas en Instagram, Facebook y TikTok que llevan a tus seguidores a la web. El plan se cotiza según el alcance." }
+  - { titulo: Manejo de redes sociales, url: /servicios/administracion-redes-sociales/, enlace: Ver el manejo de redes sociales, desde: "1.350.000", unidad: al mes, texto: "Publicaciones y campañas en Instagram, Facebook y TikTok que llevan a tus seguidores a la web." }
   - { titulo: Agente de IA para ventas, url: /servicios/agente-ia-ventas/, enlace: Ver el agente de IA para ventas, texto: "Un asistente que contesta el WhatsApp de tu web a cualquier hora, califica al cliente y lo deja en el CRM listo para cerrar." }
 ---
 {% include tema/hero.html h1="Agencia de diseño de páginas web en Colombia:" h1_marca="tres opciones profesionales" texto="Since programa páginas web a código para empresas de Bogotá, Medellín, Cali y el resto del país: web corporativa desde $3.000.000, catálogo Shopify con pedidos por WhatsApp desde $2.000.000 y tienda Shopify desde $4.500.000 COP. Un solo pago y la web queda a tu nombre." boton="Cotizar mi página web" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver los precios" secundario_url="#precios" secundario_ubicacion="hero-web-precios" garantia="Pago único: Since no cobra mensualidad por la web" pantalla="web" %}
@@ -83,18 +137,10 @@ otros:
       <p>Tres caminos según cómo vende tu empresa: una web a código para quien vende servicios, un catálogo para quien cotiza por WhatsApp y una tienda para quien cobra en línea. Todos los precios son iniciales y en pesos colombianos; el valor final sale cerrado en la propuesta escrita.</p>
       {% include tema/pantalla.html tipo="web" %}
     </div>
-    <div class="scroll aparece">
-      <table class="tabla stack">
-        <thead><tr><th>Opción</th><th>Lo que recibes</th><th>Le sirve a</th><th>Precio</th></tr></thead>
-        <tbody>
-          <tr><td data-l="Opción"><span><b>Web corporativa a código</b></span></td><td data-l="Lo que recibes">Diseño y desarrollo a código, SEO técnico y de contenidos, publicación en hosting sin costo (GitHub Pages), Google Analytics y Search Console, capacitación y 30 días de ajustes</td><td data-l="Le sirve a">Empresas de servicios, consultorios y profesionales que necesitan que les crean antes de escribir</td><td data-l="Precio"><span>Desde $3.000.000 COP, pago único</span></td></tr>
-          <tr><td data-l="Opción"><span><b>Web amplia con blog</b></span></td><td data-l="Lo que recibes">Lo de la corporativa, con más páginas de servicio y un blog para publicar artículos que respondan las preguntas de tus clientes en Google</td><td data-l="Le sirve a">Empresas con varias líneas de servicio que quieren crecer en búsquedas con contenido</td><td data-l="Precio"><span>Desde $5.000.000 COP, pago único</span></td></tr>
-          <tr><td data-l="Opción"><span><b>Web bilingüe español e inglés</b></span></td><td data-l="Lo que recibes">Lo de la corporativa en dos idiomas, cada uno con sus propias URL y sus búsquedas, no una traducción automática</td><td data-l="Le sirve a">Exportadores, turismo y empresas que venden a clientes de otros países</td><td data-l="Precio"><span>Desde $7.000.000 COP, pago único</span></td></tr>
-          <tr><td data-l="Opción"><span><b>Catálogo Shopify con WhatsApp</b></span></td><td data-l="Lo que recibes">Tus productos con foto, precio y descripción en Shopify; el cliente arma el pedido y te lo envía por WhatsApp, sin pasarela de pago</td><td data-l="Le sirve a">Negocios que hoy venden por chat y quieren dejar de mandar fotos una por una</td><td data-l="Precio"><span>Desde $2.000.000 COP de implementación</span></td></tr>
-          <tr><td data-l="Opción"><span><b>Tienda en línea con Shopify</b></span></td><td data-l="Lo que recibes">Tienda configurada con pasarela de pago, fichas de producto para Google, inventario, órdenes y correos al comprador</td><td data-l="Le sirve a">Marcas que quieren cobrar en línea y despachar a toda Colombia</td><td data-l="Precio"><span>Desde $4.500.000 COP de implementación</span></td></tr>
-        </tbody>
-      </table>
-    </div>
+    <h3 class="aparece">Web a código para empresas de servicios: desde $3.000.000 en un solo pago</h3>
+    {% include tema/paquetes.html paquetes=page.precios_web grupo="web" prefijo="Desde" unidad="COP, pago único" destacado="blog" sello="Recomendada para crecer en Google" garantia="Incluye 30 días de ajustes después de publicar." ubicacion="precio-web" mensaje_base="Hola, vi los precios de páginas web de Since en Colombia y quiero cotizar la opción" %}
+    <h3 class="aparece">Catálogo o tienda en Shopify: desde $2.000.000 de implementación</h3>
+    {% include tema/paquetes.html paquetes=page.precios_shopify grupo="shopify" prefijo="Desde" unidad="COP de implementación, más el plan de Shopify" ubicacion="precio-shopify" mensaje_base="Hola, vi los precios de Shopify de Since en Colombia y quiero cotizar la opción" %}
     <p class="nota aparece">Para comparar con otras cotizaciones, la guía de <a href="{{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}" title="¿Cuánto cuesta una página web en Colombia?">cuánto cuesta una página web en Colombia</a> explica qué cambia el precio de un proyecto a otro.</p>
     <div class="columnas aparece">
       <div class="pila">
