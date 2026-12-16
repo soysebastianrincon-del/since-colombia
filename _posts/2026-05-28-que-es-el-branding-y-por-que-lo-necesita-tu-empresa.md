@@ -21,6 +21,7 @@ related_services:
   - branding
 related_categories:
   - estrategias-marketing
+css: [portada, secciones]
 ---
 
 **En resumen:** El branding es la percepción que construye tu empresa en la mente de las personas: no es solo el logo, sino la promesa, la voz y la experiencia que hacen que te elijan y te recuerden. Tu empresa lo necesita porque sin una marca clara compites solo por precio, y por precio siempre habrá alguien dispuesto a cobrar menos.
@@ -68,6 +69,8 @@ Se enfoca en un producto o línea de productos específica. Piensa en cómo Coca
 
 ### Branding personal
 
+{% include tema/grupo.html tipo="marca" %}
+
 Cada vez más relevante en Colombia. Profesionales independientes, consultores y creadores de contenido construyen su marca personal para diferenciarse en el mercado.
 
 ### Branding digital
@@ -107,6 +110,8 @@ No es solo cómo escribes, es cómo suenas. ¿Eres formal o cercano? ¿Técnico 
 No es un eslogan. Es la promesa concreta que haces a tus clientes. "Somos los mejores" no es una propuesta de valor. "Aumentamos tus ventas digitales 3x en 90 días" sí lo es.
 
 ## ¿Por qué tu empresa necesita branding en Colombia?
+
+{% include tema/grupo.html tipo="ficha" %}
 
 ### Diferenciación en mercados saturados
 

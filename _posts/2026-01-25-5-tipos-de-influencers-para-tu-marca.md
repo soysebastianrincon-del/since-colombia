@@ -25,6 +25,7 @@ related_categories:
   - estrategias-marketing
 redirect_from:
   - /blog/tipos-influencers-para-tu-marca/
+css: [portada, secciones]
 ---
 
 **En resumen:** Los 5 tipos de influencers para tu marca son: nano influencers (1K-10K seguidores), micro influencers (10K-100K), macro influencers (100K-1M), mega influencers (+1M) y celebrity influencers. Para la mayoría de marcas en Colombia, los nano y micro ofrecen el mejor retorno: más engagement, más confianza y menor costo por colaboración.
@@ -83,6 +84,8 @@ Alcance significativo (100K-1M seguidores) con contenido profesional. En Colombi
 
 ### 4. Mega influencers: millones de seguidores
 
+{% include tema/grupo.html tipo="redes" %}
+
 Millones de seguidores, alcance masivo. Pero atención: en Colombia, el engagement real importa más que los números.
 
 **Cuándo usarlos:**
@@ -119,6 +122,8 @@ En Colombia, considera: *idioma español*, cultura local, plataformas preferidas
 Combina las colaboraciones con influencers con estas [estrategias para aumentar ventas en redes sociales]({{ '/blog/como-aumentar-ventas-redes-sociales/' | relative_url }}).
 
 ## Estrategias de colaboración con influencers
+
+{% include tema/grupo.html tipo="marca" %}
 
 1. **Define objetivos revolucionarios** – no "más likes", sino "cambio de comportamiento"
 2. **Busca alineación espiritual** – influencers que *vivan* tu marca

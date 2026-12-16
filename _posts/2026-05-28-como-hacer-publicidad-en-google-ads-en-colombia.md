@@ -33,6 +33,7 @@ faq:
     respuesta: "Los clics y las impresiones comienzan desde el primer día. Las conversiones (ventas o leads) pueden tardar 1-4 semanas dependiendo de la optimización de tu página web y tu proceso de ventas."
   - pregunta: "¿Google Ads penaliza las páginas web lentas?"
     respuesta: "Sí, desde 2021 Google penaliza los sitios lentos también en anuncios pagados. Si tu web carga en más de 3 segundos, tu Quality Score baja y pagas más por cada clic. Una página web optimizada es inversión complementaria a Google Ads. Una vez que tu campaña esté corriendo, el siguiente paso es exprimir cada peso invertido: la guía de cómo optimizar el ROI de tus campañas de Google Ads tiene el proceso paso a paso."
+css: [portada, secciones]
 ---
 
 **En resumen:** Hacer publicidad en Google Ads en Colombia es una de las estrategias más efectivas para conseguir clientes nuevos. Mientras el SEO toma meses en posicionar, Google Ads puede generar leads desde el primer día.
@@ -75,6 +76,8 @@ Son los anuncios de texto que aparecen cuando alguien busca en Google. Son el ti
 **CPC promedio Colombia:** $800 - $3,500 COP dependiendo de la competencia de la keyword.
 
 ### Campañas de Display
+
+{% include tema/grupo.html tipo="pauta" %}
 
 Son anuncios visuales (banners, imágenes) que aparecen en sitios web asociados a Google. Funcionan bien para branding y remarketing, pero no recomiendo empezar con ellas si tu presupuesto es limitado.
 
@@ -127,6 +130,8 @@ Si prefieres delegar la gestión, conoce nuestra [publicidad digital en Bogotá]
 
 ### Paso 3: estructura tu cuenta
 
+{% include tema/grupo.html tipo="seo" %}
+
 Una cuenta de Google Ads bien estructurada tiene:
 
 **Campañas separadas por:** ciudad (Bogotá, Medellín, Cali), tipo de producto/servicio, objetivo (ventas, leads, branding).
@@ -168,6 +173,8 @@ Para validar si Google Ads funciona para tu negocio. Recomendado para: negocios 
 Para generar leads consistentes. Recomendado para: la mayoría de pymes colombianas con un CPC moderado.
 
 ### Presupuesto agresivo ($1,500,000 - $5,000,000 COP/mes)
+
+{% include tema/grupo.html tipo="pauta" %}
 
 Para dominar keywords competitivas y escalar rápido. Recomendado para: empresas con equipo de ventas preparado para recibir muchos leads.
 

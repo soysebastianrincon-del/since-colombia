@@ -39,6 +39,7 @@ faq:
     respuesta: "Absolutamente. El marketing digital no requiere presencia física. Trabajamos con clientes en toda Latinoamérica sin problema. Lo importante es comunicación clara (videollamadas semanales) y procesos bien definidos."
   - pregunta: "¿Qué pasa si no veo resultados después de 3 meses?"
     respuesta: "Pregunta legítima. Primero: define qué significa \"resultados\" (aumento de tráfico, leads generados, ventas, brand awareness). Segundo: revisa si los KPIs acordados inicialmente se están cumpliendo. Tercero: si después de 3 meses con estrategia ejecutada correctamente no hay movimiento en métricas relevantes, es señal de replantear táctica o agencia. Agencias profesionales ajustan estrategia basándose en data mensual. Si después de 3 meses siguen ejecutando exactamente igual sin optimizar, problema. Checklist para elegir agencia de marketing digital profesional en Guayaquil con casos verificables. Si tu empresa también opera en Centroamérica, revisa la guía de marketing digital en Panamá. Si en cambio tu expansión es hacia Suramérica, tenemos la guía de marketing digital en Argentina."
+css: [portada, secciones]
 ---
 
 **En resumen:** Para elegir una agencia de marketing digital en Guayaquil evalúa tres cosas: casos de éxito con métricas verificables, experiencia real en el mercado ecuatoriano y transparencia en los reportes. Desconfía de quien garantiza resultados sin conocer tu negocio: el marketing digital en Ecuador exige estrategia local, no fórmulas copiadas de otros países.
@@ -61,6 +62,8 @@ Trabajamos con Holographic Ecuador cuando necesitaban entrar al mercado guayaqui
 </figure>
 
 ## Publicidad digital en Guayaquil: cómo está el mercado en 2026
+
+{% include tema/grupo.html tipo="pauta" %}
 
 El ecosistema digital en Guayaquil ha madurado significativamente en los últimos 3 años. Ya no es suficiente tener página de Facebook y esperar resultados. Las empresas guayaquileñas están invirtiendo más en digital, pero muchas lo hacen sin estrategia clara.
 

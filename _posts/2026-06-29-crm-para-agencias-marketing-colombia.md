@@ -34,6 +34,7 @@ faq:
     respuesta: "HubSpot CRM gratuito. No tiene costo, incluye gestión de contactos, pipeline de ventas y reportes básicos. Cuando la agencia crezca, migras a un plan pago sin perder los datos."
   - pregunta: "¿El CRM se integra con las herramientas que ya uso?"
     respuesta: "La mayoría de los CRM modernos tienen API abierta y cientos de integraciones nativas. Verifica específicamente que el CRM que elijas se integre con Google Ads, Meta Ads y WhatsApp, que son las herramientas críticas para una agencia en Colombia. Si necesitas ayuda para implementar un CRM en tu agencia o quieres una estrategia de marketing que alimente tu pipeline de ventas, en Since Marketing te ayudamos a diseñar el proceso completo desde la atracción de leads hasta el cierre. Si buscas automatizar la calificación y el primer contacto con leads, conoce nuestro agente de inteligencia artificial para ventas."
+css: [portada, secciones]
 ---
 
 **En resumen:** Un CRM para agencias de marketing en Colombia ya no es un lujo: es una necesidad operativa. Cuando tu agencia pasa de 5 a 15 clientes, el número de tareas administrativas se multiplica y el Excel deja de funcionar.
@@ -141,6 +142,8 @@ Tres preguntas te ayudarán a decidir:
 - Si haces email marketing, scoring de leads y nurturing automatizado, HubSpot o Clientify tienen estas funciones integradas. Zoho requiere configuraciones adicionales con Zapier.
 
 ## Integraciones que debe tener un CRM para agencias
+
+{% include tema/grupo.html tipo="ia" %}
 
 No importa qué CRM elijas, debe integrarse con estas herramientas para ser realmente útil:
 

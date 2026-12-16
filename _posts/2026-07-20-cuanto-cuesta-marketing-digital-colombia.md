@@ -38,6 +38,7 @@ faq:
     respuesta: "Con costo por lead, tasa de cierre, ticket promedio, margen, ROAS y ROI. La métrica correcta depende del canal y del tipo de negocio."
   - pregunta: "¿En cuánto tiempo se recupera la inversión?"
     respuesta: "Con pauta, los primeros resultados aparecen en 2-4 semanas y la inversión puede recuperarse en 30 a 90 días si la oferta ya está validada. Con SEO, las mejoras en rankings llegan en 2-3 meses y los resultados significativos entre 4 y 6 meses; en términos competitivos, entre 6 y 12 meses."
+css: [portada, secciones]
 ---
 
 **En resumen:** El presupuesto de marketing digital en Colombia va desde $1.200.000 COP mensuales para una pyme con un solo canal, hasta $5.000.000+ COP mensuales para una estrategia integral con redes sociales, SEO, Google Ads y contenido. El retorno depende de tu margen, ticket promedio, tasa de cierre y velocidad de respuesta comercial: la pauta puede recuperar la inversión en 30 a 90 días si la oferta ya está validada, y el SEO muestra resultados significativos entre el cuarto y el sexto mes.
@@ -102,6 +103,8 @@ Esta distribución cambia según el sector: negocios con ciclo de venta largo (B
 Si tu presupuesto actual está por debajo del mínimo viable, concéntralo en un solo canal bien ejecutado en lugar de repartirlo entre varios de forma superficial. Nuestro <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}">servicio de administración de redes sociales</a> y nuestras <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}">campañas de ads y embudos de venta</a> están diseñados para empezar con foco. Si el cuello de botella es la conversión de la web, revisa además [cuánto cuesta una página web en Colombia]({{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}): una landing lenta o confusa encarece cualquier campaña.
 
 ## ¿Cuánto retorno deja la inversión en marketing digital?
+
+{% include tema/grupo.html tipo="ficha" %}
 
 El presupuesto solo tiene sentido frente a lo que vuelve: cuánto puede volver, en cuánto tiempo y qué debe pasar para que la inversión se convierta en ventas.
 

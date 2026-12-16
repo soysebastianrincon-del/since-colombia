@@ -609,6 +609,8 @@ Hemos configurado marketing digital en Venezuela para 3 empresas diferentes. Sab
 
 ## Recursos sobre marketing B2B
 
+{% include tema/grupo.html tipo="ficha" %}
+
 Si quieres entender mejor cómo funciona el marketing B2B (que es el modelo que mejor funciona para restricciones venezolanas), revisa:
 
 - <a href="{{ '/blog/marketing-b2b-estrategias-leads-cualificados/' | relative_url }}">Marketing B2B: estrategias que generan leads cualificados</a> - Fundamentos completos de marketing B2B

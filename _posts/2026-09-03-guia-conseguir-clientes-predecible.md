@@ -23,6 +23,7 @@ faq:
     respuesta: "Google Ads y Meta Ads suelen generar señales en 2 a 4 semanas. SEO y contenido tardan más, pero crean tráfico más sostenible."
   - pregunta: "¿Los referidos siguen siendo importantes?"
     respuesta: "Sí. El objetivo no es reemplazar los referidos, sino amplificarlos con presencia digital, reseñas, contenido y canales medibles."
+css: [portada, secciones]
 ---
 
 **En resumen:** Para conseguir clientes de forma predecible necesitas cinco piezas: una oferta clara, canales de visibilidad, una página que convierta, seguimiento comercial rápido y medición. Los referidos siguen siendo valiosos, pero no deberían ser el único motor de ventas de una empresa.
@@ -51,6 +52,8 @@ Si necesitas demanda rápida, empieza con campañas. Si quieres construir autori
 Para elegir con criterio, lee [SEO vs Google Ads en Colombia]({{ '/blog/seo-vs-google-ads-cual-elegir-colombia/' | relative_url }}) y [cuánto tarda el marketing digital en dar resultados]({{ '/blog/cuanto-tarda-marketing-digital-resultados/' | relative_url }}).
 
 ## Seguimiento comercial: la parte que muchas empresas olvidan
+
+{% include tema/grupo.html tipo="pauta" %}
 
 Marketing no cierra ventas solo. Si nadie responde WhatsApp, si el formulario no llega, si la propuesta tarda tres días o si el equipo comercial no registra oportunidades, cualquier campaña parecerá peor de lo que es.
 

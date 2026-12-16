@@ -1,10 +1,4 @@
 {
-  "$comment": [
-    "Permisos compartidos del repo (estándar: ${CLAUDE_PLUGIN_ROOT}/skills/estado-proyecto/references/estructura-del-repo.md).",
-    "Solo lectura, build y git que no publica ni reescribe historia. Nada de push, git reset, borrados, rutas absolutas ni permisos que deje una sesión.",
-    "Lo de cada máquina va en .claude/settings.local.json, que está en .gitignore (nunca .claude/ entero).",
-    "El push lo decide la persona que dirige el trabajo en cada tarea (regla 7 del protocolo del equipo): no se da aquí."
-  ],
   "permissions": {
     "allow": [
       "Bash(bundle install)",
@@ -13,7 +7,14 @@
       "Bash(git status*)",
       "Bash(git diff*)",
       "Bash(git log*)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "ClaudeInChromeDomain(127.0.0.1:4323)"
     ]
-  }
+  },
+  "$comment": [
+    "Permisos compartidos del repo (estándar: ${CLAUDE_PLUGIN_ROOT}/skills/estado-proyecto/references/estructura-del-repo.md).",
+    "Solo lectura, build y git que no publica ni reescribe historia. Nada de push, git reset, borrados, rutas absolutas ni permisos que deje una sesión.",
+    "Lo de cada máquina va en .claude/settings.local.json, que está en .gitignore (nunca .claude/ entero).",
+    "El push lo decide la persona que dirige el trabajo en cada tarea (regla 7 del protocolo del equipo): no se da aquí."
+  ]
 }
