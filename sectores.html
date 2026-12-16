@@ -1,7 +1,7 @@
 ---
 layout: general
-title: "Marketing digital por sector en Colombia | Since"
-description: "Estrategias de marketing digital para clínicas, inmobiliarias, restaurantes, abogados, constructoras, e-commerce, B2B, colegios, hoteles y concesionarios."
+title: Marketing digital por sector en Colombia | Since
+description: Estrategias de marketing digital para clínicas, inmobiliarias, restaurantes, abogados, constructoras, e-commerce, B2B, colegios, hoteles y concesionarios.
 hero: /img/nosotros-since-marketing-digital.avif
 jpg: /img/nosotros-since-marketing-digital-1440.jpg
 h1: Marketing digital por sector
@@ -9,28 +9,36 @@ excerpt: Un restaurante y una empresa B2B no se venden igual. Elige tu sector.
 permalink: /sectores/
 canonical: https://agenciasincemarketing.com/sectores/
 last_modified_at: 2026-09-26
-sitemap: {changefreq: monthly, priority: 0.7}
+sitemap:
+  changefreq: monthly
+  priority: 0.7
+tema: componentes
+css:
+- portada
+- secciones
+hero_bloque:
+  h1: Marketing digital
+  h1_marca: por sector
+  texto: Un restaurante y una empresa B2B no se venden igual. Elige tu sector.
+  boton: Escribir por WhatsApp
+  mensaje: Hola, quiero marketing digital para mi sector y quiero saber qué estrategia me conviene.
+  ubicacion: hero-sectores
+  garantia: 'Sin permanencia: los servicios mensuales se pagan mes a mes.'
+  pantalla: plan
+bloques:
+- tipo: indice
+  id: sectores
+  titulo: Agencia de marketing digital con estrategia propia para cada sector
+  intro: Cada sector tiene un ciclo de compra, un ticket y unos canales distintos. Estas páginas explican qué funciona en cada uno y cómo lo trabajamos. Para una visión general, lee la guía de <a href="/blog/marketing-digital-para-empresas-por-sector-colombia/" title="Marketing digital para empresas por sector en Colombia">marketing digital para empresas por sector en Colombia</a>.
+  clave: sector
+  prefijo: ''
+  enlace: Ver marketing digital para [nombre]
+- tipo: cierre
+  titulo: ¿Tu sector no aparece?
+  texto: Trabajamos con empresas de muchos otros sectores. Conoce <a href="/">nuestra agencia</a> o revisa las <a href="/ciudades/" title="Marketing digital por ciudad">páginas por ciudad</a>.
+  boton: Cuéntanos de tu negocio
+  mensaje: Hola, mi sector no aparece en la lista y quiero cotizar marketing digital.
+  ubicacion: cierre-sectores
+  garantia: 'Sin permanencia: los servicios mensuales se pagan mes a mes.'
 ---
-
-<section class="wrapper">
-  <div class="highlighted-title text_center">
-    <h2>Agencia de marketing digital con estrategia propia para cada sector</h2>
-    <p>Cada sector tiene un ciclo de compra, un ticket y unos canales distintos. Estas páginas explican qué funciona en cada uno y cómo lo trabajamos.</p>
-  </div>
-  {%- assign sectores = site.pages | where_exp: "p", "p.sector" | sort: "sector" -%}
-  <div class="tarjetas-2col">
-    {%- for s in sectores %}
-    <article class="testimonio-card">
-      <h3><a href="{{ s.url | relative_url }}" title="{{ s.title | escape }}">{{ s.sector }}</a></h3>
-      <p>{{ s.excerpt | default: s.description | strip_html }}</p>
-    </article>
-    {%- endfor %}
-  </div>
-  <p class="text_center">Para una visión general, lee la guía de <a href="{{'/blog/marketing-digital-para-empresas-por-sector-colombia/'|relative_url}}" title="Marketing digital para empresas por sector en Colombia">marketing digital para empresas por sector en Colombia</a>.</p>
-</section>
-
-<section class="wrapper highlighted-title flow text_center">
-  <h2>¿Tu sector no aparece?</h2>
-  <p>Trabajamos con empresas de muchos otros sectores. Conoce <a href="{{'/'|relative_url}}">nuestra agencia</a> o revisa las <a href="{{'/ciudades/'|relative_url}}" title="Marketing digital por ciudad">páginas por ciudad</a>.</p>
-  {% include button.html text="Cuéntanos de tu negocio" %}
-</section>
+{% include tema/bloques.html %}

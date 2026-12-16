@@ -6,6 +6,9 @@
 {%- assign sitio_v = site.time | date: '%Y%m%d%H%M' %}
 {%- if page.tema == "componentes" %}
   <link rel="stylesheet" href="{{ '/css/styles-home.css' | relative_url }}?v={{ sitio_v }}">
+  {%- if page.url == '/recursos-gratuitos/' %}
+  <style>{% include css/recursos-modal.css %}</style>
+  {%- endif %}
 {%- else %}
   <link rel="stylesheet" href="{{ '/assets/tema/compat.css' | relative_url }}?v={{ sitio_v }}">
   <style>
