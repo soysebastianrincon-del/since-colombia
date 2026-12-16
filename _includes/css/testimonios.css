@@ -170,6 +170,15 @@
   letter-spacing: 0.03em;
 }
 
+.testimonio-enlace {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: #fff;
+  font-size: 0.8rem;
+  text-underline-offset: 3px;
+}
+
 .testimonio-metric {
   color: var(--text-grey-dark, #e7e7e7) !important;
   text-transform: none !important;

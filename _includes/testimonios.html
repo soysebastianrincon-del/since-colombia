@@ -9,7 +9,9 @@
        Requiere que cada testimonial traiga `image`. Si trae `heading`/`copy`, van centrados arriba. Usa `invertido=true` para poner la imagen
        a la izquierda y el texto a la derecha (util para alternar el orden entre secciones).
      - Sin `heading` ni `filas`: muro tipo masonry con las tarjetas, sin columna de intro.
-       Usalo en paginas que ya traen su propio encabezado arriba (ej. testimonios-de-clientes, home). -->
+       Usalo en paginas que ya traen su propio encabezado arriba (ej. testimonios-de-clientes, home).
+     - Con `muro=true` y `heading`: el muro con el titulo y el copy centrados arriba (testimonios-de-clientes).
+     Cada testimonial admite `url`: la tarjeta enlaza a la opinion original (por ejemplo, la reseña en Google). -->
 <section class="testimonios wrapper">
   {% if include.filas %}
   {% if include.heading %}
@@ -23,7 +25,7 @@
       {% include testimonio-fila.html testimonial=testimonial invertido=include.invertido %}
     {% endfor %}
   </div>
-  {% elsif include.heading %}
+  {% elsif include.heading and include.muro != true %}
   <div class="testimonios-split two_columns{% unless include.invertido %} two_columns_left{% endunless %}">
     <div class="testimonios-intro flow">
       <span class="testimonios-flourish" aria-hidden="true">
@@ -49,6 +51,12 @@
     </div>
   </div>
   {% else %}
+  {% if include.heading %}
+  <div class="highlighted-title text_center">
+    <h2>{{ include.heading }}</h2>
+    {% if include.copy %}<p>{{ include.copy }}</p>{% endif %}
+  </div>
+  {% endif %}
   <div class="testimonios-grid">
     {% for testimonial in include.testimonials %}
       {% include testimonio-card.html testimonial=testimonial destacado=forloop.first %}

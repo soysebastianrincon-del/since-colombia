@@ -16,12 +16,13 @@
       </svg>
     </span>
   </div>
-  <p class="testimonio-texto">{{ t.quote }}</p>
+  <p class="testimonio-texto">{{ t.quote | strip | newline_to_br }}</p>
   <footer class="testimonio-footer">
     <div class="testimonio-datos">
       <strong>{{ t.author }}</strong>
       {% if t.role %}<span>{{ t.role }}</span>{% endif %}
       {% if t.metric %}<span class="testimonio-metric">{{ t.metric }}</span>{% endif %}
+      {% if t.url %}<a class="testimonio-enlace" href="{{ t.url }}" target="_blank" rel="noopener" title="Opinión de {{ t.author }} en Google">Ver la opinión en Google&nbsp;↗</a>{% endif %}
     </div>
     <div class="testimonio-estrellas" aria-hidden="true">★★★★★</div>
   </footer>
