@@ -37,7 +37,7 @@ Antes de editar, lee `CLAUDE.md` (raíz): finales LF, cada `hero:` necesita 5 va
 6. **Fase 4, tema compartido:** hecha el 15-dic para home, hub, servicios (menos SEO), contacto y nosotros; el resto lleva la piel por `compat`. Falta quitar el naranja `#f59e0b` de `css/pages.css` si sigue visible.
 7. **Ficha de Google de Bogotá** (nota en https://trello.com/c/DRUsEjHq): comprobar el 2027-01-02 que Since cambió el teléfono a 316 052 0942.
 8. **Venezuela** (https://trello.com/c/TyGPSKq3, Sofía): reforzar `/blog/agencia-de-marketing-digital-caracas/`, sin URL nueva. Miami en espera por riesgo de páginas puerta.
-9. **Safari con `scroll-safari.js`** (since-tema v0.11.9, 16-dic): subir el Gemfile a v0.11.9 cuando el tema esté en GitHub, que Julián lo pruebe en Safari del Mac mini y quitar el script cuando Safari 27.3 sea estable (`planes/2026-12-16-safari-animaciones-de-scroll-movidas-por-javascript.md`).
+9. **Safari con `scroll-safari.js`** (since-tema v0.11.9, publicado el 16-dic): que Julián lo pruebe en Safari del Mac mini (home de arriba abajo y de vuelta, preguntas frecuentes) y quitar el script cuando Safari 27.3 sea estable (`planes/2026-12-16-safari-animaciones-de-scroll-movidas-por-javascript.md`).
 
 Fuera de la lista, sin fecha: enlaces externos (DA 11 frente a 17-31 de la competencia; `archivo/2026-09-26-caida-home-canibalizacion.md`), paddings a tokens `--space-*` (`archivo/2026-10-08-espaciado-uniforme.md`) y service worker después de versionar con `?v=` los 5 archivos CSS/JS locales.
 

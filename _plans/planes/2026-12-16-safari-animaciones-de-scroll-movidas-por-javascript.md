@@ -25,3 +25,4 @@ Julián: «las animaciones en mac mini en safari se ven mal», con dos capturas 
 
 - 2026-12-16 13:45 · director · orden creada
 - 2026-12-16 · director · el tema pasó de v0.11.4 a v0.11.8 mientras se trabajaba (otra sesión); el cambio quedó encima como v0.11.9. La línea 0.9 ya no está en vivo en since-web, así que no hubo v0.9.8.
+- 2026-12-16 · director · Julián pidió subirlo directo a `main` en vez de la vista previa. Tema: rama y etiqueta v0.11.9 en GitHub (e38dfff). since-web: Gemfile en v0.11.9, build correcto con el Gemfile real; testimonios y home coinciden con el CSS nativo de WebKit (máx. 0,004).
