@@ -14,6 +14,8 @@ end
 
 # Compatibility
 gem "public_suffix", "~> 5.1"
+# liquid 4.0.4 la carga; desde Ruby 3.4 ya no viene incluida
+gem "bigdecimal"
 group :jekyll_plugins do
   gem "jekyll-redirect-from"
 end
