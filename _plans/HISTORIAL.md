@@ -221,3 +221,12 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - since-web: home con tarifas en tarjetas (sale la tabla); redes con los precios nuevos (paquetes, FAQ, H2, sin tabla); Ads y branding con destacado; diseño web con dos bloques de paquetes (web y Shopify); «desde $1.350.000» en `contacto.html`, `servicios.html`, la home y las tarjetas «otros» de 4 servicios; y el post de cuánto cobra una agencia. `_plans/ficha.md` con los planes del PDF.
 - Revisión `eq-revisor`: 4 fallos, corregidos. Commit: el de «Precios en tarjetas con neuromarketing» del 2026-12-16. Orden: `planes/2026-12-16-precios-en-tarjetas-con-neuromarketing-tema-y-since-web.md`.
 - Publicado el 2026-12-16: el tema pasó a `main` de since-tema como v0.11.4 (`71e0e60`, encima de la v0.11.3 de la otra sesión; la etiqueta v0.9.7 queda sin uso) y since-web subió con `ec03c34` y `ed5f4d7`. Cloudflare Pages correcto; en vivo, la home con 7 tarjetas de tarifa y las páginas de redes, Ads, branding y diseño web con el plan destacado.
+
+## 2026-12-16 · Tema único en main y ritmo visual en ciudades, sectores y posts
+
+- Por qué: Juli confirmó que todo sale de un solo tema en `main` y pidió seguir con ciudades, sectores y los posts con más clics, por lotes con `secciones-sin-visual.py` y el comparador en verde.
+- Tema: `main` de since-tema une diseno-mexico (v0.11.1), los astronautas recortados (v0.9.5) y el enlace a cada opinión (v0.9.6). Etiquetas v0.11.2 y v0.11.3, y v0.11.5 y v0.11.6 desde `main` (piezas bajo los títulos de la capa compat y dentro de los posts). La v0.11.4 es la de precios de la otra sesión.
+- Lote 1 (983b20d): piezas del tema en 18 páginas de ciudades y sectores y en `/ciudades/`; `faqs.html` acepta `pieza=`. Quedan sin visual solo las preguntas frecuentes.
+- Lote 2 (c44ce1a): 6 posts con más clics de Search Console (90 días), con piezas bajo los títulos que abrían tramos largos. `cuanto-tarda` ya cumplía y «Qué es B2B» espera hasta el 2027-01-07. Quedan dos tramos de cierre (Venezuela 366 y «Más artículos» de cuanto-cobra, 259).
+- Herramienta: `secciones-sin-visual.py` ahora cuenta como visual las piezas con `aria-hidden`, el formulario de Kommo y las tablas, y trata como FAQ la sección «Preguntas frecuentes» escrita en el post.
+- Comprobado: el comparador sin pérdidas en contenido (solo sube el `wordCount` del schema de los posts por el marcado de las piezas), QA sin desbordes ni errores a 1280, 390 y 320 px, y los builds con el Gemfile real iguales a los del tema local.
