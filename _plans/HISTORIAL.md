@@ -264,3 +264,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Cambió: `_posts/2026-05-28-agencia-de-marketing-digital-caracas.md` (title, description, H1, cuerpo y FAQ). Precios en COP de la ficha, Haskell sin cifras, contacto Colombia + formulario, Google Ads con fuente. Fuera lo que la ficha no respalda (USD, cifras de Haskell, «desde 2022», plazos, «sortear restricciones»).
 - Revisado: `eq-verificador` y `revisor-geo`; sus correcciones aplicadas («desde» en la web, FAQ de Google Ads matizada, caso Haskell con lo que dice `casos-exito-latinoamerica`, sin «de forma remota»).
 - Para Julián: el enlace a Houston sigue (decide él); `/blog/marketing-digital-venezuela/` y `/blog/caso-haskell-venezuela/` aún publican ROAS 5x, 20 leads/día y la «solución técnica» para Meta; la description de `2026-01-26-estrategias-efectivas-linkedin-ads-colombia.md` dice «ROAS 5x garantizado» y sale en las tarjetas de «Más artículos».
+
+### 2026-12-16 · Revisión de la ficha de Google de Bogotá (https://trello.com/c/DRUsEjHq)
+- Vista pública en Google Maps (sin panel). Informe: `informes/2026-12-16-ficha-google-bogota.md`.
+- No coinciden con el sitio: teléfono (301 329 1994), WhatsApp (321 417 3420), dirección (Cl. 140 #11-45 frente a Cra. 59 #152-52) y horario. La portada muestra el 301 y el número de Venezuela.
+- Pack local en Maps centrado en Usaquén: Since en el puesto 36-38 en las dos consultas de marketing digital y fuera de los primeros 32 en publicidad, SEO y diseño web. 5,0 con 8 reseñas; última publicación del 19-oct.
+- Nada se cambió en la ficha ni en el sitio. El teléfono se revisa de nuevo el 2027-01-02 (nota de Julián).
