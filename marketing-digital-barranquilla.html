@@ -21,6 +21,7 @@ faqs:
   - q: "¿Cuánto tiempo toma ver resultados en Barranquilla?"
     a: "Con campañas de pauta (Google Ads, Meta Ads) los primeros resultados llegan en 2-4 semanas. Con SEO local, el horizonte realista es de 3 a 6 meses, con la ventaja de que la competencia digital en Barranquilla es menor que en Bogotá o Medellín."
 last_modified_at: 2026-12-15
+css: [portada, secciones]
 ---
 
 <section class="scroll-animations">
@@ -130,6 +131,7 @@ last_modified_at: 2026-12-15
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia de otras agencias de publicidad en Barranquilla</h2>
     <p>Conocemos el Caribe colombiano, entendemos su comercio, sabemos cómo vender aquí.</p>
+    {% include tema/grupo.html tipo="ficha" %}
   </div>
 
   <div class="tarjetas-3col">
@@ -156,6 +158,7 @@ last_modified_at: 2026-12-15
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h2>Sectores que atiende nuestra agencia de marketing en Barranquilla</h2>
+    {% include tema/grupo.html tipo="pauta" %}
   </div>
 
   <div class="tarjetas-3col">
@@ -182,7 +185,7 @@ last_modified_at: 2026-12-15
   </div>
 </section>
 
-{% include faqs.html heading="Preguntas frecuentes sobre marketing digital en Barranquilla" %}
+{% include faqs.html heading="Preguntas frecuentes sobre marketing digital en Barranquilla" pieza="seo" %}
 
 <section class="wrapper">
   <div class="two_columns">
@@ -196,6 +199,7 @@ last_modified_at: 2026-12-15
       <p>Mientras tu competencia sigue haciendo publicidad genérica, tú puedes liderar la transformación digital de tu sector en el Caribe.</p>
 
       <p>El momento perfecto es ahora, antes de que el mercado se sature.</p>
+      {% include tema/grupo.html tipo="redes" %}
     </div>
     {% include formulario.html %}
   </div>

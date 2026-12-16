@@ -10,12 +10,14 @@ permalink: /ciudades/
 canonical: https://agenciasincemarketing.com/ciudades/
 last_modified_at: 2026-12-15
 sitemap: {changefreq: monthly, priority: 0.7}
+css: [portada, secciones]
 ---
 
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h2>Agencia de marketing digital en las principales ciudades de Colombia</h2>
     <p>Una campaña en Bogotá compite con cientos de agencias; en Tunja o Pereira, con muy pocas. Por eso cada ciudad tiene su propia página con precios, sectores con más oportunidad y preguntas frecuentes del mercado local.</p>
+    {% include tema/grupo.html tipo="ficha" %}
   </div>
   {%- assign ciudades = site.pages | where_exp: "p", "p.ciudad" | where_exp: "p", "p.geo_region == nil" | sort: "ciudad" -%}
   <div class="tarjetas-2col">
@@ -34,6 +36,7 @@ sitemap: {changefreq: monthly, priority: 0.7}
   <div class="highlighted-title text_center">
     <h2>Marketing digital en español fuera de Colombia</h2>
     <p>También trabajamos en remoto con negocios hispanos en otros países, con precios en dólares.</p>
+    {% include tema/grupo.html tipo="seo" %}
   </div>
   <div class="tarjetas-3col">
     {%- for c in internacionales %}

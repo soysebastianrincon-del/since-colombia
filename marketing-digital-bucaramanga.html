@@ -21,6 +21,7 @@ faqs:
 redirect_from:
   - /publicidad-digital-bucaramanga/
 last_modified_at: 2026-12-15
+css: [portada, secciones]
 ---
 
 <section class="scroll-animations">
@@ -132,6 +133,7 @@ last_modified_at: 2026-12-15
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos diferencia como agencia digital en Bucaramanga</h2>
     <p>Conocemos Santander, entendemos su industria, sabemos cómo vender aquí.</p>
+    {% include tema/grupo.html tipo="ficha" %}
   </div>
 
   <div class="tarjetas-3col">
@@ -158,6 +160,7 @@ last_modified_at: 2026-12-15
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h2>Sectores que atendemos en Bucaramanga y su área metropolitana</h2>
+    {% include tema/grupo.html tipo="pauta" %}
   </div>
 
   <div class="tarjetas-3col">
@@ -184,7 +187,7 @@ last_modified_at: 2026-12-15
   </div>
 </section>
 
-{% include faqs.html heading="Preguntas frecuentes sobre publicidad digital en Bucaramanga" %}
+{% include faqs.html heading="Preguntas frecuentes sobre publicidad digital en Bucaramanga" pieza="seo" %}
 
 <section class="wrapper">
   <div class="two_columns">
@@ -198,6 +201,7 @@ last_modified_at: 2026-12-15
       <p>Mientras tu competencia sigue haciendo publicidad tradicional, tú puedes liderar la transformación digital de Santander.</p>
 
       <p>El momento perfecto es ahora, antes de que el mercado se sature.</p>
+      {% include tema/grupo.html tipo="redes" %}
     </div>
     {% include formulario.html %}
   </div>

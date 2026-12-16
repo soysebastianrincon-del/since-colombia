@@ -17,6 +17,7 @@ faqs:
     a: "Una pyme puede iniciar con campañas desde $1.500.000 COP mensuales (gestión + presupuesto de ads). Este rango permite segmentar por localidades específicas (Usaquén, Chapinero, Suba), probar 2-3 creatividades diferentes y generar los primeros leads en 30 días. Para pymes con presupuestos más ajustados, recomendamos empezar con una sola plataforma (Google Ads o Meta Ads) y expandir según resultados."
   - q: "¿Cuál es la mejor agencia de publicidad en Bogotá?"
     a: "La mejor agencia depende de las necesidades específicas de tu negocio. Since Marketing se especializa en pymes y startups colombianas que buscan resultados medibles, no métricas de vanidad. Nuestro enfoque data-driven, con segmentación por localidades y transparencia total en cada campaña, nos diferencia de agencias genéricas. Te recomendamos evaluar varias opciones y elegir la que mejor entienda tu industria y tu mercado objetivo."
+css: [portada, secciones]
 ---
 
 <section class="scroll-animations">
@@ -120,6 +121,7 @@ faqs:
   <div class="highlighted-title text_center animate-element">
     <h2>Qué nos separa de otras agencias de publicidad en Bogotá</h2>
     <p>En un mercado saturado, la diferencia está en la estrategia.</p>
+    {% include tema/grupo.html tipo="ficha" %}
   </div>
 
   <div class="tarjetas-3col">
@@ -146,6 +148,7 @@ faqs:
 <section class="wrapper">
   <div class="highlighted-title text_center">
     <h2>Sectores que atiende nuestra agencia digital en Bogotá</h2>
+    {% include tema/grupo.html tipo="pauta" %}
   </div>
 
   <div class="tarjetas-3col">
@@ -169,7 +172,7 @@ faqs:
   </div>
 </section>
 
-{% include faqs.html heading="Preguntas frecuentes sobre publicidad digital en Bogotá" %}
+{% include faqs.html heading="Preguntas frecuentes sobre publicidad digital en Bogotá" pieza="seo" %}
 
 <section class="wrapper">
   <div class="two_columns">
@@ -181,6 +184,7 @@ faqs:
       <p>Mientras tu competencia sigue pagando por campañas que no funcionan, tú puedes invertir de manera inteligente.</p>
 
       <p>El que no se diferencia, desaparece. Nosotros te ayudamos a destacar.</p>
+      {% include tema/grupo.html tipo="redes" %}
     </div>
     {% include formulario.html %}
   </div>
