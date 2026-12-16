@@ -1,7 +1,5 @@
-GIT
-  remote: https://github.com/Klerpson/since-tema.git
-  revision: db537fc4040b842de0ee939ceb502ac5fedabfa9
-  tag: v0.9.0
+PATH
+  remote: C:/tmp/since-mov/tema
   specs:
     since-tema (0.9.0)
       jekyll (>= 4.3, < 5.0)
