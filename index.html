@@ -85,6 +85,35 @@ faq:
     respuesta: "Con cifras de negocio: contactos, ventas que vienen de cada canal y costo por contacto. Alcance y seguidores también se reportan, pero la meta del reporte mensual es saber cuánto vendiste gracias al marketing."
   - pregunta: "¿Qué diferencia a una agencia de marketing digital de un community manager?"
     respuesta: "Un community manager es una persona que publica y responde. En una agencia de marketing digital como Since trabajan en tu cuenta estrategia, diseño, pauta y redes, y además puedes sumar SEO, página web o branding sin buscar otro proveedor."
+guias:
+  - etiqueta: Precios 2026
+    titulo: "Cuánto cobra una agencia de marketing digital en Colombia"
+    texto: "Precios por servicio: redes, Ads, SEO, web y branding, más las tarifas de la publicidad tradicional y 360."
+    url: /blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/
+    enlace: Ver las tarifas
+    ubicacion: guia-tarifas-home
+    pantalla: plan
+  - etiqueta: Presupuesto
+    titulo: "Cuánto cuesta el marketing digital en Colombia"
+    texto: "Cuánto presupuestar según el tamaño de tu empresa, cómo repartirlo por canal y qué retorno esperar."
+    url: /blog/cuanto-cuesta-marketing-digital-colombia/
+    enlace: Ver el presupuesto
+    ubicacion: guia-presupuesto-home
+    pantalla: anuncios
+  - etiqueta: Plazos
+    titulo: "Cuánto tarda el marketing digital en dar resultados"
+    texto: "Tiempos reales por canal: Google Ads, Meta Ads, SEO, redes sociales, branding y páginas web."
+    url: /blog/cuanto-tarda-marketing-digital-resultados/
+    enlace: Ver los plazos
+    ubicacion: guia-plazos-home
+    pantalla: seo
+  - etiqueta: Contratación
+    titulo: "Cómo elegir una agencia de marketing digital en Colombia"
+    texto: "Qué revisar, qué señales de alerta tener en cuenta y cómo comparar propuestas sin dejarte llevar por promesas."
+    url: /blog/como-elegir-agencia-marketing-digital-colombia/
+    enlace: Ver cómo elegir
+    ubicacion: guia-elegir-home
+    pantalla: web
 mapa_pines:
   - { x: 65.8, y: 37.0 }
   - { x: 64.0, y: 42.1 }
@@ -278,18 +307,7 @@ testimonios:
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre nuestra agencia de marketing digital" intro="Lo que más nos preguntan las empresas colombianas antes de contratar. Si tu duda no aparece, escríbela por WhatsApp." %}
 
-<section class="banda" aria-labelledby="guias">
-  <div class="ancho cabeza cabeza--centro aparece">
-    <h2 id="guias">Antes de contratar una agencia de marketing digital en Colombia: cuatro guías con precios y plazos</h2>
-    <p>¿Estás definiendo presupuesto o plazos? Estas guías comparan tarifas del mercado colombiano, explican cuánto tarda en notarse el trabajo y qué preguntar en la primera reunión con cualquier agencia, la nuestra incluida.</p>
-    <ul class="chips" aria-label="Guías para contratar una agencia de marketing digital en Colombia">
-      <li class="chip"><a href="{{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}" title="Cuánto cobra una agencia de marketing digital en Colombia">Tarifas de una agencia</a></li>
-      <li class="chip"><a href="{{ '/blog/cuanto-cuesta-marketing-digital-colombia/' | relative_url }}" title="Cuánto cuesta el marketing digital en Colombia">Cuánto cuesta el marketing digital</a></li>
-      <li class="chip"><a href="{{ '/blog/cuanto-tarda-marketing-digital-resultados/' | relative_url }}" title="Cuánto tarda el marketing digital en dar resultados">Cuánto tarda en dar resultados</a></li>
-      <li class="chip"><a href="{{ '/blog/como-elegir-agencia-marketing-digital-colombia/' | relative_url }}" title="Cómo elegir una agencia de marketing digital en Colombia">Cómo elegir agencia</a></li>
-    </ul>
-  </div>
-</section>
+{% include tema/casos.html id="guias" titulo="Antes de contratar una agencia de marketing digital en Colombia: cuatro guías con precios y plazos" intro="¿Estás definiendo presupuesto o plazos? Estas guías comparan tarifas del mercado colombiano, explican cuánto tarda en notarse el trabajo y qué preguntar en la primera reunión con cualquier agencia, la nuestra incluida." items=page.guias %}
 
 {%- capture cierre_texto %}¡Ahora te toca tomar acción! Si buscas el precio más económico o una fórmula mágica que dé resultados de un día para otro, nuestros servicios no son para ti. Si quieres invertir en profesionales con experiencia que respondan por cada peso, escríbenos y habla con quien va a llevar tu marca.{% endcapture %}
 {% include tema/cierre.html titulo="¿Buscas una agencia de marketing digital que rinda cuentas?" texto=cierre_texto boton="Hablar con Since por WhatsApp" mensaje="Hola, vengo de la página de Since Colombia y quiero saber qué servicio de marketing le sirve a mi empresa." ubicacion="cierre-home" garantia="Pago mes a mes y cuentas a nombre de tu empresa" sello=true %}
