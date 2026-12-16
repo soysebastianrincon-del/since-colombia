@@ -24,7 +24,7 @@ Antes de editar, lee `CLAUDE.md` (raíz): finales LF, cada `hero:` necesita 5 va
 |---|---|---|---|
 | Reversiones del servicio SEO y de «Qué es B2B» | Publicadas el 10-dic (`5c509be`) | Lectura el 2027-01-07 (31-dic a 6-ene contra 2 a 8-dic); hasta entonces no se tocan | `planes/2026-11-28-caida-core-update-y-gaps-tfidf.md` |
 | Gaps TF-IDF en 7 páginas | Hechas diseño web y Bogotá (10-dic, Sofía) y branding y B2C (4-dic). Faltan las demás del plan | Un tipo de cambio por página y como máximo un tercio de las páginas con clics a la vez | `planes/2026-12-02-gaps-tfidf-serp-refrescadas.md`, `registro-cambios-seo.md` |
-| Rediseño con el tema compartido `since-tema` | Tema 0.4.0 en curso en la rama `remodelacion-2026-12`; México en la misma rama, montaje pendiente en el PC Windows | Que Julián apruebe la demo de México; después migrar Colombia (fase 4) | `planes/2026-12-02-requisitos-migracion-tema.md`, `~/dev/claude-personal/planes/2026-12-09-since-remodelacion-tema-compartido-keywords-de-mexico-y-21st.md` |
+| Rediseño con el tema compartido `since-tema` | v0.9.x (diseño de México): Colombia en vivo con v0.9.3 (16-dic) y v0.9.4 en la vista previa `vista-diseno-mexico`; Ecuador en vivo con v0.9.4; México por etiqueta | Migrar las 29 páginas con maqueta vieja (pilotos: restaurantes y Bogotá); publicar v0.9.4 en Colombia; bajar el CSS a su tope; alinear `main` de since-tema | `HISTORIAL.md` (15/16-dic) |
 | Colombia como proyecto propio | Fases 0 y 1 hechas (ficha, keywords, mercados, SERP comercial del 9-dic) | Fases 2 y 3: sacar Ecuador y hreflang; cambios de sitio del 8-dic | `informes/2026-12-08-mercados.md`, `informes/2026-12-09-serp-colombia.md`, `informes/2026-12-08-fichas-hallazgos.md` |
 
 ## Pendientes nuestros: 8

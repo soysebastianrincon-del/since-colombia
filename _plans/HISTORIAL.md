@@ -206,3 +206,11 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Comprobado: comparador sin pérdidas, QA a 1280, 390 y 320 px con y sin movimiento, y despliegue en vivo.
 - Falta: los posts (más de 70 tramos largos por sitio) y la tanda de astronautas sin fondo, que espera el visto bueno de Juli.
 
+### 2026-12-15/16 — Los tres sitios con el diseño de México (tema v0.9.x); Colombia y Ecuador en vivo
+- Por qué: Julián rechazó la v0.8 («terrible») y pidió que el diseño de la vista previa de México salga del tema y alimente los tres sitios.
+- Cambió en el tema (`since-tema`, rama `diseno-mexico`, etiquetas v0.9.0 a v0.9.4): portada de México; casos, precios y guías en tarjetas con pieza; testimonios en carrusel; mapa de Colombia con pines; pie con columnas, sedes sobre el mapa de puntos (`assets/tema/mapa-puntos.svg`) y base legal; cifras con seis grupos, barras de 2018 a 2026, barrido de puntos y piezas de redes (perfiles, feed, personas); `srv.html` en tarjetas con número grande, pieza, precio y última fila repartida.
+- Cambió en Colombia: home (H1 corto, guías en tarjetas), contacto (canales con chat de WhatsApp), redes (lista del mes y cifras propias), nosotros (equipo por área, mapa, servicios en filas), servicios con grupo por tarjeta; menú sin mayúscula en cada palabra.
+- Corregido: choques de `@keyframes` (`llenar` dañaba los números de los pasos; `encender` el brillo de la portada).
+- Publicado: Colombia en `main` con v0.9.3 (16-dic); v0.9.4 en la vista previa `vista-diseno-mexico`. Ecuador en vivo con v0.9.4 (comparador: 76 páginas, 0 diferencias). México: `main` por etiqueta v0.9.4 y rama `vista-previa` regenerada.
+- Falta: 29 páginas siguen con la maqueta vieja (11 ciudades, 10 industrias, índices de ciudades y sectores, recursos gratuitos, casos, testimonios, SEO, buscar, gracias y 404): plan propuesto con pilotos de restaurantes y Bogotá. CSS sobre su tope (tema 6,4 KB y portada 5,8 KB con gzip). `main` de since-tema aún con la v0.8. Fotos de restaurantes genéricas. Correo de México igual al de Colombia.
+
