@@ -199,6 +199,10 @@ testimonios:
       <p>Posicionamos tu web en Google para que los clientes que ya buscan lo que vendes te encuentren a ti. Es el canal que sigue trayendo visitas el mes en que pausas los anuncios.</p></div></li>
       <li class="filas__item">{% include tema/grupo.html tipo="redes" %}<div><h3>Redes sociales con estrategia de ventas</h3>
       <p>Administración profesional de Instagram, Facebook, TikTok y LinkedIn: contenido que conecta con tu audiencia y la convierte en clientes activos cada mes.</p></div></li>
+      <li class="filas__item">{% include tema/grupo.html tipo="marca" %}<div><h3>Agencia de marketing digital o freelancer: qué cambia para una pyme</h3>
+      <p>Un freelancer cubre casi siempre una sola tarea, por lo general las publicaciones. Con una agencia, cada frente lo lleva alguien que hace solo eso: estrategia, diseño, anuncios y redes. Si tu equipo ya publica, Since puede encargarse únicamente de la pauta o del SEO.</p></div></li>
+      <li class="filas__item">{% include tema/grupo.html tipo="web" %}<div><h3>Agencia mkt, agencia de mercadeo o empresa de marketing digital</h3>
+      <p>En Colombia la misma búsqueda aparece como agencia mkt, agencia de mercadeo, empresa de marketing o agencia de publicidad digital. Detrás de todos esos nombres está el mismo trabajo: conseguir clientes por internet con redes, anuncios, Google y una página web que convierta. Antes de cotizar, lee <a href="{{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}" title="Cuánto cobra una agencia de marketing digital en Colombia">cuánto cobra una agencia de marketing digital en Colombia</a>.</p></div></li>
     </ul>
   </div>
 </section>
@@ -213,48 +217,23 @@ testimonios:
 {%- capture tes_pie %}Más opiniones de empresas y profesionales en <a href="{{ '/testimonios-de-clientes/' | relative_url }}" title="Testimonios de clientes de Since Marketing">testimonios de clientes</a>.{% endcapture %}
 {% include tema/testimonios.html id="testimonios" titulo="Opiniones de clientes sobre Since Marketing" intro="Sin guiones ni actores: una dermatóloga y una academia de ballet cuentan qué cambió en sus redes y en su negocio desde que trabajan con Since, y el dueño de una heladería lo resume en una frase." videos=true items=page.testimonios pie=tes_pie %}
 
-<section class="banda" id="precios" aria-labelledby="precios-t">
-  <div class="ancho pila">
-    <div class="cabeza aparece">
-      <h2 id="precios-t">Precios de marketing digital en Colombia por servicio</h2>
-      <p>Precios publicados, sin letra pequeña. Lo que cobra una agencia de marketing digital en Colombia cambia según el servicio, el número de canales y si se paga cada mes o una sola vez. Estos son los valores de partida de Since en pesos colombianos; la inversión en pauta que pagas a Meta, Google o LinkedIn va aparte.</p>
-      {% include tema/pantalla.html tipo="plan" %}
-    </div>
-    <div class="scroll aparece">
-      <table class="tabla stack">
-        <thead><tr><th>Servicio</th><th>Precio en COP</th><th>Forma de pago y detalle</th></tr></thead>
-        <tbody>
-          <tr><td data-l="Servicio"><span><b>Administración de redes sociales</b></span></td><td data-l="Precio en COP"><span>Desde $1.350.000 al mes</span></td><td data-l="Forma de pago y detalle"><span>Mensual. Planes Urano, Saturno y Júpiter, con estrategia, creativos y copies según las redes y las piezas. Ver la <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Precios de administración de redes sociales">administración de redes sociales</a></span></td></tr>
-          <tr><td data-l="Servicio"><span><b>Campañas Ads y embudos de venta</b></span></td><td data-l="Precio en COP"><span>Desde $800.000 al mes</span></td><td data-l="Forma de pago y detalle"><span>Mensual, más la pauta. Google Ads, Meta Ads y LinkedIn Ads. Ver las <a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" title="Precios de campañas de publicidad digital">campañas Ads</a></span></td></tr>
-          <tr><td data-l="Servicio"><span><b>Posicionamiento web SEO</b></span></td><td data-l="Precio en COP"><span>Desde $1.500.000 al mes</span></td><td data-l="Forma de pago y detalle"><span>Mensual. Auditoría técnica, contenido y autoridad. Ver el <a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" title="Precios de posicionamiento SEO">posicionamiento SEO</a></span></td></tr>
-          <tr><td data-l="Servicio"><span><b>Página web corporativa</b></span></td><td data-l="Precio en COP"><span>Desde $3.000.000</span></td><td data-l="Forma de pago y detalle"><span>Pago único. Sitio amplio con blog desde $5.000.000 y bilingüe desde $7.000.000. Ver la <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Diseño de páginas web en Colombia">creación de páginas web</a></span></td></tr>
-          <tr><td data-l="Servicio"><span><b>Tienda y catálogo en Shopify</b></span></td><td data-l="Precio en COP"><span>Desde $2.000.000</span></td><td data-l="Forma de pago y detalle"><span>Pago único. Catálogo con pedidos por WhatsApp desde $2.000.000 y tienda con pagos en línea desde $4.500.000</span></td></tr>
-          <tr><td data-l="Servicio"><span><b>Branding y manual de marca</b></span></td><td data-l="Precio en COP"><span>Desde $600.000</span></td><td data-l="Forma de pago y detalle"><span>Pago único por paquete, desde lo esencial hasta el brandbook completo. Ver el <a href="{{ '/servicios/branding/' | relative_url }}" title="Precios de brandbook y manual de marca">branding</a></span></td></tr>
-          <tr><td data-l="Servicio"><span><b>Agente de IA para ventas</b></span></td><td data-l="Precio en COP"><span>A cotizar</span></td><td data-l="Forma de pago y detalle"><span>Según el volumen de conversaciones. Ver el <a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}" title="Agente de IA para ventas por WhatsApp">agente de IA</a></span></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="nota">Valores en pesos colombianos de diciembre de 2026. ¿Quieres el detalle por servicio y cómo decidir el presupuesto? Lee <a href="{{ '/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/' | relative_url }}" title="Cuánto cobra una agencia de marketing digital en Colombia">cuánto cobra una agencia de marketing digital en Colombia</a>.</p>
-    <div class="cta">
-      {% include tema/boton-cta.html texto="Pedir una cotización en pesos" mensaje="Hola, revisé los precios en COP de Since y quiero una cotización para mi empresa." ubicacion="precios-home" %}
-      <i class="cursor" aria-hidden="true"></i>
-    </div>
-    <div class="cas__rejilla aparece">
-      <div class="cas__tarjeta cas__tarjeta--arte">
-        <div class="cas__arte"><div class="dif__pieza dif__pieza--equipo" aria-hidden="true">{% include tema/grupo.html tipo="redes" %}{% include tema/grupo.html tipo="pauta" %}{% include tema/grupo.html tipo="seo" %}{% include tema/grupo.html tipo="web" %}</div></div>
-        <div class="cas__texto">
-        <h3>Agencia de marketing digital o freelancer: qué cambia para una pyme</h3>
-        <p>Un freelancer cubre casi siempre una sola tarea, por lo general las publicaciones. Con una agencia, cada frente lo lleva alguien que hace solo eso: estrategia, diseño, anuncios y redes. Si tu equipo ya publica, Since puede encargarse únicamente de la pauta o del SEO.</p>
-        </div>
-      </div>
-      <div class="cas__tarjeta cas__tarjeta--arte">
-        <div class="cas__arte">{% include tema/grupo.html tipo="seo" %}</div>
-        <div class="cas__texto">
-        <h3>Agencia mkt, agencia de mercadeo o empresa de marketing digital</h3>
-        <p>En Colombia la misma búsqueda aparece como agencia mkt, agencia de mercadeo, empresa de marketing o agencia de publicidad digital. Detrás de todos esos nombres está el mismo trabajo: conseguir clientes por internet con redes, anuncios, Google y una página web que convierta.</p>
-        </div>
+<section class="banda" id="ecommerce" aria-labelledby="ecommerce-t">
+  <div class="ancho columnas">
+    <div class="cabeza columnas__fija aparece">
+      <h2 id="ecommerce-t">Agencia de ecommerce en Colombia: catálogo por WhatsApp, tienda Shopify y campañas</h2>
+      <p>Para una marca de producto, el trabajo empieza en la tienda: dónde ve el cliente tus productos, cómo te paga y qué campaña lo lleva hasta ahí. En Since lo arma el mismo equipo, de la tienda a la pauta.</p>
+      <div class="cta">
+        {% include tema/boton-cta.html texto="Cotizar mi tienda en línea" mensaje="Hola, vengo del sitio de Since Colombia y quiero cotizar una tienda en línea o campañas para mi ecommerce." ubicacion="ecommerce-home" %}
       </div>
     </div>
+    <ul class="filas aparece">
+      <li class="filas__item">{% include tema/grupo.html tipo="carrito" %}<div><h3>Catálogo Shopify con pedidos por WhatsApp</h3>
+      <p>Muestra tus productos y el cliente te envía el pedido por WhatsApp, sin pagar en línea. Paquetes y precios en la <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Diseño de páginas web y tiendas Shopify en Colombia">creación de páginas web y tiendas Shopify</a>.</p></div></li>
+      <li class="filas__item">{% include tema/grupo.html tipo="web" %}<div><h3>Tienda Shopify con pagos en línea</h3>
+      <p>La tienda cobra en línea con pasarela de pago, en un solo pago de desarrollo y sin mensualidades para Since.</p></div></li>
+      <li class="filas__item">{% include tema/grupo.html tipo="pauta" %}<div><h3>Campañas en Meta Ads y Google Ads medidas por ROAS</h3>
+      <p>La pauta de una tienda se mide por lo que vende: costo por venta, ROAS y recompra. Así trabaja Since como <a href="{{ '/marketing-digital-para-ecommerce/' | relative_url }}" title="Agencia de marketing digital para e-commerce en Colombia">agencia de marketing digital para e-commerce</a>.</p></div></li>
+    </ul>
   </div>
 </section>
 

@@ -226,3 +226,8 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Cambió: la garantía bajo los botones pasa a «Las cuentas y los accesos quedan a tu nombre desde el primer día.»; salen las preguntas y frases de permanencia. Redes: Urano $1.350.000, Saturno $1.850.000 y Júpiter $2.800.000 al mes con los entregables del documento (componente de paquetes del tema). Sede: Calle 140 #11-45, piso 4 (schema, pie, contacto, legales; sin coordenadas viejas). «+100 empresas» sin «todos los países». Since no responde comentarios ni mensajes: salió de redes y posts. Equipo de la lista del documento, con fotos de su Drive para Natalia Barraneche, Vanessa Castellanos y Jeferson Timote.
 - Comprobado: build y comparador contra co-tag (diferencias del encargo), sin desborde a 390 y 320 px.
 - Falta: correo de contacto (el documento dice contacto@sinceagenciamarketing.com; se pregunta a Sebastián). La tarjeta de redes de la página de SEO (congelada) cambió solo para no contradecir el documento.
+
+### 2026-12-16 — Home sin tabla de precios; sección de ecommerce en su lugar
+- Por qué: Julián prefirió los precios en cada página y usar el espacio para SEO. Search Console (90 días): la home casi no recibe consultas de precio (64 de 16.680 impresiones, 0 clics) y sí «agencia de ecommerce» (230 impr., pos. 79) sin contenido que la responda.
+- Cambió: fuera la tabla; los «desde» siguen en las tarjetas de servicios. Nueva sección de ecommerce (catálogo Shopify con WhatsApp, tienda Shopify, campañas por ROAS) con CTA `ecommerce-home`; se perdió `precios-home`. Los bloques «agencia o freelancer» y «agencia mkt» pasaron a «Empresa de marketing digital».
+- Comprobado: build, comparador (solo la home cambia, −96 palabras), captura a 1280 y sin desborde a 320 px.
