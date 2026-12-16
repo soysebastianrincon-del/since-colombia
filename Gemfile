@@ -5,7 +5,7 @@ gem "jekyll", "~> 4.4"
 gem "webrick", "~> 1.8"
 
 # Tema compartido de Since (diseño): la gema git con su etiqueta.
-gem "since-tema", git: "https://github.com/Klerpson/since-tema.git", tag: "v0.10.0"
+gem "since-tema", git: "https://github.com/Klerpson/since-tema.git", tag: "v0.11.0"
 
 # Platform specific
 platforms :windows do
