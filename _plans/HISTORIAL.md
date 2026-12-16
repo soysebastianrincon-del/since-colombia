@@ -206,6 +206,71 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Comprobado: comparador sin pérdidas, QA a 1280, 390 y 320 px con y sin movimiento, y despliegue en vivo.
 - Falta: los posts (más de 70 tramos largos por sitio) y la tanda de astronautas sin fondo, que espera el visto bueno de Juli.
 
+
+### 2026-12-16 — Testimonios desde las opiniones de la ficha de Google, con enlace a cada una (tema v0.9.6)
+- Por qué: Julián pidió usar las opiniones de la ficha de Google en lugar de los testimonios del sitio y enlazar cada una (regla 3 del protocolo).
+- Cambió: la home lleva las 8 opiniones (5,0) además de los 2 videos, que se quedan; Ads, redes y branding llevan 3 cada una, con títulos que solo afirman lo que dicen las opiniones. Salen Henry Franco (home), Dr. Daniel Cardona y Mía A.L (redes), Abby y Dra. Flor Arias (branding) y Dra. Jazmín Landazábal (Ads). Citas textuales; los cortes van con «…». Enlaces `maps.app.goo.gl` sacados del botón Compartir de cada opinión y comprobados contra el ID de la opinión. Sin schema de reseñas (Google no admite reseñas copiadas de otro sitio).
+- Tema v0.9.6 (rama `testimonios-google-v0.9.6` de since-tema, desde v0.9.5): campo `url` por cita, letra de lectura con más de 4 tarjetas y rejilla de 3 columnas como máximo.
+- Comprobado: build con el tema local, capturas a 1872, 390 y 320 px, sin desborde horizontal, CSS de testimonios en 867 B con gzip.
+- Publicado el 2026-12-16 (commit `3a796c7`, Cloudflare Pages en verde). Falta: la dirección de la ficha (Cl. 140 #11-45) no coincide con la del sitio.
+- Después, el mismo día: `testimonios-de-clientes.html` también pasa a las 8 opiniones de Google, completas y con su enlace (comprobadas con hash contra Google Maps), y salen las 9 citas viejas (3 en rejilla y 6 con logo). Los videos se quedan. El include heredado `testimonios.html` admite `muro=true` y la tarjeta `testimonio-card.html`, `url`; el enlace va en blanco (`ajustes-tema.css`), sin el amarillo de conversión. Los logos de `img/logos-social-media/` quedan sin uso.
+
+### 2026-12-16 — Precios en tarjetas con neuromarketing y planes de redes del PDF de Since (tema v0.9.7)
+- Por qué: Juli pidió mostrar los precios en tarjetas con neuromarketing y Since entregó el PDF `_plans/Webs since.pdf` con los planes de redes: Urano $1.350.000, Saturno $1.850.000 y Júpiter $2.800.000 al mes.
+- Tema `since-tema` v0.9.7 en la rama `precios-neuro` (worktree `C:\dev\sitios\since-tema-precios`, commit 105a717, sobre v0.9.6, etiqueta `v0.9.7` en GitHub): `tema/paquetes.html` (destacado, sello, por_unidad, garantia, prefijo, grupo y boton por paquete), `tema/tarifas.html` y el módulo `precios.css`.
+- since-web: home con tarifas en tarjetas (sale la tabla); redes con los precios nuevos (paquetes, FAQ, H2, sin tabla); Ads y branding con destacado; diseño web con dos bloques de paquetes (web y Shopify); «desde $1.350.000» en `contacto.html`, `servicios.html`, la home y las tarjetas «otros» de 4 servicios; y el post de cuánto cobra una agencia. `_plans/ficha.md` con los planes del PDF.
+- Revisión `eq-revisor`: 4 fallos, corregidos. Commit: el de «Precios en tarjetas con neuromarketing» del 2026-12-16. Orden: `planes/2026-12-16-precios-en-tarjetas-con-neuromarketing-tema-y-since-web.md`.
+- Publicado el 2026-12-16: el tema pasó a `main` de since-tema como v0.11.4 (`71e0e60`, encima de la v0.11.3 de la otra sesión; la etiqueta v0.9.7 queda sin uso) y since-web subió con `ec03c34` y `ed5f4d7`. Cloudflare Pages correcto; en vivo, la home con 7 tarjetas de tarifa y las páginas de redes, Ads, branding y diseño web con el plan destacado.
+
+## 2026-12-16 · Tema único en main y ritmo visual en ciudades, sectores y posts
+
+- Por qué: Juli confirmó que todo sale de un solo tema en `main` y pidió seguir con ciudades, sectores y los posts con más clics, por lotes con `secciones-sin-visual.py` y el comparador en verde.
+- Tema: `main` de since-tema une diseno-mexico (v0.11.1), los astronautas recortados (v0.9.5) y el enlace a cada opinión (v0.9.6). Etiquetas v0.11.2 y v0.11.3, y v0.11.5 y v0.11.6 desde `main` (piezas bajo los títulos de la capa compat y dentro de los posts). La v0.11.4 es la de precios de la otra sesión.
+- Lote 1 (983b20d): piezas del tema en 18 páginas de ciudades y sectores y en `/ciudades/`; `faqs.html` acepta `pieza=`. Quedan sin visual solo las preguntas frecuentes.
+- Lote 2 (c44ce1a): 6 posts con más clics de Search Console (90 días), con piezas bajo los títulos que abrían tramos largos. `cuanto-tarda` ya cumplía y «Qué es B2B» espera hasta el 2027-01-07. Quedan dos tramos de cierre (Venezuela 366 y «Más artículos» de cuanto-cobra, 259).
+- Herramienta: `secciones-sin-visual.py` ahora cuenta como visual las piezas con `aria-hidden`, el formulario de Kommo y las tablas, y trata como FAQ la sección «Preguntas frecuentes» escrita en el post.
+- Comprobado: el comparador sin pérdidas en contenido (solo sube el `wordCount` del schema de los posts por el marcado de las piezas), QA sin desbordes ni errores a 1280, 390 y 320 px, y los builds con el Gemfile real iguales a los del tema local.
+
+## 2026-12-16 · Tarjetas de precios con las animaciones de un modelo de 21st
+
+- Por qué: Julián pidió usar un modelo de 21st con sus animaciones en CSS y JS para las tarjetas de precios.
+- Modelo: Pricing Plan Tilt (21st 46292), reescrito sin React ni framer-motion en since-tema v0.11.8 (`precios.css` en la capa movimiento y `assets/tema/precios.js`, 0,9 KB con gzip). Queda: luz que recorre el borde del plan destacado solo mientras se ve y, con mouse desde 900 px, inclinación 3D de hasta 5°, elevación y brillo en el destacado. Fuera: selector mensual/anual y su sello de ahorro, dígitos que ruedan, selección con atenuado y cascada de ítems (presupuesto de interacción).
+- Revisión `eq-revisor`: reprobada al principio por la versión (la 0.11.5 ya existía), la luz sin pausa, el presupuesto, la vuelta de 0,5 s y el script sin `css: [precios]`; todo corregido. Otra sesión publicó entre tanto su v0.11.7 (tema.css más liviano) y el trabajo quedó encima, como v0.11.8.
+- Comprobado: inclinación y vuelta a reposo a 1280, luz pausada fuera de pantalla, nada con movimiento reducido, sin desborde a 390 y 320, sin errores de JS ni hojas 404. Ficha en `animaciones.md`; orden: `planes/2026-12-16-tarjetas-de-precios-con-animaciones-de-21st-pricing-plan-til.md`.
+
+### 2026-12-16 — Testimonios de clientes rehecha con los componentes del tema
+- Por qué: Julián vio que la parte baja de la página seguía con el diseño viejo (logo, «Muy inteligente», garantías, formulario).
+- Cambió: `testimonios-de-clientes.html` pasa a `tema: componentes`: hero con las fotos de Sebastián, Laura, Natalia y Michael (los nombra una opinión), slider con los 2 videos y las 8 opiniones de Google con su enlace, cifras (5,0, 2018, +100), «lo que Since sí promete» y cierre. Las opiniones largas van en fragmentos textuales: el slider usa letra grande. Sale la sección de garantías: «agencia premium» y «director a cargo de cada proyecto» no están en la ficha (garantías: ninguna confirmada); en su lugar, sin permanencia, cuentas a nombre del cliente, reporte mensual y sin resultados garantizados. Sale el formulario: el cierre va a WhatsApp.
+- Comprobado: build, `secciones-sin-visual.py` sin hallazgos, capturas a 1489, 390 y 320 px sin desborde ni citas cortadas.
+- Queda sin uso el include heredado `_includes/testimonios.html` (y `testimonio-fila.html`); se borra con el sí de Julián.
+
+## 2026-12-16 · Safari: animaciones de scroll movidas por JavaScript (since-tema v0.11.9)
+
+- Por qué: en Safari del Mac mini las animaciones de scroll se quedaban a medias (final de la portada sobre el H1, preguntas frecuentes en gris). El CSS está bien: son fallos de Safari estable con `animation-timeline` (view-timeline con nombre, sticky, cambios de altura), arreglados en Safari 27.3, todavía en beta. Julián eligió moverlas con JavaScript en Safari en vez de apagarlas.
+- Cambio: `assets/tema/scroll-safari.js` (2,8 KB con gzip), cargado desde `tema-base.html`. Solo en WebKit (`hanging-punctuation`) toma las animaciones que crea el CSS, las pasa al reloj del documento en pausa y fija su avance con los rangos de la especificación (insets, zoom, contenedores propios, tramo sticky). Mismos `@keyframes`; Chrome y Edge siguen con el CSS nativo.
+- Comprobado con Playwright sobre el build local: avance igual al CSS nativo de WebKit (máx. 0,003) en home, servicios, nosotros y contacto a 1440 y 390; rueda abajo y arriba sin estados a medias; Chrome sin cambios; nada escondido con movimiento reducido; p95 de 2 ms por cuadro. No se pudo probar en un Safari de Mac desde Windows: falta la prueba de Julián en el Mac mini.
+- Orden: `planes/2026-12-16-safari-animaciones-de-scroll-movidas-por-javascript.md`.
+
+### 2026-12-16 · Sin «gratis», sin «más de 70» y sin cifras que la ficha no respalda (https://trello.com/c/frNTtmYE)
+- Por qué: tarjeta del 14-dic. El lote del 15-dic ya había hecho casi todo; esta sesión cerró lo que faltaba.
+- Cambió: Bogotá (description y FAQ con Ads desde $800.000 más la pauta, sin «leads en 30 días»), diseño web y post de cuánto cobra (sin «menos de 2 segundos»), autor Sebastián Rincón (+100), 2 posts sin «diagnóstico gratuito» como CTA de agencia, ejemplo de redacción de `.claude` (más de 100) y comentario de `landing-leadsy.html`. `last_modified_at` 2026-12-16 en las páginas con contenido nuevo.
+- Sin tocar, por decisión de Sofía: `/recursos-gratuitos/` (pendiente de Julián) y el «Descargar gratis» del servicio SEO (espera al 2027-01-07).
+- Comprobado: grep de «Listo cuando» en 0 (solo queda «+70» dentro del base64 de una fuente en `landing-leadsy.html`, sin publicar); front matter YAML válido; `eq-verificador` sin fallos en las cifras cambiadas. Build de Sofía en local (127.0.0.1:4000): las 14 URL revisadas responden 200 con el texto nuevo, la FAQ de Bogotá y el `dateModified` del 2026-12-16 en el schema, y sin desborde a 390 px (Bogotá, diseño web y autor).
+- Para Julián (lo informó el verificador): «hosting sin costo (GitHub Pages)» en diseño web; enlaces «descarga nuestra guía» en 2 posts; SEO «desde $1.500.000» en home, servicios, contacto, buscador, ciudades y posts (ficha: $1.600.000); «+8 años» de Sebastián Rincón; «30 días de ajustes» en diseño web.
+
+### 2026-12-16 · Post de Caracas reforzado para Venezuela, sin URL nueva (https://trello.com/c/TyGPSKq3)
+- Por qué: tarjeta del 14-dic. Venezuela se atiende desde este sitio y su única página es este post.
+- Datos: Search Console, cuenta seo, país Venezuela, 15-ago-2025 a 14-dic-2026. El post suma 3.916 impresiones y 23 clics (pos. 17,1) con consultas comerciales («agencia de marketing digital en Venezuela» 356 impr. pos. 22; «en Caracas», «agencia de branding Caracas», precios). `/blog/marketing-digital-venezuela/` se queda con la informativa («marketing digital en Venezuela», 1.036 impr., pos. 8,6); los dos se enlazan y no se pisan.
+- Cambió: `_posts/2026-05-28-agencia-de-marketing-digital-caracas.md` (title, description, H1, cuerpo y FAQ). Precios en COP de la ficha, Haskell sin cifras, contacto Colombia + formulario, Google Ads con fuente. Fuera lo que la ficha no respalda (USD, cifras de Haskell, «desde 2022», plazos, «sortear restricciones»).
+- Revisado: `eq-verificador` y `revisor-geo`; sus correcciones aplicadas («desde» en la web, FAQ de Google Ads matizada, caso Haskell con lo que dice `casos-exito-latinoamerica`, sin «de forma remota»).
+- Para Julián: el enlace a Houston sigue (decide él); `/blog/marketing-digital-venezuela/` y `/blog/caso-haskell-venezuela/` aún publican ROAS 5x, 20 leads/día y la «solución técnica» para Meta; la description de `2026-01-26-estrategias-efectivas-linkedin-ads-colombia.md` dice «ROAS 5x garantizado» y sale en las tarjetas de «Más artículos».
+
+### 2026-12-16 · Revisión de la ficha de Google de Bogotá (https://trello.com/c/DRUsEjHq)
+- Vista pública en Google Maps (sin panel). Informe: `informes/2026-12-16-ficha-google-bogota.md`.
+- No coinciden con el sitio: teléfono (301 329 1994), WhatsApp (321 417 3420), dirección (Cl. 140 #11-45 frente a Cra. 59 #152-52) y horario. La portada muestra el 301 y el número de Venezuela.
+- Pack local en Maps centrado en Usaquén: Since en el puesto 36-38 en las dos consultas de marketing digital y fuera de los primeros 32 en publicidad, SEO y diseño web. 5,0 con 8 reseñas; última publicación del 19-oct.
+- Nada se cambió en la ficha ni en el sitio. El teléfono se revisa de nuevo el 2027-01-02 (nota de Julián).
+
 ### 2026-12-15/16 — Los tres sitios con el diseño de México (tema v0.9.x); Colombia y Ecuador en vivo
 - Por qué: Julián rechazó la v0.8 («terrible») y pidió que el diseño de la vista previa de México salga del tema y alimente los tres sitios.
 - Cambió en el tema (`since-tema`, rama `diseno-mexico`, etiquetas v0.9.0 a v0.9.4): portada de México; casos, precios y guías en tarjetas con pieza; testimonios en carrusel; mapa de Colombia con pines; pie con columnas, sedes sobre el mapa de puntos (`assets/tema/mapa-puntos.svg`) y base legal; cifras con seis grupos, barras de 2018 a 2026, barrido de puntos y piezas de redes (perfiles, feed, personas); `srv.html` en tarjetas con número grande, pieza, precio y última fila repartida.

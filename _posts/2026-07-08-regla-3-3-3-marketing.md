@@ -6,7 +6,7 @@ h1: "¿Qué es la regla 3-3-3 en marketing? Guía práctica para aplicarla en tu
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-07-08 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-12-16
 hero: /img/regla-3-3-3-marketing-guia.avif
 jpg: /img/regla-3-3-3-marketing-guia.jpg
 alt: "Qué es la regla 3-3-3 en marketing guía práctica para empresas colombianas"
@@ -32,6 +32,7 @@ faq:
     respuesta: "Una prueba simple: muestra tu anuncio, post o landing page a alguien durante 3 segundos y pregúntale de qué se trata. Si no puede decirlo, no estás aplicando la regla correctamente. Luego dale 3 minutos para leerlo y pregúntale qué 3 cosas recuerda."
   - pregunta: "¿La regla 3-3-3 sirve para SEO?"
     respuesta: "Indirectamente, sí. Google premia las páginas que comunican claramente su propuesta de valor. Un título claro, una meta description directa y un contenido bien estructurado con H2s descriptivos mejoran el CTR y las señales de engagement, que son factores de posicionamiento. Si quieres ayuda para aplicar la regla 3-3-3 en tu estrategia de marketing digital, en Since Marketing diseñamos campañas y contenidos optimizados para captar atención, comunicar valor y generar conversiones a través de nuestro servicio de administración de redes sociales."
+css: [portada, secciones]
 ---
 
 **En resumen:** La regla 3-3-3 en marketing es un principio de comunicación que responde a cómo las personas procesan información en entornos digitales: tienes ventanas de atención muy cortas para captar interés, comunicar tu mensaje y generar una acción.
@@ -89,6 +90,8 @@ Los primeros 3 segundos muestran el resultado ("Pasamos de 10 a 50 leads mensual
 
 ### Regla 3-3-3 en páginas web
 
+{% include tema/grupo.html tipo="web" %}
+
 - **3 segundos:** El hero section debe comunicar tu propuesta de valor de forma instantánea. Nada de sliders automáticos ni texto genérico.
 - **3 secciones principales:** Beneficio, cómo funciona, prueba social (casos de éxito). No más de 3 secciones visibles sin hacer scroll.
 - **3 CTAs visibles:** Uno en el hero, uno en medio del contenido, uno al final.
@@ -127,9 +130,11 @@ Los primeros 3 segundos muestran el resultado ("Pasamos de 10 a 50 leads mensual
 
 - 3 segundos: Hero con "Aumenta tus ventas con marketing digital | Resultados en 30 días"
 - 3 secciones: Cómo funciona, Casos de éxito, Precios y planes
-- 3 CTAs: "Solicitar diagnóstico gratuito" (hero), "Ver casos de éxito" (mitad), "Contratar ahora" (final)
+- 3 CTAs: "Agendar una revisión de mi estrategia" (hero), "Ver casos de éxito" (mitad), "Contratar ahora" (final)
 
 ## ¿Por qué funciona la regla 3-3-3?
+
+{% include tema/grupo.html tipo="redes" %}
 
 La regla 3-3-3 no es arbitraria. Está respaldada por estudios de psicología cognitiva y comportamiento digital:
 
@@ -138,6 +143,8 @@ La regla 3-3-3 no es arbitraria. Está respaldada por estudios de psicología co
 - **Atención dividida:** El usuario promedio revisa su teléfono 96 veces al día. Cada interacción dura entre 30 segundos y 3 minutos en promedio.
 
 ## Errores comunes al ignorar la regla 3-3-3
+
+{% include tema/grupo.html tipo="pauta" %}
 
 **Error #1: Introducciones largas.** "En el mundo actual, donde la tecnología avanza..." pierde al usuario en los primeros 3 segundos. Ve directo al beneficio.
 

@@ -1,7 +1,7 @@
 ---
 layout: servicios
 tema: componentes
-css: [portada, secciones, testimonios]
+css: [portada, secciones, testimonios, precios]
 title: "Agencia de identidad corporativa en Colombia | Since"
 description: "Identidad corporativa y branding en Colombia: brandbook, manual de marca e imagen corporativa con paquetes desde $600.000 COP. Cotiza tu proyecto."
 h1: "Agencia de identidad corporativa en Colombia: brandbook y manual de marca"
@@ -77,8 +77,9 @@ otros:
   - { grupo: seo, titulo: Posicionamiento web SEO, url: /servicios/posicionamiento-web-seo/, enlace: Ver el posicionamiento SEO, desde: "1.500.000", unidad: al mes, texto: "Para que cuando busquen tu nombre o tu servicio en Google aparezca la marca que acabas de construir." }
   - { grupo: redes, titulo: Manejo de redes sociales, url: /servicios/administracion-redes-sociales/, enlace: Ver el manejo de redes sociales, texto: "Contenido mensual que aplica el manual en cada publicación.", desde: "1.350.000", unidad: al mes }
 testimonios:
-  - { nombre: "Abby", rol: "Abby Coffee", cita: "Since, con su experiencia y profesionalismo, ha contribuido al crecimiento de nuestra marca y a su posicionamiento. Muy agradecido por su gestión." }
-  - { nombre: "Dra. Flor Arias", cita: "Todo el proceso ha sido excelente. Siempre han sido muy puntuales, me han tenido mucha paciencia y han estado pendientes de cada detalle. Se nota el compromiso y el acompañamiento que brindan en cada etapa del proceso." }
+  - { nombre: "AMADA 2025", url: "https://maps.app.goo.gl/b1gxc5Xo2p9HFUrQ7", cita: "Excelente agencia marketing. Se destacan por su profesionalismo, compromiso, creatividad y calidad en el trabajo." }
+  - { nombre: "Juan Escobar", url: "https://maps.app.goo.gl/nu7chvQWueYjoW1t5", cita: "Llevo trabajando con la agencia varios años, me ha gustado la metodología de trabajo, el enfoque y me parece que se estan actualizando constantemente con las tendencias del mercado." }
+  - { nombre: "Tatiana Leal", url: "https://maps.app.goo.gl/ZZebs9K82pVvA3wE6", cita: "Excelentes! Empáticos y eficaces!" }
 ---
 {% include tema/hero.html h1="Agencia de identidad corporativa en Colombia:" h1_marca="brandbook y manual de marca" texto="Since crea el logo, los colores y las tipografías de tu empresa y los deja escritos en un manual que tu diseñador, tu imprenta y tu community manager pueden seguir. Tres paquetes con precio publicado, desde $600.000 COP." boton="Cotizar mi manual de marca" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver los paquetes" secundario_url="#paquetes" secundario_ubicacion="hero-branding-paquetes" garantia="Precio publicado en pesos antes de empezar" pantalla="redes" %}
 
@@ -88,7 +89,7 @@ testimonios:
       <h2 id="identidad">Agencia de identidad corporativa: tu marca definida una vez y aplicada igual en todas partes</h2>
       <p>¿Tu logo cambia de color según quién haga la pieza? Since, agencia de identidad corporativa en Bogotá, diseña tu marca y la documenta en un brandbook: logo, paleta, tipografías y reglas de uso. Los paquetes van desde $600.000 COP y llegan hasta el empaque de tu producto.</p>
       <p>El resultado es un documento que se usa cada semana. Cuando alguien prepara un post, una tarjeta o un aviso, abre el manual y sabe qué hacer, sin preguntarte ni improvisar.</p>
-      <img src="{{ 'img/brandbook-manual-marca-empresas-colombia.avif' | relative_url }}" width="376" height="376" alt="Brandbook y manual de identidad corporativa para empresas en Colombia" title="Brandbook y manual de identidad corporativa para empresas en Colombia" loading="lazy" decoding="async">
+      <img class="astro" src="{{ 'img/brandbook-manual-marca-empresas-colombia-recorte.avif' | relative_url }}" width="190" height="359" alt="Brandbook y manual de identidad corporativa para empresas en Colombia" title="Brandbook y manual de identidad corporativa para empresas en Colombia" loading="lazy" decoding="async">
     </div>
     <div class="srv__lista">
       <div class="srv__item aparece"><span class="srv__n">01</span><h3>Identidad visual que funciona como herramienta de venta</h3><div class="srv__panel"><p>Tu identidad es lo primero que evalúa un cliente que no te conoce. Si la tarjeta, el Instagram y la web parecen de tres empresas distintas, duda; si todo coincide, confía más rápido y pregunta por el precio en lugar de preguntar si eres serio.</p></div></div>
@@ -105,7 +106,7 @@ testimonios:
       <p>Los tres paquetes parten de la misma base, la identidad visual y su manual. Lo que cambia es cuánto material sale ya diseñado: aplicativos, piezas para redes sociales, papelería y empaque.</p>
       {% include tema/grupo.html tipo="marca" %}
     </div>
-    {% include tema/paquetes.html paquetes=page.paquetes unidad="COP" ubicacion="paquete-branding" mensaje_base="Hola, vi los paquetes de identidad corporativa de Since en Colombia y quiero cotizar el" boton="Cotizar el" nota="Precios en pesos colombianos. Tiempo de entrega y rondas de revisión: se fijan por escrito en la propuesta de cada proyecto." %}
+    {% include tema/paquetes.html paquetes=page.paquetes unidad="COP, pago único" destacado="standar" ubicacion="paquete-branding" mensaje_base="Hola, vi los paquetes de identidad corporativa de Since en Colombia y quiero cotizar el" boton="Cotizar el" nota="Precios en pesos colombianos. Tiempo de entrega y rondas de revisión: se fijan por escrito en la propuesta de cada proyecto." %}
     <div class="scroll aparece">
       <table class="tabla stack">
         <thead><tr><th>Qué recibes</th><th>Basic ($600.000)</th><th>Standar ($1.500.000)</th><th>Classic ($2.500.000)</th></tr></thead>
@@ -130,7 +131,7 @@ testimonios:
     <div class="cabeza columnas__fija aparece">
       <h2 id="imagen">Empresa de imagen corporativa: la misma marca en Instagram, en la factura y en el empaque</h2>
       <p>Una marca se gasta en los puntos de contacto. La firma del correo, el aviso del local, la historia de Instagram y la etiqueta del producto cuentan la misma historia o se contradicen entre sí.</p>
-      <img src="{{ 'img/diseno-identidad-corporativa-empresas-bogota.avif' | relative_url }}" width="376" height="376" alt="Diseño de identidad e imagen corporativa para empresas en Bogotá" title="Diseño de identidad e imagen corporativa para empresas en Bogotá" loading="lazy" decoding="async">
+      <img class="astro" src="{{ 'img/diseno-identidad-corporativa-empresas-bogota-recorte.avif' | relative_url }}" width="376" height="376" alt="Diseño de identidad e imagen corporativa para empresas en Bogotá" title="Diseño de identidad e imagen corporativa para empresas en Bogotá" loading="lazy" decoding="async">
     </div>
     <div class="pila aparece">
       <h3>Identidad corporativa e imagen corporativa: lo que defines y lo que el cliente percibe</h3>
@@ -174,7 +175,7 @@ testimonios:
 
 {% include tema/srv.html id="recursos" titulo="Guías sobre branding e identidad de marca para empresas en Colombia" intro="Para leer antes de elegir paquete." items=page.recursos %}
 
-{% include tema/testimonios.html id="testimonios" titulo="Lo que dicen las marcas que confiaron su identidad a Since" intro="Marcas que dejaron de improvisar su imagen y hoy compiten con una identidad visual profesional." items=page.testimonios %}
+{% capture tes_pie %}Opiniones copiadas de la ficha de Google de Since; los puntos suspensivos marcan un corte. <a href="https://www.google.com/maps?cid=432875832094201644" target="_blank" rel="noopener" title="Opiniones de Since en Google Maps">Todas las opiniones de Since en Google Maps ↗</a>.{% endcapture %}{% include tema/testimonios.html id="testimonios" titulo="Creatividad y calidad en el trabajo: opiniones de 5 estrellas en Google" intro="Así califican en Google los clientes de Since el trabajo del equipo." items=page.testimonios pie=tes_pie %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre branding, manual de marca e identidad corporativa" %}
 

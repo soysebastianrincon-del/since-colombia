@@ -38,6 +38,7 @@ faq:
     respuesta: "El marketing digital B2C funciona mejor con Meta Ads (Facebook e Instagram), Google Shopping, TikTok Ads e influencer marketing. Las decisiones de compra B2C son más emocionales, por lo que el contenido visual, las ofertas limitadas y la prueba social generan mejores resultados que el contenido técnico."
   - pregunta: "¿Qué es B2C en marketing digital?"
     respuesta: "En marketing digital, B2C se refiere a las estrategias y tácticas diseñadas para atraer y convertir consumidores finales a través de canales digitales. Incluye redes sociales, Google Ads, email marketing segmentado por comportamiento, contenido viral y optimización para conversión rápida."
+css: [portada, secciones]
 ---
 
 Lectura de 5 minutos
@@ -68,6 +69,8 @@ Hay ejemplos de empresas B2C en todos los sectores:
 **Éxito y D1** son los ejemplos más claros de B2C. Venden directamente a millones de consumidores a través de tiendas físicas y canales digitales. Su estrategia de marketing combina ofertas semanales con campañas digitales segmentadas por comportamiento de compra.
 
 ### E-commerce y domicilios
+
+{% include tema/grupo.html tipo="web" %}
 
 **Mercado Libre y Rappi** operan plataformas B2C que conectan vendedores con consumidores finales. Rappi, creada en Colombia, es un caso emblemático de cómo el modelo B2C digital puede escalar en la región.
 

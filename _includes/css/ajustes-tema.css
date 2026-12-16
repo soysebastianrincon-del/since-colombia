@@ -31,6 +31,10 @@
 :is(.testimonio-card, .precio-card, .video-testimonio, .recurso-card, .pq-card, .contenido-card, .excerpt-overlay) a:not(.btn) {
   color: var(--amarillo);
 }
+/* El enlace a la opinión original no es conversión: va en blanco, sin el amarillo */
+.testimonio-card a.testimonio-enlace {
+  color: var(--blanco-d);
+}
 
 :is(.testimonio-card, .precio-card, .video-testimonio, .recurso-card, .pq-card, .contenido-card, .excerpt-overlay) .btn-secondary {
   color: var(--blanco-d);

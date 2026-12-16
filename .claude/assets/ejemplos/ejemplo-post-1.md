@@ -24,7 +24,7 @@ related_categories:
   - estrategias-marketing
 ---
 
-Entiendo tu frustración. Has invertido en tu sitio web, publicas contenido, pero Google parece ignorarte. Como alguien que ha posicionado más de 70 empresas en Colombia, te comparto lo que realmente funciona.
+Entiendo tu frustración. Has invertido en tu sitio web, publicas contenido, pero Google parece ignorarte. Como agencia que ha trabajado con más de 100 empresas (sumando todos los países donde está Since), te comparto lo que realmente funciona.
 
 ## El problema real: por qué las agencias no posicionan
 

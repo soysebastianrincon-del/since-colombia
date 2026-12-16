@@ -6,7 +6,7 @@ h1: "Estrategias B2B para agencias de marketing digital en Colombia: guía 2026"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-07-06 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-12-16
 hero: /img/estrategias-b2b-agencias-marketing-colombia.avif
 jpg: /img/estrategias-b2b-agencias-marketing-colombia.jpg
 alt: "Estrategias B2B para agencias de marketing digital en Colombia leads calificados"
@@ -130,7 +130,7 @@ El contenido educativo posiciona a tu agencia como autoridad y atrae leads B2B d
 | Comparativas | Ayudar a decidir | "Google Ads vs Meta Ads para PYMES" |
 | Guías por industria | Mostrar especialización | "Marketing digital para clínicas en Colombia" |
 
-Cada pieza de contenido debe tener un CTA claro al final: "Solicita un diagnóstico gratuito de tu estrategia digital".
+Cada pieza de contenido debe tener un CTA claro al final: "Agenda una revisión de tu estrategia digital".
 
 En ciclos de venta largos, un [CRM para agencias de marketing]({{ '/blog/crm-para-agencias-marketing-colombia/' | relative_url }}) es lo que evita que los leads se enfríen entre contacto y contacto.
 
