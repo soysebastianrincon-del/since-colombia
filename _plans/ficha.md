@@ -85,7 +85,7 @@ Años de experiencia de Julián: los de juli.com.co (desarrollo web desde 2009, 
 
 ## Canales y permisos
 
-- **Perfil de Google:** ficha de Bogotá «Since | Agencia de marketing digital», Cra. 59 #152-52 piso 4 (estado; mapa de `_config.yml`). El 2026-10-07 tenía 5,0 con 2 reseñas. Categoría, servicios y reseñas actuales: [dato], las lee el equipo con la cuenta `seo`; no se piden a Since. Teléfono: Since cambia la ficha a 316 052 0942 antes del 31-dic-2026 (Julián, 2026-12-08). Sin fichas en Venezuela ni Panamá (estado).
+- **Perfil de Google:** ficha de Bogotá «Since | Agencia de marketing digital», Cra. 59 #152-52 piso 4 (estado; mapa de `_config.yml`). El 2026-12-16 mostraba 5,0 con 8 opiniones y la dirección Cl. 140 #11-45, Usaquén, Bogotá [confirmar cuál dirección es la vigente]. Las 8 opiniones, con su enlace, son los testimonios de la home y de los servicios de redes, branding y Ads. Categoría, servicios y reseñas actuales: [dato], las lee el equipo con la cuenta `seo`; no se piden a Since. Teléfono: Since cambia la ficha a 316 052 0942 antes del 31-dic-2026 (Julián, 2026-12-08). Sin fichas en Venezuela ni Panamá (estado).
 - **Redes:** Instagram `https://www.instagram.com/sinceagenciamarketingdigital`, Facebook `https://www.facebook.com/SinceAgenciaDigital?locale=es_LA`, LinkedIn `https://www.linkedin.com/company/since-agencia-marketing-digital`, TikTok `https://www.tiktok.com/@sincemarketingdigital` (`_config.yml`, `social`) [confirmar].
 - **Correos en nombre del cliente:** no autorizado.
 - **Quién aprueba los cambios:** fuera del alcance web y SEO (Julián, 2026-12-08): los hace Julián y manda los resultados.

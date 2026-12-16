@@ -206,3 +206,10 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Comprobado: comparador sin pérdidas, QA a 1280, 390 y 320 px con y sin movimiento, y despliegue en vivo.
 - Falta: los posts (más de 70 tramos largos por sitio) y la tanda de astronautas sin fondo, que espera el visto bueno de Juli.
 
+
+### 2026-12-16 — Testimonios desde las opiniones de la ficha de Google, con enlace a cada una (tema v0.9.6)
+- Por qué: Julián pidió usar las opiniones de la ficha de Google en lugar de los testimonios del sitio y enlazar cada una (regla 3 del protocolo).
+- Cambió: la home lleva las 8 opiniones (5,0) además de los 2 videos, que se quedan; Ads, redes y branding llevan 3 cada una, con títulos que solo afirman lo que dicen las opiniones. Salen Henry Franco (home), Dr. Daniel Cardona y Mía A.L (redes), Abby y Dra. Flor Arias (branding) y Dra. Jazmín Landazábal (Ads). Citas textuales; los cortes van con «…». Enlaces `maps.app.goo.gl` sacados del botón Compartir de cada opinión y comprobados contra el ID de la opinión. Sin schema de reseñas (Google no admite reseñas copiadas de otro sitio).
+- Tema v0.9.6 (rama `testimonios-google-v0.9.6` de since-tema, desde v0.9.5): campo `url` por cita, letra de lectura con más de 4 tarjetas y rejilla de 3 columnas como máximo.
+- Comprobado: build con el tema local, capturas a 1872, 390 y 320 px, sin desborde horizontal, CSS de testimonios en 867 B con gzip.
+- Falta: push de la etiqueta v0.9.6 de since-tema, subir el Gemfile a v0.9.6 y unir la rama `opiniones-google` a main (sin el tema nuevo la home pondría 10 tarjetas en una fila). `testimonios-de-clientes.html` sigue con los testimonios viejos. Dirección de la ficha distinta de la del sitio.
