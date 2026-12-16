@@ -23,8 +23,8 @@
     - { texto: Publicidad Tunja, url: /publicidad-digital-tunja/, title: Publicidad en Tunja }
     - { texto: Publicidad Zipaquirá, url: /publicidad-digital-zipaquira/, title: Publicidad en Zipaquirá }
     - { texto: Publicidad Villavicencio, url: /publicidad-digital-villavicencio/, title: Publicidad en Villavicencio }
-    - { texto: Marketing Digital Barranquilla, url: /marketing-digital-barranquilla/, title: Marketing digital en Barranquilla }
-    - { texto: Marketing Digital Pereira, url: /marketing-digital-pereira/, title: Marketing digital en Pereira }
+    - { texto: Marketing digital Barranquilla, url: /marketing-digital-barranquilla/, title: Marketing digital en Barranquilla }
+    - { texto: Marketing digital Pereira, url: /marketing-digital-pereira/, title: Marketing digital en Pereira }
     - { texto: Marketing digital en Houston, url: /agencia-marketing-digital-houston/, title: Marketing digital en Houston }
 - texto: Industrias
   url: /sectores/

@@ -1,7 +1,7 @@
 ---
 layout: general
 tema: componentes
-css: [portada]
+css: [portada, secciones]
 title: Contacto | Since Marketing Digital
 description: "Contacta a Since, agencia de marketing digital en Bogotá, por WhatsApp, teléfono o correo. Atendemos empresas de Colombia, Venezuela y Panamá."
 hero: /img/since-contacto.avif
@@ -44,20 +44,47 @@ faq:
 {% include tema/hero.html h1="Contacto de Since Marketing:" h1_marca="cotiza tu proyecto de marketing digital" texto="Para cotizar con Since, agencia de marketing digital con oficina en Bogotá, manda un WhatsApp con lo que vende tu empresa y lo que quieres mejorar: más mensajes, más ventas o una web que aparezca en Google. Te contestamos con una propuesta en pesos colombianos." boton="Cotizar por WhatsApp" mensaje="Hola, vengo de la página de contacto de Since y quiero cotizar marketing digital para mi empresa." ubicacion="hero" secundario="Ver la oficina en Bogotá" secundario_url="#oficina" secundario_ubicacion="hero-contacto-oficina" garantia="Sin permanencia mínima. Precios en pesos colombianos." personas=page.equipo pie_foto="Dirección, equipo comercial y operación de Since en Bogotá." %}
 
 <section class="banda banda--plata" id="canales" aria-labelledby="canales-t">
-  <div class="ancho pila aparece">
-    <div class="cabeza">
+  <div class="ancho pila">
+    <div class="cabeza aparece">
       <h2 id="canales-t">Contacta a nuestra agencia de marketing digital por WhatsApp, teléfono o email</h2>
       <p>Los cuatro caminos llegan al mismo equipo en Bogotá. Elige el que se ajuste a lo que necesitas resolver hoy.</p>
     </div>
-    <div class="srv__lista">
-      <div class="srv__item"><span class="srv__n">01</span><h3>WhatsApp de Since Marketing</h3><div class="srv__panel"><p>Sirve para cotizar, preguntar precios y agendar la primera reunión sin pasar por formularios. Cuéntanos tu sector, tu ciudad y si te interesan las redes, la pauta, el SEO, una página web o el branding.</p>
-        {%- capture enlace_texto %}<span>Escribir ahora</span>{% endcapture %}
-        {% include enlace-contacto.html msg_texto="Hola, vengo de su página de contacto y quiero hablar de mi negocio" location="contacto-whatsapp" rel="nofollow noopener noreferrer" class="boton boton--contorno boton--externo" attrs="data-whatsapp-link" texto=enlace_texto %}</div></div>
-      <div class="srv__item"><span class="srv__n">02</span><h3>Teléfono de la agencia en Colombia</h3><div class="srv__panel"><p>Si prefieres resolver una duda de viva voz antes de mandar tu información, llama al {{ site.telefono_visible }} en horario de oficina.</p>
+    <div class="canales">
+      <article class="cas__tarjeta canal canal--wa aparece">
+        <p class="cas__etiqueta">Cotizar y agendar</p>
+        <h3>WhatsApp de Since Marketing</h3>
+        <div class="chat" aria-hidden="true">
+          <p class="chat__yo">Hola, vengo de su página de contacto y quiero hablar de mi negocio</p>
+          <p class="chat__yo">Sector: clínica · Ciudad: Medellín · Me interesa: pauta y SEO</p>
+          <p class="chat__escribe"><i></i><i></i><i></i></p>
+        </div>
+        <p>Sirve para cotizar, preguntar precios y agendar la primera reunión sin pasar por formularios. Cuéntanos tu sector, tu ciudad y si te interesan las redes, la pauta, el SEO, una página web o el branding.</p>
+        {% include tema/boton-cta.html texto="Escribir por WhatsApp" ubicacion="contacto-whatsapp" mensaje="Hola, vengo de su página de contacto y quiero hablar de mi negocio" %}
+      </article>
+      <article class="cas__tarjeta canal aparece">
+        <p class="cas__etiqueta">Llamada</p>
+        <h3>Teléfono de la agencia en Colombia</h3>
+        {% capture enlace_texto %}{{ site.telefono_visible }}{% endcapture %}{% include enlace-contacto.html tipo="tel" location="contacto-telefono-numero" class="canal__dato" texto=enlace_texto %}
+        <p>Si prefieres resolver una duda de viva voz antes de mandar tu información, llama en horario de oficina.</p>
         {%- capture enlace_texto %}<span>Llamar ahora</span>{% endcapture %}
-        {% include enlace-contacto.html tipo="tel" location="contacto-telefono" class="boton boton--contorno" texto=enlace_texto %}</div></div>
-      <div class="srv__item"><span class="srv__n">03</span><h3>Correo de contacto de la agencia</h3><div class="srv__panel"><p>Úsalo para enviar el brief de tu marca, una presentación de la empresa o los accesos que pidamos durante la propuesta: {% capture enlace_texto %}{{ site.email }}{% endcapture %}{% include enlace-contacto.html tipo="mailto" location="contacto-correo" texto=enlace_texto %}.</p></div></div>
-      <div class="srv__item"><span class="srv__n">04</span><h3>Contacto desde Venezuela y Panamá con los números de Colombia</h3><div class="srv__panel"><p>Las empresas de Caracas, Ciudad de Panamá y el resto de esos dos países escriben al mismo WhatsApp y llaman al mismo número de Colombia. Si la llamada internacional no te conviene, manda un mensaje de texto al mismo número o escribe al correo de la agencia con tu país, tu sector y lo que necesitas.</p></div></div>
+        {% include enlace-contacto.html tipo="tel" location="contacto-telefono" class="boton boton--contorno" texto=enlace_texto %}
+      </article>
+      <article class="cas__tarjeta canal aparece">
+        <p class="cas__etiqueta">Brief y archivos</p>
+        <h3>Correo de contacto de la agencia</h3>
+        {% capture enlace_texto %}{{ site.email | replace: '@', '@<wbr>' }}{% endcapture %}{% include enlace-contacto.html tipo="mailto" location="contacto-correo" class="canal__dato canal__dato--correo" texto=enlace_texto %}
+        <p>Úsalo para enviar el brief de tu marca, una presentación de la empresa o los accesos que pidamos durante la propuesta.</p>
+      </article>
+      <article class="cas__tarjeta canal canal--rutas aparece">
+        <p class="cas__etiqueta">Fuera de Colombia</p>
+        <h3>Contacto desde Venezuela y Panamá con los números de Colombia</h3>
+        <p>Las empresas de Caracas, Ciudad de Panamá y el resto de esos dos países escriben al mismo WhatsApp y llaman al mismo número de Colombia. Si la llamada internacional no te conviene, manda un mensaje de texto al mismo número o escribe al correo de la agencia con tu país, tu sector y lo que necesitas.</p>
+        <ul class="canal__rutas">
+          <li>Venezuela <span>{{ site.telefono_visible }}</span></li>
+          <li>Panamá <span>{{ site.telefono_visible }}</span></li>
+          <li>Sin llamada internacional <span>texto o correo</span></li>
+        </ul>
+      </article>
     </div>
   </div>
 </section>

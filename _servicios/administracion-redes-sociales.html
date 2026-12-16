@@ -42,9 +42,9 @@ incluye:
   - { titulo: "Métricas de negocio, no solo likes", texto: "Cada campaña arranca con la métrica que la va a juzgar: costo por mensaje, clics al WhatsApp o ventas. Trabajamos con estrategias realistas para que veas avance desde el principio, sin vender humo." }
   - { titulo: "Atención a reclamos y comentarios delicados", texto: "Cuando alguien se queja en público, te avisamos y acordamos contigo la respuesta antes de publicarla. Un reclamo bien respondido a tiempo deja mejor imagen que uno borrado." }
 cifras:
-  - { valor: "+100", pieza: matriz, texto: "empresas atendidas por Since desde 2018, sumando todos los países donde trabaja la agencia, no solo Colombia." }
-  - { valor: "8 años", pieza: anios, texto: "manejando redes sociales y pauta para empresas, desde 2018." }
-  - { valor: "5", pieza: equipo, texto: "personas de social media, dirección creativa y campañas en Meta forman el equipo de redes en Bogotá." }
+  - { valor: "+100", pieza: perfiles, texto: "empresas atendidas por Since desde 2018, sumando todos los países donde trabaja la agencia, no solo Colombia." }
+  - { valor: "8 años", pieza: feed, texto: "manejando redes sociales y pauta para empresas, desde 2018." }
+  - { valor: "5", pieza: personas, texto: "personas de social media, dirección creativa y campañas en Meta forman el equipo de redes en Bogotá." }
 paquetes:
   - id: urano
     nombre: Urano
@@ -126,26 +126,29 @@ testimonios:
 
 <section class="banda" aria-labelledby="que-hacemos">
   <div class="ancho columnas">
-    <div class="cabeza aparece">
-      <p>Tu cliente revisa tu Instagram antes de escribirte. Si encuentra tres publicaciones de hace dos meses, le escribe a otro.</p>
-      <p>El manejo de redes sociales de Since en Colombia se encarga del mes completo:</p>
-      <ul class="panel__lista">
-        <li>Estrategia</li>
-        <li>Diseños con su texto</li>
-        <li>Publicación</li>
-        <li>Respuesta a comentarios y mensajes</li>
-        <li>Campañas en Meta</li>
-        <li>Un reporte que dice qué trajo clientes</li>
-      </ul>
-      <p>Los planes se cotizan según el alcance, el contrato es mes a mes y los perfiles siguen a nombre de tu empresa.</p>
-    </div>
     <div class="pila aparece">
       <h2 id="que-hacemos">Agencia de manejo de redes sociales para empresas: qué hacemos por tu marca en cada red</h2>
+      <p class="mes__gancho">Tu cliente revisa tu Instagram antes de escribirte. Si encuentra tres publicaciones de hace dos meses, le escribe a otro.</p>
+      <p>Urano maneja dos redes y Júpiter Premium llega a cuatro. Elegimos las redes según dónde está tu cliente, no según la que esté de moda.</p>
       <ul class="chips">
         <li class="chip">Instagram</li><li class="chip">Facebook</li><li class="chip">TikTok</li><li class="chip">LinkedIn</li><li class="chip">Perfil de Empresa de Google</li>
       </ul>
-      <p>Urano maneja dos redes y Júpiter Premium llega a cuatro. Elegimos las redes según dónde está tu cliente, no según la que esté de moda.</p>
+      <p>Los planes se cotizan según el alcance, el contrato es mes a mes y los perfiles siguen a nombre de tu empresa.</p>
+    </div>
+    <div class="mes aparece">
       <img src="{{ 'img/administracion-redes-sociales-empresas.avif' | relative_url }}" width="376" height="500" alt="Gestión de redes sociales para empresas en Colombia: tablero de control y métricas" title="Administración de redes sociales para empresas con métricas" loading="lazy" decoding="async">
+      <div class="mes__tarjeta">
+        <p class="cas__etiqueta">Cada mes</p>
+        <p class="mes__t">El manejo de redes sociales de Since en Colombia se encarga del mes completo:</p>
+        <ul class="mes__lista">
+          <li>Estrategia</li>
+          <li>Diseños con su texto</li>
+          <li>Publicación</li>
+          <li>Respuesta a comentarios y mensajes</li>
+          <li>Campañas en Meta</li>
+          <li>Un reporte que dice qué trajo clientes</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -167,7 +170,7 @@ testimonios:
   </div>
 </section>
 
-{% include tema/dif.html id="cifras" titulo="Agencia de redes sociales en Bogotá con equipo propio de diseño y pauta" items=page.cifras boton="Cotizar el manejo de mis redes" mensaje="Hola, vi la experiencia de Since y quiero cotizar el manejo de redes sociales de mi empresa en Colombia." ubicacion="cifras-redes" garantia="Sin permanencia: el contrato es mes a mes." %}
+{% include tema/dif.html id="cifras" titulo="Agencia de redes sociales en Bogotá con equipo propio de diseño y pauta" intro="Diseño, textos, respuestas y campañas en Meta salen del mismo equipo en Bogotá: no coordinas a tres proveedores ni esperas a que uno le pase el archivo al otro." items=page.cifras boton="Cotizar el manejo de mis redes" mensaje="Hola, vi la experiencia de Since y quiero cotizar el manejo de redes sociales de mi empresa en Colombia." ubicacion="cifras-redes" garantia="Sin permanencia: el contrato es mes a mes." %}
 
 <section class="banda" id="planes" aria-labelledby="planes-t">
   <div class="ancho pila">
