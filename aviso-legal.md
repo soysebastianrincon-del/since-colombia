@@ -12,7 +12,7 @@ noindex: true
 
 En cumplimiento de la obligación de información general contenida en la normativa aplicable, Since Agencia de Marketing Digital (en adelante, "Since", "nosotros" o "la agencia") pone a disposición de sus usuarios la siguiente información:
 
-- **Domicilio social:** Cra. 59 #152-52, piso 4, Bogotá, Colombia
+- **Domicilio social:** Calle 140 #11-45, piso 4, Bogotá, Colombia
 - **Correo electrónico:** {{site.email}}
 - **Teléfono:** {{site.telefono}}
 

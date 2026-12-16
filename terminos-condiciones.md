@@ -18,7 +18,7 @@ Al acceder a nuestro Sitio Web o contratar nuestros servicios, aceptas estos Té
 
 Since Agencia de Marketing Digital es una agencia especializada en servicios de marketing digital con sede en Bogotá, que opera principalmente en Colombia, Venezuela y Panamá.
 
-- **Dirección:** Cra. 59 #152-52, piso 4, Bogotá, Colombia
+- **Dirección:** Calle 140 #11-45, piso 4, Bogotá, Colombia
 - **Correo electrónico:** {{site.email}}
 - **Teléfono:** {{site.telefono}}
 

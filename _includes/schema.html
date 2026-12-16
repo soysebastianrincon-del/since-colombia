@@ -18,17 +18,12 @@
       },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Carrera 59 # 152-52, piso 4",
+        "streetAddress": "Calle 140 # 11-45, piso 4",
         "addressLocality": "Bogotá",
         "addressRegion": "Bogotá D.C.",
         "addressCountry": "CO"
       },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 4.738245,
-        "longitude": -74.0654466
-      },
-      "hasMap": "https://maps.google.com/?cid=432875832094201644",
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Calle+140+%2311-45%2C+Bogot%C3%A1%2C+Colombia",
       "telephone": "+57{{ site.telefono }}",
       "email": "{{ site.email }}",
       "openingHoursSpecification": [
@@ -266,10 +261,7 @@
         "@type": "City",
         "name": "{{ page.ciudad }}",
         "containedInPlace": { "@type": "Country", "name": "{{ city_country }}" },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": {{ city_lat }},
-          "longitude": {{ city_lng }}
+            "longitude": {{ city_lng }}
         }
       },
       "url": "{{ page.url | absolute_url }}"

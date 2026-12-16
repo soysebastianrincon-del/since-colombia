@@ -6,7 +6,7 @@ h1: "Marketing digital B2B: estrategias para generar leads cualificados [guía 2
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date:  2025-11-28 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-12-16
 hero: /img/marketing-digital-empresas-b2b-leads.avif
 jpg: /img/marketing-digital-empresas-b2b-leads.jpg
 alt: "Estrategias de marketing digital para empresas B2B que generan leads"
@@ -535,7 +535,6 @@ Enfocas energía en cerrar ventas y dirigir empresa. Nosotros manejamos generaci
 - Estrategia basada en 7 años ejecutando B2B (sabemos qué funciona)
 - Acceso a casos reales como base (Holographic, Haskell, otros)
 - Reportes transparentes: CPL, SQL, conversiones, ROI claro
-- Sin contratos largos forzosos: si no genera resultados en 3-4 meses, puedes cancelar
 
 **Requisitos para trabajar juntos:**
 - Presupuesto mínimo: USD $1,200/mes (gestión + inversión)
