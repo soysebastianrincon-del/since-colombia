@@ -113,7 +113,7 @@ El desarrollo web se cobra en pago único, sin mensualidades de hosting.
 | Web amplia con blog | Desde $5.000.000 COP |
 | Web bilingüe | Desde $7.000.000 COP |
 
-Nuestros <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}">paquetes de desarrollo web</a> incluyen SEO técnico desde el código base y carga en menos de 2 segundos. El desglose completo está en [cuánto cuesta una página web en Colombia]({{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}).
+Nuestros <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}">paquetes de desarrollo web</a> incluyen SEO técnico desde el código base. El desglose completo está en [cuánto cuesta una página web en Colombia]({{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}).
 
 ### Branding y manual de marca
 

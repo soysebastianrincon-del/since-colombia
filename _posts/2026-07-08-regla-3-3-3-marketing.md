@@ -6,7 +6,7 @@ h1: "¿Qué es la regla 3-3-3 en marketing? Guía práctica para aplicarla en tu
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-07-08 09:00:00 -0500
-last_modified_at: 2026-07-10
+last_modified_at: 2026-12-16
 hero: /img/regla-3-3-3-marketing-guia.avif
 jpg: /img/regla-3-3-3-marketing-guia.jpg
 alt: "Qué es la regla 3-3-3 en marketing guía práctica para empresas colombianas"
@@ -130,7 +130,7 @@ Los primeros 3 segundos muestran el resultado ("Pasamos de 10 a 50 leads mensual
 
 - 3 segundos: Hero con "Aumenta tus ventas con marketing digital | Resultados en 30 días"
 - 3 secciones: Cómo funciona, Casos de éxito, Precios y planes
-- 3 CTAs: "Solicitar diagnóstico gratuito" (hero), "Ver casos de éxito" (mitad), "Contratar ahora" (final)
+- 3 CTAs: "Agendar una revisión de mi estrategia" (hero), "Ver casos de éxito" (mitad), "Contratar ahora" (final)
 
 ## ¿Por qué funciona la regla 3-3-3?
 
