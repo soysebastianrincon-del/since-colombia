@@ -27,7 +27,7 @@ Antes de editar, lee `CLAUDE.md` (raíz): finales LF, cada `hero:` necesita 5 va
 | Rediseño con el tema compartido `since-tema` | Tema 0.4.0 en curso en la rama `remodelacion-2026-12`; México en la misma rama, montaje pendiente en el PC Windows | Que Julián apruebe la demo de México; después migrar Colombia (fase 4) | `planes/2026-12-02-requisitos-migracion-tema.md`, `~/dev/claude-personal/planes/2026-12-09-since-remodelacion-tema-compartido-keywords-de-mexico-y-21st.md` |
 | Colombia como proyecto propio | Fases 0 y 1 hechas (ficha, keywords, mercados, SERP comercial del 9-dic) | Fases 2 y 3: sacar Ecuador y hreflang; cambios de sitio del 8-dic | `informes/2026-12-08-mercados.md`, `informes/2026-12-09-serp-colombia.md`, `informes/2026-12-08-fichas-hallazgos.md` |
 
-## Pendientes nuestros: 8
+## Pendientes nuestros: 9
 
 1. **Rediseño con since-tema y fase 2 aplicados el 2026-12-15** (`planes/2026-12-15-rediseno-tema-colombia.md`; HISTORIAL del 15-dic). Quedan para Julián: title y description de `/recursos-gratuitos/`, `casos-exito-latinoamerica.html` y `testimonios-de-clientes.html` con Ecuador; tarifas de ciudades ($900.000 a $1.500.000) frente a Ads desde $800.000; página de Houston con `areaServed` sin EE. UU.; `site.name` vacío en la «Denominación social» de los legales; borrar los includes viejos sin uso (`head.html`, `nav.html`, `footer.html`, `styles.html`, `scripts.html`, `css/styles.css`), con su sí.
 2. **México en el hreflang** (https://trello.com/c/WnmGdvx1): `es-CO`, `es-EC` y `x-default` en home, páginas web y agente de IA quedaron en vivo el 2026-12-15 (`_data/versiones.yml`). Falta `es-MX` cuando `sincemarketing.mx` responda 200 con canonical propio.
@@ -37,6 +37,7 @@ Antes de editar, lee `CLAUDE.md` (raíz): finales LF, cada `hero:` necesita 5 va
 6. **Fase 4, tema compartido:** hecha el 15-dic para home, hub, servicios (menos SEO), contacto y nosotros; el resto lleva la piel por `compat`. Falta quitar el naranja `#f59e0b` de `css/pages.css` si sigue visible.
 7. **Ficha de Google de Bogotá** (nota en https://trello.com/c/DRUsEjHq): comprobar el 2027-01-02 que Since cambió el teléfono a 316 052 0942.
 8. **Venezuela** (https://trello.com/c/TyGPSKq3, Sofía): reforzar `/blog/agencia-de-marketing-digital-caracas/`, sin URL nueva. Miami en espera por riesgo de páginas puerta.
+9. **Safari con `scroll-safari.js`** (since-tema v0.11.9, 16-dic): subir el Gemfile a v0.11.9 cuando el tema esté en GitHub, que Julián lo pruebe en Safari del Mac mini y quitar el script cuando Safari 27.3 sea estable (`planes/2026-12-16-safari-animaciones-de-scroll-movidas-por-javascript.md`).
 
 Fuera de la lista, sin fecha: enlaces externos (DA 11 frente a 17-31 de la competencia; `archivo/2026-09-26-caida-home-canibalizacion.md`), paddings a tokens `--space-*` (`archivo/2026-10-08-espaciado-uniforme.md`) y service worker después de versionar con `?v=` los 5 archivos CSS/JS locales.
 

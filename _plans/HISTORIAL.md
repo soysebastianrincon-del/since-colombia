@@ -244,3 +244,9 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Comprobado: build, `secciones-sin-visual.py` sin hallazgos, capturas a 1489, 390 y 320 px sin desborde ni citas cortadas.
 - Queda sin uso el include heredado `_includes/testimonios.html` (y `testimonio-fila.html`); se borra con el sí de Julián.
 
+## 2026-12-16 · Safari: animaciones de scroll movidas por JavaScript (since-tema v0.11.9)
+
+- Por qué: en Safari del Mac mini las animaciones de scroll se quedaban a medias (final de la portada sobre el H1, preguntas frecuentes en gris). El CSS está bien: son fallos de Safari estable con `animation-timeline` (view-timeline con nombre, sticky, cambios de altura), arreglados en Safari 27.3, todavía en beta. Julián eligió moverlas con JavaScript en Safari en vez de apagarlas.
+- Cambio: `assets/tema/scroll-safari.js` (2,8 KB con gzip), cargado desde `tema-base.html`. Solo en WebKit (`hanging-punctuation`) toma las animaciones que crea el CSS, las pasa al reloj del documento en pausa y fija su avance con los rangos de la especificación (insets, zoom, contenedores propios, tramo sticky). Mismos `@keyframes`; Chrome y Edge siguen con el CSS nativo.
+- Comprobado con Playwright sobre el build local: avance igual al CSS nativo de WebKit (máx. 0,003) en home, servicios, nosotros y contacto a 1440 y 390; rueda abajo y arriba sin estados a medias; Chrome sin cambios; nada escondido con movimiento reducido; p95 de 2 ms por cuadro. No se pudo probar en un Safari de Mac desde Windows: falta la prueba de Julián en el Mac mini.
+- Orden: `planes/2026-12-16-safari-animaciones-de-scroll-movidas-por-javascript.md`.
