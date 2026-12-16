@@ -230,3 +230,10 @@ Una entrada por sesión con cambios. Solo se añade al final. Máximo 5 líneas 
 - Lote 2 (c44ce1a): 6 posts con más clics de Search Console (90 días), con piezas bajo los títulos que abrían tramos largos. `cuanto-tarda` ya cumplía y «Qué es B2B» espera hasta el 2027-01-07. Quedan dos tramos de cierre (Venezuela 366 y «Más artículos» de cuanto-cobra, 259).
 - Herramienta: `secciones-sin-visual.py` ahora cuenta como visual las piezas con `aria-hidden`, el formulario de Kommo y las tablas, y trata como FAQ la sección «Preguntas frecuentes» escrita en el post.
 - Comprobado: el comparador sin pérdidas en contenido (solo sube el `wordCount` del schema de los posts por el marcado de las piezas), QA sin desbordes ni errores a 1280, 390 y 320 px, y los builds con el Gemfile real iguales a los del tema local.
+
+## 2026-12-16 · Tarjetas de precios con las animaciones de un modelo de 21st
+
+- Por qué: Julián pidió usar un modelo de 21st con sus animaciones en CSS y JS para las tarjetas de precios.
+- Modelo: Pricing Plan Tilt (21st 46292), reescrito sin React ni framer-motion en since-tema v0.11.8 (`precios.css` en la capa movimiento y `assets/tema/precios.js`, 0,9 KB con gzip). Queda: luz que recorre el borde del plan destacado solo mientras se ve y, con mouse desde 900 px, inclinación 3D de hasta 5°, elevación y brillo en el destacado. Fuera: selector mensual/anual y su sello de ahorro, dígitos que ruedan, selección con atenuado y cascada de ítems (presupuesto de interacción).
+- Revisión `eq-revisor`: reprobada al principio por la versión (la 0.11.5 ya existía), la luz sin pausa, el presupuesto, la vuelta de 0,5 s y el script sin `css: [precios]`; todo corregido. Otra sesión publicó entre tanto su v0.11.7 (tema.css más liviano) y el trabajo quedó encima, como v0.11.8.
+- Comprobado: inclinación y vuelta a reposo a 1280, luz pausada fuera de pantalla, nada con movimiento reducido, sin desborde a 390 y 320, sin errores de JS ni hojas 404. Ficha en `animaciones.md`; orden: `planes/2026-12-16-tarjetas-de-precios-con-animaciones-de-21st-pricing-plan-til.md`.

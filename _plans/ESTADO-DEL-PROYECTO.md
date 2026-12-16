@@ -16,7 +16,7 @@ Antes de editar, lee `CLAUDE.md` (raíz): finales LF, cada `hero:` necesita 5 va
 - **Search Console:** propiedad `https://agenciasincemarketing.com/`, cuenta «seo» de Composio.
 - **Indexación:** `sitemap.xml` con `lastmod` real desde el 10-nov; el aviso a buscadores sale de `C:\dev\apps\indexar-clientes`.
 - **Ficha de Google:** Bogotá, «Since | Agencia de marketing digital» (CID 432875832094201644). El 16-dic tenía 5,0 con 8 opiniones, que son los testimonios del sitio (rama `opiniones-google`); mostraba la dirección Cl. 140 #11-45, Usaquén, distinta de la Cra. 59 #152-52 piso 4 del sitio, y el teléfono 301 329 1994. Sin fichas en VE ni PA.
-- **Último despliegue:** 2026-12-16 · commit ed5f4d7 (precios en tarjetas con neuromarketing, tema since-tema v0.11.4) · Cloudflare Pages correcto y comprobado en vivo · https://agenciasincemarketing.com/ · el check «build» de GitHub Actions falla desde antes (también en 3a796c7 y 6ac12ba) y el repo no tiene workflows propios
+- **Último despliegue:** 2026-12-16 · tarjetas de precios con movimiento (21st Pricing Plan Tilt), tema since-tema v0.11.8 · se comprueba en Cloudflare Pages tras el push · https://agenciasincemarketing.com/ · el check «build» de GitHub Actions falla desde antes (también en 3a796c7 y 6ac12ba) y el repo no tiene workflows propios
 
 ## En curso: 4 iniciativas tras el veredicto del 10-dic
 
