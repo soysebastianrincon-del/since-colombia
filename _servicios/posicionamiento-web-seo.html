@@ -1,7 +1,7 @@
 ---
 layout: servicios
 title: Agencia SEO en Bogotá | Posicionamiento SEO Colombia | Since
-description: 'Agencia de posicionamiento SEO en Bogotá y Colombia: auditoría técnica, contenido y link building para ganar tráfico y leads. Planes desde $1.500.000 COP.'
+description: 'Agencia de posicionamiento SEO en Bogotá y Colombia: auditoría técnica, contenido y link building para ganar tráfico y leads. Plan según el alcance, con propuesta escrita.'
 h1: Agencia SEO en Colombia para posicionar tu web y generar leads
 hero: /img/seo-posicionamiento-web-agencia-marketing-digital-since.avif
 jpg: /img/seo-posicionamiento-web-agencia-marketing-digital-since-1440.jpg
@@ -10,26 +10,6 @@ excerpt: Estrategias de posicionamiento orgánico SEO que transforman tu web en 
 schema:
   service_name: Posicionamiento Web SEO
   service_type: SEO
-  offers:
-  - name: Consultoría por Hora
-    price: '45.5'
-    priceCurrency: USD
-    description: Auditoría técnica o de contenidos, revisión de estrategia y hoja de ruta, tarifa por hora
-  - name: SEO B2B Mensual
-    price: '1500000'
-    description: Onpage, técnico, contenido y CRO en español
-  - name: SEO con Equipo Dedicado
-    price: '4500000'
-    description: Redactor SEO + estratega técnico, mayor volumen de contenido y link building
-  - name: Growth Marketing
-    price: '6500000'
-    description: SEO + paid + conversión con experto en growth marketing asignado
-  - name: SEO Internacional Bilingüe
-    price: '2500000'
-    description: Contenido y optimización SEO en español e inglés, SEO técnico internacional
-  - name: SEO Médico
-    price: '3000000'
-    description: Auditoría YMYL y E-E-A-T médico, contenido verificable y estrategia local por especialidad
 tema: componentes
 css:
 - portada
@@ -57,7 +37,6 @@ paquetes:
 - id: b2b
   nombre: SEO B2B mensual
   para: 'SEO completo. Onpage · Técnico · Contenido · CRO.'
-  cop: 1500000
   incluye:
   - Optimización técnica y onpage
   - Contenido estratégico optimizado en español
@@ -66,7 +45,6 @@ paquetes:
 - id: equipo
   nombre: SEO con equipo dedicado
   para: Más solicitado. Para proyectos que necesitan escalar rápido. Varias personas en tu proyecto.
-  cop: 4500000
   incluye:
   - Todo lo del plan anterior
   - Redactor SEO + estratega técnico
@@ -75,7 +53,6 @@ paquetes:
 - id: growth
   nombre: Growth marketing
   para: Estrategia 360. Para marcas que quieren liderazgo digital, no solo posicionamiento. Con experto en growth marketing.
-  cop: 6500000
   incluye:
   - Todo lo del equipo dedicado
   - 'Estrategia 360: SEO + paid + conversión'
@@ -84,7 +61,6 @@ paquetes:
 - id: bilingue
   nombre: SEO internacional bilingüe
   para: Colombia → USA. Para empresas y profesionales que atienden clientes en dos idiomas. Posicionamiento en dos idiomas y dos mercados.
-  cop: 2500000
   incluye:
   - Estrategia para Colombia y Estados Unidos
   - Contenido SEO en español e inglés
@@ -93,7 +69,6 @@ paquetes:
 - id: medico
   nombre: SEO médico
   para: Sector salud. Solo 3 médicos nuevos por trimestre. Conoce el detalle en SEO médico en Colombia. Solo 3 médicos nuevos por trimestre.
-  cop: 3000000
   incluye:
   - Auditoría YMYL y E-E-A-T médico
   - Contenido médico verificable
@@ -187,18 +162,24 @@ otros:
 <section class="banda" id="precios" aria-labelledby="precios-t">
   <div class="ancho pila">
     <div class="cabeza aparece">
-      <h2 id="precios-t">Precios de una agencia de posicionamiento SEO en Colombia</h2>
-      <p>Desde consultoría puntual hasta estrategia 360. Elige el nivel de acompañamiento que necesita tu negocio.</p>
+      <h2 id="precios-t">Precio del posicionamiento SEO en Colombia: cinco planes según el alcance de tu negocio</h2>
+      <p>Desde consultoría puntual hasta estrategia 360. Elige el nivel de acompañamiento que necesita tu negocio. Cada plan se cotiza según el alcance, con propuesta escrita.</p>
     </div>
-    {% include tema/paquetes.html paquetes=page.paquetes unidad="COP al mes" ubicacion="plan-seo" boton="Quiero el plan" mensaje_base="Hola, quiero el plan SEO" nota='<strong>Nota:</strong> Si tu página web fue desarrollada por Since Marketing, el servicio SEO tiene un valor de $1.000.000 COP/mes durante los primeros 6 meses; a partir del séptimo mes aplica la tarifa plena del plan elegido.' %}
+    <div class="srv__lista aparece">
+      {%- for p in page.paquetes %}
+      {%- assign ub_plan = "plan-seo-" | append: p.id %}
+      {%- capture msj_plan %}Hola, quiero cotizar el plan {{ p.nombre | downcase }} de SEO.{% endcapture %}
+      <div class="srv__item"><span class="srv__n">0{{ forloop.index }}</span><h3>{{ p.nombre }}</h3><div class="srv__panel"><p>{{ p.para }}</p><ul class="mes__lista">{% for i in p.incluye %}<li>{{ i }}</li>{% endfor %}</ul>{% include tema/boton-cta.html estilo="flecha" texto="Cotizar este plan" mensaje=msj_plan ubicacion=ub_plan %}</div></div>
+      {%- endfor %}
+    </div>
     <div class="columnas aparece">
       <div class="pila">
         <h3>Consultoría puntual: por hora</h3>
         <ul class="mes__lista"><li>Auditoría técnica o de contenidos</li><li>Revisión de estrategia actual</li><li>Diagnóstico y hoja de ruta</li><li>Ideal para equipos con ejecutor interno</li></ul>
-        <p>La misma tarifa con la que trabajo para clientes internacionales.</p>
+        <p>La consultoría se cotiza por horas, con alcance y propuesta escrita.</p>
       </div>
       <div class="pila">
-        <p><b>$45.5 USD/hora</b> · Tarifa pública de mi perfil en Upwork</p>
+        <p><b>Consultoría por horas</b> · Precio según el alcance</p>
         <p>{% include tema/boton-cta.html estilo="flecha" texto="Agendar consultoría" mensaje="Hola, quiero agendar una consultoría SEO por hora." ubicacion="consultoria-seo" %}</p>
       </div>
     </div>

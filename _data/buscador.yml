@@ -51,12 +51,12 @@ es:
       texto: "Contenido, diseño y pauta en Meta. Planes desde $1.350.000 al mes."
       url: /servicios/administracion-redes-sociales/
     - match: [pagina web, paginas web, sitio web, sitios web, diseno web, desarrollo web, landing, tienda virtual, tienda online, shopify, wordpress]
-      titulo: "Diseño de páginas web en Colombia desde $2.000.000"
-      texto: "Catálogo Shopify con WhatsApp desde $2.000.000, web corporativa desde $3.000.000 y tienda Shopify desde $4.500.000 COP, pago único y sin mensualidades. SEO incluido."
+      titulo: "Diseño de páginas web en Colombia"
+      texto: "Web corporativa, catálogo Shopify con WhatsApp y tienda Shopify, con precio cerrado en una propuesta escrita, pago único y sin mensualidades. SEO incluido."
       url: /servicios/creacion-paginas-web/
     - match: [seo, posicionamiento, posicionar, posicionamiento web, link building, backlinks, auditoria seo]
       titulo: "Agencia SEO en Colombia: posicionamiento web"
-      texto: "Auditoría técnica, contenido y link building para ganar tráfico y leads. Planes desde $1.500.000 COP."
+      texto: "Auditoría técnica, contenido y link building para ganar tráfico y leads. Plan y precio según el alcance, con propuesta escrita."
       url: /servicios/posicionamiento-web-seo/
     - match: [branding, marca, logo, logotipo, identidad, identidad corporativa, brandbook, manual de marca, imagen corporativa]
       titulo: "Agencia de identidad corporativa en Colombia: brandbook y manual de marca"

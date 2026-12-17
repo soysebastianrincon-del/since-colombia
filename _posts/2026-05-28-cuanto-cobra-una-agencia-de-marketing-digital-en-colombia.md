@@ -41,7 +41,7 @@ faq:
     respuesta: "Diseñar una pieza gráfica cuesta entre $200.000 y $800.000 COP en el mercado colombiano."
 ---
 
-**En resumen:** Una agencia de marketing digital en Colombia cobra honorarios mensuales por redes sociales, campañas y SEO, y pago único por páginas web y branding. En Since Marketing, la administración de redes sociales cuesta desde $1.350.000 COP al mes, la gestión de campañas desde $800.000 COP (la pauta va aparte), el SEO desde $1.500.000 COP al mes y una web corporativa desde $3.000.000 COP. Las agencias de publicidad tradicional y 360 trabajan en otra escala: desde $3.000.000 COP.
+**En resumen:** Una agencia de marketing digital en Colombia cobra honorarios mensuales por redes sociales, campañas y SEO, y pago único por páginas web y branding. En Since Marketing, la administración de redes sociales cuesta desde $1.350.000 COP al mes, la gestión de campañas desde $800.000 COP (la pauta va aparte), mientras el SEO y las páginas web se cotizan según el alcance, con propuesta escrita. Las agencias de publicidad tradicional y 360 trabajan en otra escala: desde $3.000.000 COP.
 {: .resumen}
 
 ¿Cuánto cobra una agencia de marketing digital en Colombia? Depende del servicio, del alcance y de si la agencia trabaja solo en digital o también en medios tradicionales.
@@ -92,12 +92,12 @@ El SEO tiene el rango de precios más amplio porque depende de la competencia de
 
 | Plan | Precio |
 |---|---|
-| Consultoría puntual (auditoría, diagnóstico y hoja de ruta) | $45,5 USD por hora |
-| SEO B2B mensual (técnico, onpage, contenido y CRO) | Desde $1.500.000 COP/mes |
-| SEO internacional bilingüe (Colombia y Estados Unidos) | Desde $2.500.000 COP/mes |
-| SEO médico | Desde $3.000.000 COP/mes |
-| SEO con equipo dedicado | Desde $4.500.000 COP/mes |
-| Growth marketing 360 (SEO, pauta y conversión) | Desde $6.500.000 COP/mes |
+| Consultoría puntual (auditoría, diagnóstico y hoja de ruta) | Según alcance, con propuesta escrita |
+| SEO B2B mensual (técnico, onpage, contenido y CRO) | Según alcance, con propuesta escrita |
+| SEO internacional bilingüe (Colombia y Estados Unidos) | Según alcance, con propuesta escrita |
+| SEO médico | Según alcance, con propuesta escrita |
+| SEO con equipo dedicado | Según alcance, con propuesta escrita |
+| Growth marketing 360 (SEO, pauta y conversión) | Según alcance, con propuesta escrita |
 
 Revisa nuestro <a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}">servicio de posicionamiento web SEO</a> para ver qué incluye cada plan.
 
@@ -107,11 +107,11 @@ El desarrollo web se cobra en pago único, sin mensualidades de hosting.
 
 | Tipo de página | Precio único |
 |---|---|
-| Catálogo Shopify con WhatsApp (sin pago en línea) | Desde $2.000.000 COP |
-| Web corporativa | Desde $3.000.000 COP |
-| Tienda en línea con Shopify | Desde $4.500.000 COP |
-| Web amplia con blog | Desde $5.000.000 COP |
-| Web bilingüe | Desde $7.000.000 COP |
+| Catálogo Shopify con WhatsApp (sin pago en línea) | Según alcance, con propuesta escrita |
+| Web corporativa | Según alcance, con propuesta escrita |
+| Tienda en línea con Shopify | Según alcance, con propuesta escrita |
+| Web amplia con blog | Según alcance, con propuesta escrita |
+| Web bilingüe | Según alcance, con propuesta escrita |
 
 Nuestros <a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}">paquetes de desarrollo web</a> incluyen SEO técnico desde el código base. El desglose completo está en [cuánto cuesta una página web en Colombia]({{ '/blog/cuanto-cuesta-una-pagina-web-en-colombia/' | relative_url }}).
 

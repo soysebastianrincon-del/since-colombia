@@ -36,7 +36,7 @@ Google Ads compra velocidad: apareces arriba mientras pagas. SEO construye autor
 | Criterio | SEO | Google Ads |
 |---|---|---|
 | Tiempo para ver señales | 3-6 meses | 2-4 semanas |
-| Costo inicial | Desde $1.500.000 COP/mes en planes serios | Gestión + pauta desde $500.000 COP/mes de pauta mínima |
+| Costo inicial | Según el alcance, con propuesta escrita | Gestión + pauta desde $500.000 COP/mes de pauta mínima |
 | Riesgo principal | Tardar sin estrategia clara | Quemar presupuesto sin conversión |
 | Mejor para | Búsquedas sostenibles y autoridad | Validar demanda y generar leads rápido |
 

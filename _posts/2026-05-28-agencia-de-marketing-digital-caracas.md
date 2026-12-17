@@ -27,7 +27,7 @@ faq_visible: true
 faq_titulo: "Preguntas frecuentes sobre agencias de marketing en Caracas"
 faq:
   - pregunta: "¿Cuánto cuesta una agencia de marketing digital en Caracas?"
-    respuesta: "En Since, el manejo de redes sociales cuesta desde $1.350.000 COP al mes y la gestión de campañas en Google Ads y Meta Ads desde $800.000 COP al mes en honorarios, con la pauta aparte, pagada directo a la plataforma. El branding parte de $600.000 COP y una página web corporativa desde $3.000.000 COP en un solo pago. Los precios se publican en pesos colombianos."
+    respuesta: "En Since, el manejo de redes sociales cuesta desde $1.350.000 COP al mes y la gestión de campañas en Google Ads y Meta Ads desde $800.000 COP al mes en honorarios, con la pauta aparte, pagada directo a la plataforma. El branding parte de $600.000 COP y la página web corporativa se cotiza según el alcance, con propuesta escrita. Los precios se publican en pesos colombianos."
   - pregunta: "¿Since atiende empresas en Venezuela?"
     respuesta: "Sí. Since es una agencia de marketing digital con oficina en Bogotá que atiende empresas de Caracas y del resto de Venezuela. El contacto es por el teléfono y el WhatsApp de Colombia o por el formulario del sitio."
   - pregunta: "¿Google Ads tiene restricciones en Venezuela?"
@@ -65,7 +65,7 @@ Since ofrece cinco servicios de marketing digital para empresas de Caracas y Ven
 | [Manejo de redes sociales]({{ '/servicios/administracion-redes-sociales/' | relative_url }}) | Creativos, textos, campañas en Meta y reporte mensual (planes Urano, Saturno y Júpiter) | Desde $1.350.000 COP al mes |
 | [Campañas Ads y embudos de venta]({{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}) | Google Ads, Meta Ads y LinkedIn Ads conectados a un embudo de venta | Desde $800.000 COP al mes en honorarios, más la pauta |
 | [Branding]({{ '/servicios/branding/' | relative_url }}) | Brandbook y manual de marca | Paquetes desde $600.000 COP |
-| [Páginas web]({{ '/servicios/creacion-paginas-web/' | relative_url }}) | Web corporativa programada a código, con SEO técnico | Desde $3.000.000 COP, pago único |
+| [Páginas web]({{ '/servicios/creacion-paginas-web/' | relative_url }}) | Web corporativa programada a código, con SEO técnico | Precio según alcance, con propuesta escrita |
 | [Agente de IA para ventas]({{ '/servicios/agente-ia-ventas/' | relative_url }}) | Agente que atiende y califica clientes por WhatsApp | Información aparte |
 
 La pauta (lo que pagas a Google o a Meta) va directo a la plataforma, desde una cuenta a nombre de tu empresa.
