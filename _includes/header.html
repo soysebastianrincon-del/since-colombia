@@ -30,7 +30,9 @@
 {%- when "post" -%}
   {%- assign post_cat = page.categories | first -%}
   {%- assign hero_alt = page.alt | default: page.h1 -%}
-  {%- capture hp_despues %}<small class="post-date">{{ page.date | date: "%d/%m/%Y" }} · {{ site.blog_categories[post_cat].name | default: post_cat }}</small>{% if page.button %}<div class="cta">{% include button.html text="Clic y empecemos" %}</div>{% endif %}{% endcapture -%}
+  {%- assign post_publicado = page.date | date: "%Y-%m-%d" -%}
+  {%- assign post_actualizado = page.last_modified_at | date: "%Y-%m-%d" -%}
+  {%- capture hp_despues %}<small class="post-date"><time datetime="{{ post_publicado }}">{{ page.date | date: "%d/%m/%Y" }}</time>{% if page.last_modified_at and post_actualizado > post_publicado %} · Actualizado el <time datetime="{{ post_actualizado }}">{{ page.last_modified_at | date: "%d/%m/%Y" }}</time>{% endif %} · {{ site.blog_categories[post_cat].name | default: post_cat }}</small>{% if page.button %}<div class="cta">{% include button.html text="Clic y empecemos" %}</div>{% endif %}{% endcapture -%}
   {%- capture hp_foto %}{% include hero-picture.html src=page.hero alt=hero_alt %}{% endcapture -%}
   {% include tema/hero-pagina.html h1=page.h1 despues=hp_despues foto=hp_foto %}
 {%- else -%}
