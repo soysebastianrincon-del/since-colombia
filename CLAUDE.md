@@ -25,7 +25,7 @@ Antes de trabajar, lee `_plans/ESTADO-DEL-PROYECTO.md` (estado y pendientes) y `
 | title, description, canonical, Open Graph, hreflang | `_includes/seo.html` | reemplaza al `seo.html` del tema; hreflang desde `_includes/hreflang.html` |
 | Schema | `_includes/schema.html` | `Organization` con `areaServed` Colombia, Venezuela y Panamá |
 | Sitemap, `robots.txt`, feeds, 404 | `sitemap.xml`, `robots.txt`, `feed.xml`, `servicios-feed.xml`, `404.html` | plantillas propias, sin plugin de sitemap |
-| Analítica | `_includes/analitica-head.html` y `analitica-body.html` | GTM `GTM-M8WXMRJW` |
+| Analítica | `_includes/analitica-head.html` y `analitica-body.html` | GTM `GTM-M8WXMRJW` y, desde el 18-dic-2026, `GTM-W2BKP4KM` (cuenta de Sebastián: GA4 `G-217EQ9X91C`, Clarity `zv8srhuied`) |
 | Buscador | `_includes/buscador-*.html`, `_data/buscador.yml` | |
 
 ## Front matter

@@ -54,3 +54,22 @@
       })(window, document, "script", "dataLayer", "GTM-M8WXMRJW");
     </script>
     <!-- End Google Tag Manager -->
+    {%- comment -%}
+      Segundo contenedor (GTM-W2BKP4KM, cuenta de Sebastián, 2026-12-18): GA4 G-217EQ9X91C, Clarity
+      zv8srhuied y, cuando exista, el píxel de Meta. Corre junto al de arriba y comparte el mismo
+      dataLayer y el mismo Consent Mode; misma condición de dominio real.
+    {%- endcomment %}
+    <!-- Google Tag Manager (Sebastián) -->
+    <script>
+      if (location.hostname.replace(/^www\./, "") === "agenciasincemarketing.com") (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-W2BKP4KM");
+    </script>
+    <!-- End Google Tag Manager (Sebastián) -->
