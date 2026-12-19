@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Cómo saber si tu agencia de marketing funciona"
-description: "Preguntas y métricas para saber si tu agencia de marketing digital está haciendo bien su trabajo: reportes, cuentas, resultados, proceso y señales de alerta."
+description: "Preguntas y métricas para saber si tu agencia de marketing digital hace bien su trabajo: reportes, cuentas, resultados, proceso y señales de alerta."
 h1: "Cómo saber si tu agencia de marketing está haciendo bien su trabajo"
 excerpt: "No necesitas ser experto en marketing para exigir claridad. Necesitas saber qué preguntas hacer y qué métricas mirar."
 category: estrategias-marketing

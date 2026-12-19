@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Marketing digital en Panamá 2026: guía para empresas"
-description: "Cómo hacer marketing digital en Panamá: plataformas más usadas, precios del mercado local y estrategias que funcionan en Ciudad de Panamá. Casos reales y datos 2026."
+description: "Cómo hacer marketing digital en Panamá: plataformas más usadas, precios del mercado local y estrategias que funcionan en Ciudad de Panamá."
 h1: "Marketing digital en Panamá 2026: guía completa para empresas"
 category: estrategias-marketing
 author: "Sebastián Rincón"

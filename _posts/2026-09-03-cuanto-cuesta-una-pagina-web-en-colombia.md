@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "¿Cuánto cuesta una página web en Colombia?"
-description: "Precios reales de páginas web en Colombia en 2026: landing page, sitio corporativo, ecommerce, mantenimiento, hosting y qué debe incluir una web que convierta."
+description: "Precios de páginas web en Colombia en 2026: landing page, sitio corporativo, ecommerce, mantenimiento, hosting y qué debe incluir una web que venda."
 h1: "¿Cuánto cuesta una página web en Colombia en 2026?"
 excerpt: "Una página web no cuesta solo por diseño: cuesta por estructura, velocidad, contenido, SEO técnico y capacidad de convertir visitantes en clientes."
 category: estrategias-marketing

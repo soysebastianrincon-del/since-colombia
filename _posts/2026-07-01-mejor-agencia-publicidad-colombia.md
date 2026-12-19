@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Mejor agencia de publicidad en Colombia: guía 2026"
-description: "Encuentra la mejor agencia de publicidad en Colombia para tu negocio. Comparativa de agencias digitales, tradicionales y 360 con precios, perfiles y casos de éxito."
+description: "Cómo encontrar la mejor agencia de publicidad en Colombia: comparativa de agencias digitales, tradicionales y 360 con precios, perfiles y casos."
 h1: "Mejor agencia de publicidad en Colombia: comparativa y guía de selección 2026"
 category: estrategias-marketing
 author: "Sebastián Rincón"

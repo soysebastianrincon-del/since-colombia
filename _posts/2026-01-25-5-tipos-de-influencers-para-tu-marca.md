@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "5 tipos de influencers para tu marketing digital 2026"
-description: "Descubre los 5 tipos de influencers (nano, micro, macro, mega, celebrity) que transformarán tu estrategia de marketing digital en Colombia. Guía disruptiva con casos reales."
+description: "Conoce los 5 tipos de influencers (nano, micro, macro, mega y celebrity) y cuál conviene a tu estrategia de marketing digital en Colombia."
 h1: "5 tipos de influencers que revolucionarán tu marketing en Colombia"
 category: estrategias-marketing
 author: "Sebastián Rincón"

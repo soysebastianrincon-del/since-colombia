@@ -26,7 +26,8 @@
 {%- when "categoria" -%}
   {%- assign hero_alt = page.alt | default: page.h1 -%}
   {%- capture hp_foto %}{% include hero-picture.html src=page.hero alt=hero_alt %}{% endcapture -%}
-  {% include tema/hero-pagina.html h1="Aprende con el blog de<br>marketing de Since" foto=hp_foto %}
+  {%- assign categoria_h1 = page.h1 | default: "Aprende con el blog de<br>marketing de Since" -%}
+  {% include tema/hero-pagina.html h1=categoria_h1 foto=hp_foto %}
 {%- when "post" -%}
   {%- assign post_cat = page.categories | first -%}
   {%- assign hero_alt = page.alt | default: page.h1 -%}

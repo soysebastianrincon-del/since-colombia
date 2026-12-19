@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Marketing digital en Venezuela 2026: restricciones Meta Ads"
-description: "Cómo hacer marketing digital en Venezuela con restricciones de Meta Ads. Soluciones técnicas, estrategias alternativas y caso real: Haskell (ROAS 5x, 20+ leads/día)."
+description: "Cómo hacer marketing digital en Venezuela con las restricciones de Meta Ads: soluciones técnicas, estrategias alternativas y el caso real de Haskell."
 h1: "Marketing digital en Venezuela 2026: superar restricciones de Meta Ads [guía completa]"
 category: estrategias-marketing
 author: "Sebastián Rincón"

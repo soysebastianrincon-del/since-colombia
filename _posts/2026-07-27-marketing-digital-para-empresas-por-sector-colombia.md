@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Marketing digital por sector en Colombia: guía 2026"
-description: "Estrategias de marketing digital por sector en Colombia: restaurantes, salud, inmobiliario, legal, construcción, B2B, e-commerce, educación, turismo y autos."
+description: "Marketing digital por sector en Colombia: restaurantes, salud, inmobiliario, legal, construcción, B2B, e-commerce, educación, turismo y autos."
 h1: "Marketing digital para empresas en Colombia: guía por sector [2026]"
 category: estrategias-marketing
 author: "Sebastián Rincón"
