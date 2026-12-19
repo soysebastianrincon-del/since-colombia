@@ -206,7 +206,9 @@
     {% assign city_lat = "4.7110" %}
     {% assign city_lng = "-74.0721" %}
     {% assign city_country = "Colombia" %}
-    {% if page.ciudad == "Medellín" %}
+    {% if page.ciudad == "Bogotá" %}
+      {% assign city_region = "Bogotá D.C." %}
+    {% elsif page.ciudad == "Medellín" %}
       {% assign city_region = "Antioquia" %}
       {% assign city_lat = "6.2442" %}
       {% assign city_lng = "-75.5812" %}
@@ -260,8 +262,15 @@
       "areaServed": {
         "@type": "City",
         "name": "{{ page.ciudad }}",
-        "containedInPlace": { "@type": "Country", "name": "{{ city_country }}" },
-            "longitude": {{ city_lng }}
+        "containedInPlace": {
+          "@type": "AdministrativeArea",
+          "name": "{{ city_region }}",
+          "containedInPlace": { "@type": "Country", "name": "{{ city_country }}" }
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": {{ city_lat }},
+          "longitude": {{ city_lng }}
         }
       },
       "url": "{{ page.url | absolute_url }}"

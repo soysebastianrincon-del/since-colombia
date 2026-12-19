@@ -2,10 +2,10 @@
 layout: default
 ---
 
-<article class="wrapper" itemscope itemtype="http://schema.org/BlogPosting">
+<article class="wrapper">
   {% include blog-breadcrumbs.html %}
   
-  <div itemprop="articleBody" class="post_content">
+  <div class="post_content">
     <div class="flow">
       {{ content }}
       {% if page.faq_visible and page.faq %}
@@ -77,7 +77,7 @@ layout: default
       <a href="{{ author.linkedin }}" rel="nofollow noreferrer noopener" target="_blank" class="btn btn-secondary" title="Perfil de {{ page.author }} en LinkedIn">Ver perfil en LinkedIn</a>
       {% endif %}
       {% if author.website %}
-      <a href="{{ author.website }}" rel="noopener noreferrer" target="_blank" class="btn btn-primary" itemprop="url" title="{{ author.website_label | default: 'Ver su web' }}">{{ author.website_label | default: 'Ver su web' }}</a>
+      <a href="{{ author.website }}" rel="noopener noreferrer" target="_blank" class="btn btn-primary" title="{{ author.website_label | default: 'Ver su web' }}">{{ author.website_label | default: 'Ver su web' }}</a>
       {% endif %}
     </div>
   </div>
