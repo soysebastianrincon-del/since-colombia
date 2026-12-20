@@ -1,5 +1,7 @@
 # Since Colombia: reglas propias de agenciasincemarketing.com
 
+> Congelado: no recibe cambios hasta ser cliente SEO; solo se tocan `_plans` y archivos de contexto (lista en ~/dev/centro/sitios.md). Desde el 2026-12-19.
+
 Antes de trabajar, lee `_plans/ESTADO-DEL-PROYECTO.md` (estado y pendientes) y `_plans/ficha.md` (datos del negocio). Las reglas comunes del equipo están en las skills (protocolo del equipo, `metodo-web`, `redaccion-geo`): no se repiten aquí. Antes de planear contenido nuevo, revisa `_plans/archivo/2026-11-28-estado-por-iniciativa.md` para no canibalizar una keyword o una URL.
 
 ## Publicación: Cloudflare Pages desde `main`
