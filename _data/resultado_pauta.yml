@@ -1,0 +1,22 @@
+# Generado por _herramientas/datos_pais.py (co). Ventas 2026 de un cliente ecommerce (hoja «VENTAS 2026»), en COP.
+cliente: "Cliente del sector ecommerce"
+giro: "Tienda en línea de productos para el hogar"
+moneda: "COP"
+nombre_moneda: "pesos colombianos"
+captura: true
+meses:
+  - { mes: "Ene", ventas: 8849000, etiqueta: "$8,8 M", tabla: "$8.849.000" }
+  - { mes: "Feb", ventas: 8720000, etiqueta: "$8,7 M", tabla: "$8.720.000" }
+  - { mes: "Mar", ventas: 10374000, etiqueta: "$10,4 M", tabla: "$10.374.000" }
+  - { mes: "Abr", ventas: 9343000, etiqueta: "$9,3 M", tabla: "$9.343.000" }
+  - { mes: "May", ventas: 9650000, etiqueta: "$9,7 M", tabla: "$9.650.000" }
+  - { mes: "Jun", ventas: 11148000, etiqueta: "$11,1 M", tabla: "$11.148.000" }
+  - { mes: "Jul", ventas: 10032000, etiqueta: "$10,0 M", tabla: "$10.032.000" }
+  - { mes: "Ago", ventas: 8602000, etiqueta: "$8,6 M", tabla: "$8.602.000" }
+  - { mes: "Sep", ventas: 7838000, etiqueta: "$7,8 M", tabla: "$7.838.000" }
+  - { mes: "Oct", ventas: 5823000, etiqueta: "$5,8 M", tabla: "$5.823.000", marca: malo }
+  - { mes: "Nov", ventas: 13162000, etiqueta: "$13,2 M", tabla: "$13.162.000", marca: bueno }
+octubre: "$5.823.000"
+noviembre: "$13.162.000"
+total: "$103.541.000"
+nota: "Cifras en pesos colombianos, sin IVA desglosado."

@@ -64,7 +64,7 @@ otros:
   - { grupo: marca, titulo: Identidad corporativa y manual de marca, url: /servicios/branding/, enlace: Ver la identidad corporativa, desde: "600.000", unidad: "", texto: "El tono y la imagen de tu marca, definidos antes de enseñarle al agente cómo debe hablar." }
   - { grupo: redes, titulo: Manejo de redes sociales, url: /servicios/administracion-redes-sociales/, enlace: Ver el manejo de redes sociales, texto: "Publicaciones y campañas en Meta que generan los mensajes directos que el agente responde.", desde: "1.350.000", unidad: al mes }
 ---
-{% include tema/hero.html h1="Agente de IA que vende por ti" h1_marca="las 24 horas en Colombia" texto="Since diseña, entrena e instala un agente de inteligencia artificial que contesta tu WhatsApp en segundos, hace las preguntas que haría tu vendedor y deja al cliente agendado o calificado en Go High Level, el CRM que viene incluido. También a las 10 de la noche de un festivo." boton="Ver una demostración" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver cómo se implementa" secundario_url="#proceso" secundario_ubicacion="hero-agente-ia-proceso" garantia="Demostración en vivo de 30 minutos, sin compromiso" tel=page.tel %}
+{% include tema/hero.html h1="Agente de IA que vende por ti" h1_marca="las 24 horas en Colombia" texto="Since diseña, entrena e instala un agente de inteligencia artificial que contesta tu WhatsApp en segundos, hace las preguntas que haría tu vendedor y deja al cliente agendado o calificado en Go High Level, el CRM que viene incluido. También a las 10 de la noche de un festivo." boton="Ver una demostración" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver cómo se implementa" secundario_url="#proceso" secundario_ubicacion="hero-agente-ia-proceso" garantia="Demostración en vivo de 30 minutos, sin compromiso" tel=page.tel pantalla="ia" %}
 
 <section class="banda" aria-labelledby="agencia-ia">
   <div class="ancho columnas">
@@ -202,6 +202,10 @@ otros:
     </div>
   </div>
 </section>
+
+{% include agente-demo.html %}
+
+{% include resenas-google.html servicio="ia" %}
 
 {% include tema/faq.html id="preguntas" clase="banda--plata" titulo="Preguntas frecuentes sobre el agente de inteligencia artificial para ventas en Colombia" %}
 

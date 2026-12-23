@@ -81,7 +81,7 @@ testimonios:
   - { nombre: "Juan Escobar", url: "https://maps.app.goo.gl/nu7chvQWueYjoW1t5", cita: "Llevo trabajando con la agencia varios años, me ha gustado la metodología de trabajo, el enfoque y me parece que se estan actualizando constantemente con las tendencias del mercado." }
   - { nombre: "Tatiana Leal", url: "https://maps.app.goo.gl/ZZebs9K82pVvA3wE6", cita: "Excelentes! Empáticos y eficaces!" }
 ---
-{% include tema/hero.html h1="Agencia de identidad corporativa en Colombia:" h1_marca="brandbook y manual de marca" texto="Since crea el logo, los colores y las tipografías de tu empresa y los deja escritos en un manual que tu diseñador, tu imprenta y tu community manager pueden seguir. Tres paquetes con precio publicado, desde $600.000 COP." boton="Cotizar mi manual de marca" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver los paquetes" secundario_url="#paquetes" secundario_ubicacion="hero-branding-paquetes" garantia="Precio publicado en pesos antes de empezar" pantalla="redes" %}
+{% include tema/hero.html h1="Agencia de identidad corporativa en Colombia:" h1_marca="brandbook y manual de marca" texto="Since crea el logo, los colores y las tipografías de tu empresa y los deja escritos en un manual que tu diseñador, tu imprenta y tu community manager pueden seguir. Tres paquetes con precio publicado, desde $600.000 COP." boton="Cotizar mi manual de marca" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver los paquetes" secundario_url="#paquetes" secundario_ubicacion="hero-branding-paquetes" garantia="Precio publicado en pesos antes de empezar" pantalla="marca" %}
 
 <section class="banda" aria-labelledby="identidad">
   <div class="ancho columnas">
@@ -176,6 +176,10 @@ testimonios:
 {% include tema/srv.html id="recursos" titulo="Guías sobre branding e identidad de marca para empresas en Colombia" intro="Para leer antes de elegir paquete." items=page.recursos %}
 
 {% capture tes_pie %}Opiniones copiadas de la ficha de Google de Since; los puntos suspensivos marcan un corte. <a href="https://www.google.com/maps?cid=432875832094201644" target="_blank" rel="noopener" title="Opiniones de Since en Google Maps">Todas las opiniones de Since en Google Maps ↗</a>.{% endcapture %}{% include tema/testimonios.html id="testimonios" titulo="Creatividad y calidad en el trabajo: opiniones de 5 estrellas en Google" intro="Así califican en Google los clientes de Since el trabajo del equipo." items=page.testimonios pie=tes_pie %}
+
+{% include portafolio-marca.html %}
+
+{% include resenas-google.html servicio="branding" %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre branding, manual de marca e identidad corporativa" %}
 

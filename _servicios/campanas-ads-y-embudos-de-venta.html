@@ -245,6 +245,12 @@ testimonios:
 
 {% capture tes_pie %}Opiniones copiadas de la ficha de Google de Since; los puntos suspensivos marcan un corte. <a href="https://www.google.com/maps?cid=432875832094201644" target="_blank" rel="noopener" title="Opiniones de Since en Google Maps">Todas las opiniones de Since en Google Maps ↗</a>.{% endcapture %}{% include tema/testimonios.html id="testimonios" titulo="Campañas en Google, Facebook y TikTok: opiniones de 5 estrellas en Google" intro="Tres clientes cuentan en Google qué cambió con Since en sus pacientes, en su pauta y en su facturación." items=page.testimonios pie=tes_pie %}
 
+{% include resultado-pauta.html %}
+
+{% include casos-pauta.html %}
+
+{% include resenas-google.html servicio="pauta" %}
+
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre la agencia de Google Ads y Meta Ads" %}
 
 {% include tema/srv.html id="otros" clase="banda--plata" titulo="Otros servicios de marketing digital en Colombia que suman a tus campañas de Ads" items=page.otros %}

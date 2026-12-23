@@ -1,0 +1,6 @@
+# Generado por _herramientas/datos_pais.py (co).
+moneda: "COP"
+nombre_moneda: "pesos colombianos"
+nota_conversion: "Montos en pesos colombianos; el caso de México se convirtió a 173 COP por peso mexicano (19 de diciembre de 2026)."
+demo_ciudad: "en Bogotá"
+demo_pregunta: "¿Cuál le sirve más?"

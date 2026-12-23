@@ -17,7 +17,7 @@ logo_group: redes
 wa_mensaje: "Hola, vengo de la página de manejo de redes sociales de Since en Colombia y quiero una cotización para mi empresa."
 # Nombres y cargos: nosotros.html de este sitio
 equipo:
-  - { nombre: María Paula Torres, cargo: Directora creativa, foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora creativa de los diseños para redes sociales de Since", title: "María Paula Torres, directora creativa" }
+  - { nombre: María Paula Torres, cargo: Directora de Cuentas, foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora de cuentas de los diseños para redes sociales de Since", title: "María Paula Torres, directora de cuentas" }
   - { nombre: Michelle Cosme, cargo: Social media manager, foto: /img/equipo-michelle-cosme.avif, alt: "Michelle Cosme, social media manager de la agencia de redes sociales en Bogotá", title: "Michelle Cosme, social media manager" }
   - { nombre: Dayana Moreno, cargo: Social media manager, foto: /img/equipo-dayana-moreno.avif, alt: "Dayana Moreno, social media manager del equipo de administración de redes sociales", title: "Dayana Moreno, social media manager" }
   - { nombre: Laura Torres, cargo: Trafficker digital, foto: /img/equipo-laura-torres.avif, alt: "Laura Torres, trafficker digital de las campañas en Meta para redes sociales", title: "Laura Torres, trafficker digital" }
@@ -215,7 +215,7 @@ testimonios:
         {%- endfor %}
       </ul>
       <h2 id="equipo-t">El equipo de Bogotá que hace el manejo de redes sociales de tu empresa</h2>
-      <p>Tus cuentas pasan por María Paula Torres, directora creativa; Michelle Cosme y Dayana Moreno, social media managers, y Laura Torres, trafficker digital, que arma y ajusta las campañas en Meta.</p>
+      <p>Tus cuentas pasan por María Paula Torres, directora de cuentas; Michelle Cosme y Dayana Moreno, social media managers, y Laura Torres, trafficker digital, que arma y ajusta las campañas en Meta.</p>
     </div>
     <div class="columnas aparece">
       <div class="pila">
@@ -259,6 +259,14 @@ testimonios:
 {% include tema/srv.html id="guias" clase="banda--plata" titulo="Guías sobre administración de redes sociales para empresas en Colombia" items=page.guias %}
 
 {% capture tes_pie %}Opiniones copiadas de la ficha de Google de Since; los puntos suspensivos marcan un corte. <a href="https://www.google.com/maps?cid=432875832094201644" target="_blank" rel="noopener" title="Opiniones de Since en Google Maps">Todas las opiniones de Since en Google Maps ↗</a>.{% endcapture %}{% include tema/testimonios.html id="testimonios" titulo="Seguimiento diario y reunión semanal: opiniones de 5 estrellas en Google" intro="Así cuentan en Google los clientes de Since cómo es trabajar con el equipo mes a mes." items=page.testimonios pie=tes_pie %}
+
+{% include portafolio-redes.html %}
+
+{% include resultado-pauta.html %}
+
+{% include casos-pauta.html %}
+
+{% include resenas-google.html servicio="redes" %}
 
 {% include tema/faq.html id="preguntas" titulo="Preguntas frecuentes sobre manejo de redes sociales en Colombia" %}
 

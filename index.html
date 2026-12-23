@@ -19,7 +19,7 @@ reading_time: 12
 wa_mensaje: "Hola, vengo de la página de Since Colombia y quiero cotizar marketing digital para mi empresa."
 equipo:
   - { foto: /img/equipo-sebastian-rincon.avif, alt: "Sebastián Rincón, CEO de Since, agencia de marketing digital con oficina en Bogotá", title: "Sebastián Rincón, CEO de Since" }
-  - { foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora creativa de Since en Colombia", title: "María Paula Torres, directora creativa" }
+  - { foto: /img/equipo-maria-paula-torres.avif, alt: "María Paula Torres, directora de cuentas de Since en Colombia", title: "María Paula Torres, directora de cuentas" }
   - { foto: /img/equipo-laura-torres.avif, alt: "Laura Torres, trafficker digital de Since, encargada de Google Ads, Meta Ads y LinkedIn Ads", title: "Laura Torres, trafficker digital" }
   - { foto: /img/equipo-michelle-cosme.avif, alt: "Michelle Cosme, social media manager de Since para marcas colombianas", title: "Michelle Cosme, social media manager" }
 partners:
@@ -43,7 +43,7 @@ otros:
 cifras:
   - { valor: "+100", pieza: matriz, texto: "empresas han trabajado con Since desde 2018." }
   - { valor: "2018", pieza: anios, texto: "año en que Since empezó a hacer marketing digital en Colombia, con oficina en Bogotá." }
-  - { valor: "6", pieza: equipo, texto: "servicios bajo un mismo equipo: redes, pauta, SEO, páginas web, branding y agente de IA." }
+  - { valor: "+20", pieza: equipo, texto: "personas en un equipo integral: redes, pauta, SEO, páginas web, branding y agente de IA." }
 pasos:
   - { titulo: "Escribes por WhatsApp", texto: "Cuéntanos qué vendes, en qué ciudad de Colombia está tu cliente y qué presupuesto manejas. Te contesta una persona del equipo, sin formularios largos." }
   - { titulo: "Diagnóstico de tu marca", texto: "Revisamos tus redes, tu sitio y los anuncios de tu competencia. El diagnóstico va incluido en el precio del servicio que contrates." }
@@ -165,8 +165,22 @@ testimonios:
     url: "https://maps.app.goo.gl/ZZebs9K82pVvA3wE6"
     texto: "Excelentes! Empáticos y eficaces!"
 ---
-{%- capture portada_texto %}Redes sociales, Google Ads, SEO, branding y páginas web con un solo equipo en Bogotá desde 2018, medido en contactos y ventas.{% endcapture -%}
-{% include tema/portada.html h1="Agencia de marketing digital" h1_marca="en Colombia" texto=portada_texto boton="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero" secundario="Ver servicios" secundario_url="#servicios" secundario_ubicacion="hero-home-servicios" garantia="Las cuentas y los accesos quedan a tu nombre desde el primer día. Precios en pesos." frase_1="Un freelancer para Instagram, otro para Google Ads y un tercero para la página web." frase_2="En Since," frase_2_marca="un equipo responde por todo y lo mide en ventas." %}
+<section class="v2-hero" aria-labelledby="h1">
+  <div class="v2-hero__caja">
+    <h1 id="h1">Agencia de marketing digital <span class="marca">en Colombia</span></h1>
+    <p>Redes sociales, Google Ads, Meta Ads, SEO, branding y páginas web desde Bogotá desde 2018, con un equipo integral de más de 20 personas que mide cada mes en contactos y ventas.</p>
+    <div class="cta">
+      {% include tema/boton-cta.html texto="Cotizar por WhatsApp" mensaje=page.wa_mensaje ubicacion="hero" %}
+      <a class="boton boton--contorno" href="#servicios" data-location="hero-home-servicios"><span>Ver servicios y precios</span></a>
+    </div>
+    <ul class="v2-hero__datos">
+      <li><b>★ 5,0</b> en Google</li>
+      <li>Más de 100 empresas desde 2018</li>
+      <li>Equipo en Colombia, Ecuador y México</li>
+    </ul>
+  </div>
+  <div class="ancho v2-banner"><img src="{{ '/img/ilustraciones/banner-portada.svg' | relative_url }}?v=2" width="1200" height="420" alt="Ejemplo de cómo trabaja Since: un anuncio con botón de mensaje, el embudo donde cada lead se califica, se descarta o pasa a cotización y venta, el reporte del mes y la ficha de Google con 5 estrellas" fetchpriority="low"></div>
+</section>
 
 {% include tema/logos.html rotulo="Plataformas de publicidad digital y partners con los que trabajamos" items=page.partners %}
 
@@ -201,9 +215,26 @@ testimonios:
   </div>
 </section>
 
-{% include tema/bento.html id="servicios" titulo="Agencia de marketing digital con cinco frentes de trabajo y su precio en pesos" intro="Creemos que el marketing que funciona sale de una fórmula simple: un buen producto o servicio, un nicho específico y una estrategia clara. Eso es lo que armamos contigo en Since, con estos servicios y su precio de partida en COP." items=page.servicios %}
+<section class="banda" id="servicios" aria-labelledby="servicios-t">
+  <div class="ancho pila">
+    <div class="cabeza aparece">
+      <h2 id="servicios-t">Servicios de marketing digital y cuánto cuestan</h2>
+      <p>Seis servicios con un equipo integral de más de 20 personas. La pauta no va incluida: la pagas directo a Meta, Google, LinkedIn o TikTok con tu tarjeta.</p>
+    </div>
+    <ul class="v2-precios aparece">
+      <li class="v2-precio"><span class="v2-precio__n">01</span><h3><a href="{{ '/servicios/campanas-ads-y-embudos-de-venta/' | relative_url }}" title="Agencia de Google Ads y Meta Ads en Colombia">Pauta digital</a></h3><p>Google Ads, Meta Ads, LinkedIn Ads y TikTok Ads armados como embudo: anuncio, página y WhatsApp.</p><p class="v2-precio__costo">Desde $800.000 COP al mes</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">02</span><h3><a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}" title="Administración de redes sociales en Colombia">Redes sociales</a></h3><p>Instagram, Facebook, TikTok y LinkedIn con parrilla, diseños, copies y publicación. <strong class="v2-bonus">Incluye la gestión de tus campañas en Meta sin costo extra.</strong></p><p class="v2-precio__costo">Desde $1.350.000 COP al mes</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">03</span><h3><a href="{{ '/servicios/posicionamiento-web-seo/' | relative_url }}" title="Agencia SEO en Colombia">SEO</a></h3><p>Revisión técnica, páginas por servicio y ciudad, y contenido para aparecer en Google y en las respuestas de la IA.</p><p class="v2-precio__costo">Se cotiza</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">04</span><h3><a href="{{ '/servicios/creacion-paginas-web/' | relative_url }}" title="Diseño de páginas web en Colombia">Páginas web y Shopify</a></h3><p>Sitio corporativo, catálogo o tienda Shopify, rápido en el celular y con WhatsApp a un toque.</p><p class="v2-precio__costo">Se cotiza</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">05</span><h3><a href="{{ '/servicios/branding/' | relative_url }}" title="Branding y manual de marca en Colombia">Branding</a></h3><p>Logo, colores, tipografías y manual de marca para que tu empresa se vea igual en el local, en redes y en la web.</p><p class="v2-precio__costo">Desde $600.000 COP</p></li>
+      <li class="v2-precio"><span class="v2-precio__n">06</span><h3><a href="{{ '/servicios/agente-ia-ventas/' | relative_url }}" title="Agente de IA para ventas por WhatsApp">Agente de IA</a></h3><p>Responde precios y horarios, filtra a quien quiere comprar y agenda citas por WhatsApp, también de noche.</p><p class="v2-precio__costo">Se cotiza</p></li>
+    </ul>
+  </div>
+</section>
 
-{% include tema/srv.html id="mas-servicios" titulo="Branding, agente de IA y marketing B2B para empresas colombianas" intro="Tres servicios para cuando el freno está en la imagen de la marca, en la atención por WhatsApp o en una venta larga a otras empresas. Todos los servicios de marketing digital, con lo que incluye cada uno, están en la página de servicios." items=page.otros %}
+{% include resenas-google.html %}
+
+{% include portafolio-webs.html id="trabajos" titulo="Trabajo real, no plantillas" intro="Algunas de las webs y tiendas que ha hecho el equipo de Since. Entra a verlas en vivo." limite=3 %}
 
 <section class="banda banda--plata" aria-labelledby="equipo-t">
   <div class="ancho cabeza cabeza--centro aparece">
@@ -247,7 +278,6 @@ testimonios:
 {% include tema/casos.html id="casos" titulo="Casos de éxito de marketing digital en Colombia con resultados de pauta" intro="Tres clientes con campañas activas hoy en Meta Ads. Las cifras salen de sus cuentas publicitarias en los últimos 90 días, del 20 de septiembre al 18 de diciembre de 2026, y cada uno dejó su opinión en Google." items=page.casos pie=casos_pie %}
 
 {%- capture tes_pie %}Copiadas tal como aparecen en <a href="https://www.google.com/maps?cid=432875832094201644" target="_blank" rel="noopener" title="Opiniones de Since en Google Maps">la ficha de Since en Google Maps ↗</a>. Los videos de clientes están en <a href="{{ '/testimonios-de-clientes/' | relative_url }}" title="Testimonios de clientes de Since Marketing">testimonios de clientes</a>.{% endcapture %}
-{% include tema/resenas.html id="testimonios" titulo="Opiniones de clientes sobre Since Marketing: 5,0 en Google" intro="Las 8 opiniones de la ficha de Google de Since, completas y con el enlace a cada una." items=page.testimonios promedio="5,0" total="8" ficha_url="https://www.google.com/maps?cid=432875832094201644" pie=tes_pie %}
 
 <section class="banda" id="ecommerce" aria-labelledby="ecommerce-t">
   <div class="ancho columnas">
