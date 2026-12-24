@@ -1,4 +1,15 @@
 {%- comment -%} Consent Mode v2 y GTM de Colombia, copiados de head.html (2026-12-15). Reemplaza al analitica-head.html del tema. La condición de GTM es la de siempre: solo el dominio real, comparado en el navegador (no jekyll.environment). {%- endcomment -%}
+    {%- comment -%} Medición diferida (23-dic-2026): Tag Manager, Analytics, Clarity y pixel cargan con la primera interacción (scroll, toque, tecla o mouse) o 3 s después de cargar la página, para que el celular no se trabe al abrir. El Consent Mode de abajo sigue corriendo de inmediato. {%- endcomment -%}
+    <script>
+      window.sinceDiferir = window.sinceDiferir || function (f) {
+        var hecho = false, ev = ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'];
+        function ir() { if (hecho) return; hecho = true; ev.forEach(function (e) { removeEventListener(e, ir, { passive: true }); }); f(); }
+        ev.forEach(function (e) { addEventListener(e, ir, { passive: true }); });
+        function tiempo() { setTimeout(ir, 3000); }
+        if (document.readyState === 'complete') tiempo(); else addEventListener('load', tiempo);
+      };
+    </script>
+
     <!-- Consent Mode v2 — DEBE IR ANTES DEL SNIPPET DE GTM -->
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -40,28 +51,14 @@
       variables del build de Cloudflare Pages están en el panel, no en el repo: si ese build no
       usa JEKYLL_ENV=production, una condición de Liquid apagaría la medición en producción.
     {%- endcomment %}
-    <!-- Google Tag Manager -->
-    <script>
-      if (location.hostname.replace(/^www\./, "") === "agenciasincemarketing.com") (function (w, d, s, l, i) {
-        w[l] = w[l] || [];
-        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != "dataLayer" ? "&l=" + l : "";
-        j.async = true;
-        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-        f.parentNode.insertBefore(j, f);
-      })(window, document, "script", "dataLayer", "GTM-M8WXMRJW");
-    </script>
-    <!-- End Google Tag Manager -->
+    {%- comment -%} 23-dic-2026: se quitó GTM-M8WXMRJW (cuenta de Julián); queda solo el contenedor de Sebastián. {%- endcomment -%}
     {%- comment -%}
       Segundo contenedor (GTM-W2BKP4KM, cuenta de Sebastián, 2026-12-18): GA4 G-217EQ9X91C, Clarity
-      zv8srhuied y, cuando exista, el píxel de Meta. Corre junto al de arriba y comparte el mismo
-      dataLayer y el mismo Consent Mode; misma condición de dominio real.
+      zv8srhuied y, cuando exista, el píxel de Meta. Comparte el dataLayer y el Consent Mode; solo en el dominio real.
     {%- endcomment %}
     <!-- Google Tag Manager (Sebastián) -->
     <script>
-      if (location.hostname.replace(/^www\./, "") === "agenciasincemarketing.com") (function (w, d, s, l, i) {
+      if (location.hostname.replace(/^www\./, "") === "agenciasincemarketing.com") sinceDiferir(function () { (function (w, d, s, l, i) {
         w[l] = w[l] || [];
         w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
         var f = d.getElementsByTagName(s)[0],
@@ -70,6 +67,6 @@
         j.async = true;
         j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
         f.parentNode.insertBefore(j, f);
-      })(window, document, "script", "dataLayer", "GTM-W2BKP4KM");
+      })(window, document, "script", "dataLayer", "GTM-W2BKP4KM"); });
     </script>
     <!-- End Google Tag Manager (Sebastián) -->
