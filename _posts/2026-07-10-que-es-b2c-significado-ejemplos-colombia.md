@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "¿Qué es B2C? Significado y ejemplos en Colombia"
-description: "Descubre qué es B2C, cómo funciona el modelo business-to-consumer, ejemplos reales de empresas en Colombia y diferencias clave con B2B. Guía actualizada 2026."
+description: "Descubre qué es B2C, cómo funciona el modelo business-to-consumer, ejemplos reales en Colombia y en qué se diferencia del B2B. Guía actualizada 2026."
 h1: "¿Qué es B2C? Significado, ejemplos en Colombia y diferencias con B2B"
 category: estrategias-marketing
 author: "Sebastián Rincón"

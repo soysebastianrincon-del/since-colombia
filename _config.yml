@@ -7,6 +7,7 @@ lang: "es"
 email: contacto@agenciasincemarketing.com
 # Mapa incrustado de la sede, por dirección (Calle 140 #11-45, Bogotá). Lo pinta _includes/mapa.html.
 mapa: "https://www.google.com/maps?q=Calle+140+%2311-45%2C+Bogot%C3%A1%2C+Colombia&output=embed"
+direccion: "Calle 140 #11-45, piso 4, Bogotá, Colombia"
 telefono: 3160520942
 telefono_visible: "+57 316 052 0942"  # mismo número que telefono, con indicativo y espacios para mostrarlo en texto
 

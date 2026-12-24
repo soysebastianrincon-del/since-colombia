@@ -176,7 +176,9 @@ class WhatsAppModule {
     // Buscar botón flotante de WhatsApp
     const floatingButton = document.querySelector('.whatsapp-float, .whatsapp-floating, .floating-whatsapp, [class*="whatsapp"][class*="float"]');
     
-    if (floatingButton) {
+    // En celular el globo tapaba textos y botones: allí queda solo el botón verde.
+    const esAngosta = window.matchMedia("(max-width: 900px)").matches;
+    if (floatingButton && !esAngosta) {
       this.createFloatingTooltip(floatingButton);
     }
   }

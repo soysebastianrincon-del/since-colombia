@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Cómo elegir una agencia de marketing digital en Colombia"
-description: "Guía para elegir agencia de marketing digital en Colombia: qué revisar, señales de alerta, preguntas clave, precios y cómo comparar propuestas sin dejarte llevar por promesas."
+description: "Guía para elegir agencia de marketing digital en Colombia: qué revisar, señales de alerta, preguntas clave, precios y cómo comparar propuestas."
 h1: "Cómo elegir una agencia de marketing digital en Colombia sin caer en promesas vacías"
 excerpt: "Elegir agencia no debería depender de quién promete más. Debería depender de método, claridad, casos, métricas y honestidad sobre lo que sí se puede lograr."
 category: estrategias-marketing

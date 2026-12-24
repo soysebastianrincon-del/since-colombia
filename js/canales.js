@@ -339,7 +339,7 @@
 
   (function () {
     var flotante = document.querySelector("[data-flotante]");
-    var hero = document.querySelector("[data-hero], section.portada, section.hero");
+    var hero = document.querySelector("[data-hero], section.portada, section.hero, .v2-hero");
     if (!flotante || !hero || !("IntersectionObserver" in window)) return;
     new IntersectionObserver(function (entradas) {
       var visible = entradas[0].isIntersecting;

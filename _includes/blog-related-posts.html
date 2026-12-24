@@ -43,7 +43,7 @@
       <div class="post-content">
         <div class="post-meta">
           <small>{{ post.category | replace: '-', ' ' | capitalize }}</small>
-          <small>{{ post.date | date: "%d %b %Y" }}</small>
+          <small>{% include fecha.html f=post.date %}</small>
         </div>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
         <p>{{ post.description | default: post.excerpt | strip_html | truncate: 100 }}</p>
