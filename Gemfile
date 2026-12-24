@@ -5,7 +5,7 @@ gem "jekyll", "~> 4.4"
 gem "webrick", "~> 1.8"
 
 # Tema compartido de Since (diseño): la gema git con su etiqueta.
-gem "since-tema", git: "https://github.com/Klerpson/since-tema.git", ref: "869742aae2ddb2193c334226b12078b513e31b06" # v0.11.11 (sin etiqueta: el proxy no deja subir tags)
+gem "since-tema", git: "https://github.com/soysebastianrincon-del/since-tema-propio.git", ref: "869742aae2ddb2193c334226b12078b513e31b06" # v0.11.11 (sin etiqueta: el proxy no deja subir tags)
 
 # Platform specific
 platforms :windows do
