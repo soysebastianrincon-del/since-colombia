@@ -1,0 +1,9 @@
+# Netlify (cuenta de Sebastián): construye el sitio con Jekyll y el buscador (Pagefind).
+[build]
+  command = "bundle exec jekyll build && npx -y pagefind@1.5.2 --site _site"
+  publish = "_site"
+
+[build.environment]
+  JEKYLL_ENV = "production"
+  RUBY_VERSION = "3.3.6"
+  NODE_VERSION = "22"

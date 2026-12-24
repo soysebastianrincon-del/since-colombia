@@ -95,6 +95,7 @@ plugins:
   - jekyll-redirect-from
 
 exclude:
+  - netlify.toml
   - Gemfile
   - Gemfile.lock
   - node_modules
