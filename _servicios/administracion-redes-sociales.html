@@ -155,6 +155,15 @@ testimonios:
 </section>
 
 {% include tema/escena.html id="entregables" clase="banda--plata" titulo="Administración de redes sociales: estrategia, diseño y reporte cada mes" pasos=page.entregables %}
+{%- comment -%} Solo Safari: enciende en el celular la pantalla del paso que cruza el centro (estilos en css/v2.css). Chrome y Edge lo hacen con CSS. {%- endcomment -%}
+<script>
+(() => {
+  if (!CSS.supports('hanging-punctuation: first') || !matchMedia('(min-width: 900px)').matches) return;
+  const escena = document.querySelector('.escena'), pasos = [...escena.querySelectorAll('.escena__pasos .paso')];
+  const ver = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) escena.dataset.paso = pasos.indexOf(e.target) + 1; }), { rootMargin: '-50% 0px -50% 0px' });
+  pasos.forEach(p => ver.observe(p));
+})();
+</script>
 
 <section class="banda" aria-labelledby="incluye">
   <div class="ancho columnas">
