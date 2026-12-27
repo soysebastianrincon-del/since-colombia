@@ -74,6 +74,8 @@ El precio depende del número de redes, la cantidad de creativos al mes y las ca
 
 El detalle de cada plan está en nuestro <a href="{{ '/servicios/administracion-redes-sociales/' | relative_url }}">servicio de administración de redes sociales</a>. Para ver qué incluye el trabajo del día a día, revisa [cómo funciona el manejo de redes sociales para empresas]({{ '/blog/como-funciona-manejo-redes-sociales-empresas-colombia/' | relative_url }}).
 
+{% include cta-precio.html titulo="¿Cuánto costaría en tu caso?" texto="Dinos qué vendes y en qué ciudad, y te decimos qué plan te sirve y cuánto cuesta." wa_text="Hola, leí cuánto cobra una agencia de marketing en Colombia y quiero cotizar para mi empresa." url="/servicios/administracion-redes-sociales/" enlace="Ver planes de redes sociales" %}
+
 ### Campañas de Google Ads y Meta Ads
 
 La publicidad digital se cobra en dos partes: los honorarios de gestión de la agencia y el presupuesto de pauta, que pagas directamente a Google, Meta, LinkedIn o TikTok.

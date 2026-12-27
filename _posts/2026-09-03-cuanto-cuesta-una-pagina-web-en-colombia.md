@@ -41,6 +41,8 @@ Una página puede verse moderna y aun así no cargar rápido, no aparecer en Goo
 
 Estos rangos no incluyen necesariamente pauta publicitaria ni producción audiovisual. Sí deberían incluir una estructura técnica mínima: responsive, velocidad, title/meta, formularios, WhatsApp y medición.
 
+{% include cta-precio.html titulo="¿Qué web necesitas?" texto="Cuéntanos qué vendes y si quieres cobrar en línea, y te enviamos una propuesta por escrito." wa_text="Hola, leí los precios de páginas web en Colombia y quiero cotizar la mía." url="/servicios/creacion-paginas-web/" enlace="Ver opciones de páginas web" %}
+
 ## ¿Qué hace subir el precio de una página web?
 
 El precio sube cuando el proyecto exige más estrategia: varias páginas de servicio, textos escritos desde cero, investigación SEO, formularios avanzados, automatizaciones, ecommerce, integraciones con CRM o diseño visual muy personalizado.

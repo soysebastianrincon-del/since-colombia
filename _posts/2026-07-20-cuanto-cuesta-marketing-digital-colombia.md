@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "¿Cuánto cuesta el marketing digital en Colombia?"
+title: "Presupuesto de marketing digital en Colombia: cuánto invertir"
 description: "Cuánto presupuestar para marketing digital en Colombia en 2026 y qué retorno esperar: rangos por tamaño de empresa, distribución por canal, ROI y tiempos."
-h1: "¿Cuánto cuesta el marketing digital en Colombia? [Presupuesto 2026]"
+h1: "Presupuesto de marketing digital en Colombia: cuánto invertir en 2026"
 category: estrategias-marketing
 author: "Sebastián Rincón"
 date: 2026-07-20 09:00:00 -0500
-last_modified_at: 2026-09-26
+last_modified_at: 2026-12-26
 hero: /img/cuanto-cuesta-marketing-digital-colombia-presupuesto.avif
 jpg: /img/cuanto-cuesta-marketing-digital-colombia-presupuesto.jpg
 alt: "Cuánto cuesta el marketing digital en Colombia presupuesto 2026"
@@ -60,7 +60,7 @@ Esta guía responde cuánto dinero necesitas reservar cada mes para que tu marke
 
 Tres variables definen cuánto deberías invertir: el tamaño de tu empresa (y por tanto tu capacidad de inversión), la competencia de tu sector en Google y redes sociales, y qué tan rápido necesitas resultados. Una empresa que puede esperar 6 meses de crecimiento orgánico necesita menos presupuesto de pauta que una que necesita ventas la próxima semana.
 
-## Precios del marketing digital en Colombia por tamaño de empresa
+## Cuánto invertir según el tamaño de tu empresa
 
 | Tipo de empresa | Presupuesto mensual | Qué incluye |
 |---|---|---|
@@ -70,6 +70,8 @@ Tres variables definen cuánto deberías invertir: el tamaño de tu empresa (y p
 | Empresa con operación nacional | $6.000.000 - $15.000.000+ COP | Multicanal con equipo dedicado y presupuesto de pauta alto |
 
 Estos rangos incluyen la gestión (lo que cobra quien ejecuta la estrategia) y **no** necesariamente la pauta publicitaria. Para la pauta, recomendamos un mínimo de $1.000.000 COP mensuales en plataformas publicitarias, suficiente para obtener datos con los que optimizar; la cifra varía según tu sector, competencia y objetivos.
+
+{% include cta-precio.html titulo="Define tu presupuesto con nosotros" texto="Dinos qué vendes y cuánto puedes invertir al mes, y te decimos por qué canal empezar." wa_text="Hola, leí la guía de presupuesto de marketing digital en Colombia y quiero definir el de mi empresa." url="/blog/cuanto-cobra-una-agencia-de-marketing-digital-en-colombia/" enlace="Ver tarifas por servicio" %}
 
 ## ¿Cómo distribuir el presupuesto entre canales?
 
