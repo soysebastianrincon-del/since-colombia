@@ -3,8 +3,8 @@ layout: general
 tema: componentes
 css: [portada, testimonios, equipo]
 title: Opiniones y testimonios de clientes | Agencia Since
-description: "Opiniones de clientes de Since: 5,0 en Google con 8 reseñas de 5 estrellas y dos testimonios en video. Agencia de marketing digital en Bogotá desde 2018."
-last_modified_at: 2026-12-16
+description: "Opiniones de clientes de Since: 5,0 en Google con 8 reseñas de 5 estrellas, cada una con su enlace a la opinión. Agencia de marketing digital en Bogotá desde 2018."
+last_modified_at: 2026-12-29
 hero: /img/garantias-since-colombia.avif
 jpg: /img/garantias-since-colombia-1440.jpg
 alt: "Testimonios de clientes de Since Agencia de Marketing Digital"
@@ -29,10 +29,10 @@ cifras:
   - { valor: "+100", pieza: matriz, texto: "empresas atendidas entre Colombia y los demás países donde trabaja Since." }
 ---
 
-{% include tema/hero.html h1="Testimonios de clientes de Since Marketing:" h1_marca="5,0 en Google" texto="Ocho clientes calificaron a Since con 5 estrellas en Google y dos más lo cuentan en video. Aquí están sus palabras, cada una con el enlace a la opinión completa, para que decidas con información de primera mano." boton="Cotizar por WhatsApp" mensaje="Hola, leí las opiniones de clientes de Since y quiero cotizar para mi empresa." ubicacion="hero" garantia="Las cuentas y los accesos quedan a tu nombre desde el primer día." secundario="Leer las opiniones" secundario_url="#opiniones" secundario_ubicacion="hero-testimonios-opiniones" personas=page.nombrados pie_foto="Sebastián, Laura, Natalia y Michael: el equipo que nombra una de las opiniones de Google." %}
+{% include tema/hero.html h1="Testimonios de clientes de Since Marketing:" h1_marca="5,0 en Google" texto="Ocho clientes calificaron a Since con 5 estrellas en Google. Aquí están sus palabras, cada una con el enlace a la opinión completa, para que decidas con información de primera mano." boton="Cotizar por WhatsApp" mensaje="Hola, leí las opiniones de clientes de Since y quiero cotizar para mi empresa." ubicacion="hero" garantia="Las cuentas y los accesos quedan a tu nombre desde el primer día." secundario="Leer las opiniones" secundario_url="#opiniones" secundario_ubicacion="hero-testimonios-opiniones" personas=page.nombrados pie_foto="Sebastián, Laura, Natalia y Michael: el equipo que nombra una de las opiniones de Google." %}
 
 {%- capture tes_pie %}Opiniones copiadas de la ficha de Google de Since en diciembre de 2026; los puntos suspensivos marcan un corte. <a href="https://www.google.com/maps?cid=432875832094201644" target="_blank" rel="noopener" title="Opiniones de Since en Google Maps">Ver todas en Google Maps ↗</a>{% endcapture %}
-{% include tema/testimonios.html id="opiniones" titulo="Opiniones de clientes de Since en Google y en video" intro="Una dermatóloga y una academia de ballet cuentan en video qué cambió en su negocio. De las 8 opiniones de Google va el texto sin cambiar una palabra; el enlace de cada tarjeta abre la opinión completa." videos=true items=page.testimonios pie=tes_pie %}
+{% include tema/testimonios.html id="opiniones" titulo="Opiniones de clientes de Since en Google" intro="De las 8 opiniones de Google va el texto sin cambiar una palabra; el enlace de cada tarjeta abre la opinión completa." items=page.testimonios pie=tes_pie %}
 
 {% include tema/dif.html id="cifras" titulo="Since en números: 5,0 en Google, agencia desde 2018 y más de 100 empresas atendidas" items=page.cifras boton="Hablar con el equipo" mensaje="Hola, vi las cifras y las opiniones de Since y quiero cotizar un servicio para mi empresa." ubicacion="cifras-testimonios" garantia="Las cuentas y los accesos quedan a tu nombre desde el primer día." %}
 

@@ -4,7 +4,7 @@ baseurl: ""
 title: Since Marketing
 description: Agencia de Marketing Digital especializada en estrategias de crecimiento para empresas en Latinoamérica.
 lang: "es"
-email: contacto@agenciasincemarketing.com
+email: contacto@sinceagenciamarketing.com
 # Mapa incrustado de la sede, por dirección (Calle 140 #11-45, Bogotá). Lo pinta _includes/mapa.html.
 mapa: "https://www.google.com/maps?q=Calle+140+%2311-45%2C+Bogot%C3%A1%2C+Colombia&output=embed"
 direccion: "Calle 140 #11-45, piso 4, Bogotá, Colombia"
